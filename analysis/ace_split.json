@@ -1,0 +1,337 @@
+{
+  "generated_at": "2026-08-16T02:35:25.099083+00:00",
+  "curve_reality": {
+    "proposed": "bond 5% of supply, leave 10% in the pool, for ~44,000 VIRTUAL",
+    "what_44k_virtual_actually_does": {
+      "buyer_receives_pct_of_supply": 83.67,
+      "pool_retains_pct_of_supply": 16.33,
+      "fdv_created_usd": 178423.95,
+      "usd_cost": 24621.61
+    },
+    "to_leave_a_given_pct_in_the_pool": {
+      "leave_5pct_in_pool": {
+        "virtual_required": 163131.31,
+        "usd_required": 91285.35,
+        "buyer_receives_pct": 95
+      },
+      "leave_10pct_in_pool": {
+        "virtual_required": 77272.73,
+        "usd_required": 43240.43,
+        "buyer_receives_pct": 90
+      },
+      "leave_15pct_in_pool": {
+        "virtual_required": 48653.2,
+        "usd_required": 27225.45,
+        "buyer_receives_pct": 85
+      },
+      "leave_16.8pct_in_pool": {
+        "virtual_required": 42520.44,
+        "usd_required": 23793.67,
+        "buyer_receives_pct": 83.2
+      },
+      "leave_25pct_in_pool": {
+        "virtual_required": 25757.58,
+        "usd_required": 14413.48,
+        "buyer_receives_pct": 75
+      },
+      "leave_50pct_in_pool": {
+        "virtual_required": 8585.86,
+        "usd_required": 4804.49,
+        "buyer_receives_pct": 50
+      }
+    },
+    "correction": "the curve does not consume 5% and leave 10%. Buying to graduation consumes ~84% of the curve's token side and leaves ~16%. The more you bond, the MORE you receive and the LESS remains in the pool."
+  },
+  "high_allocation_precedents": {
+    "n_projects_with_tokenomics": 110,
+    "n_allocating_70pct_or_more": 20,
+    "max_allocated_pct": 132.06,
+    "median_allocated_pct": 45.05,
+    "examples": [
+      {
+        "symbol": "TALON",
+        "app_url": "https://app.virtuals.io/virtuals/111328",
+        "factory": "BONDING_V5",
+        "allocated_pct": 132.06,
+        "n_buckets": 3,
+        "liquidity_usd": 24002.34,
+        "volume_24h": 0.63,
+        "holders": 193.0,
+        "top10_pct": 99.52
+      },
+      {
+        "symbol": "ROBO",
+        "app_url": "https://app.virtuals.io/virtuals/45520",
+        "factory": "ERC20_PRO",
+        "allocated_pct": 100.0,
+        "n_buckets": 7,
+        "liquidity_usd": 393640.18,
+        "volume_24h": 246774.79,
+        "holders": 2344.0,
+        "top10_pct": 89.09
+      },
+      {
+        "symbol": "OPG",
+        "app_url": "https://app.virtuals.io/virtuals/72059",
+        "factory": "ERC20_PRO",
+        "allocated_pct": 100.0,
+        "n_buckets": 7,
+        "liquidity_usd": 440594.47,
+        "volume_24h": 85116.53,
+        "holders": 5810.0,
+        "top10_pct": 92.78
+      },
+      {
+        "symbol": "DEUS",
+        "app_url": "https://app.virtuals.io/virtuals/75919",
+        "factory": "ERC20_PRO",
+        "allocated_pct": 100.0,
+        "n_buckets": 9,
+        "liquidity_usd": 815705.53,
+        "volume_24h": 43435.32,
+        "holders": 3742.0,
+        "top10_pct": 89.77
+      },
+      {
+        "symbol": "HALO",
+        "app_url": "https://app.virtuals.io/virtuals/130418",
+        "factory": "ERC20_PRO",
+        "allocated_pct": 100.0,
+        "n_buckets": 4,
+        "liquidity_usd": 950303.51,
+        "volume_24h": 79302.49,
+        "holders": 589.0,
+        "top10_pct": 99.86
+      },
+      {
+        "symbol": "BOT",
+        "app_url": "https://app.virtuals.io/virtuals/42579",
+        "factory": "BONDING_V4",
+        "allocated_pct": 92.09,
+        "n_buckets": 10,
+        "liquidity_usd": 90344.14,
+        "volume_24h": 3.05,
+        "holders": 5669.0,
+        "top10_pct": 90.7
+      },
+      {
+        "symbol": "REPLY",
+        "app_url": "https://app.virtuals.io/virtuals/106311",
+        "factory": "BONDING_V5",
+        "allocated_pct": 90.46,
+        "n_buckets": 2,
+        "liquidity_usd": 10424.1,
+        "volume_24h": 0.0,
+        "holders": 34.0,
+        "top10_pct": 99.97
+      },
+      {
+        "symbol": "CAS",
+        "app_url": "https://app.virtuals.io/virtuals/73478",
+        "factory": "BONDING_V5",
+        "allocated_pct": 90.21,
+        "n_buckets": 2,
+        "liquidity_usd": 473420.85,
+        "volume_24h": 2428.28,
+        "holders": 3324.0,
+        "top10_pct": 96.16
+      },
+      {
+        "symbol": "MONVERA",
+        "app_url": "https://app.virtuals.io/virtuals/105667",
+        "factory": "BONDING_V5",
+        "allocated_pct": 89.9,
+        "n_buckets": 3,
+        "liquidity_usd": 63131.27,
+        "volume_24h": 8.87,
+        "holders": 398.0,
+        "top10_pct": 39.6
+      },
+      {
+        "symbol": "SAGE",
+        "app_url": "https://app.virtuals.io/virtuals/36261",
+        "factory": "BONDING",
+        "allocated_pct": 85.0,
+        "n_buckets": 6,
+        "liquidity_usd": 64190.26,
+        "volume_24h": 0.18,
+        "holders": 8036.0,
+        "top10_pct": 97.73
+      },
+      {
+        "symbol": "YUNAI",
+        "app_url": "https://app.virtuals.io/virtuals/36358",
+        "factory": "BONDING",
+        "allocated_pct": 85.0,
+        "n_buckets": 4,
+        "liquidity_usd": 142223.82,
+        "volume_24h": 0.0,
+        "holders": 4199.0,
+        "top10_pct": 94.23
+      },
+      {
+        "symbol": "SPIRA",
+        "app_url": "https://app.virtuals.io/virtuals/36471",
+        "factory": "BONDING",
+        "allocated_pct": 85.0,
+        "n_buckets": 4,
+        "liquidity_usd": 59026.22,
+        "volume_24h": 0.0,
+        "holders": 3870.0,
+        "top10_pct": 96.59
+      },
+      {
+        "symbol": "FYNI",
+        "app_url": "https://app.virtuals.io/virtuals/36853",
+        "factory": "BONDING",
+        "allocated_pct": 85.0,
+        "n_buckets": 10,
+        "liquidity_usd": 57796.91,
+        "volume_24h": 4.2,
+        "holders": 7892.0,
+        "top10_pct": 95.76
+      },
+      {
+        "symbol": "FAIBL",
+        "app_url": "https://app.virtuals.io/virtuals/37057",
+        "factory": "BONDING",
+        "allocated_pct": 85.0,
+        "n_buckets": 4,
+        "liquidity_usd": 64394.42,
+        "volume_24h": 7.76,
+        "holders": 3784.0,
+        "top10_pct": 97.82
+      }
+    ],
+    "median_volume_of_high_allocators": 5.98,
+    "median_volume_of_all": 22.23
+  },
+  "acf": {
+    "field": "launchInfo.needAcf (Automated Capital Formation)",
+    "counts": {
+      "False": 96,
+      "True": 56
+    },
+    "projects_using_it": [
+      {
+        "symbol": "VEX",
+        "app_url": "https://app.virtuals.io/virtuals/96200",
+        "liquidity_usd": 238200.45
+      },
+      {
+        "symbol": "VANTIS",
+        "app_url": "https://app.virtuals.io/virtuals/111724",
+        "liquidity_usd": 176693.75
+      },
+      {
+        "symbol": "GRID",
+        "app_url": "https://app.virtuals.io/virtuals/110464",
+        "liquidity_usd": 114560.85
+      },
+      {
+        "symbol": "KARMA",
+        "app_url": "https://app.virtuals.io/virtuals/111515",
+        "liquidity_usd": 129976.79
+      },
+      {
+        "symbol": "SR",
+        "app_url": "https://app.virtuals.io/virtuals/70972",
+        "liquidity_usd": 376735.38
+      },
+      {
+        "symbol": "RAXOL",
+        "app_url": "https://app.virtuals.io/virtuals/95590",
+        "liquidity_usd": 107708.99
+      },
+      {
+        "symbol": "BLEP",
+        "app_url": "https://app.virtuals.io/virtuals/105665",
+        "liquidity_usd": 100129.91
+      },
+      {
+        "symbol": "SCL",
+        "app_url": "https://app.virtuals.io/virtuals/71389",
+        "liquidity_usd": 94368.42
+      },
+      {
+        "symbol": "GTR",
+        "app_url": "https://app.virtuals.io/virtuals/121649",
+        "liquidity_usd": 114721.29
+      },
+      {
+        "symbol": "PEAK",
+        "app_url": "https://app.virtuals.io/virtuals/83049",
+        "liquidity_usd": 205154.28
+      },
+      {
+        "symbol": "ROO",
+        "app_url": "https://app.virtuals.io/virtuals/53483",
+        "liquidity_usd": 89229.49
+      },
+      {
+        "symbol": "EXY",
+        "app_url": "https://app.virtuals.io/virtuals/80824",
+        "liquidity_usd": 81854.06
+      }
+    ],
+    "note": "ACF is a real launch flag. Whether it can hold 25% of supply, and on what release terms, is NOT exposed by the API - it must be confirmed with Virtuals."
+  },
+  "waveform_precedent": {
+    "app_url": "https://app.virtuals.io/virtuals/37813",
+    "why": "the closest real analogue to the proposal: 85% allocated, 25% to Team & VC released in a SINGLE immediate unlock on 2025-12-18",
+    "allocated_pct": 85.0,
+    "buckets": [
+      {
+        "name": "Airdrop to Previous Holders",
+        "amount": 540000000,
+        "pct": 54.0,
+        "enforced": false,
+        "release": []
+      },
+      {
+        "name": "Marketing Tokens",
+        "amount": 60000000,
+        "pct": 6.0,
+        "enforced": true,
+        "release": [
+          {
+            "type": "IMMEDIATE",
+            "starts": "2025-09-25T04:00:40.932Z",
+            "dur": null,
+            "unit": null
+          },
+          {
+            "type": "LINEAR",
+            "starts": "2025-09-26T04:00:27.400Z",
+            "dur": 90,
+            "unit": "days"
+          }
+        ]
+      },
+      {
+        "name": "Team & VC Investor Tokens",
+        "amount": 250000000,
+        "pct": 25.0,
+        "enforced": true,
+        "release": [
+          {
+            "type": "IMMEDIATE",
+            "starts": "2025-12-18T05:00:07.443Z",
+            "dur": null,
+            "unit": null
+          }
+        ]
+      }
+    ],
+    "today": {
+      "liquidity_usd": 177554.33,
+      "volume_24h": 7568.72,
+      "turnover": 0.0426,
+      "holders": 5387.0,
+      "top10_pct": 80.49,
+      "mcap_usd": 1107099.03,
+      "fdv_usd": 1107099.03,
+      "price_chg_24h": 27.08
+    }
+  }
+}

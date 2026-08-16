@@ -1,0 +1,404 @@
+{
+  "generated_at": "2026-08-16T02:31:01.440160+00:00",
+  "virtual_usd": 0.559582,
+  "A_pool_composition": {
+    "n": 0,
+    "median_pct_of_supply_in_pool": null,
+    "mean_pct_of_supply_in_pool": null,
+    "note": "the pool holds only a SLIVER of supply. Price of the float is set by the ratio of these two numbers, and depth by the cash side alone.",
+    "examples": []
+  },
+  "B_insta_bond_cost": {
+    "headline": "insta-bonding means YOU fund the pool. The ~$23.5k-$81k is not free liquidity - it is your capital, converted into a 10-year-locked LP.",
+    "scenarios": [
+      {
+        "graduation_virtual": 42000,
+        "usd_cost_to_insta_bond": 23502.44,
+        "tokens_bought_on_curve": 830271565.0,
+        "pct_of_supply_bought": 83.03,
+        "who_supplies_the_pool": "YOU - the VIRTUAL you paid becomes the LP cash side",
+        "pool_cash_side_usd": 23502.44,
+        "and_it_is": "locked ~10 years in the agent veToken"
+      },
+      {
+        "graduation_virtual": 100000,
+        "usd_cost_to_insta_bond": 55958.2,
+        "tokens_bought_on_curve": 920930233.0,
+        "pct_of_supply_bought": 92.09,
+        "who_supplies_the_pool": "YOU - the VIRTUAL you paid becomes the LP cash side",
+        "pool_cash_side_usd": 55958.2,
+        "and_it_is": "locked ~10 years in the agent veToken"
+      },
+      {
+        "graduation_virtual": 145000,
+        "usd_cost_to_insta_bond": 81139.39,
+        "tokens_bought_on_curve": 944097336.0,
+        "pct_of_supply_bought": 94.41,
+        "who_supplies_the_pool": "YOU - the VIRTUAL you paid becomes the LP cash side",
+        "pool_cash_side_usd": 81139.39,
+        "and_it_is": "locked ~10 years in the agent veToken"
+      }
+    ]
+  },
+  "C_absorption": {
+    "model": "single-sided sell into a constant-product pool; impact = S/(C+S), C = liquidity/2",
+    "table": [
+      {
+        "pool_liquidity_usd": 50000,
+        "cash_side_usd": 25000.0,
+        "daily_sellable_at_1pct_impact": 252.53,
+        "daily_sellable_at_2pct_impact": 510.2,
+        "daily_sellable_at_5pct_impact": 1315.79
+      },
+      {
+        "pool_liquidity_usd": 100000,
+        "cash_side_usd": 50000.0,
+        "daily_sellable_at_1pct_impact": 505.05,
+        "daily_sellable_at_2pct_impact": 1020.41,
+        "daily_sellable_at_5pct_impact": 2631.58
+      },
+      {
+        "pool_liquidity_usd": 250000,
+        "cash_side_usd": 125000.0,
+        "daily_sellable_at_1pct_impact": 1262.63,
+        "daily_sellable_at_2pct_impact": 2551.02,
+        "daily_sellable_at_5pct_impact": 6578.95
+      },
+      {
+        "pool_liquidity_usd": 500000,
+        "cash_side_usd": 250000.0,
+        "daily_sellable_at_1pct_impact": 2525.25,
+        "daily_sellable_at_2pct_impact": 5102.04,
+        "daily_sellable_at_5pct_impact": 13157.89
+      },
+      {
+        "pool_liquidity_usd": 1000000,
+        "cash_side_usd": 500000.0,
+        "daily_sellable_at_1pct_impact": 5050.51,
+        "daily_sellable_at_2pct_impact": 10204.08,
+        "daily_sellable_at_5pct_impact": 26315.79
+      },
+      {
+        "pool_liquidity_usd": 3000000,
+        "cash_side_usd": 1500000.0,
+        "daily_sellable_at_1pct_impact": 15151.52,
+        "daily_sellable_at_2pct_impact": 30612.24,
+        "daily_sellable_at_5pct_impact": 78947.37
+      }
+    ]
+  },
+  "C_distribution_time": {
+    "assumption": "selling ONLY into pool depth, at 1% impact per trade, with price held flat - i.e. the most generous possible case",
+    "table": [
+      {
+        "fdv_usd": 5000000,
+        "pool_pct_of_fdv": 5.0,
+        "pool_liquidity_usd": 250000.0,
+        "value_of_85pct_at_fdv": 4250000.0,
+        "daily_sellable_at_1pct_impact": 1262.63,
+        "days_to_distribute": 3366.0,
+        "years_to_distribute": 9.2
+      },
+      {
+        "fdv_usd": 5000000,
+        "pool_pct_of_fdv": 10.0,
+        "pool_liquidity_usd": 500000.0,
+        "value_of_85pct_at_fdv": 4250000.0,
+        "daily_sellable_at_1pct_impact": 2525.25,
+        "days_to_distribute": 1683.0,
+        "years_to_distribute": 4.6
+      },
+      {
+        "fdv_usd": 10000000,
+        "pool_pct_of_fdv": 5.0,
+        "pool_liquidity_usd": 500000.0,
+        "value_of_85pct_at_fdv": 8500000.0,
+        "daily_sellable_at_1pct_impact": 2525.25,
+        "days_to_distribute": 3366.0,
+        "years_to_distribute": 9.2
+      },
+      {
+        "fdv_usd": 10000000,
+        "pool_pct_of_fdv": 10.0,
+        "pool_liquidity_usd": 1000000.0,
+        "value_of_85pct_at_fdv": 8500000.0,
+        "daily_sellable_at_1pct_impact": 5050.51,
+        "days_to_distribute": 1683.0,
+        "years_to_distribute": 4.6
+      },
+      {
+        "fdv_usd": 25000000,
+        "pool_pct_of_fdv": 5.0,
+        "pool_liquidity_usd": 1250000.0,
+        "value_of_85pct_at_fdv": 21250000.0,
+        "daily_sellable_at_1pct_impact": 6313.13,
+        "days_to_distribute": 3366.0,
+        "years_to_distribute": 9.2
+      },
+      {
+        "fdv_usd": 25000000,
+        "pool_pct_of_fdv": 10.0,
+        "pool_liquidity_usd": 2500000.0,
+        "value_of_85pct_at_fdv": 21250000.0,
+        "daily_sellable_at_1pct_impact": 12626.26,
+        "days_to_distribute": 1683.0,
+        "years_to_distribute": 4.6
+      },
+      {
+        "fdv_usd": 50000000,
+        "pool_pct_of_fdv": 5.0,
+        "pool_liquidity_usd": 2500000.0,
+        "value_of_85pct_at_fdv": 42500000.0,
+        "daily_sellable_at_1pct_impact": 12626.26,
+        "days_to_distribute": 3366.0,
+        "years_to_distribute": 9.2
+      },
+      {
+        "fdv_usd": 50000000,
+        "pool_pct_of_fdv": 10.0,
+        "pool_liquidity_usd": 5000000.0,
+        "value_of_85pct_at_fdv": 42500000.0,
+        "daily_sellable_at_1pct_impact": 25252.53,
+        "days_to_distribute": 1683.0,
+        "years_to_distribute": 4.6
+      }
+    ]
+  },
+  "D_unlock_vs_flow": {
+    "n": 61,
+    "median_unlock_to_volume": 0.35,
+    "median_unlock_to_absorbable": 1.3,
+    "pct_where_unlock_exceeds_volume": 39.6,
+    "pct_where_unlock_exceeds_absorbable": 52.9,
+    "worst": [
+      {
+        "symbol": "NAKAMA",
+        "app_url": "https://app.virtuals.io/virtuals/123546",
+        "price_usd": 3.109e-05,
+        "daily_unlock_usd": 61.8,
+        "daily_volume_usd": 0.02,
+        "liquidity_usd": 18462.44,
+        "unlock_to_volume_ratio": 3089.99,
+        "daily_sellable_at_1pct": 93.24,
+        "unlock_to_absorbable_ratio": 0.66
+      },
+      {
+        "symbol": "AXB",
+        "app_url": "https://app.virtuals.io/virtuals/38851",
+        "price_usd": 0.00042338,
+        "daily_unlock_usd": 1226.49,
+        "daily_volume_usd": 1.13,
+        "liquidity_usd": 83364.67,
+        "unlock_to_volume_ratio": 1085.39,
+        "daily_sellable_at_1pct": 421.03,
+        "unlock_to_absorbable_ratio": 2.91
+      },
+      {
+        "symbol": "UNITS",
+        "app_url": "https://app.virtuals.io/virtuals/114531",
+        "price_usd": 4.433e-05,
+        "daily_unlock_usd": 87.11,
+        "daily_volume_usd": 0.3,
+        "liquidity_usd": 23197.23,
+        "unlock_to_volume_ratio": 290.37,
+        "daily_sellable_at_1pct": 117.16,
+        "unlock_to_absorbable_ratio": 0.74
+      },
+      {
+        "symbol": "ST",
+        "app_url": "https://app.virtuals.io/virtuals/40495",
+        "price_usd": 0.00108874,
+        "daily_unlock_usd": 2621.89,
+        "daily_volume_usd": 9.77,
+        "liquidity_usd": 127714.12,
+        "unlock_to_volume_ratio": 268.36,
+        "daily_sellable_at_1pct": 645.02,
+        "unlock_to_absorbable_ratio": 4.06
+      },
+      {
+        "symbol": "TALON",
+        "app_url": "https://app.virtuals.io/virtuals/111328",
+        "price_usd": 3.972e-05,
+        "daily_unlock_usd": 96.58,
+        "daily_volume_usd": 0.63,
+        "liquidity_usd": 24002.34,
+        "unlock_to_volume_ratio": 153.29,
+        "daily_sellable_at_1pct": 121.22,
+        "unlock_to_absorbable_ratio": 0.8
+      },
+      {
+        "symbol": "ROO",
+        "app_url": "https://app.virtuals.io/virtuals/53483",
+        "price_usd": 0.00110471,
+        "daily_unlock_usd": 1780.79,
+        "daily_volume_usd": 24.71,
+        "liquidity_usd": 89229.49,
+        "unlock_to_volume_ratio": 72.07,
+        "daily_sellable_at_1pct": 450.65,
+        "unlock_to_absorbable_ratio": 3.95
+      },
+      {
+        "symbol": "OTTO",
+        "app_url": "https://app.virtuals.io/virtuals/38861",
+        "price_usd": 0.0007317,
+        "daily_unlock_usd": 1217.0,
+        "daily_volume_usd": 18.25,
+        "liquidity_usd": 100486.35,
+        "unlock_to_volume_ratio": 66.69,
+        "daily_sellable_at_1pct": 507.51,
+        "unlock_to_absorbable_ratio": 2.4
+      },
+      {
+        "symbol": "AGENTIQ",
+        "app_url": "https://app.virtuals.io/virtuals/110340",
+        "price_usd": 0.00032553,
+        "daily_unlock_usd": 478.02,
+        "daily_volume_usd": 9.64,
+        "liquidity_usd": 68595.47,
+        "unlock_to_volume_ratio": 49.59,
+        "daily_sellable_at_1pct": 346.44,
+        "unlock_to_absorbable_ratio": 1.38
+      },
+      {
+        "symbol": "EXY",
+        "app_url": "https://app.virtuals.io/virtuals/80824",
+        "price_usd": 0.00092972,
+        "daily_unlock_usd": 1786.94,
+        "daily_volume_usd": 43.5,
+        "liquidity_usd": 81854.06,
+        "unlock_to_volume_ratio": 41.08,
+        "daily_sellable_at_1pct": 413.4,
+        "unlock_to_absorbable_ratio": 4.32
+      },
+      {
+        "symbol": "BTCV",
+        "app_url": "https://app.virtuals.io/virtuals/41481",
+        "price_usd": 0.00029819,
+        "daily_unlock_usd": 542.64,
+        "daily_volume_usd": 16.9,
+        "liquidity_usd": 60535.95,
+        "unlock_to_volume_ratio": 32.11,
+        "daily_sellable_at_1pct": 305.74,
+        "unlock_to_absorbable_ratio": 1.77
+      },
+      {
+        "symbol": "SCL",
+        "app_url": "https://app.virtuals.io/virtuals/71389",
+        "price_usd": 0.00124524,
+        "daily_unlock_usd": 1780.45,
+        "daily_volume_usd": 60.85,
+        "liquidity_usd": 94368.42,
+        "unlock_to_volume_ratio": 29.26,
+        "daily_sellable_at_1pct": 476.61,
+        "unlock_to_absorbable_ratio": 3.74
+      },
+      {
+        "symbol": "MONVERA",
+        "app_url": "https://app.virtuals.io/virtuals/105667",
+        "price_usd": 0.00024588,
+        "daily_unlock_usd": 219.44,
+        "daily_volume_usd": 8.87,
+        "liquidity_usd": 63131.27,
+        "unlock_to_volume_ratio": 24.74,
+        "daily_sellable_at_1pct": 318.84,
+        "unlock_to_absorbable_ratio": 0.69
+      }
+    ],
+    "best": [
+      {
+        "symbol": "PRIZE",
+        "app_url": "https://app.virtuals.io/virtuals/101560",
+        "price_usd": 3.065e-05,
+        "daily_unlock_usd": 0.48,
+        "daily_volume_usd": 227.53,
+        "liquidity_usd": 21303.54,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 107.59,
+        "unlock_to_absorbable_ratio": 0.0
+      },
+      {
+        "symbol": "FLETCHER",
+        "app_url": "https://app.virtuals.io/virtuals/102330",
+        "price_usd": 9.14e-06,
+        "daily_unlock_usd": 0.19,
+        "daily_volume_usd": 705.89,
+        "liquidity_usd": 12700.64,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 64.14,
+        "unlock_to_absorbable_ratio": 0.0
+      },
+      {
+        "symbol": "PHOOD",
+        "app_url": "https://app.virtuals.io/virtuals/106006",
+        "price_usd": 4.558e-05,
+        "daily_unlock_usd": 0.0,
+        "daily_volume_usd": 2752.84,
+        "liquidity_usd": 29441.27,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 148.69,
+        "unlock_to_absorbable_ratio": 0.0
+      },
+      {
+        "symbol": "BOWYER",
+        "app_url": "https://app.virtuals.io/virtuals/106754",
+        "price_usd": 2.652e-05,
+        "daily_unlock_usd": 2.63,
+        "daily_volume_usd": 6983.11,
+        "liquidity_usd": 23403.36,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 118.2,
+        "unlock_to_absorbable_ratio": 0.02
+      },
+      {
+        "symbol": "MERRYMEN",
+        "app_url": "https://app.virtuals.io/virtuals/108011",
+        "price_usd": 1.975e-05,
+        "daily_unlock_usd": 1.88,
+        "daily_volume_usd": 828.81,
+        "liquidity_usd": 18138.53,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 91.61,
+        "unlock_to_absorbable_ratio": 0.02
+      },
+      {
+        "symbol": "HCLAW",
+        "app_url": "https://app.virtuals.io/virtuals/110392",
+        "price_usd": 4.84e-06,
+        "daily_unlock_usd": 0.02,
+        "daily_volume_usd": 22.26,
+        "liquidity_usd": 8274.02,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 41.79,
+        "unlock_to_absorbable_ratio": 0.0
+      },
+      {
+        "symbol": "YIELDFY",
+        "app_url": "https://app.virtuals.io/virtuals/120190",
+        "price_usd": 9.25e-06,
+        "daily_unlock_usd": 0.0,
+        "daily_volume_usd": 1.87,
+        "liquidity_usd": 12781.92,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 64.56,
+        "unlock_to_absorbable_ratio": 0.0
+      },
+      {
+        "symbol": "SEALED",
+        "app_url": "https://app.virtuals.io/virtuals/132367",
+        "price_usd": 2.73e-05,
+        "daily_unlock_usd": 0.04,
+        "daily_volume_usd": 7838.79,
+        "liquidity_usd": 20153.07,
+        "unlock_to_volume_ratio": 0.0,
+        "daily_sellable_at_1pct": 101.78,
+        "unlock_to_absorbable_ratio": 0.0
+      }
+    ]
+  },
+  "E_actual_claims": {
+    "recipients_examined": 399,
+    "recipients_with_nonzero_claimed": 1,
+    "projects_with_any_claim": 1,
+    "interpretation": "amountClaimed is the Unlocker's own record of tokens pulled. If this is ~0 across the board, essentially nobody on the platform has yet distributed a large vested allocation - meaning there is NO precedent for the second half of the hypothesis working."
+  }
+}

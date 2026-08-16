@@ -1,0 +1,158 @@
+{
+  "model": "single actor insta-bonds to graduation, then sells into the pool their own capital created, with NO outside buyers arriving",
+  "hard_bound": "proceeds = C*H/(T+H) -> C. The cash side is the ceiling on all exits, forever, regardless of how much supply is held.",
+  "scenarios": [
+    {
+      "capital_in_usd": 23502.44,
+      "fdv_at_graduation_usd": 165110.03,
+      "tokens_held_pct": 83.03,
+      "notional_value_of_holding_usd": 137086.16,
+      "pool_cash_usd": 23502.44,
+      "pool_tokens_pct": 16.97,
+      "max_extractable_if_dump_everything_usd": 19503.45,
+      "net_vs_capital_in_usd": -3998.99,
+      "realised_pct_of_notional": 14.23,
+      "partial_exits": {
+        "sell_5pct_of_holding": {
+          "usd_out": 4607.59,
+          "notional_value_at_fdv": 6854.31,
+          "realised_vs_notional_pct": 67.22
+        },
+        "sell_10pct_of_holding": {
+          "usd_out": 7704.7,
+          "notional_value_at_fdv": 13708.62,
+          "realised_vs_notional_pct": 56.2
+        },
+        "sell_25pct_of_holding": {
+          "usd_out": 12912.29,
+          "notional_value_at_fdv": 34271.54,
+          "realised_vs_notional_pct": 37.68
+        },
+        "sell_50pct_of_holding": {
+          "usd_out": 16667.45,
+          "notional_value_at_fdv": 68543.08,
+          "realised_vs_notional_pct": 24.32
+        },
+        "sell_100pct_of_holding": {
+          "usd_out": 19503.45,
+          "notional_value_at_fdv": 137086.16,
+          "realised_vs_notional_pct": 14.23
+        }
+      }
+    },
+    {
+      "capital_in_usd": 33574.92,
+      "fdv_at_graduation_usd": 303517.94,
+      "tokens_held_pct": 87.48,
+      "notional_value_of_holding_usd": 265522.32,
+      "pool_cash_usd": 33574.92,
+      "pool_tokens_pct": 12.52,
+      "max_extractable_if_dump_everything_usd": 29360.81,
+      "net_vs_capital_in_usd": -4214.11,
+      "realised_pct_of_notional": 11.06,
+      "partial_exits": {
+        "sell_5pct_of_holding": {
+          "usd_out": 8674.42,
+          "notional_value_at_fdv": 13276.12,
+          "realised_vs_notional_pct": 65.34
+        },
+        "sell_10pct_of_holding": {
+          "usd_out": 13786.87,
+          "notional_value_at_fdv": 26552.23,
+          "realised_vs_notional_pct": 51.92
+        },
+        "sell_25pct_of_holding": {
+          "usd_out": 21329.42,
+          "notional_value_at_fdv": 66380.58,
+          "realised_vs_notional_pct": 32.13
+        },
+        "sell_50pct_of_holding": {
+          "usd_out": 26086.59,
+          "notional_value_at_fdv": 132761.16,
+          "realised_vs_notional_pct": 19.65
+        },
+        "sell_100pct_of_holding": {
+          "usd_out": 29360.81,
+          "notional_value_at_fdv": 265522.32,
+          "realised_vs_notional_pct": 11.06
+        }
+      }
+    },
+    {
+      "capital_in_usd": 55958.2,
+      "fdv_at_graduation_usd": 760784.65,
+      "tokens_held_pct": 92.09,
+      "notional_value_of_holding_usd": 700629.58,
+      "pool_cash_usd": 55958.2,
+      "pool_tokens_pct": 7.91,
+      "max_extractable_if_dump_everything_usd": 51521.34,
+      "net_vs_capital_in_usd": -4436.86,
+      "realised_pct_of_notional": 7.35,
+      "partial_exits": {
+        "sell_5pct_of_holding": {
+          "usd_out": 20555.19,
+          "notional_value_at_fdv": 35031.48,
+          "realised_vs_notional_pct": 58.68
+        },
+        "sell_10pct_of_holding": {
+          "usd_out": 30066.15,
+          "notional_value_at_fdv": 70062.96,
+          "realised_vs_notional_pct": 42.91
+        },
+        "sell_25pct_of_holding": {
+          "usd_out": 41621.08,
+          "notional_value_at_fdv": 175157.4,
+          "realised_vs_notional_pct": 23.76
+        },
+        "sell_50pct_of_holding": {
+          "usd_out": 47736.38,
+          "notional_value_at_fdv": 350314.79,
+          "realised_vs_notional_pct": 13.63
+        },
+        "sell_100pct_of_holding": {
+          "usd_out": 51521.34,
+          "notional_value_at_fdv": 700629.58,
+          "realised_vs_notional_pct": 7.35
+        }
+      }
+    },
+    {
+      "capital_in_usd": 81139.39,
+      "fdv_at_graduation_usd": 1522010.54,
+      "tokens_held_pct": 94.41,
+      "notional_value_of_holding_usd": 1436926.09,
+      "pool_cash_usd": 81139.39,
+      "pool_tokens_pct": 5.59,
+      "max_extractable_if_dump_everything_usd": 76590.6,
+      "net_vs_capital_in_usd": -4548.79,
+      "realised_pct_of_notional": 5.33,
+      "partial_exits": {
+        "sell_5pct_of_holding": {
+          "usd_out": 37086.87,
+          "notional_value_at_fdv": 71846.3,
+          "realised_vs_notional_pct": 51.62
+        },
+        "sell_10pct_of_holding": {
+          "usd_out": 50905.88,
+          "notional_value_at_fdv": 143692.61,
+          "realised_vs_notional_pct": 35.43
+        },
+        "sell_25pct_of_holding": {
+          "usd_out": 65563.8,
+          "notional_value_at_fdv": 359231.52,
+          "realised_vs_notional_pct": 18.25
+        },
+        "sell_50pct_of_holding": {
+          "usd_out": 72524.76,
+          "notional_value_at_fdv": 718463.05,
+          "realised_vs_notional_pct": 10.09
+        },
+        "sell_100pct_of_holding": {
+          "usd_out": 76590.6,
+          "notional_value_at_fdv": 1436926.09,
+          "realised_vs_notional_pct": 5.33
+        }
+      }
+    }
+  ]
+}

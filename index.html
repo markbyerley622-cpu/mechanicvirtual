@@ -535,6 +535,118 @@ function withdraw(uint256 amount) public {
   </div>
 </section>
 
+<!-- ══════════════ 7b · THE 85/15 HYPOTHESIS ══════════════ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>08</b> The 85/15 proposal, tested</div>
+    <h2>Hold 85%, float 15% — does it work?</h2>
+    <p class="lede">Two questions: what sets the price of the 15%, and can the 85% ever be sold?
+      We modelled it on the real curve and checked the 20 projects that already tried it.</p>
+
+    <div class="qa">
+      <div class="q">Q1 — what sets the price of the float?</div>
+      <p class="a" style="font-size:19px">At graduation, you do. One second later, you don't.</p>
+      <div class="q" style="margin-top:16px">Q2 — can the 85% be sold into demand?</div>
+      <p class="a" style="font-size:19px;color:var(--bad)">No. Your exit is capped by cash you put in yourself.</p>
+    </div>
+
+    <h3 style="margin-top:30px">First, a mechanics correction</h3>
+    <p>The proposal assumes bonding consumes ~5% of supply and leaves ~10% in the pool. The curve's
+      token side actually starts at <strong>100% of supply</strong>, and buying to graduation
+      consumes most of it. The more you bond, the more <em>you</em> get and the less is left.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>What it costs to leave a given share in the pool.</caption>
+        <thead><tr><th class="n">Leave in pool</th><th class="n">VIRTUAL needed</th><th class="n">USD</th><th class="n">You receive</th></tr></thead>
+        <tbody>
+          <tr><td class="n">5%</td><td class="n">163,131</td><td class="n">$91,285</td><td class="n">95%</td></tr>
+          <tr><td class="n">10%</td><td class="n">77,273</td><td class="n">$43,240</td><td class="n">90%</td></tr>
+          <tr style="background:var(--accent-soft)"><td class="n"><strong>15%</strong></td><td class="n"><strong>48,653</strong></td><td class="n"><strong>$27,225</strong></td><td class="n"><strong>85%</strong></td></tr>
+          <tr><td class="n">25%</td><td class="n">25,758</td><td class="n">$14,413</td><td class="n">75%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="means">
+      <b>Good news, then the catch</b>
+      <p><strong>The 85/15 split is real.</strong> Spend <strong>$27,225</strong>, hold 85%, leave
+        15% in the pool, and FDV lands at <strong>≈$211,000</strong> — almost exactly the $200k
+        target.</p>
+      <p style="margin-top:10px"><strong>But those 850M tokens arrive as plain tokens you bought</strong>
+        — no vesting contract, no cliff, no credibility signal. You can't <em>also</em> fill a
+        tokenomics table with Team 50% / ACF 25% / Treasury 5%, because that same 85% is already in
+        your wallet. The two structures are alternatives, not layers.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Q2: the hard bound on selling</h3>
+    <p>For a constant-product pool, proceeds from selling tend toward the pool's cash side no matter
+      how much supply you hold. <strong>You can never extract more than the cash in the pool.</strong>
+      And you put that cash in.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>Insta-bond, then sell everything, with no outside buyer arriving.</caption>
+        <thead><tr><th class="n">Capital in</th><th class="n">FDV created</th><th class="n">Notional value of your stack</th><th class="n">Dump-all proceeds</th><th class="n">Net</th></tr></thead>
+        <tbody>
+          <tr><td class="n">$23,502</td><td class="n">$165,110</td><td class="n">$137,086</td><td class="n"><strong>$19,503</strong></td><td class="n" style="color:var(--bad)"><strong>−$3,999</strong></td></tr>
+          <tr><td class="n">$33,575</td><td class="n">$303,518</td><td class="n">$265,522</td><td class="n">$29,361</td><td class="n" style="color:var(--bad)">−$4,214</td></tr>
+          <tr><td class="n">$55,958</td><td class="n">$760,785</td><td class="n">$700,630</td><td class="n">$51,521</td><td class="n" style="color:var(--bad)">−$4,437</td></tr>
+          <tr><td class="n">$81,139</td><td class="n">$1,522,011</td><td class="n">$1,436,926</td><td class="n">$76,591</td><td class="n" style="color:var(--bad)">−$4,549</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>In every case you end up with less than you started.</strong> Even trimming just 5%
+      of the position realises only <strong>67%</strong> of paper value; selling a quarter realises
+      <strong>38%</strong>.</p>
+
+    <div class="means bad">
+      <b>And you would be the market, not selling into it</b>
+      <p>At a $23,502 pool you can sell <strong>$237/day</strong> at 1% impact. The observed median
+        daily volume for pools that size is <strong>$300</strong>. Your own selling would be
+        <strong>79% of all trading in the token</strong>.</p>
+      <p style="margin-top:10px">Distributing 85% takes <strong>1.6 years</strong> at the $200k
+        scale — and 4.6–9.2 years at any larger FDV. It's scale-invariant: bigger launches don't
+        distribute faster.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Twenty projects already tried it</h3>
+    <div class="scroll">
+      <table>
+        <caption>Projects allocating ≥70% of supply to insiders. Median daily volume across all 20: <strong>$5.98</strong>.</caption>
+        <thead><tr><th>Agent</th><th class="n">Allocated</th><th class="n">Liquidity</th><th class="n">24h volume</th><th class="n">Top-10</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://app.virtuals.io/virtuals/36358">YUNAI</a></td><td class="n">85.0%</td><td class="n">$142,224</td><td class="n" style="color:var(--bad)"><strong>$0</strong></td><td class="n">94.2%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/34479">SAGE</a></td><td class="n">85.0%</td><td class="n">$64,190</td><td class="n" style="color:var(--bad)"><strong>$0</strong></td><td class="n">97.7%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/45134">SPIRA</a></td><td class="n">85.0%</td><td class="n">$59,026</td><td class="n" style="color:var(--bad)"><strong>$0</strong></td><td class="n">96.6%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/42579">BOT</a></td><td class="n">92.1%</td><td class="n">$90,344</td><td class="n" style="color:var(--bad)">$3</td><td class="n">90.7%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/73478">CAS</a></td><td class="n">90.2%</td><td class="n">$473,421</td><td class="n">$2,428</td><td class="n">96.2%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/45520">ROBO</a></td><td class="n">100%</td><td class="n">$393,640</td><td class="n" style="color:var(--good)">$246,775</td><td class="n">89.1%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>The three that ran <strong>exactly the 85% structure</strong> — YUNAI, SAGE, SPIRA — all
+      trade <strong>$0 per day</strong>. The exceptions at the bottom are all
+      <code>ERC20_PRO</code> launches with shipped products that bought their float with real cash
+      rather than curve mechanics.</p>
+
+    <p class="small" style="margin-top:14px">And nobody is taking their tokens: across
+      <strong>399 vesting recipients</strong> platform-wide, exactly <strong>one</strong> has a
+      non-zero claimed amount. There is no observed instance of anyone successfully executing the
+      second half of this hypothesis.</p>
+
+    <div class="means warn">
+      <b>The correction worth making out loud</b>
+      <p><strong>"We control the floor" doesn't follow from owning 85%.</strong> Ownership controls
+        <em>supply</em> — what you refuse to sell. A floor is a standing <em>bid</em>, which costs
+        more cash. The market sets the executable price the moment the pool is live, and a $211,000
+        FDV backed by $27,225 of real cash is a quote, not a valuation.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════ 8 · WHAT TO BUILD ══════════════ -->
 <section>
   <div class="wrap">
