@@ -1,0 +1,254 @@
+{
+ "data": {
+  "id": 115501,
+  "uid": "49eb65cc-395e-448c-97db-39b04ff9d582",
+  "createdAt": "2026-07-19T06:10:24.234Z",
+  "walletAddress": "0x20F37bc232FC9D150fc81a276fcf299b59D5a692",
+  "name": "ETHERMAGE by Virtuals",
+  "description": "ETHERMAGE captured our imagination by showing us what one visionary builder can create.\n\nNow, $ETHERMAGE has one mission: bring a household robot to life.\n\nProject funds will be used to build a real humanoid ETHERMAGE robot, powered by AI and built for the home.\n\nThis is your chance to OWN ETHERMAGE and be part of the journey from token to machine.\n\nNow, let's build ETHERMAGE.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xBc743FA7c0d1817593b8E0bf0729469b5BD2a90A",
+  "tokenAddress": "0xadCf74CE4cA9F0e58023132152dA8759a561815B",
+  "virtualId": "55",
+  "status": "AVAILABLE",
+  "symbol": "ETHERMAGE",
+  "lpAddress": "0x7D7B9a00C82E0B6D93c7089699F0f3502A1426Ad",
+  "veTokenAddress": "0x0dB42A0F6E7C9Ba32a93Df7B7a12205aEfE1Aae0",
+  "totalValueLocked": "24312",
+  "preToken": "0xadCf74CE4cA9F0e58023132152dA8759a561815B",
+  "preTokenPair": "0x4D0df7164242B4BdC42188BE73Cae4C0d498555F",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/Mr__Grover__/status/2078274541827293201",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2078273889696919552/vid/avc1/960x960/3y4_zeO92drXmuZM.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2078273889696919552/img/0Go39d_gwdhceO81.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Mr__Grover__"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Mr__Grover__"
+   }
+  },
+  "tbaAddress": "0xF6D694e5d8679971c58AC7cdC377b6673e01a1fe",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-20T13:09:22.485Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xc78507EAb08fe67A9560853cbc22A4eae46C9CE4",
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-20T13:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xb12FE63343940DbfD7f8cb51b8565f49E80298e6",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 110851,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-18T22:01:50.794Z",
+    "updatedAt": "2026-07-18T22:01:50.794Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 115501,
+     "creator": {
+      "id": 617655
+     }
+    },
+    "user": {
+     "id": 617655,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Mr__Grover__"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Mr__Grover__"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 42327,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-20T13:00:00.000Z",
+    "project": {
+     "id": 6364,
+     "unlockerAddress": "0x36A46b574706c23159F042744FdBA0f7531E565F",
+     "futureTokenAddress": "0x5f36871bB083D8B0Ed43A5D62ED0a62cF05B9b34",
+     "trackerTokenAddress": "0x36e16f80138866420A41067c1380eAc3CdF56a6D",
+     "tokenAddress": "0xadCf74CE4cA9F0e58023132152dA8759a561815B",
+     "createdAt": "2026-07-20T13:00:38.086Z",
+     "updatedAt": "2026-07-21T01:05:16.371Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 49918,
+      "recipientAddress": "0x20F37bc232FC9D150fc81a276fcf299b59D5a692",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-18T22:06:32.049Z",
+      "updatedAt": "2026-07-20T13:00:53.549Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 51440,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-20T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-18T22:06:31.947Z",
+      "updatedAt": "2026-07-18T22:06:31.947Z"
+     }
+    ]
+   },
+   {
+    "id": 44004,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 135526256,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-21T13:00:00.000Z",
+    "project": {
+     "id": 6364,
+     "unlockerAddress": "0x36A46b574706c23159F042744FdBA0f7531E565F",
+     "futureTokenAddress": "0x5f36871bB083D8B0Ed43A5D62ED0a62cF05B9b34",
+     "trackerTokenAddress": "0x36e16f80138866420A41067c1380eAc3CdF56a6D",
+     "tokenAddress": "0xadCf74CE4cA9F0e58023132152dA8759a561815B",
+     "createdAt": "2026-07-20T13:00:38.086Z",
+     "updatedAt": "2026-07-21T01:05:16.371Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51642,
+      "recipientAddress": "0x20F37bc232FC9D150fc81a276fcf299b59D5a692",
+      "amount": 135526256,
+      "actualId": "1",
+      "createdAt": "2026-07-21T01:05:16.339Z",
+      "updatedAt": "2026-07-21T01:05:31.594Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 53172,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-21T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-21T01:05:16.314Z",
+      "updatedAt": "2026-07-21T01:05:16.314Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 5,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 66
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "77241366244848",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 20065.16,
+  "volume24h": 0,
+  "holderCount": 129,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 47462.79150814697,
+  "fdvInVirtual": 77241.36624977666,
+  "top10HolderPercentage": 99.05,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 614473744,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:15.012684+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/115501"
+}

@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 120190,
+  "uid": "aa170287-8a23-408d-a592-da1398a56fe7",
+  "createdAt": "2026-07-22T17:06:59.700Z",
+  "walletAddress": "0x9962f15b43FB4a3e6b0000b0e0aFE012220cCbEc",
+  "name": "Yieldfy by Virtuals",
+  "description": "The yield layer for your tokenized stocks and RWAs, always parked at the best paying venue.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xAb082B18F926a1a6e516a0046D04F1b873d6C134",
+  "tokenAddress": "0x58d0d7FDB00855DffFb387481B115bAF6BA28127",
+  "virtualId": "62",
+  "status": "AVAILABLE",
+  "symbol": "YIELDFY",
+  "lpAddress": "0x0bE0374B0bf9eaF03BBbE98F6E8576Df4B31A6C2",
+  "veTokenAddress": "0x8DE63cdD0697618B0e69ABC1912D8D4F99d5a032",
+  "totalValueLocked": "30216",
+  "preToken": "0x58d0d7FDB00855DffFb387481B115bAF6BA28127",
+  "preTokenPair": "0xC550635a72428e109e5B9A565231f268a4E3Dc6D",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Yieldfy",
+    "WEBSITE": "https://www.yieldfy.ai/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Yieldfy"
+   }
+  },
+  "tbaAddress": "0x4545173Ada4077D2a4Cf3E4991d60008B561bF12",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-22T17:11:36.155Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-22T17:06:54.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 115550,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-22T17:01:04.955Z",
+    "updatedAt": "2026-07-22T17:01:04.955Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 120190,
+     "creator": {
+      "id": 621094
+     }
+    },
+    "user": {
+     "id": 621094,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 46034,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 45774,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-23T17:06:54.000Z",
+    "project": {
+     "id": 7297,
+     "unlockerAddress": "0xe2318f43914b6ed491b653aAA4cD8db3AfA717F1",
+     "futureTokenAddress": "0xf5eA9a7D3fBbe287389492fb2Fa354413046eFaF",
+     "trackerTokenAddress": "0x705b07A244a93A28B8fBD64a1C1D077E7De4AE7A",
+     "tokenAddress": "0x58d0d7FDB00855DffFb387481B115bAF6BA28127",
+     "createdAt": "2026-07-23T05:10:22.346Z",
+     "updatedAt": "2026-07-23T05:10:22.346Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53743,
+      "recipientAddress": "0x9962f15b43FB4a3e6b0000b0e0aFE012220cCbEc",
+      "amount": 45774,
+      "actualId": "0",
+      "createdAt": "2026-07-23T05:10:08.602Z",
+      "updatedAt": "2026-07-23T05:10:38.196Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 55284,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-23T17:06:54.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-23T05:10:08.566Z",
+      "updatedAt": "2026-07-23T05:10:08.566Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 68
+  },
+  "totalSupply": 998790000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "16524848051484",
+  "priceChangePercent24h": 1.04,
+  "liquidityUsd": 12781.92,
+  "volume24h": 1.87,
+  "holderCount": 572,
+  "devHoldingPercentage": 0.04,
+  "holderCountPercent24h": -0.87,
+  "mcapInVirtual": 16524.09164308929,
+  "fdvInVirtual": 16505.184125849122,
+  "top10HolderPercentage": 85.47,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 1.04,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0.72,
+  "virtualsPoolVol24h": 1.87,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0.72,
+  "circulatingSupply": 999954226,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:27.988334+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/120190"
+}

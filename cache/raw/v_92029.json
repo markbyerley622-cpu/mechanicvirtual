@@ -1,0 +1,366 @@
+{
+ "data": {
+  "id": 92029,
+  "uid": "e3ceda25-638b-442f-94a8-6fc6d6a17be3",
+  "createdAt": "2026-06-23T12:57:13.625Z",
+  "walletAddress": "0x5E0D0993f2D03aE6a09F2F32325b96D971866dC0",
+  "name": "rootAI",
+  "description": "[https://rootedge.ai/roadmap](https://rootedge.ai/roadmap)",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xE11991e397ff346C21681081295ce86DAaEf3B14",
+  "tokenAddress": "0xe96301023608C61E0191Cd4ced0a5Cd767ed4Da8",
+  "virtualId": "1228",
+  "status": "AVAILABLE",
+  "symbol": "ROOTAI",
+  "lpAddress": "0xe3205Fc0eCC67c3f6585B836E8E2f79A7012C67b",
+  "veTokenAddress": "0x8D16dd3Ab52972fcfe2F9cAe7EB5BEed1c3D5F9d",
+  "totalValueLocked": "35385",
+  "preToken": "0xe96301023608C61E0191Cd4ced0a5Cd767ed4Da8",
+  "preTokenPair": "0xE2EFcF8D8F2b4a650998e1d643B9e6e2C8C2a87c",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Root_Edge",
+    "WEBSITE": "https://app.rootedge.ai/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Root_Edge"
+   }
+  },
+  "tbaAddress": "0xac2BfE02B6D76006AAC98c9c28f1834D26C45c8b",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-06-23T14:35:25.580Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "rootAI powers not only the future of rootedge.ai - It is the backbone of $LPUSD. The whitepaper for $LPUSD can be found here: [https://rootedge.ai/token#lpusd](https://rootedge.ai/token#lpusd)",
+  "showFounderVideo": false,
+  "roadmap": "Supporting rootAI Robinhood Chain development efforts.\n\nThis Agent will be socially active, including X & telegram with Discord & other social applications on the roadmap.\n\nUpdating the rootAI MCP to trade autonomously on Robinhood Chain. This is an entirely new stack and path of which tokenizing an agent provides benefit in being the face/meme behind the Robinhood Product direction and focus.",
+  "additionalDetails": "[https://rootedge.ai/roadmap](https://rootedge.ai/roadmap)\n\nA trading suite/agent/product for X, Telegram, & Discord centering around Robinhood Stocks & ETF trading/tooling. Social focus, trading centric, agentic & autonomous.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019edba1-cc2f-7e7b-b496-35ef84efd7cb",
+  "netVolume24h": -3781.96,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-06-23T12:57:07.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x5E0D0993f2D03aE6a09F2F32325b96D971866dC0",
+  "usdcV3PoolAddress": "0x854E643cE156cc0095a5aD93cbA2E20Bf9420832",
+  "overview": "rootedge.ai is a free to-use application as described here:\n\n**rootAI** is an AI trading agent. **Edge** is the real-time crypto intel dashboard it lives inside.\n\nYou can chat with rootAI two ways:\n\n* **Edge Cloud:F**ree, hosted by rootAI, no API key. Log in with wallet or Google and start asking.\n* **BYOK:** Bring your own OpenRouter / Anthropic / OpenAI key for unlimited frontier-model use.\n\nThis documentation (https://rootai.gitbook.io/docs/rootai) covers everything you need to get started: what Edge is and how to navigate it, how to chat with rootAI on either tier, how to set up Hyperliquid agent keys and Base swaps, how to claim a `@handle`, and how to connect the rootAI MCP server to any AI assistant (Claude, Cursor, etc.) for live market data, no local setup required.\n\nIf you're here to trade, research, or plug live crypto data into your AI workflow, you're in the right place.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 87323,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-06-23T10:27:03.217Z",
+    "updatedAt": "2026-07-10T19:26:33.530Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 92029,
+     "creator": {
+      "id": 591634
+     }
+    },
+    "user": {
+     "id": 591634,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Root_Edge"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Root_Edge"
+      }
+     },
+     "bio": "app.rootedge.ai ",
+     "avatar": {
+      "id": 109730,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/rootailogox_00ac648985.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 91996,
+    "isAccepted": true,
+    "title": "Lead Developer",
+    "createdAt": "2026-07-04T05:31:01.903Z",
+    "updatedAt": "2026-07-10T19:26:33.542Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 92029,
+     "creator": {
+      "id": 591634
+     }
+    },
+    "user": {
+     "id": 592024,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/thesmithdao",
+       "TWITTER": "https://x.com/akathesmith"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "thesmithdao",
+       "TWITTER": "akathesmith"
+      }
+     },
+     "bio": "Web3 architect",
+     "avatar": {
+      "id": 103645,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/ttavatar_14871e4200.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 96730,
+    "isAccepted": true,
+    "title": "CEO",
+    "createdAt": "2026-07-10T19:26:33.579Z",
+    "updatedAt": "2026-07-10T19:56:24.702Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 92029,
+     "creator": {
+      "id": 591634
+     }
+    },
+    "user": {
+     "id": 610484,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/rootaichad"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "rootaichad"
+      }
+     },
+     "bio": "rootedge.ai",
+     "avatar": {
+      "id": 111689,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/image_23_0dd57ca3f8.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 28250,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-06-23T11:08:43.131Z",
+    "project": {
+     "id": 2974,
+     "unlockerAddress": "0x0861b8f1d9C5f9756bbB0c21a3D7a5374447eb12",
+     "futureTokenAddress": "0x3963FcccB37cab5086c62432FED72856e8246B59",
+     "trackerTokenAddress": "0xdaB765Bb5F33eb7269Edb6fE94F5Ea40ec424E1b",
+     "tokenAddress": "0xe96301023608C61E0191Cd4ced0a5Cd767ed4Da8",
+     "createdAt": "2026-06-23T12:58:29.047Z",
+     "updatedAt": "2026-06-24T02:40:07.251Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 36036,
+      "recipientAddress": "0x5E0D0993f2D03aE6a09F2F32325b96D971866dC0",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-06-23T11:08:43.259Z",
+      "updatedAt": "2026-06-23T12:58:42.813Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 36793,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-06-23T11:08:43.131Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-06-23T11:08:43.233Z",
+      "updatedAt": "2026-06-23T11:08:43.233Z"
+     }
+    ]
+   },
+   {
+    "id": 28265,
+    "name": "allo",
+    "description": "airdrop",
+    "isLocked": true,
+    "amount": 150000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-06-23T16:47:00.000Z",
+    "project": {
+     "id": 2974,
+     "unlockerAddress": "0x0861b8f1d9C5f9756bbB0c21a3D7a5374447eb12",
+     "futureTokenAddress": "0x3963FcccB37cab5086c62432FED72856e8246B59",
+     "trackerTokenAddress": "0xdaB765Bb5F33eb7269Edb6fE94F5Ea40ec424E1b",
+     "tokenAddress": "0xe96301023608C61E0191Cd4ced0a5Cd767ed4Da8",
+     "createdAt": "2026-06-23T12:58:29.047Z",
+     "updatedAt": "2026-06-24T02:40:07.251Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 36050,
+      "recipientAddress": "0x5E0D0993f2D03aE6a09F2F32325b96D971866dC0",
+      "amount": 150000000,
+      "actualId": "1",
+      "createdAt": "2026-06-23T12:49:15.313Z",
+      "updatedAt": "2026-06-23T12:58:42.822Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 36808,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-06-23T16:47:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-06-23T12:49:15.269Z",
+      "updatedAt": "2026-06-23T12:49:15.269Z"
+     }
+    ]
+   },
+   {
+    "id": 28385,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 75020183,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-09-24T12:57:07.000Z",
+    "project": {
+     "id": 2974,
+     "unlockerAddress": "0x0861b8f1d9C5f9756bbB0c21a3D7a5374447eb12",
+     "futureTokenAddress": "0x3963FcccB37cab5086c62432FED72856e8246B59",
+     "trackerTokenAddress": "0xdaB765Bb5F33eb7269Edb6fE94F5Ea40ec424E1b",
+     "tokenAddress": "0xe96301023608C61E0191Cd4ced0a5Cd767ed4Da8",
+     "createdAt": "2026-06-23T12:58:29.047Z",
+     "updatedAt": "2026-06-24T02:40:07.251Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 36151,
+      "recipientAddress": "0x5E0D0993f2D03aE6a09F2F32325b96D971866dC0",
+      "amount": 75020183,
+      "actualId": "2",
+      "createdAt": "2026-06-24T02:40:07.146Z",
+      "updatedAt": "2026-06-24T02:40:19.585Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 36929,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-09-24T12:57:07.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-06-24T02:40:07.095Z",
+      "updatedAt": "2026-06-24T02:40:07.095Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 2,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x5E0D0993f2D03aE6a09F2F32325b96D971866dC0",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": true
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "150000000000000000000000000",
+  "initialPurchase": "7793000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "114581041597325",
+  "priceChangePercent24h": 9.5,
+  "liquidityUsd": 28450.2,
+  "volume24h": 644.92,
+  "holderCount": 2397,
+  "devHoldingPercentage": 0.01,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 77339.89048903181,
+  "fdvInVirtual": 114581.04159732499,
+  "top10HolderPercentage": 91.35,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 1.28,
+  "volume6h": 1.28,
+  "virtualsPoolVol24h": 644.92,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 1.28,
+  "virtualsPoolVol6h": 1.28,
+  "circulatingSupply": 674979817,
+  "isDelegatedOwner": false
+ }
+}

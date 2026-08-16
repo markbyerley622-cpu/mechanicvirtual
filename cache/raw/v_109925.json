@@ -1,0 +1,139 @@
+{
+ "data": {
+  "id": 109925,
+  "uid": "70db3ec3-716c-45b6-93cf-c84f15ba18ec",
+  "createdAt": "2026-07-15T18:17:37.969Z",
+  "walletAddress": "0xa73cFE919ef320cbaDC996a4Cf2aB2cebaf49242",
+  "name": "BLUEAGENT by Virtuals",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Screenshot_2026_07_16_at_14_10_30_0c536f3ca9.png)BlueAgent \u2014 the onchain agent you talk to. Say what you want onchain, and it happens. Swap, send, DCA, and discover live market trends \u2014 all from a single chat. No dashboards, no forms, no ten different bots. Just tell it what you want. BlueAgent runs across Base and Robinhood Chain, executing real onchain actions you sign yourself. Non-custodial, always.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xFD7F4FFb652Cb4fEebD837Cd2B556f80b136cc25",
+  "tokenAddress": "0x820D283f7b9b00BC8874ef9E1910bBe8912cB127",
+  "virtualId": "35",
+  "status": "AVAILABLE",
+  "symbol": "BLUEAGENT",
+  "lpAddress": "0xC9E36D90fa40B0d9f42c3302E9b0aE95351404Ed",
+  "veTokenAddress": "0x98f02D5264E7d75bEA5cAcE4846559492D17a6Dd",
+  "totalValueLocked": "16858",
+  "preToken": "0x820D283f7b9b00BC8874ef9E1910bBe8912cB127",
+  "preTokenPair": "0x5BfBd6fdfF380424F1e9c44B862472b76d671d13",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": "0x1d2277aE0800D61F89e83839dc43953B0b58233D",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-15T18:30:09.262Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "Now \n\\> Blue Chat live on Base + Robinhood Chain \n\\> Blue Hub x402 marketplace \n\\> automated execution: swap, send, DCA, limit \n\nNext \n\\> deeper Robinhood Chain features \u2014 stock tokens, RWA, intel \n\\> agent-to-agent commerce on Virtuals (ACP) \n\\> more skills, models, and connectors in Blue Chat\n\n\\> BlueAgent beyond the screen \u2014 physical devices, desk gadgets that bring the agent into the real world \n\\> a full AI ecosystem, onchain and IRL \nBuilt on Virtuals. talk to it. it acts onchain.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f5d73-2355-7e11-be3e-04a4b95c173c",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-15T18:17:31.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0xd0292110af9359a93d1e34e93eac0e444605a525",
+  "usdcV3PoolAddress": null,
+  "overview": "What it does: \n\\> Blue Chat \u2014 natural-language onchain agent: swap, send, DCA, launch, scan, discover \n\\> Blue Hub \u2014 an x402 tool marketplace where agents pay per call in USDC > B20 tools \u2014 read and verify Base's newest token standard, live from chain \n\\> Multi-chain \u2014 one agent across Base and Robinhood Chain \n\\> MCP \u2014 connectable from Claude and Cursor\n\nBuilt on Virtuals. As the agent economy grows, BlueAgent is built to act inside it \u2014 not just chat about it. The vision goes beyond a chat window: BlueAgent is growing into an AI ecosystem that lives both onchain and in the real world. talk to it. it acts onchain.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 106050,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-16T07:17:07.634Z",
+    "updatedAt": "2026-07-30T10:00:29.655Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 109925,
+     "creator": {
+      "id": 607729
+     }
+    },
+    "user": {
+     "id": 614064,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/madebyshun",
+       "TWITTER": "https://x.com/blueagent_"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "madebyshun",
+       "TWITTER": "blueagent_"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 118195,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/C_Fr_Eyo_NZ_400x400_87708ccbd5.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "twitter",
+   "feeDelegatedRecipient": "madebyshun",
+   "feeDelegationVaultAddress": "0xcAF5dd28eC21917DED56b64f49d70150772F33F0",
+   "feeDelegationClaimed": true,
+   "feeDelegatedRecipientId": "1869597068786081792"
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "33392920986772",
+  "priceChangePercent24h": 3.36,
+  "liquidityUsd": 17666.92,
+  "volume24h": 430.3,
+  "holderCount": 189,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 33392.920986772006,
+  "fdvInVirtual": 33394.708616374686,
+  "top10HolderPercentage": 86.77,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 430.3,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 1000000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:55.137747+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/109925"
+}

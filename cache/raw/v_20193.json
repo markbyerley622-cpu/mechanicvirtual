@@ -1,0 +1,129 @@
+{
+ "data": {
+  "id": 20193,
+  "uid": "d5b24f26-90ab-4581-ad39-9c7d76567f45",
+  "createdAt": "2025-01-27T13:26:03.367Z",
+  "walletAddress": "0xc8DfcDbB10Ff138dD19861483720B8263a8Ba4E4",
+  "name": "Chromia's EVAL",
+  "description": "Thesis\n- AI Agent Evaluation Framework \u2192 $EVAL is a decentralized evaluation system that provides real-time, verifiable assessments of - AI agents, particularly in the crypto-native ecosystem.\n- Gas-Free On-Chain Scoring (Powered by Chromia) \u2192 Built on Chromia\u2019s relational blockchain, $EVAL ensures cost-effective, immutable AI evaluation without traditional gas fees, making high-frequency assessments scalable.\n- Multi-LLM Scoring Engine \u2192 Uses multiple LLM-as-a-judge models to assess accuracy, creativity, truthfulness, and engagement across AI-generated content.\n- Engagement-Driven Learning \u2192 Social metrics (likes, retweets, comments) feed into reinforcement learning loops, continuously refining AI agent evaluations.\n- Token-Gated AI Benchmarking \u2192 $EVAL tokens are required for AI performance assessments, creating ongoing demand through a subscription model.\n- Bridging AI & Blockchain (Chromia Integration) \u2192 EVAL leverages Chromia\u2019s gas-free FT4 token standard to enable seamless AI model deployment, evaluation, and storage of results without high operational costs.\n- Backed by a Proven Team \u2192 Built by Johnson Lai & Prem Kumar, with expertise in AI model validation, blockchain structuring, and decentralized evaluation mechanisms.\n\nWhat does $EVAL do?\n- Decentralized AI Agent Scoring \u2192 Provides transparent, verifiable assessments for crypto-native AI models.\n- Multi-LLM Consensus Mechanism \u2192 Uses multiple AI models to evaluate agents on truthfulness, creativity, and engagement.\n- Social Engagement Metrics \u2192 Tracks real-time social interactions to refine AI model rankings.\n- On-Chain AI Benchmarking (via Chromia) \u2192 Stores evaluation results on Chromia for immutability and long-term AI agent performance tracking.\n\nGrowth Catalysts\n- Tokenized AI Model Evaluation \u2192 $EVAL tokens are required for AI assessment reports, ensuring continuous token utility.\n- Chromia x Virtuals Expansion \u2192 Deep integration with Chromia\u2019s blockchain infrastructure and Virtuals\u2019 AI agent ecosystem to enhance scalability and efficiency.\n- Real-Time Social AI Scoring \u2192 First-of-its-kind system that incorporates social signals into AI model improvement.\n- Future AI DAO Governance \u2192 $EVAL\u2019s roadmap includes a community-driven governance model to oversee AI benchmarking and validation.",
+  "sentientWalletAddress": "0x94d90D2fEC2832D965fe3E57348cA96b22713F1a",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x1214Abe3784C972a20D2BCe1b0d1358076826EE1",
+  "tokenAddress": "0xdd78523217390bb0d49C7601e7e54C36d71622F0",
+  "virtualId": "895",
+  "status": "AVAILABLE",
+  "symbol": "EVAL",
+  "lpAddress": "0x117BE5B9cC70EBCd99788094aad71c1C6dFCe54C",
+  "veTokenAddress": "0x5BfC19fA7926b46C6a723f2D100761a6Fd471a74",
+  "totalValueLocked": "59252",
+  "preToken": "0x54A02C82C51AdF6068672349fED23AB364ba6167",
+  "preTokenPair": "0x4Ea209b21310745fBea28aBd76A3426985702d38",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "USER_LINKS": {
+    "DISCORD": "",
+    "TWITTER": "",
+    "WEBSITE": "",
+    "YOUTUBE": "",
+    "TELEGRAM": ""
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Eval_Engine"
+   }
+  },
+  "tbaAddress": "0x31E0D90fA1f4806686e8f415dD910306340A9906",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": null,
+  "mindshare": 0,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-01-27T13:26:05.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x84d943210685B04142cDC18E7026A9ce44a50d67",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": 1253,
+  "v3AcpAgentId": null,
+  "netVolume24h": -72.89,
+  "factory": "BONDING",
+  "launchedAt": "2025-01-27T13:26:05.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": null,
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 14463,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:56:32.706Z",
+    "updatedAt": "2025-04-17T09:56:32.706Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 20193,
+     "creator": {
+      "id": 234606
+     }
+    },
+    "user": {
+     "id": 234606,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Eval_Engine"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "547171746167184",
+  "priceChangePercent24h": 0.58,
+  "liquidityUsd": 66112.83,
+  "volume24h": 2.68,
+  "holderCount": 22484,
+  "devHoldingPercentage": 27.1,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 553436.6683845744,
+  "fdvInVirtual": 553436.6683845744,
+  "top10HolderPercentage": 86.01,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 1.31,
+  "virtualsPoolVol24h": 2.68,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 1.31,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:46.040025+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/20193"
+}

@@ -1,0 +1,485 @@
+{
+ "data": {
+  "id": 101114,
+  "uid": "05fe75a1-5275-4e65-b9c5-436fca9200d6",
+  "createdAt": "2026-07-15T16:16:53.859Z",
+  "walletAddress": "0xCD524Aa5c083535767642117D962e5746c52f88D",
+  "name": "Humanoid Network by Virtuals",
+  "description": "Humanoid Network is the proofed motion-data layer for Physical AI. Contributors turn natural-language tasks into humanoid motion. Hydra scores physical plausibility, quality and repeatability before accepted motions become replayable, onchain-verified training data. HAN coordinates access, contribution and validation as the network expands its motion library, robotics tools and enterprise APIs. Generated motion is abundant. Proofed motion is scarce. Any Robot. Any Task. One Network.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xb118d3D08cfF8d05274e998170F410d7fdb9d40D",
+  "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+  "virtualId": "34",
+  "status": "AVAILABLE",
+  "symbol": "HAN",
+  "lpAddress": "0x5Ae5c378d28637311A66a7AAA52111397822ABDd",
+  "veTokenAddress": "0xf2f8C9348Adde2204deD451C0F9493b1e596dFf7",
+  "totalValueLocked": "70195",
+  "preToken": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+  "preTokenPair": "0xDa7732Dd66048ECE81c2821E639F629fb7505D55",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/HumanoidNetwork",
+    "WEBSITE": "https://humanoidnetwork.org"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "HumanoidNetwork"
+   }
+  },
+  "tbaAddress": "0x9aeE0a4f681AF3DB243A57EEEfA1293516E60a19",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-15T17:57:11.070Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "HAN coordinates access, contribution, and participation across Humanoid Network.\n\nCore utility\n\n\u2022 Access proofed humanoid motion-generation and robotics-data experiences.\n\n\u2022 Support eligibility and capacity for validated motion contributions.\n\n\u2022 Unlock future dataset, analytics, and developer-access tiers.\n\n\u2022 Coordinate contributor incentives and ecosystem growth as verified mechanics go live.\n\n\u2022 Support protocol operations and long-term network development.\n\nHAN does not represent equity, guaranteed yield, APY, or guaranteed price appreciation. Staking-like mechanics, reward claims, and Motion Credits will activate only when implemented, tested, and publicly disclosed.",
+  "showFounderVideo": false,
+  "roadmap": "Phase 1: Network Launch\n\nLaunch HAN through Virtuals on Robinhood Chain and open the public motion-generation and proof experience.\n\nPhase 2: Proofed Motion Expansion\n\nExpand the motion library, replay history, contributor portfolios, physics-validation coverage, and network analytics.\n\nPhase 3: Developer and Enterprise Access\n\nIntroduce structured dataset access, developer tooling, enterprise licensing workflows, and deeper robotics integrations.\n\nPhase 4: Protocol Participation\n\nActivate carefully tested HAN participation mechanics, Motion Credits, access controls, and contributor incentives only as the required contracts and anti-abuse systems become production-ready.\n\nPhase 5: Any Robot, Any Task\n\nExtend the network across additional humanoid platforms, environments, and real-world task categories.",
+  "additionalDetails": "HAN has a fixed total supply of 1,000,000,000 tokens.\n\nLaunch allocation\n\n\u2022 18% Liquidity Pool\n\n\u2022 25% Automated Capital Formation\n\n\u2022 25% Team Allocation\n\n\u2022 20% Protocol Rewards\n\n\u2022 7% Treasury\n\n\u2022 3% Early Contributors\n\n\u2022 2% Marketing & Advisory\n\nVesting discipline\n\n\u2022 Team Allocation is locked for one year after TGE, followed by a six-month linear vest. If HAN reaches $160M FDV before the one-year mark, vesting begins immediately but still follows the six-month linear schedule.\n\n\u2022 Protocol Rewards have a 12-month cliff followed by a 24-month linear release.\n\n\u2022 Early Contributors and Marketing & Advisory have a 30-day cliff followed by six-month linear vesting.\n\n\u2022 Treasury is structured with 30% immediately available and the remaining 70% subject to a six-month cliff followed by a 12-month linear release.\n\nReward claims and other token execution features remain disabled until their contracts, controls, and disclosures are ready.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-15T16:16:47.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xe78689408F5c8d3cE219C6845551126f77195930",
+  "overview": "1\\. Create a task\n\nDescribe the action a humanoid should perform using natural language.\n\n2\\. Generate the motion\n\nHydra converts the instruction into a complete humanoid movement sequence.\n\n3\\. Validate against physics\n\nEach candidate is tested for balance, stability, tracking quality, foot contact, and physical executability.\n\n4\\. Create a verifiable proof\n\nAccepted motions receive an on-chain proof and become replayable, auditable data.\n\n5\\. Grow the network\n\nEvery validated contribution expands a reusable motion library for robotics developers, model builders, and Physical AI enterprises.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 96418,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-10T13:49:38.404Z",
+    "updatedAt": "2026-07-15T13:50:20.798Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 101114,
+     "creator": {
+      "id": 589953
+     }
+    },
+    "user": {
+     "id": 589953,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/HumanoidNetwork"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "HumanoidNetwork"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 119485,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/han_avatar_light_1024_7ead07c73d.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 32249,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-10T13:49:49.028Z",
+    "project": {
+     "id": 4685,
+     "unlockerAddress": "0xC4CaDA146e7dc48496D87534Fbd1d3abA4c260EC",
+     "futureTokenAddress": "0x7B2c688eEF95aDD5174144290Da0b887F34a9f21",
+     "trackerTokenAddress": "0xf2F34E6204151b47251a9FC3bAB80F210fd548C4",
+     "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+     "createdAt": "2026-07-15T16:17:30.389Z",
+     "updatedAt": "2026-07-16T08:08:34.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 39667,
+      "recipientAddress": "0xCD524Aa5c083535767642117D962e5746c52f88D",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-10T13:49:49.165Z",
+      "updatedAt": "2026-07-15T16:17:46.170Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 40864,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-10T13:49:49.028Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-10T13:49:49.134Z",
+      "updatedAt": "2026-07-10T13:49:49.134Z"
+     }
+    ]
+   },
+   {
+    "id": 37421,
+    "name": "Early Contributors",
+    "description": "Allocation for early contributors who supported protocol development and launch preparation.",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-15T16:00:00.000Z",
+    "project": {
+     "id": 4685,
+     "unlockerAddress": "0xC4CaDA146e7dc48496D87534Fbd1d3abA4c260EC",
+     "futureTokenAddress": "0x7B2c688eEF95aDD5174144290Da0b887F34a9f21",
+     "trackerTokenAddress": "0xf2F34E6204151b47251a9FC3bAB80F210fd548C4",
+     "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+     "createdAt": "2026-07-15T16:17:30.389Z",
+     "updatedAt": "2026-07-16T08:08:34.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45003,
+      "recipientAddress": "0x4542933739BCa9ADc4022cB64e2aB08f1081B14D",
+      "amount": 30000000,
+      "actualId": "1",
+      "createdAt": "2026-07-15T14:44:08.380Z",
+      "updatedAt": "2026-07-15T16:17:46.179Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 46330,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-15T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T14:44:08.234Z",
+      "updatedAt": "2026-07-15T14:44:08.234Z"
+     }
+    ]
+   },
+   {
+    "id": 37438,
+    "name": "Marketing & Advisory",
+    "description": "Allocation for launch marketing, strategic advisory, and ecosystem growth.",
+    "isLocked": true,
+    "amount": 20000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-15T16:00:00.000Z",
+    "project": {
+     "id": 4685,
+     "unlockerAddress": "0xC4CaDA146e7dc48496D87534Fbd1d3abA4c260EC",
+     "futureTokenAddress": "0x7B2c688eEF95aDD5174144290Da0b887F34a9f21",
+     "trackerTokenAddress": "0xf2F34E6204151b47251a9FC3bAB80F210fd548C4",
+     "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+     "createdAt": "2026-07-15T16:17:30.389Z",
+     "updatedAt": "2026-07-16T08:08:34.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45023,
+      "recipientAddress": "0xc2DeAf95b79c52D52Da997145c8E9eff4c0A601F",
+      "amount": 20000000,
+      "actualId": "2",
+      "createdAt": "2026-07-15T14:49:22.836Z",
+      "updatedAt": "2026-07-15T16:17:46.191Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 46350,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-15T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T14:49:22.689Z",
+      "updatedAt": "2026-07-15T14:49:22.689Z"
+     }
+    ]
+   },
+   {
+    "id": 37446,
+    "name": "Treasury",
+    "description": "Treasury reserve for milestone obligations, operations, and potential liquidity support.",
+    "isLocked": true,
+    "amount": 70000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     15814800,
+     15814801
+    ],
+    "linearEndTimestampRelative": 44326801,
+    "linearBips": [
+     3000,
+     0,
+     583,
+     6417
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     11
+    ],
+    "startsAt": "2026-07-16T16:00:00.000Z",
+    "project": {
+     "id": 4685,
+     "unlockerAddress": "0xC4CaDA146e7dc48496D87534Fbd1d3abA4c260EC",
+     "futureTokenAddress": "0x7B2c688eEF95aDD5174144290Da0b887F34a9f21",
+     "trackerTokenAddress": "0xf2F34E6204151b47251a9FC3bAB80F210fd548C4",
+     "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+     "createdAt": "2026-07-15T16:17:30.389Z",
+     "updatedAt": "2026-07-16T08:08:34.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45184,
+      "recipientAddress": "0x78fD91C29997E508066A7CA674eEBB25276a7346",
+      "amount": 70000000,
+      "actualId": "3",
+      "createdAt": "2026-07-15T16:06:42.892Z",
+      "updatedAt": "2026-07-15T16:17:46.200Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 46513,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-16T16:00:00.000Z",
+      "bips": 3000,
+      "durationUnit": null,
+      "createdAt": "2026-07-15T16:06:42.805Z",
+      "updatedAt": "2026-07-15T16:06:42.805Z"
+     },
+     {
+      "id": 46514,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2027-01-15T17:00:00.000Z",
+      "bips": 7000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T16:06:42.853Z",
+      "updatedAt": "2026-07-15T16:06:42.853Z"
+     }
+    ]
+   },
+   {
+    "id": 37453,
+    "name": "Protocol Rewards",
+    "description": "Long-term reserve for protocol reward eligibility, gated by reserve unlocks and network safeguards.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2027-07-15T16:00:00.000Z",
+    "project": {
+     "id": 4685,
+     "unlockerAddress": "0xC4CaDA146e7dc48496D87534Fbd1d3abA4c260EC",
+     "futureTokenAddress": "0x7B2c688eEF95aDD5174144290Da0b887F34a9f21",
+     "trackerTokenAddress": "0xf2F34E6204151b47251a9FC3bAB80F210fd548C4",
+     "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+     "createdAt": "2026-07-15T16:17:30.389Z",
+     "updatedAt": "2026-07-16T08:08:34.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45039,
+      "recipientAddress": "0x5453073aA4e986C9462570e09b726CEEDf781ed8",
+      "amount": 200000000,
+      "actualId": "4",
+      "createdAt": "2026-07-15T14:51:20.426Z",
+      "updatedAt": "2026-07-15T16:17:46.216Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 46367,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2027-07-15T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T14:51:20.381Z",
+      "updatedAt": "2026-07-15T14:51:20.381Z"
+     }
+    ]
+   },
+   {
+    "id": 38524,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 50112800,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-16T16:16:47.000Z",
+    "project": {
+     "id": 4685,
+     "unlockerAddress": "0xC4CaDA146e7dc48496D87534Fbd1d3abA4c260EC",
+     "futureTokenAddress": "0x7B2c688eEF95aDD5174144290Da0b887F34a9f21",
+     "trackerTokenAddress": "0xf2F34E6204151b47251a9FC3bAB80F210fd548C4",
+     "tokenAddress": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+     "createdAt": "2026-07-15T16:17:30.389Z",
+     "updatedAt": "2026-07-16T08:08:34.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 46128,
+      "recipientAddress": "0xCD524Aa5c083535767642117D962e5746c52f88D",
+      "amount": 50112800,
+      "actualId": "5",
+      "createdAt": "2026-07-16T08:08:34.910Z",
+      "updatedAt": "2026-07-16T08:08:51.022Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 47479,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-16T16:16:47.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-16T08:08:34.895Z",
+      "updatedAt": "2026-07-16T08:08:34.895Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 4,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "320000000000000000000000000",
+  "initialPurchase": "32324000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "350911691097605",
+  "priceChangePercent24h": -9.69,
+  "liquidityUsd": 63131.5,
+  "volume24h": 2109.12,
+  "holderCount": 748,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 140676.0052913838,
+  "fdvInVirtual": 351070.7901322846,
+  "top10HolderPercentage": 97.78,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.68,
+  "priceChangePercent6h": -9.7,
+  "volume5m": 0,
+  "volume1h": 23.43,
+  "volume6h": 1737.06,
+  "virtualsPoolVol24h": 2109.12,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 23.43,
+  "virtualsPoolVol6h": 1737.06,
+  "circulatingSupply": 400887200,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:18.546202+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/101114"
+}

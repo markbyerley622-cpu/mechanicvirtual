@@ -1,0 +1,141 @@
+{
+ "data": {
+  "id": 134282,
+  "uid": "b61f13f7-4ed5-4b53-bb7e-a1f0c1dbc8e1",
+  "createdAt": "2026-08-15T17:54:25.226Z",
+  "walletAddress": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2",
+  "name": "RobintMintNFT by Virtuals",
+  "description": "Introducing the first farming NFT game built on Robin Chain.\n\nrobinmintnft.xyz\n\n\ud83d\udc68\u200d\ud83c\udf3e Mint your Farmer NFT.\n\ud83d\udd12 Stake your Farmer and earn $ROBIN. (No liquidity at launch liquidity will be added after farm mint, and the community will also be able to contribute.)\n\ud83d\udee0\ufe0f Collect on-chain Tool NFTs.\n\ud83d\udcc8 Upgrade your tools to boost your rewards.\n\ud83d\udcb0 Grow your earnings as you build your farm.\n\nEvery tool is an on-chain NFT.\n\nOnly 100 Tool NFTs will be available each day.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "RMNFT",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x5110ed3ad73E0fcb7dacf54834a63c0709615F53",
+  "preTokenPair": "0x2ddc654900905b0859b34b705F6c7900D3A03936",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/R0bin_MintNFT",
+    "WEBSITE": "https://robinmintnft.xyz/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "R0bin_MintNFT"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Token Utility \u2014 RobinmintNFT\n\n\ud83c\udf31 Reward Ecosystem\nROBIN serves as the core reward asset within the RobinmintNFT ecosystem, earned through Farmer staking and active participation.\n\n\ud83d\ude9c Farmer Progression\nUse your earned rewards as you progress through the Robinmint ecosystem and develop your Farmer.\n\n\ud83d\udee0\ufe0f Tool & NFT Economy\nROBIN can support the ecosystem's in-game/NFT economy, including future utility around tools, upgrades, and Farmer-related features.\n\n\ud83c\udfaf Quest & Engagement\nRewards encourage users to complete quests, maintain streaks, and remain active within the RobinmintNFT ecosystem.\n\n\ud83d\udc8e Ecosystem Utility\nAs RobinmintNFT expands, ROBIN can become increasingly integrated across new features, NFT utilities, and community-driven experiences.\n\nMint \u2192 Stake \u2192 Quest \u2192 Upgrade \u2192 Earn \u2192 Grow \ud83c\udf31",
+  "showFounderVideo": false,
+  "roadmap": "Roadmap \u2014 RobinmintNFT\n\n\ud83c\udf31 Phase 1 \u2014 Foundation\n\nLaunch RobinmintNFT ecosystem\nDeploy Farmer NFT collection\nLaunch Farmer Plot staking\nIntroduce ROBIN reward system\nEstablish core website & community\n\ud83d\ude9c Phase 2 \u2014 Farming Economy\n\nLaunch Tool Shop\nIntroduce Hoe, Sprinkler, Tractor & Drone NFTs\nEnable permanent earning-rate boosts\nExpand quests and daily streak rewards\nImprove staking and reward mechanics\n\ud83c\udf3e Phase 3 \u2014 Ecosystem Expansion\n\nExpand Farmer NFT utility\nIntroduce new tools and collectible NFTs\nAdd new quests and progression mechanics\nGrow the Robinmint community\nStrengthen the on-chain farming economy\n\ud83d\ude80 Phase 4 \u2014 Future Growth\n\nMore NFT utilities\nNew gameplay and reward mechanics\nCommunity-driven features\nPartnerships and ecosystem integrations\nContinued expansion of the RobinmintNFT universe\nMint. Stake. Quest. Upgrade. Earn. Grow. \ud83c\udf31",
+  "additionalDetails": "Additional Details \u2014 RobinmintNFT\n\n\ud83c\udf31 On-Chain Farmer Economy\nRobinmintNFT combines NFTs, staking, quests, and rewards into an on-chain farming ecosystem where your Farmer NFT can generate value through active participation.\n\n\ud83c\udfa8 Farmer NFTs\nEach Farmer is an ERC-721 NFT and serves as the core asset within the Robinmint ecosystem.\n\n\ud83d\ude9c Farmer Plots\nStake your Farmer NFT on a Farmer Plot to begin generating ROBIN reward coins over time.\n\n\ud83d\udee0\ufe0f Upgradeable Utility NFTs\nTool NFTs provide permanent earning-rate boosts, allowing Farmers to improve their productivity and maximize their potential rewards.\n\n\ud83c\udfaf Quests & Streaks\nDaily quests and streak mechanics give the community additional ways to earn Coins and XP while staying active in the ecosystem.\n\n\ud83d\udcb0 Reward System\nRewards are generated passively while your Farmer is staked, with earnings capped at 100 coins/hour.\n\n\ud83c\udf10 Community-Driven Growth\nRobinmintNFT is designed to grow through its NFT ecosystem, gameplay mechanics, community participation, and future integrations.\n\nRobinmintNFT is more than an NFT \u2014 it's your on-chain Farmer journey. \ud83c\udf31",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T17:54:19.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2",
+  "usdcV3PoolAddress": null,
+  "overview": "How It Works \u2014 RobinmintNFT\n\n\nConnect Your Wallet\nConnect your wallet to Robinmint Chain and access your Farmer NFTs, staking, quests, inventory, and rewards.\n\n\n\nMint a Farmer NFT\nMint a Robin Farmer ($RFN) \u2014 a real ERC-721 NFT minted on-chain. Your Farmer becomes the foundation of your Robinmint journey.\n\n\n\nStake Your Farmer\nStake your Farmer NFT on a Farmer Plot to start earning ROBIN reward coins passively over time.\n\n\n\nComplete Quests\nTake on daily quests and maintain streaks to earn additional Coins & XP while progressing through the Robinmint ecosystem.\n\n\n\nUpgrade With Tools\nVisit the Tool Shop and mint utility NFTs to permanently boost your Farmer's earning rate:\n\n\n\u26cf\ufe0f Hoe \u2014 +5%\n\ud83d\udca6 Sprinkler \u2014 +12%\n\ud83d\ude9c Tractor \u2014 +25%\n\ud83d\ude81 Drone \u2014 +50%\n\nClaim Your Earnings\nAccumulate your rewards and claim them whenever you want, with earnings capped at 100 coins/hour.\n\n\n\nBuild Your Robinmint\nStake, complete quests, collect tools, increase your earning rate, and keep growing your on-chain Farmer ecosystem.\n\n\nMint \u2192 Stake \u2192 Quest \u2192 Upgrade \u2192 Earn \u2192 Grow \ud83c\udf31",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129679,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T17:51:18.937Z",
+    "updatedAt": "2026-08-15T17:51:18.937Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134282,
+     "creator": {
+      "id": 627244
+     }
+    },
+    "user": {
+     "id": 627244,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/R0bin_MintNFT"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "R0bin_MintNFT"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8500579039258",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9510.12,
+  "volume24h": 1279.31,
+  "holderCount": 5,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8500.579039258,
+  "fdvInVirtual": 8500.579039258,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 1279.31,
+  "virtualsPoolVol24h": 1279.31,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 1279.31,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:58.411432+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134282"
+}

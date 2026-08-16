@@ -1,0 +1,319 @@
+{
+ "data": {
+  "id": 40495,
+  "uid": "8ac43293-41e6-45a9-9412-5e1e7cda420f",
+  "createdAt": "2025-11-01T23:09:05.975Z",
+  "walletAddress": "0x310887f37791D4e0418f80316CBF807dF8D04f7A",
+  "name": "Small Thing",
+  "description": "Small Thing develops intelligent marine robots capable of autonomous navigation, detection, and microplastic collection.\nEach robot is part of a self-learning swarm, sharing mission data through an encrypted AI mesh network.",
+  "sentientWalletAddress": "0x8aB37cF8B3857d3cCd928eF0859784b091A9467E",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x248b0737F60836b44596a0e8Ac3bF2BaCfc68798",
+  "tokenAddress": "0x214419F6FdD2b23Bf6A32f33Cf95186D188B784b",
+  "virtualId": "1134",
+  "status": "AVAILABLE",
+  "symbol": "ST",
+  "lpAddress": "0x01E15E0B744B6D875c5081Ae92F620f8223D6800",
+  "veTokenAddress": "0x7E9396BB586987a8Bb7B59bFD563f61cDBC9343d",
+  "totalValueLocked": "114294",
+  "preToken": "0x214419F6FdD2b23Bf6A32f33Cf95186D188B784b",
+  "preTokenPair": "0xa897d96686565a85edd66b4DaDD7d7d5e1bC41bC",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/the_small_thing/status/1984673781915255171",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1984668323489976321/vid/avc1/1920x1080/hSJW3tuETGQGXRxM.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1984668323489976321/img/OZy6u2gfhQq9ICrm.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/the_small_thing",
+    "WEBSITE": "https://small-thing.com/"
+   }
+  },
+  "tbaAddress": "0xEcb47FFf50054B5f0E32Dc3A9A5D913D5268c513",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-11-03T14:38:17.904Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x7156cc796E00e816435918173E98A4785d535CBe",
+  "isDevCommitted": false,
+  "tokenUtility": "The token fuels and connects every layer of the ecosystem, robots require tokens to operate. Users can rent and compete with robots, stake to unlock exclusive bots, and access rare environmental data through token gating. Staking also enables event sponsorships, while burns unlock robot customizations. Holders influence governance, test robots in AI-powered simulations, and join tournaments that reward performance. Premium streams and exclusive content strengthen community engagement, making the token both functional and aspirational across all layers of the network.",
+  "showFounderVideo": false,
+  "roadmap": "V0 Prototype & Proof of Concept\n\nThe foundation stage. A small number of hand-built prototypes are developed and tested in controlled environments and coastal waters. This phase focuses on hydrodynamics, sensor calibration, and power management, validating the robot\u2019s ability to detect and retain microplastics while maintaining buoyancy and autonomy. Data from V0 missions feeds the first machine-learning models for plastic identification and navigation correction.\n\nGoal: prove that a compact, low-energy robot can operate continuously in real seawater and generate exploitable environmental data.\n\nV1 Mini-Fleet\n\nA first operational swarm of 30-50 autonomous units, connected through a local mesh network and supported by a floating base for recharging and data relay. This phase demonstrates real-world scalability, synchronized missions, shared navigation, and continuous data flow to the cloud. The first public dashboard is deployed, showing live positions, grams collected, and pollution density per zone.\n\nGoal: establish operational reliability and produce the first verified impact dataset.\n\nV2 Extension\n\nThe fleet grows and evolves through AI-driven optimization. Each robot adapts its trajectory based on currents, microplastic density, and energy consumption in real time. The platform adds automated environmental reporting, mission replay, and integrations for research and corporate ESG programs.\n\nGoal: transition from experimental fleet to operational intelligence network.\n\nV3 Replication\n\nSmall Thing becomes a replicable ecosystem. Universities, NGOs, and coastal operators can deploy their own fleets following standardized protocols. Each node joins the global ocean mesh, sharing data and insights to form a unified, open network of autonomous ocean cleaners.\n\nGoal: scale ocean restoration through decentralized, interconnected operations , a living infrastructure for the planet.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019de460-6240-79c9-8bb7-fbe2d308da8f",
+  "netVolume24h": -365.73,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-11-03T13:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xad964b629A94CE2D0ba34d5a990e5D2928D6Ed11",
+  "overview": "The Small Thing Agent is an autonomous ocean intelligence designed to coordinate fleets of micro-robots cleaning and mapping marine pollution in real time.\n\nEach agent acts as both a physical robot and a digital identity, learning from the environment, sharing data through the mesh network, and contributing to a collective ocean memory.\n\nFunctionality:\n\nPowered by onboard sensors and AI models, each unit detects, quantifies, and collects microplastics while continuously syncing with other agents through encrypted mesh communication. Data is processed locally, validated through swarm consensus, and uploaded to the global dashboard for public and scientific use.\n\nKey Components:\n\nAI Swarm Core: collective intelligence linking all robots as one living system.\n\nAutonomous Platform: energy-efficient robotics capable of 24/7 self-driven missions.\n\nEnvironmental Sensors: microplastic detection, turbidity, and water quality data fusion.\n\nMesh Communication Layer: decentralized data exchange across up to 15 km and theoretically planetary when relayed across the network.\n\nVerification Protocol: timestamped, geo-referenced, and cross-validated missions stored on-chain.\n\nWhy It Was Built:\n\nSmall Thing was built to give the ocean a voice, transforming scattered data into real-time environmental proof.\n\nIt merges robotics, AI, and decentralized intelligence to restore ecosystems, one byte and one wave at a time.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 35540,
+    "isAccepted": true,
+    "title": "Project",
+    "createdAt": "2025-11-01T16:27:42.544Z",
+    "updatedAt": "2025-11-01T23:07:04.115Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40495,
+     "creator": {
+      "id": 520614
+     }
+    },
+    "user": {
+     "id": 520614,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Small Thing develops intelligent marine robots capable of autonomous navigation, detection, and microplastic collection.\r\nEach robot is part of a self-learning swarm, sharing mission data through an encrypted AI mesh network.\r\nDesigned for real-world conditions, salt, pressure, waves, they operate without pilots, adapting their behavior through onboard edge AI.\r\nAll collected data is aggregated into a real-time ocean intelligence platform, bridging robotics, data science, and environmental restoration.",
+     "avatar": {
+      "id": 54585,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_black128_979eab3d72.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 35572,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2025-11-01T23:01:05.882Z",
+    "updatedAt": "2025-11-02T07:36:01.370Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40495,
+     "creator": {
+      "id": 520614
+     }
+    },
+    "user": {
+     "id": 520667,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/djedjex"
+      }
+     },
+     "bio": "Co-creator of Small Thing, designing autonomous systems that help the ocean heal itself.",
+     "avatar": {
+      "id": 54599,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/jerome_mercier_1_956x1024_jpg_f005134803.webp"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 12149,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-11-03T13:00:00.000Z",
+    "project": {
+     "id": 169,
+     "unlockerAddress": "0x338E59044376D65B97ca0ecBBa036F4FC63CA45f",
+     "futureTokenAddress": "0x334760449812c8963D2071623b84Fe75b0Ba6317",
+     "trackerTokenAddress": "0xDfb51D7F5a44B20EF0a7DaaA41fB272137916C2C",
+     "tokenAddress": "0x214419F6FdD2b23Bf6A32f33Cf95186D188B784b",
+     "createdAt": "2025-11-03T13:01:20.747Z",
+     "updatedAt": "2025-11-08T02:07:42.204Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19351,
+      "recipientAddress": "0x310887f37791D4e0418f80316CBF807dF8D04f7A",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-11-01T16:27:42.643Z",
+      "updatedAt": "2025-11-03T13:01:40.274Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19362,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-11-03T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-01T16:27:42.609Z",
+      "updatedAt": "2025-11-01T23:09:06.198Z"
+     }
+    ]
+   },
+   {
+    "id": 12152,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 175000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-12-01T17:30:48.550Z",
+    "project": {
+     "id": 169,
+     "unlockerAddress": "0x338E59044376D65B97ca0ecBBa036F4FC63CA45f",
+     "futureTokenAddress": "0x334760449812c8963D2071623b84Fe75b0Ba6317",
+     "trackerTokenAddress": "0xDfb51D7F5a44B20EF0a7DaaA41fB272137916C2C",
+     "tokenAddress": "0x214419F6FdD2b23Bf6A32f33Cf95186D188B784b",
+     "createdAt": "2025-11-03T13:01:20.747Z",
+     "updatedAt": "2025-11-08T02:07:42.204Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19354,
+      "recipientAddress": "0x310887f37791D4e0418f80316CBF807dF8D04f7A",
+      "amount": 175000000,
+      "actualId": "1",
+      "createdAt": "2025-11-01T17:30:48.655Z",
+      "updatedAt": "2025-11-03T13:01:40.284Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19365,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-12-01T17:30:48.550Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-01T17:30:48.597Z",
+      "updatedAt": "2025-11-01T17:30:48.597Z"
+     }
+    ]
+   },
+   {
+    "id": 12525,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 22242934,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-02-04T13:00:00.000Z",
+    "project": {
+     "id": 169,
+     "unlockerAddress": "0x338E59044376D65B97ca0ecBBa036F4FC63CA45f",
+     "futureTokenAddress": "0x334760449812c8963D2071623b84Fe75b0Ba6317",
+     "trackerTokenAddress": "0xDfb51D7F5a44B20EF0a7DaaA41fB272137916C2C",
+     "tokenAddress": "0x214419F6FdD2b23Bf6A32f33Cf95186D188B784b",
+     "createdAt": "2025-11-03T13:01:20.747Z",
+     "updatedAt": "2025-11-08T02:07:42.204Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19829,
+      "recipientAddress": "0x310887f37791D4e0418f80316CBF807dF8D04f7A",
+      "amount": 22242934,
+      "actualId": "2",
+      "createdAt": "2025-11-08T02:07:42.159Z",
+      "updatedAt": "2025-11-08T02:08:02.015Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19827,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-02-04T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-08T02:07:42.132Z",
+      "updatedAt": "2025-11-08T02:07:42.132Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "174999999999999999999998909",
+  "initialPurchase": "8999081726354453627181",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1945639743810906",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 127714.12,
+  "volume24h": 9.77,
+  "holderCount": 7460,
+  "devHoldingPercentage": 0.18,
+  "holderCountPercent24h": -0.03,
+  "mcapInVirtual": 1451469.2985846756,
+  "fdvInVirtual": 1967461.0553571428,
+  "top10HolderPercentage": 76.37,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 9.77,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 746011332.88,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:18.538410+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/40495"
+}

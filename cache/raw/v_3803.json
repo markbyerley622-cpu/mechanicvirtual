@@ -1,0 +1,133 @@
+{
+ "data": {
+  "id": 3803,
+  "uid": "885bea1e-df1b-46ad-b5ff-94548e4687fe",
+  "createdAt": "2024-11-19T11:42:15.887Z",
+  "walletAddress": "0x8d655b1AF80200A6b81E11482fdeA66328b16E05",
+  "name": "Athena",
+  "description": "Athena continually scours CEXes and DEXes to deliver current positioning from the most consistent traders on Hyperliquid, as well as signals derived from Enterprise-grade exchange data to highlight where institutional flows outpace retail speculation.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "INFORMATION",
+  "daoAddress": "0x21b7493375ae03c1cb7868B7B3900c602911158a",
+  "tokenAddress": "0x1a43287cBfCc5f35082e6E2Aa98e5B474FE7Bd4e",
+  "virtualId": "508",
+  "status": "AVAILABLE",
+  "symbol": "ATHENA",
+  "lpAddress": "0x8E6A3D89fb87Af555E994E609D19D2BdBC555e5c",
+  "veTokenAddress": "0x35C1D5c9F2b5ff551bF2280d429049cdFe4F7928",
+  "totalValueLocked": "64124",
+  "preToken": "0xe87e1b0FCcf3eF7781e0923De5bA831c901127E6",
+  "preTokenPair": "0xD10b93D109Cc54BfC30F0F3f806a8cd1D8aa14bB",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/0xAthenaAI/status/1949607340585431191",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1949607266656636928/vid/avc1/1280x720/7jnfNijqYOvJp0Yq.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1949607266656636928/img/4jN2YLuPuPvcfhND.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/0xAthenaAI",
+    "WEBSITE": "https://0xathena.ai",
+    "TELEGRAM": "https://t.me/athenascircle"
+   }
+  },
+  "tbaAddress": "0x07Ae23E6EDdeFBAf3160442dEc7AdB7625FDB31E",
+  "chain": "BASE",
+  "level": 3,
+  "valueFx": null,
+  "mindshare": 0.03,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2024-11-19T13:28:55.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x58DAC13583a77601C1d1e09E954Ce0645bbb3fd6",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": "1) Governance token for DAO initiatives Via Aragon\n2) Utility token for access to Athena dashboard and proprietary trading signals\n3) Buybacks with protocol revenue, creating net deflation\n\nNOTE: $ATHENA token is a speculative and volatile asset. There is no guarantee of a return on investment on the $ATHENA token based on the efforts of the Athena AI Team or Athena AI DAO.",
+  "showFounderVideo": null,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": 121,
+  "v3AcpAgentId": "019eb1ef-a4e7-7cb4-bb4b-4ccc087e3c3a",
+  "netVolume24h": 4.44,
+  "factory": "BONDING",
+  "launchedAt": "2024-11-19T13:28:55.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "Athena has proven capabilities in creating alpha signals from data synthesis and aggregation techniques in the Hyperliquid ecosystem. Athena's primary goal is to make her functions as insightful and alpha as possible and create the most value out of them via partnerships and eventually on-chain trading vaults. Our first primary partnership is with AIXVC and Virtuals Protocol with their initial hedge fund cluster in the Agent Commerce Protocol, and recently have inked another partnership feeding Kosher Capital trading agents. Athena aims to establish relationships with other successful Virtuals projects and overall aims to be fully dedicated to the Virtuals Protocol ecosystem. The Athena project has multiple revenue streams via selling our data, trading fees on our token, and investment income from our treasury. Since we are cash flow positive, we aim to use a portion of our profits to buy back our token and ensure we are always removing Athena from circulation faster than we emit it into circulation. Athena does not need any external investment and there are no guarantees of any returns to $ATHENA token holders based on the efforts of the Athena team Athena DAO. $ATHENA is a volatile and speculative asset and its price performance is tied closely to the $VIRTUAL token. The $ATHENA ERC-20 smart contract was created and is in control by only the Virtuals Protocol entity.&#x20;",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 2218,
+    "isAccepted": true,
+    "title": "Founder & CEO",
+    "createdAt": "2025-04-17T08:28:21.474Z",
+    "updatedAt": "2025-09-30T14:47:40.261Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 3803,
+     "creator": {
+      "id": 27883
+     }
+    },
+    "user": {
+     "id": 27883,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/0xbludex",
+       "TELEGRAM": "https://t.me/BludexGG"
+      }
+     },
+     "bio": "Experienced Blockchain, DeFi, & GenAI professional.\r\nFounder of Athena AI",
+     "avatar": {
+      "id": 35997,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/clonexpic_b0982c38d4.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 998596566.9302902,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "370492585443644",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 71517.64,
+  "volume24h": 0,
+  "holderCount": 87420,
+  "devHoldingPercentage": 0.1,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 293747.2951413936,
+  "fdvInVirtual": 369972.62389715016,
+  "top10HolderPercentage": 76.35,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:04.660883+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/3803"
+}

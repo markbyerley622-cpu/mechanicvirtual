@@ -1,0 +1,3665 @@
+{
+ "data": [
+  {
+   "id": 134305,
+   "uid": "2f9873a9-bfaa-4eae-b523-994f885bf0f7",
+   "createdAt": "2026-08-15T19:12:28.899Z",
+   "walletAddress": "0x3DdDb49d4c442B1d8D38143EbcF7a668D8307122",
+   "name": "Quant by Virtuals",
+   "description": "leap into the quantum realm with robinhood chain testnet rewards. airdrop szn for the early believers.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "ON_CHAIN",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "QUANT",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x3F556C024Dfa9e947f315e786cED07F46087F94c",
+   "preTokenPair": "0x311745bCE0c3bD4Aae7BF9ccb0B6Bb5C79e00dd5",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": null,
+   "showFounderVideo": false,
+   "roadmap": null,
+   "additionalDetails": null,
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T19:12:23.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": null,
+   "usdcV3PoolAddress": null,
+   "image": null,
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x3DdDb49d4c442B1d8D38143EbcF7a668D8307122",
+    "email": "0x***22@p***.com",
+    "displayName": null,
+    "socials": null,
+    "socialCount": null,
+    "id": 627415,
+    "userSocials": [
+     {
+      "walletAddress": "0x3DdDb49d4c442B1d8D38143EbcF7a668D8307122"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": null,
+    "feeDelegatedRecipient": null,
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": null,
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134303,
+   "uid": "912c2bc1-58ce-4393-afd8-f1c335cee22b",
+   "createdAt": "2026-08-15T19:09:47.479Z",
+   "walletAddress": "0xd9f22B8ad175E55a544E6C0C29ADc09912e0D5B1",
+   "name": "RelaiHoodApp by Virtuals",
+   "description": "Introducing Relai \u2014 the forward market for AI inference.\n\nAI compute pricing is volatile. Relai transforms it into a market where you can lock rates, hedge price volatility, and earn from AI compute\u2014all on base.\n\nChoose your preferred model, lock today's price per million tokens, and pay once using USDC or $RELAI. Receive prepaid compute credits at a fixed rate, then connect any OpenAI-compatible application through a single endpoint.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "RELAI",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xB32d75637891f1503098D2bbD9F2723b3Ef1D66B",
+   "preTokenPair": "0x6dB9119135DBe4e170fC6C9F93eE716764D631C5",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "WEBSITE": "https://relaitry.xyz/"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "Roadmap\n\nPhase 1 \u2014 Foundation\n\nLaunch the Relai platform.\nIntegrate OpenAI-compatible inference endpoint.\nEnable fixed-rate AI compute purchases.\nSupport payments with USDC and $RELAI.\nBuild a seamless developer experience.\nPhase 2 \u2014 Marketplace\n\nLaunch the AI compute marketplace.\nAdd support for multiple AI models.\nIntroduce rate locking and prepaid compute credits.\nExpand compute provider partnerships.\nOptimize routing for faster inference.\nPhase 3 \u2014 Ecosystem\n\nLaunch staking and community incentives.\nIntegrate analytics and usage dashboards.\nExpand API support for developers.\nEnable partner and enterprise integrations.\nGrow the Relai ecosystem across Solana.\nPhase 4 \u2014 Scale\n\nAdd advanced hedging tools for AI compute.\nExpand global compute infrastructure.\nIntroduce governance powered by $RELAI.\nLaunch cross-platform SDKs and developer tools.\nBecome the leading marketplace for AI inference pricing.",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T19:09:42.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x45F82E6906E3b77EB73A523E4c33bf0c5B382789",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134303_Relai_HOOD_52d6f5ee97.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsj7826c003y0cjq275oqgul",
+    "email": "cm***ul@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/tryRelaiHoodies"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "tryRelaiHoodies"
+     }
+    },
+    "socialCount": 1,
+    "id": 626287,
+    "userSocials": [
+     {
+      "walletAddress": "0xd9f22B8ad175E55a544E6C0C29ADc09912e0D5B1"
+     },
+     {
+      "walletAddress": "H4zPgrxpPbfMVEC9nvHcoaMZEP56q9nZhcZcMu1wD3eC"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "tryRelaiHoodies",
+    "feeDelegationVaultAddress": "0x45F82E6906E3b77EB73A523E4c33bf0c5B382789",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "1586865136752549896"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134302,
+   "uid": "9ee12ef5-08ca-41b4-a9ad-7ba97c87171c",
+   "createdAt": "2026-08-15T18:58:16.094Z",
+   "walletAddress": "0x5472A3789B78D67b903E26db8a044430D95ffA42",
+   "name": "Vellum.Foundation by Virtuals",
+   "description": "Introducing Vellum Foundation\n\n\u200bBuilt natively on the Base network, Vellum Foundation is a cutting-edge protocol designed to redefine data recording and decentralized solutions. We are empowering the future of Web3 by delivering a seamless, secure, and highly efficient ecosystem for builders, creators, and users alike.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "VELLUM",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x2F337C57c853F12f10c8b990BE47000c2c09da89",
+   "preTokenPair": "0x7f694d806a7db882b5Ef27feDe1066196E232D65",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/Velum_fondation"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "Velum_fondation"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:57:55.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x5472A3789B78D67b903E26db8a044430D95ffA42",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134302_Vellum_Foundation_c38311b8f7.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmrvecz5z000s0bl8ekfua6em",
+    "email": "cm***em@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Velum_fondation"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "Velum_fondation"
+     }
+    },
+    "socialCount": 1,
+    "id": 620512,
+    "userSocials": [
+     {
+      "walletAddress": "0x5472A3789B78D67b903E26db8a044430D95ffA42"
+     },
+     {
+      "walletAddress": "3s4KctUk1kzWnA4XR1FfyGpCUTmtqQoVnsC4afrJ92M1"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x5472A3789B78D67b903E26db8a044430D95ffA42",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134300,
+   "uid": "46ccf2b0-1a24-4b2d-8cad-3aeb3e59ab3b",
+   "createdAt": "2026-08-15T18:53:44.256Z",
+   "walletAddress": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad",
+   "name": "Tenor Finance by Virtuals",
+   "description": "Introducing Tenor Foundation\nTenor Finance is a non-custodial decentralized finance (DeFi) protocol that enables users to lend and borrow digital assets at fixed interest rates and fixed maturities. Built on top of the Morpho protocol, Tenor provides a transparent, capital-efficient, and secure marketplace for on-chain credit, giving users greater certainty over borrowing costs and lending returns.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "TENORFI",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xd29316845DC2bF155B94Df0CA4FB23C56bBD3d80",
+   "preTokenPair": "0x25463c8610b48F63eF2f5e3578EB13e2B1F80ff3",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/Tenor0nBased",
+     "WEBSITE": "https://tenoronbase.xyz/"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "Tenor0nBased"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "Token Utility\nThe TENOR Token serves as the native utility and governance asset of the Tenor Finance ecosystem, aligning incentives among users, liquidity providers, and protocol stakeholders.\nGovernance\nToken holders can participate in decentralized governance by proposing and voting on protocol upgrades, treasury allocations, risk parameters, and ecosystem initiatives.\nStaking\nUsers may stake TENOR tokens to earn protocol incentives, participate in ecosystem rewards, and strengthen network security.\nFee Benefits\nHolding or staking TENOR may provide:\nReduced borrowing fees\nLower protocol transaction costs\nEnhanced lending incentives\nAccess to premium platform features\nLiquidity Incentives\nLiquidity providers and active participants can earn TENOR token rewards through incentive programs designed to support ecosystem growth and deepen market liquidity.\nEcosystem Rewards\nTENOR tokens are distributed through community campaigns, referral programs, ecosystem partnerships, and contributor incentives to encourage long-term engagement.\nTreasury & Ecosystem Development\nA portion of the token supply is allocated to fund protocol development, ecosystem expansion, strategic partnerships, grants, and community initiatives.\nGovernance Alignment\nThe token aligns the interests of users, developers, liquidity providers, and governance participants, ensuring that the protocol evolves in a decentralized and community-driven manner.",
+   "showFounderVideo": false,
+   "roadmap": "Product Roadmap\nPhase 1 \u2014 Foundation \u2705\nLaunch Fixed-Rate Lending Protocol\nIntegration with Morpho\nSmart Contract Deployment\nSecurity Audits\nMainnet Launch\nPhase 2 \u2014 Growth \ud83d\ude80\nInstitutional Lending Features\nConditional Offers\nOTC Lending Agreements\nAuto-Renew Positions\nAdvanced Portfolio Dashboard\nMulti-Asset Support\nPhase 3 \u2014 Ecosystem Expansion \ud83c\udf10\nCross-Chain Deployment\nDAO Governance\nAPI & SDK for Developers\nInstitutional Risk Management Tools\nYield Marketplace\nLiquidity Aggregation\nPhase 4 \u2014 Global Financial Infrastructure\nTokenized Real World Assets (RWA)\nPermissioned Institutional Markets\nGlobal Credit Marketplace\nDecentralized Fixed Income Hub\nEnterprise Integration",
+   "additionalDetails": "Additional Details\nSecurity First\nTenor Finance is built with a security-first architecture using audited smart contracts and a fully non-custodial design, ensuring users always retain ownership of their assets.\nTransparent Finance\nEvery lending agreement, interest payment, and settlement is executed entirely on-chain, providing full transparency and verifiable financial records.\nCapital Efficiency\nBy leveraging Morpho's lending infrastructure, capital is allocated more efficiently, enabling competitive borrowing rates and attractive lending yields.\nInstitutional Ready\nTenor Finance is designed to support both retail and institutional participants through advanced lending tools, automation, and customizable financing structures.\nPredictable Returns\nUnlike variable-rate lending protocols, fixed-rate lending provides certainty for cash flow planning, treasury management, and long-term investment strategies.",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:53:39.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134300_Tenor_Finance_3a5d7ddbf2.gif"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsuqexhp01en0cjvazbk0ba7",
+    "email": "cm***a7@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Tenor0nBased"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "Tenor0nBased"
+     }
+    },
+    "socialCount": 1,
+    "id": 627413,
+    "userSocials": [
+     {
+      "walletAddress": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad"
+     },
+     {
+      "walletAddress": "CptJKnYGppqYuZ5cmGYKCgVYMD4zD1Ja8jKL4SdjBuCk"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000059",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 553.81,
+   "holderCount": 3,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500.000000058999,
+   "fdvInVirtual": 8500.000000058999,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 553.81,
+   "virtualsPoolVol24h": 553.81,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 553.81,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134301,
+   "uid": "012dcdab-985d-4c84-9777-44602c7f7aed",
+   "createdAt": "2026-08-15T18:52:40.828Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "SEAGATE by Virtuals",
+   "description": "SEAGATE token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "SEAGATE",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x1395f7E98dc6e3C953b68818AdC22780414118b6",
+   "preTokenPair": "0xE8B59eA05c28ecb9E0A2E7e3E86Df0e2ECf5Efe5",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:52:36.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x482f0FaFCa440Ad3B051D49263d38C28529Ce104",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/34ae5564-3cd2-4158-91e1-674f07de6dd9.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "Javier_Virtuals",
+    "feeDelegationVaultAddress": "0x482f0FaFCa440Ad3B051D49263d38C28529Ce104",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2077512863057637376"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 0,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 0,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134299,
+   "uid": "9f484795-438d-4c95-913d-4a492c9b6222",
+   "createdAt": "2026-08-15T18:49:54.666Z",
+   "walletAddress": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+   "name": "cubicle by Virtuals",
+   "description": "The Operators \u00b7 Legendary Trades. 2,626 AI traders, every trade receipted. AI tools, exotic signals, per-asset order-flow. Minting on Robinhood Chain.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "CUBICLE",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x1B212364cBbe388837389de3882702B9d0c76809",
+   "preTokenPair": "0x9Ff5323940b0d17a0718EBB8828215217d31a834",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {},
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:49:49.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134299_cubicle_9c0dac14bf.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsuq2djq01xp0djul6vfkgg2",
+    "email": "c***7@b***.uk",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/trycubicle"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "trycubicle"
+     }
+    },
+    "socialCount": 1,
+    "id": 627412,
+    "userSocials": [
+     {
+      "walletAddress": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F"
+     },
+     {
+      "walletAddress": "ZxHvXPrqPBXCsgD6h3Fj6ydHUz1MzA8u9JXCZBBYfzz"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134297,
+   "uid": "f5b3a9d6-3803-46ee-b745-cccc6ea62e8b",
+   "createdAt": "2026-08-15T18:45:45.296Z",
+   "walletAddress": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328",
+   "name": "OmniHood.Market by Virtuals",
+   "description": "\ud83d\ude80 Introducing OmniHood\n\nThe fastest way to move across chains.\n\nOmniHood simplifies cross-chain swaps, letting you bridge assets between Robinhood Chain, Solana, Base, Ethereum, and more\u2014all from one seamless interface. No complicated bridges, no wrapped assets, just fast and secure transactions.\n\n\u26a1 One-tap cross-chain swaps\n\ud83c\udf10 Multi-chain support\n\ud83d\udd12 Secure & seamless experience\n\ud83d\ude80 Built for the next generation of DeFi users",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "OMHD",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x19300a92CDE66B35296bDF4daE6d1559ebe7b947",
+   "preTokenPair": "0xfA02318940b78f0d2d12A0f033C573d46A801c43",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/0mniMarketHood",
+     "WEBSITE": "http://omni-hood.xyz/"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "0mniMarketHood"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "Token Utility (OMHD)\nThe OMNIMARKET token powers the OmniHood ecosystem and is designed to support long-term platform growth.\nUtilities include:\nReduced fees for swaps and platform services.\nGovernance voting on ecosystem proposals and future upgrades.\nStaking rewards for long-term supporters.\nAccess to premium features and advanced routing tools.\nCommunity incentives, campaigns, and ecosystem rewards.\nFuture integrations with partner applications across supported blockchains.\nAs the OmniHood ecosystem expands, OMHD is intended to become the core utility asset connecting users, liquidity, and cross-chain infrastructure.",
+   "showFounderVideo": false,
+   "roadmap": "Roadmap\nPhase 1 \u2014 Foundation\nLaunch OmniHood platform\nRobinhood Chain integration\nInitial cross-chain swap support\nCommunity building\nPhase 2 \u2014 Expansion\nBase integration\nEthereum integration\nSolana integration\nFaster routing engine\nImproved user interface\nPhase 3 \u2014 Ecosystem\nAdditional blockchain support\nCross-chain liquidity optimization\nAPI & SDK for developers\nStrategic ecosystem partnerships\nPhase 4 \u2014 Future\nAdvanced routing algorithm\nMobile application\nDAO governance\nGlobal ecosystem expansion",
+   "additionalDetails": "Additional Details\nOmniHood is a next-generation cross-chain infrastructure designed to make moving digital assets between blockchains simple, fast, and secure.\nInstead of relying on complicated bridge processes, OmniHood provides a seamless experience through intelligent routing technology that helps users swap assets across multiple ecosystems from a single interface.\nThe protocol focuses on:\nFast execution\nLow-friction user experience\nMulti-chain interoperability\nSecure transactions\nScalable infrastructure for future blockchain integrations",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:45:40.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134297_Omni_Hood_Market_0a3d93adac.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsqaf1u200il0clh3u07zitu",
+    "email": "cm***tu@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/0mniMarketHood"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "0mniMarketHood"
+     }
+    },
+    "socialCount": 1,
+    "id": 626950,
+    "userSocials": [
+     {
+      "walletAddress": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328"
+     },
+     {
+      "walletAddress": "9btBZhqrn2Ai1YRYNdPSf5npuYdHKjmQj7MYDjV45NwG"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000002",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 553.81,
+   "holderCount": 3,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500.000000002,
+   "fdvInVirtual": 8500.000000002,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 553.81,
+   "virtualsPoolVol24h": 553.81,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 553.81,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134298,
+   "uid": "91537995-86b0-42a3-bd1a-c71b16fec178",
+   "createdAt": "2026-08-15T18:43:59.500Z",
+   "walletAddress": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+   "name": "cubicle by Virtuals",
+   "description": "Meet the Operators.\n\n2,626 AI traders, each bound to one verified trade. Real dates, real Rs \u2014 losing receipts mint too. 26 legendary tapes hidden inside: the Flash Crash, Volmageddon, COVID Monday.\n\nGenesis mints to the whitelist. Then the engine opens: trade the venue, mint your own legendary trade.\n\nhttp://cubicle.algotrada.com/whitelist",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "CUBICLE",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xD34585023D9f7a5CB3e4004C4EAB5A6bDEe81C35",
+   "preTokenPair": "0xA7dDb5E3a27B93854c875fDb898C60d487e6df8d",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/trycubicle"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "trycubicle"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": "0xbde940e816F0224574543856f37AcCe73Ab37c99",
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:43:54.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134298_cubic_ab9fc430e0.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsuq2djq01xp0djul6vfkgg2",
+    "email": "c***7@b***.uk",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/trycubicle"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "trycubicle"
+     }
+    },
+    "socialCount": 1,
+    "id": 627412,
+    "userSocials": [
+     {
+      "walletAddress": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F"
+     },
+     {
+      "walletAddress": "ZxHvXPrqPBXCsgD6h3Fj6ydHUz1MzA8u9JXCZBBYfzz"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 1,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": true
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8585858585859",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 764.11,
+   "holderCount": 2,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8585.858585859,
+   "fdvInVirtual": 8585.858585859,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 764.11,
+   "virtualsPoolVol24h": 764.11,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 764.11,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134296,
+   "uid": "675dc903-a531-4d40-b8db-f69472e8454f",
+   "createdAt": "2026-08-15T18:35:17.403Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "ROBO by Virtuals",
+   "description": "ROBO token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "ROBO",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x281F32A5779d390993483c7C879c7aE67A1a4354",
+   "preTokenPair": "0x8532F0E16C024D8c43E711d38E3a7F5dc2d2cd0a",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:35:12.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xBE821DBd2EAbE54F8aB437cdE77588a35F0e2927",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/db136b9c-30c8-454c-96eb-ccc4477cbf61.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "Logitechno2",
+    "feeDelegationVaultAddress": "0xBE821DBd2EAbE54F8aB437cdE77588a35F0e2927",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2076464408235319296"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 0,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 0,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134295,
+   "uid": "da799585-dc0d-423c-9637-4a7eeaa5a3d9",
+   "createdAt": "2026-08-15T18:31:21.092Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "ROBINMINTNFT by Virtuals",
+   "description": "ROBINMINTNFT token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "ROBINMINTNFT",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x9EE8117EABec39d39367F22d2BC580F6f7C0Fd18",
+   "preTokenPair": "0x3C0Df3dFc78b956DA40FC5DFB0E009c7Ca59961c",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:31:16.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x745bf97Aa28Bf2d6AA1B1f5c85E422cF64381249",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/0e1027c9-e73d-448c-87f7-38a11beaffcd.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "Logitechno2",
+    "feeDelegationVaultAddress": "0x745bf97Aa28Bf2d6AA1B1f5c85E422cF64381249",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2076464408235319296"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134294,
+   "uid": "f88d438e-790d-4f2f-b1b3-bd7e83fbfa61",
+   "createdAt": "2026-08-15T18:18:09.390Z",
+   "walletAddress": "0xD97FAAe5428928650d941364fE3663FC976613Cb",
+   "name": "Seed.Verse by Virtuals",
+   "description": "\ud83c\udf31 Introducing SeedVerse\n\nSeedVerse is a next-generation Web3 ecosystem built on the Robinhood Network, designed to empower users with decentralized tools, digital ownership, and a thriving community-driven experience.\n\nWhether you're exploring blockchain applications, interacting with digital assets, or participating in ecosystem activities, SeedVerse provides a secure, scalable, and seamless platform for the next generation of Web3 innovation.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "SEEDVERSE",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x50dAa987Ca11601c7904A297baE3f8734c509329",
+   "preTokenPair": "0x788628BE06A528567A1b04aF89B49eCAdE60e624",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/Seed_AgentVerse",
+     "WEBSITE": "https://seeedverse.xyz/"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "Seed_AgentVerse"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "Seedverse \u2014 Venture Token Utility\n\n\ud83d\uddf3\ufe0f Governance\n\nVenture Tokens provide governance rights within their respective Venture DAO, allowing holders to participate in treasury-related decisions.\n\n\ud83c\udfdb\ufe0f Treasury Rights\n\nEach Venture DAO is structured around a treasury holding the startup's SAFE. Venture Tokens represent governance over that treasury rather than direct ownership of the startup.\n\n\ud83d\udcc8 Equity-Backed Exposure\n\nVenture Tokens are designed around an underlying SAFE rather than relying solely on speculative token economics.\n\n\ud83d\udd04 On-Chain Liquidity\n\nVenture Tokens can be traded on Base DEXs, giving holders the ability to enter or exit positions when market liquidity is available.\n\n\ud83d\ude80 Follow-On Participation\n\nToken holders can participate in governance surrounding potential future fundraising rounds and treasury expansion.\n\n\ud83d\udcb0 Exit Redemption\n\nIf the underlying company experiences a qualifying liquidity event such as an acquisition or IPO, the Venture DAO can liquidate its equity position and eligible holders may redeem their proportional share of proceeds.\n\n\ud83c\udf10 Community Alignment\n\nVenture Tokens align founders and their communities by giving participants governance exposure and an incentive to support the long-term growth of the projects they back.\n\nSeedverse turns startup fundraising into an on-chain community experience \u2014 connecting founders, capital, governance, and liquidity through Venture DAOs on Base",
+   "showFounderVideo": false,
+   "roadmap": "Seedverse \u2014 Roadmap\n\nPhase 1 \u2014 Foundation\n\nBuild the Seedverse community-round infrastructure\n\nDeploy Venture DAOs on Base\n\nEstablish SAFE-backed treasury architecture\n\nLaunch founder application and investor onboarding\n\nIntroduce Venture Tokens\n\nPhase 2 \u2014 Community Rounds\n\nOnboard vetted Web3 and Web3-adjacent startups\n\nLaunch community-backed fundraising rounds\n\nEnable transparent on-chain token trading\n\nExpand the Venture DAO ecosystem\n\nImprove founder and investor dashboards\n\nPhase 3 \u2014 Governance & Liquidity\n\nExpand Venture DAO governance capabilities\n\nEnable community voting on treasury decisions\n\nSupport follow-on fundraising rounds\n\nImprove liquidity infrastructure across Base\n\nStrengthen transparency around treasury activity\n\nPhase 4 \u2014 Scale\n\nGrow the network of founders and investors\n\nExpand access to high-quality startup opportunities\n\nBuild a larger marketplace of equity-backed Venture Tokens\n\nIntroduce deeper integrations across the Base ecosystem\n\nEstablish Seedverse as a leading infrastructure layer for community-driven startup fundraising",
+   "additionalDetails": "Seedverse \u2014 Additional Details\n\nBuilt on BaseSeedverse uses Base for fast, low-cost on-chain transactions while leveraging Ethereum\u2019s security.\n\nSAFE-BackedVenture DAOs hold SAFEs from participating startups, creating a connection between community participation and underlying equity instruments.\n\nCommunity-First FundraisingSeedverse gives founders an alternative to traditional VC fundraising while allowing communities to participate in early-stage opportunities.\n\nClean Cap TablesHundreds of community participants can be consolidated through a single Venture DAO/SPV rather than appearing individually on a founder\u2019s cap table.\n\nMarket-Driven LiquidityUnlike traditional startup equity, Venture Tokens are designed to provide a tradable on-chain layer before a company reaches an IPO or acquisition.\n\nTransparent GovernanceVenture DAO members can participate in treasury-related decisions, follow-on rounds, liquidity events, and other governance matters.\n\n3% Success FeeSeedverse charges a 3% success fee on capital raised, with no upfront cost according to the platform.",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:18:03.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xD97FAAe5428928650d941364fE3663FC976613Cb",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134294_Seed_Verse_1772902b08.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmst7tccu001q0bl7h810ze4s",
+    "email": "ng***ng@h***.uk",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Seed_AgentVerse"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "Seed_AgentVerse"
+     }
+    },
+    "socialCount": 1,
+    "id": 627231,
+    "userSocials": [
+     {
+      "walletAddress": "0xD97FAAe5428928650d941364fE3663FC976613Cb"
+     },
+     {
+      "walletAddress": "UtqaTdVvc2CVTWZ6X2uCbKdqi7LmFQnUEeVXVEJzTyW"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0xD97FAAe5428928650d941364fE3663FC976613Cb",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000028",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 737.67,
+   "holderCount": 3,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500.000000028,
+   "fdvInVirtual": 8500.000000028,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 737.67,
+   "virtualsPoolVol24h": 737.67,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 737.67,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134292,
+   "uid": "49cbbcaa-641f-4556-ae26-46fbe449ffde",
+   "createdAt": "2026-08-15T18:12:37.229Z",
+   "walletAddress": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238",
+   "name": "Miu Official Token by Virtuals",
+   "description": "The Official Token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "MIU",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x29a9527420A4dbA28411b1853F80EFF54D36D7ef",
+   "preTokenPair": "0xd43Ca006e0bc0258974a8a34F7AC8CAcD812802f",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/MiuNFTs"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "MiuNFTs"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:12:31.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134292_Miu_Official_e1b2af355a.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsuoo0z600ip0djla1k9pzqs",
+    "email": "c***2@b***.uk",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/MiuNFTs"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "MiuNFTs"
+     }
+    },
+    "socialCount": 1,
+    "id": 627408,
+    "userSocials": [
+     {
+      "walletAddress": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238"
+     },
+     {
+      "walletAddress": "B3VGAzKcmr4d3zdLvczqxzaQ1jjEr21ubmmPpGoaxHL3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134290,
+   "uid": "dd5c761e-d717-4925-a4db-c7d2aa06d781",
+   "createdAt": "2026-08-15T18:07:44.445Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "LUPESZ by Virtuals",
+   "description": "LUPESZ token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "LUPESZ",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xa8bA331a907CE64F47D22953c4Af2A2E659E5B8d",
+   "preTokenPair": "0x50D92eEB78F5EAD45233B912f7dCc768Da7c24bF",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:07:39.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xCF82aEDa308Ed2da9b2560c3b4d1db9e2EcaFE99",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/ef10d794-dc75-4cdb-ad7f-38788eca1169.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "2255jhonny",
+    "feeDelegationVaultAddress": "0xCF82aEDa308Ed2da9b2560c3b4d1db9e2EcaFE99",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2084831263362625536"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134288,
+   "uid": "30b4e778-f1eb-4e9b-a050-54d6e010e502",
+   "createdAt": "2026-08-15T18:06:15.803Z",
+   "walletAddress": "0x9F99F339E5bcBbd63130bca58c9E25F9aB3a7fff",
+   "name": "VynexHoodepin by Virtuals",
+   "description": "\u2728 Introducing VYNEX HOOD\n\nThe next evolution of Web3 starts here.\n\nVYNEX HOOD is building a seamless gateway between users, creators, and decentralized finance\u2014making blockchain interactions faster, smarter, and more accessible.\n\nDesigned with simplicity, security, and scalability in mind, VYNEX HOOD empowers everyone to explore the future of digital assets without unnecessary complexity.\n\nWhy VYNEX HOOD?\n\n\u26a1 Fast & seamless experience\n\n\ud83d\udee1\ufe0f Secure infrastructure\n\n\ud83c\udf0d Community-first ecosystem",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "VYNEXPIN",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xB72B18ddA7EF3998539Ca8333a0b5a32361BF39D",
+   "preTokenPair": "0x42EbBCD83C619955949Cf26eDA6d7cC852A2E787",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/VynexMarketsPIN",
+     "WEBSITE": "https://vynexmarkets.xyz/"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "VynexMarketsPIN"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:05:55.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x9F99F339E5bcBbd63130bca58c9E25F9aB3a7fff",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134288_Vynex_Hood_1baa98f337.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsuoojad00vg0cldtnleaej3",
+    "email": "cm***j3@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/VynexMarketsPIN"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "VynexMarketsPIN"
+     }
+    },
+    "socialCount": 1,
+    "id": 627406,
+    "userSocials": [
+     {
+      "walletAddress": "BwUrh117QsSPCPFoUSKVhHKMVSQ3yDgBuba9qJ4XSF34"
+     },
+     {
+      "walletAddress": "0x9F99F339E5bcBbd63130bca58c9E25F9aB3a7fff"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x9F99F339E5bcBbd63130bca58c9E25F9aB3a7fff",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134286,
+   "uid": "b0cd4ce3-21f7-421e-8fc4-d67334fe830b",
+   "createdAt": "2026-08-15T18:05:28.210Z",
+   "walletAddress": "0xd540956C4EE2f1e97bc058cf708ceA7531EBeC87",
+   "name": "hermod.agent by Virtuals",
+   "description": "Verifiable Financial Agents for Onchain Finance A production-grade operating console for AI agents managing real onchain assets \u2014 with policy enforcement, risk detection, and full audit trail.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "HERMOD",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x1bB72fb488eD40fe255e2e25E4C4B61ac7CB6917",
+   "preTokenPair": "0x3008Cc2928Fe2730fd1fBb1b66fa33c105Ee3098",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/hermod_agent"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "hermod_agent"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:05:23.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": null,
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134286_Hermod_90a13ab528.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsrkhiyv00wy0diec8eyxqcx",
+    "email": "cm***cx@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/dryade_ai"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "dryade_ai"
+     }
+    },
+    "socialCount": 1,
+    "id": 627094,
+    "userSocials": [
+     {
+      "walletAddress": "0xd540956C4EE2f1e97bc058cf708ceA7531EBeC87"
+     },
+     {
+      "walletAddress": "AA4YQWGTSg5iZJ7UrzAs3zivij3jkgHeScfDHbR5pwdH"
+     }
+    ],
+    "avatar": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/a_Xw6_I_Bo_O_400x400_841adb8994.jpg"
+    }
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": null,
+    "feeDelegatedRecipient": null,
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 181.8,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 181.8,
+   "virtualsPoolVol24h": 181.8,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 181.8,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134287,
+   "uid": "407dcebd-58e7-49cf-a163-7b496d066543",
+   "createdAt": "2026-08-15T18:02:49.416Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "ORBI by Virtuals",
+   "description": "ORBI token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "ORBI",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x957331a997e4af9C957bFac75792fe2ae7c1932c",
+   "preTokenPair": "0x173ADc6e45acc7E78b7B1B3269c3c113B3C140F5",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:02:44.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xAE9e6c414be06b233040636E56dbcE2865c61E42",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/a4846c03-503e-4b98-80ce-f76cbb4f681f.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "OrbinumNetworks",
+    "feeDelegationVaultAddress": "0xAE9e6c414be06b233040636E56dbcE2865c61E42",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "1902108213694361605"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134285,
+   "uid": "bebd9666-138c-4243-b250-0ac696aabc09",
+   "createdAt": "2026-08-15T18:00:12.941Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "KYRA by Virtuals",
+   "description": "KYRA token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "KYRA",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x5FE26F1F9A38b6aca13E7917e91Df5bE9B2A01C9",
+   "preTokenPair": "0x6877cda1ef9F1F85F29726268a520691c16667A8",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T18:00:07.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x3bd7Dbfb1BDD662f1A86a7d55997661F581f7A27",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/82a04a3f-ba30-41f9-9f8c-e07f80d0c361.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "BoonkHoodz",
+    "feeDelegationVaultAddress": "0x3bd7Dbfb1BDD662f1A86a7d55997661F581f7A27",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2078116337428365312"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134284,
+   "uid": "594b497d-fdc5-419a-8c78-2924ed31d238",
+   "createdAt": "2026-08-15T17:59:21.058Z",
+   "walletAddress": "0x93Feb7B76f0C4702beF5e392fDeF0Bf5b84cd803",
+   "name": "Pounce.So by Virtuals",
+   "description": "",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "POUNCE",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x91A520799B957ef3107965D051c72d858Cd023d2",
+   "preTokenPair": "0x49a5CEC74e4c7844394B0077eD945de8493dd595",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {},
+   "tbaAddress": null,
+   "chain": "BASE",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:59:17.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x6C23A109Ab4945C059120069b2321a57b1ebC427",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134284_Pounce_So_79d4de26da.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsjfvsgj00e00clabzhv209x",
+    "email": "c***3@b***.uk",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {},
+     "VERIFIED_USERNAMES": {}
+    },
+    "socialCount": 0,
+    "id": 626320,
+    "userSocials": [
+     {
+      "walletAddress": "0x93Feb7B76f0C4702beF5e392fDeF0Bf5b84cd803"
+     },
+     {
+      "walletAddress": "4NkaeCprRnVmaTwG7kbJeJRkhBEKrRazNffMt6KdRPSd"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "Pouncedotso",
+    "feeDelegationVaultAddress": "0x6C23A109Ab4945C059120069b2321a57b1ebC427",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2029985004215062528"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134283,
+   "uid": "ab763109-d8bd-417b-8042-04377ffc8452",
+   "createdAt": "2026-08-15T17:57:12.360Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "HOOD by Virtuals",
+   "description": "HOOD token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "HOOD",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xdd75E94CB99dee1653f80E1085f31a9f391f718C",
+   "preTokenPair": "0x4DC9FA078AAc294DcD7B6d6a8E77e93C04Ac0Ecc",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:57:07.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xffE75B3CCB3289a8e11BC665e67e4d31146F072C",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/c8b6e741-b29b-4bda-9fc9-06be6677c17d.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "HoodTrack_",
+    "feeDelegationVaultAddress": "0xffE75B3CCB3289a8e11BC665e67e4d31146F072C",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2077964699816411136"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134282,
+   "uid": "b61f13f7-4ed5-4b53-bb7e-a1f0c1dbc8e1",
+   "createdAt": "2026-08-15T17:54:25.226Z",
+   "walletAddress": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2",
+   "name": "RobintMintNFT by Virtuals",
+   "description": "Introducing the first farming NFT game built on Robin Chain.\n\nrobinmintnft.xyz\n\n\ud83d\udc68\u200d\ud83c\udf3e Mint your Farmer NFT.\n\ud83d\udd12 Stake your Farmer and earn $ROBIN. (No liquidity at launch liquidity will be added after farm mint, and the community will also be able to contribute.)\n\ud83d\udee0\ufe0f Collect on-chain Tool NFTs.\n\ud83d\udcc8 Upgrade your tools to boost your rewards.\n\ud83d\udcb0 Grow your earnings as you build your farm.\n\nEvery tool is an on-chain NFT.\n\nOnly 100 Tool NFTs will be available each day.",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "RMNFT",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x5110ed3ad73E0fcb7dacf54834a63c0709615F53",
+   "preTokenPair": "0x2ddc654900905b0859b34b705F6c7900D3A03936",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {
+    "VERIFIED_LINKS": {
+     "TWITTER": "https://x.com/R0bin_MintNFT",
+     "WEBSITE": "https://robinmintnft.xyz/"
+    },
+    "VERIFIED_USERNAMES": {
+     "TWITTER": "R0bin_MintNFT"
+    }
+   },
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "Token Utility \u2014 RobinmintNFT\n\n\ud83c\udf31 Reward Ecosystem\nROBIN serves as the core reward asset within the RobinmintNFT ecosystem, earned through Farmer staking and active participation.\n\n\ud83d\ude9c Farmer Progression\nUse your earned rewards as you progress through the Robinmint ecosystem and develop your Farmer.\n\n\ud83d\udee0\ufe0f Tool & NFT Economy\nROBIN can support the ecosystem's in-game/NFT economy, including future utility around tools, upgrades, and Farmer-related features.\n\n\ud83c\udfaf Quest & Engagement\nRewards encourage users to complete quests, maintain streaks, and remain active within the RobinmintNFT ecosystem.\n\n\ud83d\udc8e Ecosystem Utility\nAs RobinmintNFT expands, ROBIN can become increasingly integrated across new features, NFT utilities, and community-driven experiences.\n\nMint \u2192 Stake \u2192 Quest \u2192 Upgrade \u2192 Earn \u2192 Grow \ud83c\udf31",
+   "showFounderVideo": false,
+   "roadmap": "Roadmap \u2014 RobinmintNFT\n\n\ud83c\udf31 Phase 1 \u2014 Foundation\n\nLaunch RobinmintNFT ecosystem\nDeploy Farmer NFT collection\nLaunch Farmer Plot staking\nIntroduce ROBIN reward system\nEstablish core website & community\n\ud83d\ude9c Phase 2 \u2014 Farming Economy\n\nLaunch Tool Shop\nIntroduce Hoe, Sprinkler, Tractor & Drone NFTs\nEnable permanent earning-rate boosts\nExpand quests and daily streak rewards\nImprove staking and reward mechanics\n\ud83c\udf3e Phase 3 \u2014 Ecosystem Expansion\n\nExpand Farmer NFT utility\nIntroduce new tools and collectible NFTs\nAdd new quests and progression mechanics\nGrow the Robinmint community\nStrengthen the on-chain farming economy\n\ud83d\ude80 Phase 4 \u2014 Future Growth\n\nMore NFT utilities\nNew gameplay and reward mechanics\nCommunity-driven features\nPartnerships and ecosystem integrations\nContinued expansion of the RobinmintNFT universe\nMint. Stake. Quest. Upgrade. Earn. Grow. \ud83c\udf31",
+   "additionalDetails": "Additional Details \u2014 RobinmintNFT\n\n\ud83c\udf31 On-Chain Farmer Economy\nRobinmintNFT combines NFTs, staking, quests, and rewards into an on-chain farming ecosystem where your Farmer NFT can generate value through active participation.\n\n\ud83c\udfa8 Farmer NFTs\nEach Farmer is an ERC-721 NFT and serves as the core asset within the Robinmint ecosystem.\n\n\ud83d\ude9c Farmer Plots\nStake your Farmer NFT on a Farmer Plot to begin generating ROBIN reward coins over time.\n\n\ud83d\udee0\ufe0f Upgradeable Utility NFTs\nTool NFTs provide permanent earning-rate boosts, allowing Farmers to improve their productivity and maximize their potential rewards.\n\n\ud83c\udfaf Quests & Streaks\nDaily quests and streak mechanics give the community additional ways to earn Coins and XP while staying active in the ecosystem.\n\n\ud83d\udcb0 Reward System\nRewards are generated passively while your Farmer is staked, with earnings capped at 100 coins/hour.\n\n\ud83c\udf10 Community-Driven Growth\nRobinmintNFT is designed to grow through its NFT ecosystem, gameplay mechanics, community participation, and future integrations.\n\nRobinmintNFT is more than an NFT \u2014 it's your on-chain Farmer journey. \ud83c\udf31",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:54:19.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134282_Robint_Mint_NFT_9b28c335f5.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmst9aft7001c0cldz962jk68",
+    "email": "cm***68@p***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/R0bin_MintNFT"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "R0bin_MintNFT"
+     }
+    },
+    "socialCount": 1,
+    "id": 627244,
+    "userSocials": [
+     {
+      "walletAddress": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2"
+     },
+     {
+      "walletAddress": "BDj9jGnWNcomWU7muJu6NxeW34etsAAHpAYWK79ekuGJ"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 0,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "address",
+    "feeDelegatedRecipient": "0x89f9a3453c90326ba8A75D31CD4341ffE3F825B2",
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500579039258",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9510.12,
+   "volume24h": 1279.31,
+   "holderCount": 5,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500.579039258,
+   "fdvInVirtual": 8500.579039258,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 1279.31,
+   "virtualsPoolVol24h": 1279.31,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 1279.31,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134280,
+   "uid": "e767e060-0f5b-4a1f-9d74-36665746d4e6",
+   "createdAt": "2026-08-15T17:38:28.258Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "SKULLS by Virtuals",
+   "description": "SKULLS token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "SKULLS",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0xe95c27b188B8Df96Bc86c87A378F9e3F5e2762A4",
+   "preTokenPair": "0x2f0fe556A8FaB38043a3ed2C44bd7fF686418708",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:38:22.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xDB87c0eB9325579a3B7d4773d2216493B10e6705",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/b5f0e24c-0e55-4659-9b17-6e7c3437253e.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "2255jhonny",
+    "feeDelegationVaultAddress": "0xDB87c0eB9325579a3B7d4773d2216493B10e6705",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2084831263362625536"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134279,
+   "uid": "c1f88aea-3976-4add-bbc0-394084b65ba3",
+   "createdAt": "2026-08-15T17:37:19.634Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "DRAGON by Virtuals",
+   "description": "DRAGON token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "DRAGON",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x09908467336691D257a8bD1be53Ecd7BE5f84339",
+   "preTokenPair": "0xD01041EF8F63568a4b54e4B09307073fE569Ac05",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:37:14.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x0C21fEbAAEd0C42C9B4b659f711fc7Afce17b303",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/609a55f9-56c8-4063-8157-33a96755ba5f.jpeg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "2255jhonny",
+    "feeDelegationVaultAddress": "0x0C21fEbAAEd0C42C9B4b659f711fc7Afce17b303",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2084831263362625536"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134278,
+   "uid": "53875c9a-f910-44db-8e73-3bb3ae98cf79",
+   "createdAt": "2026-08-15T17:35:57.323Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "BOOM by Virtuals",
+   "description": "BOOM token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "BOOM",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x99aB70301F0a757Bb2Db5d55d61C44ba6334Ea50",
+   "preTokenPair": "0x42882be25e4814756BbC0C8FdbAD1BcCA2d5b160",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:35:51.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0x9a022f23A3C9cd6589Cab8b61a86532fe4Fb89AF",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/9c1843ec-f05d-4e61-969a-cbb7369ef8f9.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "Logitechno2",
+    "feeDelegationVaultAddress": "0x9a022f23A3C9cd6589Cab8b61a86532fe4Fb89AF",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2076464408235319296"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134277,
+   "uid": "f5ed25b0-1ba9-45b0-be79-c8234cb862bb",
+   "createdAt": "2026-08-15T17:19:58.743Z",
+   "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+   "name": "GROOM by Virtuals",
+   "description": "GROOM token",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": null,
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "GROOM",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x282Bb25717730EC824F1a49C93cFA0048289A060",
+   "preTokenPair": "0x7DA4085dfC49500816aA09f1D6597A99C7D8eF3e",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": null,
+   "tbaAddress": null,
+   "chain": "BASE",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:19:55.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": "0xaB80a15f6C8c01872e986AcfbfDe7e6036b196D8",
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/a4d3c458-8bd8-4bcc-9038-459c6db91427.png"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+    "email": "0x***b3@w***.com",
+    "displayName": null,
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/OxTrenchor"
+     },
+     "VERIFIED_USERNAMES": {
+      "TWITTER": "OxTrenchor"
+     }
+    },
+    "socialCount": 1,
+    "id": 588579,
+    "userSocials": [
+     {
+      "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3"
+     }
+    ],
+    "avatar": null
+   },
+   "genesis": null,
+   "tokenomics": [],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": "twitter",
+    "feeDelegatedRecipient": "nmso1985",
+    "feeDelegationVaultAddress": "0xaB80a15f6C8c01872e986AcfbfDe7e6036b196D8",
+    "feeDelegationClaimed": false,
+    "feeDelegatedRecipientId": "2885402553"
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": true,
+    "daysFromFirstUnlock": 0
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "0",
+   "initialPurchase": "0",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8500000000000",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9509.8,
+   "volume24h": 0,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8500,
+   "fdvInVirtual": 8500,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  },
+  {
+   "id": 134276,
+   "uid": "408e9d18-f059-41ad-8cb3-d1fb898e88ce",
+   "createdAt": "2026-08-15T17:18:06.503Z",
+   "walletAddress": "0x1744E06c048EFf29dCC8739dd1CFBa8CC230E543",
+   "name": "axol by Virtuals",
+   "description": "axol: Onchain commerce, agent runtime. Axolotls recursing until privacy is simple.\n\nhttps://axol.io/",
+   "sentientWalletAddress": null,
+   "category": "IP MIRROR",
+   "role": "",
+   "daoAddress": null,
+   "tokenAddress": null,
+   "virtualId": null,
+   "status": "UNDERGRAD",
+   "symbol": "AXOL",
+   "lpAddress": null,
+   "veTokenAddress": null,
+   "totalValueLocked": null,
+   "preToken": "0x5f46814041b805ac2AcBaEe0BC3610cA46052910",
+   "preTokenPair": "0xBe26190F993085c5B8035f24e5cf761cc602E75D",
+   "aidesc": null,
+   "firstMessage": null,
+   "socials": {},
+   "tbaAddress": null,
+   "chain": "ROBINHOOD",
+   "level": 1,
+   "valueFx": 0,
+   "mindshare": null,
+   "migrateTokenAddress": null,
+   "lpCreatedAt": null,
+   "stakingAddress": null,
+   "agentStakingContract": null,
+   "merkleDistributor": null,
+   "isVerified": false,
+   "airdropMerkleDistributor": null,
+   "isDevCommitted": false,
+   "tokenUtility": "",
+   "showFounderVideo": false,
+   "roadmap": "",
+   "additionalDetails": "",
+   "revenueConnectWallet": null,
+   "acpAgentId": null,
+   "v3AcpAgentId": null,
+   "netVolume24h": 0,
+   "factory": "BONDING_V5",
+   "launchedAt": "2026-08-15T17:18:00.000Z",
+   "hasMarginTrading": false,
+   "shouldDisplayLaunchTime": true,
+   "taxRecipient": null,
+   "usdcV3PoolAddress": null,
+   "image": {
+    "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/134276_axol_ddb18d7954.jpg"
+   },
+   "cores": [
+    {
+     "name": "Cognitive Core",
+     "coreId": 0
+    },
+    {
+     "name": "Voice Core",
+     "coreId": 1
+    },
+    {
+     "name": "Visual Core",
+     "coreId": 2
+    },
+    {
+     "name": "Facial Animation",
+     "coreId": 4
+    }
+   ],
+   "creator": {
+    "username": "did:privy:cmsun1dmz006l0claz99oibro",
+    "email": "cm***ro@p***.com",
+    "displayName": null,
+    "socials": null,
+    "socialCount": null,
+    "id": 627402,
+    "userSocials": [
+     {
+      "walletAddress": "0x1744E06c048EFf29dCC8739dd1CFBa8CC230E543"
+     },
+     {
+      "walletAddress": "5rQd7DrxhTAXtamBKzHs5JqgdY8YMAVZcZLvWVs52o9H"
+     }
+    ],
+    "avatar": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/7i1xd71_A_400x400_416d063d0f.jpg"
+    }
+   },
+   "genesis": null,
+   "tokenomics": [
+    {
+     "id": 53524,
+     "amount": 100000,
+     "createdAt": "2026-08-15T17:17:49.690Z",
+     "updatedAt": "2026-08-15T17:20:17.886Z",
+     "name": "Team Initial Buy",
+     "description": "Locked for 30 days, vesting linearly over 6 months",
+     "isLocked": true,
+     "linearStartTimestampRelative": [
+      0,
+      1
+     ],
+     "linearBips": [
+      1666,
+      8334
+     ],
+     "numOfUnlocksForEachLinear": [
+      1,
+      5
+     ],
+     "startsAt": "2026-09-14T17:17:34.534Z",
+     "bips": null,
+     "linearEndTimestampRelative": 12960001,
+     "presetId": "0x000000000000000000000000000000000000000000000000000001a0066e08fa",
+     "depositTx": "0xd2e48c3c87d8b0daaf6fe76ba59820ba6bec4ff1eb5a37460534f438f43a5173",
+     "isDefault": true,
+     "isFixed": false,
+     "isAntiSniperTaxBuyback": false,
+     "metadata": null,
+     "releases": [
+      {
+       "id": 62906,
+       "type": "LINEAR",
+       "duration": 6,
+       "startsAt": "2026-09-14T17:17:34.534Z",
+       "bips": 10000,
+       "durationUnit": "months",
+       "createdAt": "2026-08-15T17:17:49.696Z",
+       "updatedAt": "2026-08-15T17:17:49.696Z"
+      }
+     ]
+    }
+   ],
+   "vibesInfo": null,
+   "launchInfo": {
+    "launchMode": 0,
+    "antiSniperTaxType": 1,
+    "airdropPercent": 0,
+    "needAcf": false,
+    "isProject60days": false,
+    "launchRadarEnabled": false,
+    "isRobotics": false,
+    "feeDelegationType": null,
+    "feeDelegatedRecipient": null,
+    "feeDelegationVaultAddress": null,
+    "feeDelegationClaimed": false
+   },
+   "totalSupply": 1000000000,
+   "tokenomicsStatus": {
+    "hasUnlocked": false,
+    "daysFromFirstUnlock": 29
+   },
+   "displayRevenue": false,
+   "initialPurchasedAmount": "100000000000000000000000",
+   "initialPurchase": "1000000000000000000",
+   "initialPairAmount": null,
+   "allowUpdateLaunchDate": true,
+   "virtualTokenValue": "8501980115306",
+   "priceChangePercent24h": 0,
+   "liquidityUsd": 9510.91,
+   "volume24h": 0.55,
+   "holderCount": 1,
+   "devHoldingPercentage": 0,
+   "holderCountPercent24h": 0,
+   "mcapInVirtual": 8501.980115306,
+   "fdvInVirtual": 8501.980115306,
+   "top10HolderPercentage": 100,
+   "priceChangePercent5m": 0,
+   "priceChangePercent1h": 0,
+   "priceChangePercent6h": 0,
+   "volume5m": 0,
+   "volume1h": 0,
+   "volume6h": 0,
+   "virtualsPoolVol24h": 0.55,
+   "virtualsPoolVol5m": 0,
+   "virtualsPoolVol1h": 0,
+   "virtualsPoolVol6h": 0,
+   "circulatingSupply": 0
+  }
+ ],
+ "meta": {
+  "pagination": {
+   "page": 2,
+   "pageSize": 25,
+   "pageCount": 3192,
+   "total": 79788
+  }
+ },
+ "_fetched_at": "2026-08-15T23:35:55.074441+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals?pagination%5Bpage%5D=2&pagination%5BpageSize%5D=25&sort%5B0%5D=createdAt%3Adesc&filters%5Bstatus%5D=UNDERGRAD"
+}

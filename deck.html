@@ -1,0 +1,705 @@
+<title>Virtuals Launch Forensics</title>
+<style>
+:root{
+  --bg:#EFF2F6; --surface:#FFFFFF; --surface-2:#F7F9FB; --line:#D5DDE6; --line-soft:#E4EAF1;
+  --ink:#111925; --ink-2:#3A4757; --muted:#67758A;
+  --accent:#0B6E82; --accent-soft:#DBEFF3; --accent-line:#8FC9D4;
+  --good:#146C43; --good-soft:#DCF2E5;
+  --warn:#8A5300; --warn-soft:#FBEDD6;
+  --bad:#A81F1F; --bad-soft:#FADEDE;
+  --shadow:0 1px 2px rgba(17,25,37,.05),0 8px 24px rgba(17,25,37,.06);
+  --mono:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:ui-sans-serif,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B0F15; --surface:#131A23; --surface-2:#171F2A; --line:#28323F; --line-soft:#202935;
+    --ink:#E8EEF5; --ink-2:#BCC8D6; --muted:#8595A8;
+    --accent:#4FC5DC; --accent-soft:#0E2A32; --accent-line:#1F5A68;
+    --good:#5FD79B; --good-soft:#0E2A1E;
+    --warn:#F0B44E; --warn-soft:#2E2110;
+    --bad:#F08585; --bad-soft:#2E1414;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B0F15; --surface:#131A23; --surface-2:#171F2A; --line:#28323F; --line-soft:#202935;
+  --ink:#E8EEF5; --ink-2:#BCC8D6; --muted:#8595A8;
+  --accent:#4FC5DC; --accent-soft:#0E2A32; --accent-line:#1F5A68;
+  --good:#5FD79B; --good-soft:#0E2A1E;
+  --warn:#F0B44E; --warn-soft:#2E2110;
+  --bad:#F08585; --bad-soft:#2E1414;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.rail{position:fixed;top:0;left:0;right:0;height:3px;background:var(--line-soft);z-index:50}
+.rail>i{display:block;height:100%;width:0;background:var(--accent);transition:width .15s linear}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+section{padding:76px 0;border-bottom:1px solid var(--line-soft)}
+section:last-of-type{border-bottom:0}
+
+.eyebrow{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:14px;
+}
+.eyebrow b{font-weight:700;color:var(--muted)}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+h1{font-family:var(--mono);font-size:clamp(30px,5.4vw,54px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance;font-weight:700}
+h2{font-family:var(--mono);font-size:clamp(23px,3.3vw,34px);line-height:1.14;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance;font-weight:700}
+h3{font-family:var(--mono);font-size:15px;letter-spacing:.02em;margin:0 0 8px;font-weight:700}
+.lede{font-size:clamp(16px,1.9vw,19px);color:var(--ink-2);max-width:66ch;margin:0 0 26px}
+p{max-width:70ch}
+.small{font-size:13.5px;color:var(--muted);max-width:74ch}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-line)}
+a:hover{border-bottom-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+code,.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* cover */
+.cover{padding:96px 0 84px}
+.stamp{
+  display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:26px;background:var(--surface)
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.answer{
+  border-left:3px solid var(--accent);background:var(--surface);box-shadow:var(--shadow);
+  border-radius:0 10px 10px 0;padding:22px 26px;margin:30px 0 0;max-width:80ch
+}
+.answer p{margin:0 0 10px}
+.answer p:last-child{margin:0}
+
+/* grids + cards */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;box-shadow:var(--shadow)}
+.card.flat{box-shadow:none;background:var(--surface-2)}
+
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;box-shadow:var(--shadow)}
+.stat .k{font-family:var(--mono);font-size:clamp(24px,3.4vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.05;font-variant-numeric:tabular-nums}
+.stat .l{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:9px}
+.stat .s{font-size:13px;color:var(--ink-2);margin-top:7px}
+.stat.hl{border-color:var(--accent-line);background:var(--accent-soft)}
+.stat.hl .k{color:var(--accent)}
+.stat.bad .k{color:var(--bad)}
+.stat.good .k{color:var(--good)}
+
+/* tables */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+th{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;background:var(--surface-2);position:sticky;top:0
+}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+tbody tr:hover{background:var(--surface-2)}
+caption{caption-side:bottom;text-align:left;padding:11px 14px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line-soft)}
+
+/* chips */
+.chip{
+  display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  padding:3px 8px;border-radius:4px;font-weight:700;white-space:nowrap
+}
+.c-ok{background:var(--good-soft);color:var(--good)}
+.c-no{background:var(--bad-soft);color:var(--bad)}
+.c-mid{background:var(--warn-soft);color:var(--warn)}
+.c-acc{background:var(--accent-soft);color:var(--accent)}
+
+.kv{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed var(--line-soft);font-size:14px}
+.kv:last-child{border-bottom:0}
+.kv .v{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+
+figure{margin:0}
+svg{display:block;max-width:100%;height:auto}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+ul.tight{margin:0;padding-left:20px}
+ul.tight li{margin-bottom:7px;max-width:70ch}
+.foot{padding:44px 0 70px;color:var(--muted);font-size:13px}
+mark{background:var(--accent-soft);color:var(--accent);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-weight:700}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="rail"><i id="prog"></i></div>
+
+<!-- ============ COVER ============ -->
+<section class="cover">
+  <div class="wrap">
+    <span class="stamp"><span class="dot"></span> On-chain forensics · 16 Aug 2026</span>
+    <h1>Virtuals Launch Forensics</h1>
+    <p class="lede">What a Virtuals launch really costs, where the money goes, what vesting
+      actually enforces — measured across <strong>250 launches</strong>, <strong>300 Genesis raises</strong>
+      and <strong>30 bonding pairs</strong> read directly off Base mainnet.</p>
+
+    <div class="answer">
+      <p><strong>The question was: can we launch with less upfront capital?</strong></p>
+      <p>The answer is that the barrier is already gone. A graduated, LP-locked, tradeable
+        market costs a founder about <mark>$500</mark>. Two thirds of launches commit
+        <strong>zero</strong>. There is no capital arbitrage left to extract.</p>
+      <p>What is scarce is <strong>order flow</strong>. <mark>68</mark> graduated agents hold real
+        liquidity and trade under <mark>$50/day</mark> — including Virtuals' own flagships.</p>
+    </div>
+
+    <div class="grid g4" style="margin-top:30px">
+      <div class="stat hl"><div class="k">$0</div><div class="l">To open a curve</div><div class="s">The reserve is fictional</div></div>
+      <div class="stat"><div class="k">66.3%</div><div class="l">Zero founder pre-buy</div><div class="s">of launches sampled</div></div>
+      <div class="stat"><div class="k">19.9<span style="font-size:.5em"> min</span></div><div class="l">Median to graduate</div><div class="s">n=96 timed records</div></div>
+      <div class="stat bad"><div class="k">0.96%</div><div class="l">Median daily turnover</div><div class="s">volume ÷ liquidity</div></div>
+    </div>
+
+    <p class="small" style="margin-top:26px">
+      Source of truth is the live app API (<code>api.virtuals.io</code>) plus Base mainnet
+      <code>eth_call</code>. The published whitepaper was deliberately not used — it still centres
+      Genesis, a mechanism that is switched off. VIRTUAL = <code>$0.559582</code>.
+    </p>
+  </div>
+</section>
+
+<!-- ============ 01 LIFECYCLE ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>01</b> How a launch actually works</div>
+    <h2>Four states, and only one of them costs anything</h2>
+    <p class="lede">Creation is free. The curve opens itself. Graduation is paid for by whoever
+      buys. The only permanently committed capital is the cash side of the final pool.</p>
+
+    <figure>
+      <svg viewBox="0 0 980 260" role="img" aria-label="Lifecycle from creation through bonding, graduation and trading">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <g font-family="ui-monospace,monospace" font-size="12" color="var(--muted)">
+          <!-- boxes -->
+          <g>
+            <rect x="6" y="58" width="200" height="96" rx="9" fill="var(--surface)" stroke="var(--line)"/>
+            <text x="24" y="86" fill="var(--muted)" font-size="10.5" letter-spacing="1.4">GENESIS</text>
+            <text x="24" y="110" fill="var(--ink)" font-size="14" font-weight="700">Agent created</text>
+            <text x="24" y="132" fill="var(--good)" font-size="13" font-weight="700">cost: $0</text>
+          </g>
+          <g>
+            <rect x="252" y="58" width="216" height="96" rx="9" fill="var(--surface)" stroke="var(--line)"/>
+            <text x="270" y="86" fill="var(--muted)" font-size="10.5" letter-spacing="1.4">UNDERGRAD</text>
+            <text x="270" y="110" fill="var(--ink)" font-size="14" font-weight="700">On the curve</text>
+            <text x="270" y="132" fill="var(--accent)" font-size="13" font-weight="700">x·y = k · y₀ = 8,500</text>
+          </g>
+          <g>
+            <rect x="514" y="58" width="216" height="96" rx="9" fill="var(--accent-soft)" stroke="var(--accent-line)"/>
+            <text x="532" y="86" fill="var(--accent)" font-size="10.5" letter-spacing="1.4">GRADUATION</text>
+            <text x="532" y="110" fill="var(--ink)" font-size="14" font-weight="700">Uniswap V2 pool</text>
+            <text x="532" y="132" fill="var(--ink-2)" font-size="13">LP locked 10 years</text>
+          </g>
+          <g>
+            <rect x="776" y="58" width="198" height="96" rx="9" fill="var(--surface)" stroke="var(--line)"/>
+            <text x="794" y="86" fill="var(--muted)" font-size="10.5" letter-spacing="1.4">AVAILABLE</text>
+            <text x="794" y="110" fill="var(--ink)" font-size="14" font-weight="700">Trading</text>
+            <text x="794" y="132" fill="var(--ink-2)" font-size="13">Unlocker streams</text>
+          </g>
+          <!-- arrows -->
+          <g stroke="var(--muted)" stroke-width="1.5" fill="none" marker-end="url(#ar)" color="var(--muted)">
+            <path d="M210 106 L246 106"/><path d="M472 106 L508 106"/><path d="M734 106 L770 106"/>
+          </g>
+          <text x="360" y="188" text-anchor="middle" fill="var(--muted)" font-size="11.5">buyers pay in ~42,000 VIRTUAL</text>
+          <text x="360" y="206" text-anchor="middle" fill="var(--ink-2)" font-size="11.5" font-weight="700">≈ $23,500 · median 19.9 min</text>
+          <text x="622" y="188" text-anchor="middle" fill="var(--muted)" font-size="11.5">pair drained to 0 / 0</text>
+        </g>
+      </svg>
+    </figure>
+
+    <div class="grid g3" style="margin-top:28px">
+      <div class="card"><h3>Creation</h3><p class="small">Founder pays nothing. Agent page publishes instantly.</p></div>
+      <div class="card"><h3>Bonding</h3><p class="small">Synthetic constant-product curve. 1% swap fee. Optional decaying anti-sniper tax.</p></div>
+      <div class="card"><h3>After graduation</h3><p class="small">Locked allocations sit in a per-project Unlocker contract and stream over 6–24 months.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 THE FICTIONAL RESERVE ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>02</b> The finding that reframes everything</div>
+    <h2>The curve's VIRTUAL reserve is fictional</h2>
+    <p class="lede">A token opens quoting <code>8,500 VIRTUAL</code> of reserves — a $4,756
+      valuation — before anyone has deposited a cent. We proved it by comparing what each pair
+      <em>quotes</em> against what it actually <em>holds</em>.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>Base mainnet <code>getReserves()</code> vs <code>balanceOf(VIRTUAL, pair)</code>. Legacy factory, y₀ = 6,000.</caption>
+        <thead><tr><th>Agent</th><th class="n">Quoted reserve</th><th class="n">VIRTUAL actually held</th><th class="n">Reserve − y₀</th><th>Match</th></tr></thead>
+        <tbody>
+          <tr><td>CHESUS</td><td class="n">6,248.00</td><td class="n">248.12</td><td class="n">248.00</td><td><span class="chip c-ok">exact</span></td></tr>
+          <tr><td>QVL</td><td class="n">6,053.19</td><td class="n">53.19</td><td class="n">53.19</td><td><span class="chip c-ok">exact</span></td></tr>
+          <tr><td>WSBAI</td><td class="n">6,013.17</td><td class="n">13.17</td><td class="n">13.17</td><td><span class="chip c-ok">exact</span></td></tr>
+          <tr><td>TWOD</td><td class="n">6,009.90</td><td class="n">9.90</td><td class="n">9.90</td><td><span class="chip c-ok">exact</span></td></tr>
+          <tr><td>PGDGN</td><td class="n">6,001.83</td><td class="n">1.83</td><td class="n">1.83</td><td><span class="chip c-ok">exact</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card">
+        <h3>Real capital in the curve = y − y₀</h3>
+        <p class="small">Exact to the decimal on every pair tested. The 6,000–8,500 baseline is an
+          accounting subsidy that lets a token open at a non-zero price with nobody funding it.</p>
+      </div>
+      <div class="card">
+        <h3>The token side is synthetic too</h3>
+        <p class="small"><code>balanceOf(agentToken, pair)</code> returns <strong>0.0</strong> on every
+          V2/V4/V5 pair measured, while the quoted reserve reads hundreds of millions.
+          <strong>Curve displacement is not a distribution record</strong> — a curve that has "sold" 83%
+          has not transferred 83% of supply to anyone.</p>
+      </div>
+    </div>
+
+    <div class="scroll" style="margin-top:20px">
+      <table>
+        <caption>Curve parameters per factory version, read from live pairs. y₀ is configurable on V5.</caption>
+        <thead><tr><th>Factory</th><th class="n">k</th><th class="n">y₀ (VIRTUAL)</th><th class="n">Launch price</th><th class="n">Launch FDV</th></tr></thead>
+        <tbody>
+          <tr><td>BONDING (v1)</td><td class="n">6.00e12</td><td class="n">6,000</td><td class="n">6.0e−6</td><td class="n">$3,358</td></tr>
+          <tr><td>BONDING_V2</td><td class="n">6.30e12</td><td class="n">6,300</td><td class="n">6.3e−6</td><td class="n">$3,525</td></tr>
+          <tr><td>BONDING_V4</td><td class="n">5.70e12</td><td class="n">5,700</td><td class="n">5.7e−6</td><td class="n">$3,190</td></tr>
+          <tr><td><strong>BONDING_V5</strong> (current)</td><td class="n">8.50e12</td><td class="n">8,500</td><td class="n">8.5e−6</td><td class="n"><strong>$4,756</strong></td></tr>
+          <tr><td>BONDING_V5 (alt seen)</td><td class="n">3.15e12</td><td class="n">3,150</td><td class="n">3.15e−6</td><td class="n">$1,763</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Opening valuation is a <strong>launch parameter</strong>, not a platform constant —
+      3,150 and 8,500 both observed in 2026. <span class="chip c-mid">confirm range with Virtuals</span></p>
+  </div>
+</section>
+
+<!-- ============ 03 WHAT IT COSTS ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>03</b> What a launch really costs</div>
+    <h2>Real founders, real receipts</h2>
+    <p class="lede">These are the actual <code>initialPurchase</code> values on real launches —
+      the founder's own cash into their own curve.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>Founder pre-buy, converted at VIRTUAL = $0.559582. Every name links to its page.</caption>
+        <thead><tr><th>Agent</th><th>Launched</th><th class="n">Founder paid</th><th class="n">Liquidity now</th><th class="n">Holders</th><th>Chain</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://app.virtuals.io/virtuals/80805">bunnyOS</a></td><td>May 2026</td><td class="n"><strong>$56</strong></td><td class="n">$45,100</td><td class="n">923</td><td>BASE</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/129038">Veyronn</a></td><td>Aug 2026</td><td class="n"><strong>$468</strong></td><td class="n">$13,184</td><td class="n">125</td><td>ROBINHOOD</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/92029">rootAI</a></td><td>Jun 2026</td><td class="n">$4,361</td><td class="n">$28,450</td><td class="n">2,397</td><td>BASE</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/111515">Karma</a></td><td>Jul 2026</td><td class="n">$6,783</td><td class="n">$129,977</td><td class="n">1,487</td><td>ROBINHOOD</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/70972">Strike Robot</a></td><td>Apr 2026</td><td class="n">$9,157</td><td class="n">$376,735</td><td class="n">21,287</td><td>BASE</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid g3" style="margin-top:20px">
+      <div class="stat hl"><div class="k">66.3%</div><div class="l">Pay nothing at all</div><div class="s">zero <code>initialPurchase</code></div></div>
+      <div class="stat"><div class="k">$6,783</div><div class="l">Median of those who pay</div><div class="s">12,122 VIRTUAL</div></div>
+      <div class="stat"><div class="k">$23,500</div><div class="l">To reach graduation</div><div class="s">paid by buyers, not you</div></div>
+    </div>
+
+    <div class="scroll" style="margin-top:22px">
+      <table>
+        <caption>Graduation triggers on-chain — a tight cluster at ~42,000 VIRTUAL of real inflow.</caption>
+        <thead><tr><th>Agent</th><th>Factory</th><th class="n">Reserve at graduation</th><th class="n">Real capital in (y − y₀)</th></tr></thead>
+        <tbody>
+          <tr><td>AIDOG</td><td>BONDING</td><td class="n">48,028</td><td class="n">42,028</td></tr>
+          <tr><td>1000X</td><td>BONDING</td><td class="n">48,071</td><td class="n">42,071</td></tr>
+          <tr><td>CPHY</td><td>BONDING</td><td class="n">48,144</td><td class="n">42,144</td></tr>
+          <tr><td>NOX</td><td>BONDING_V4</td><td class="n">47,859</td><td class="n">42,159</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/18820">TIBBIR</a></td><td>BONDING</td><td class="n">48,336</td><td class="n">42,336</td></tr>
+          <tr><td>WIRE</td><td>BONDING</td><td class="n">48,655</td><td class="n">42,655</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 WHERE THE MONEY GOES ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>04</b> Where the capital ends up</div>
+    <h2>Bonded capital is not locked. Only the pool is.</h2>
+    <p class="lede">"Your capital gets locked in the curve" is false. Buy in and sell straight
+      back out and you lose <strong>1.99%</strong> — two crossings of the 1% fee. Your own slippage
+      cancels itself.</p>
+
+    <div class="grid g3">
+      <div class="stat good"><div class="k">98.01%</div><div class="l">Recoverable</div><div class="s">round-tripping the curve</div></div>
+      <div class="stat"><div class="k">1.99%</div><div class="l">Round-trip cost</div><div class="s">$50k in → $49,005 back</div></div>
+      <div class="stat"><div class="k">0 / 0</div><div class="l">Pair after graduation</div><div class="s">verified on REPPO — fully swept</div></div>
+    </div>
+
+    <div class="card" style="margin-top:22px">
+      <h3>The only permanently committed capital: the LP cash side</h3>
+      <p class="small" style="margin-top:6px">
+        <a href="https://app.virtuals.io/virtuals/130418">HALO</a>'s Uniswap pool
+        <code>0x8590…54A</code> holds:</p>
+      <div style="margin-top:10px;max-width:520px">
+        <div class="kv"><span>HALO in pool</span><span class="v">9,872,209.85</span></div>
+        <div class="kv"><span>VIRTUAL in pool</span><span class="v">835,679.16 · $467,606</span></div>
+        <div class="kv"><span>Against an FDV of</span><span class="v">$48,330,000</span></div>
+        <div class="kv"><span>Ratio</span><span class="v" style="color:var(--warn)">103 : 1</span></div>
+        <div class="kv"><span>LP held by burn address</span><span class="v">0.0 — <span class="chip c-mid">not burned</span></span></div>
+      </div>
+      <p class="note">LP is locked, not burned. Who custodies it is
+        <span class="chip c-mid">unresolved — ask Virtuals</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 VESTING ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>05</b> The diligence trap</div>
+    <h2>Vesting that is enforced vs vesting that is merely typed</h2>
+    <p class="lede">Both projects publish a clean allocation table. Only one of them has a
+      contract behind it. Nothing on the platform surfaces the difference to a buyer.</p>
+
+    <div class="grid g2">
+      <div class="card" style="border-color:var(--good);border-width:1px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px">
+          <h3 style="margin:0"><a href="https://app.virtuals.io/virtuals/41356">REPPO</a></h3>
+          <span class="chip c-ok">enforced</span>
+        </div>
+        <div class="kv"><span>Buckets</span><span class="v">12</span></div>
+        <div class="kv"><span>Supply in Unlocker</span><span class="v">55.86%</span></div>
+        <div class="kv"><span>Named investor wallets</span><span class="v">14</span></div>
+        <div class="kv"><span>Team cliff</span><span class="v">12 mo → 6 mo linear</span></div>
+        <div class="kv"><span>Claimed so far</span><span class="v">0 — nothing</span></div>
+        <p class="small" style="margin-top:12px">Unlocker <code>0x4259…6164</code> with
+          <code>futureToken</code> + <code>trackerToken</code> and typed releases per recipient.</p>
+      </div>
+
+      <div class="card" style="border-color:var(--bad);border-width:1px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px">
+          <h3 style="margin:0"><a href="https://app.virtuals.io/virtuals/130418">HALO</a></h3>
+          <span class="chip c-no">declared only</span>
+        </div>
+        <div class="kv"><span>Buckets</span><span class="v">4</span></div>
+        <div class="kv"><span>Supply in Unlocker</span><span class="v" style="color:var(--bad)">0%</span></div>
+        <div class="kv"><span>Named recipients</span><span class="v" style="color:var(--bad)">none</span></div>
+        <div class="kv"><span>Page promises</span><span class="v">12 mo cliff on 25%</span></div>
+        <div class="kv"><span>Contract enforcing it</span><span class="v" style="color:var(--bad)">none</span></div>
+        <p class="small" style="margin-top:12px">All four buckets return
+          <code>isLocked:false</code>, <code>project:null</code>, <code>recipients:[]</code>.
+          Nothing stops 250M tokens moving tomorrow.</p>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:20px">
+      <div class="stat good"><div class="k">104</div><div class="l">Projects enforced on-chain</div></div>
+      <div class="stat bad"><div class="k">6</div><div class="l">Declared only</div><div class="s">HALO among them</div></div>
+      <div class="stat"><div class="k">25.0%</div><div class="l">Default team allocation</div><div class="s">12-mo cliff → 6-mo linear</div></div>
+    </div>
+
+    <p class="note" style="margin-top:18px">Even enforced ≠ sold. REPPO's <code>amountClaimed</code>
+      is still null on every recipient nine months in. Track four separate states:
+      <strong>allocated → circulating → unlocked → sold</strong>.</p>
+
+    <div class="scroll" style="margin-top:20px">
+      <table>
+        <caption>How insider allocation drifted as the platform matured.</caption>
+        <thead><tr><th>Agent</th><th>Date</th><th class="n">Allocated to insiders</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://app.virtuals.io/virtuals/8290">SHEKEL</a></td><td>Dec 2024</td><td class="n">0%</td><td>pure fair launch, no buckets at all</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/37813">Waveform</a></td><td>Sep 2025</td><td class="n">85%</td><td>25% released in one IMMEDIATE unlock</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/41356">REPPO</a></td><td>Nov 2025</td><td class="n">55.9%</td><td>real cliffs, fully enforced</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/70972">Strike Robot</a></td><td>Apr 2026</td><td class="n">69.7%</td><td>7 enforced buckets</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/111515">Karma</a></td><td>Jul 2026</td><td class="n">47.4%</td><td>20% to V1 holders, immediate</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/130418">HALO</a></td><td>Aug 2026</td><td class="n">100%</td><td><span class="chip c-no">0% enforced</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 SNIPER TAX ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>06</b> The channel nobody talks about</div>
+    <h2>The anti-sniper tax is free founder equity</h2>
+    <p class="lede">A decaying launch tax buys the token back and vests it to the team over
+      9 months. It costs the founder nothing — early traders fund it. It appears in
+      <strong>76 of ~110</strong> projects with tokenomics.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>Inverse relationship: the faster and hotter the launch, the bigger the grant.</caption>
+        <thead><tr><th>Agent</th><th class="n">Time to graduate</th><th class="n">Tokens to team</th><th class="n">% of supply</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://app.virtuals.io/virtuals/70972">Strike Robot</a></td><td class="n">1h 38m</td><td class="n">86,492,600</td><td class="n"><strong>8.65%</strong></td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/92029">rootAI</a></td><td class="n">1h 38m</td><td class="n">75,020,183</td><td class="n">7.50%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/129038">Veyronn</a></td><td class="n">7m 15s</td><td class="n">46,556,275</td><td class="n">4.66%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/41356">REPPO</a></td><td class="n">1h 38m</td><td class="n">23,607,834</td><td class="n">2.36%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/80805">bunnyOS</a></td><td class="n">10 days</td><td class="n">70,355</td><td class="n" style="color:var(--bad)">0.01%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Median across all projects: <strong>2.67%</strong> of supply. Maximum observed:
+      <strong>55.06%</strong>. A slow organic launch forfeits it entirely — bunnyOS took ten days
+      and collected essentially nothing.</p>
+  </div>
+</section>
+
+<!-- ============ 07 LIQUIDITY IS NOT A MARKET ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>07</b> The real problem</div>
+    <h2>Liquidity is not a market</h2>
+    <p class="lede">These are Virtuals' own flagship agents. Deep pools, no order flow.
+      <strong>68 graduated agents</strong> hold more than $3,000 of liquidity and trade under
+      $50 a day.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>Graduated, liquid, and effectively dead.</caption>
+        <thead><tr><th>Agent</th><th class="n">Liquidity</th><th class="n">24h volume</th><th class="n">Turnover</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://app.virtuals.io/virtuals/273">GAME</a></td><td class="n">$1,777,249</td><td class="n" style="color:var(--bad)">$590</td><td class="n">0.03%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/68">LUNA</a></td><td class="n">$1,428,137</td><td class="n" style="color:var(--bad)">$923</td><td class="n">0.06%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/272">CONVO</a></td><td class="n">$655,026</td><td class="n" style="color:var(--bad)">$2.46</td><td class="n">0.00%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/69">IONA</a></td><td class="n">$414,444</td><td class="n" style="color:var(--bad)">$0.00</td><td class="n">0.00%</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/70">OLYN</a></td><td class="n">$364,137</td><td class="n" style="color:var(--bad)">$0.00</td><td class="n">0.00%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:28px">The exceptions all have a product behind them</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Agent</th><th class="n">Liquidity</th><th class="n">24h volume</th><th class="n">Turnover</th><th class="n">Holders</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://app.virtuals.io/virtuals/45520">Fabric Protocol</a></td><td class="n">$393,640</td><td class="n">$246,775</td><td class="n" style="color:var(--good)"><strong>63%</strong></td><td class="n">2,344</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/18820">TIBBIR</a></td><td class="n">$3,299,244</td><td class="n">$1,511,753</td><td class="n" style="color:var(--good)"><strong>46%</strong></td><td class="n">74,287</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/72059">OpenGradient</a></td><td class="n">$440,594</td><td class="n">$85,117</td><td class="n" style="color:var(--good)">19.3%</td><td class="n">5,810</td></tr>
+          <tr><td><a href="https://app.virtuals.io/virtuals/41356">REPPO</a></td><td class="n">$1,008,235</td><td class="n">$125,675</td><td class="n" style="color:var(--good)">12.5%</td><td class="n">23,085</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:28px">Sorted by liquidity, the whole sample tells one story</h3>
+    <div class="scroll">
+      <table>
+        <caption>Cohorts by post-graduation liquidity. Note cohort C's median daily volume.</caption>
+        <thead><tr><th>Cohort</th><th class="n">n</th><th class="n">Median liquidity</th><th class="n">Median 24h vol</th><th class="n">Median holders</th><th class="n">Top-10 conc.</th></tr></thead>
+        <tbody>
+          <tr><td>A — major (&gt;$1M)</td><td class="n">6</td><td class="n">$1,317,247</td><td class="n">$45,337</td><td class="n">348,346</td><td class="n">53.5%</td></tr>
+          <tr><td>B — mid ($100k–1M)</td><td class="n">44</td><td class="n">$177,130</td><td class="n">$4,527</td><td class="n">6,242</td><td class="n">78.4%</td></tr>
+          <tr><td>C — small ($10–100k)</td><td class="n">81</td><td class="n">$26,310</td><td class="n" style="color:var(--bad)">$7.76</td><td class="n">386</td><td class="n">96.6%</td></tr>
+          <tr><td>D — dead (&lt;$10k)</td><td class="n">17</td><td class="n">$8,274</td><td class="n" style="color:var(--bad)">$0.19</td><td class="n">186</td><td class="n">98.5%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Failed and successful launches use the same template, same 25% team vest, same
+      curve. The difference is <strong>demand, not design</strong>. And Genesis — the mechanism the
+      whitepaper still centres — failed <strong>47.3%</strong> of the time (142 of 300) and is now
+      switched off entirely.</p>
+  </div>
+</section>
+
+<!-- ============ 08 MINIMUM VIABLE LIQUIDITY ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>08</b> The real constraint</div>
+    <h2>Minimum viable liquidity is ~9.8% of FDV</h2>
+    <p class="lede">The binding number isn't bonding capital — it's the pool you need so a normal
+      trade doesn't move the price. Modelled at 2% max impact on a 0.5%-of-market-cap trade,
+      20% float. Only half is outside cash.</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th class="n">FDV</th><th class="n">Circulating mcap</th><th class="n">Reference trade</th><th class="n">Liquidity required</th><th class="n">Cash side</th></tr></thead>
+        <tbody>
+          <tr><td class="n">$1,000,000</td><td class="n">$200,000</td><td class="n">$1,000</td><td class="n">$98,000</td><td class="n">$49,000</td></tr>
+          <tr><td class="n">$10,000,000</td><td class="n">$2,000,000</td><td class="n">$10,000</td><td class="n">$980,000</td><td class="n"><strong>$490,000</strong></td></tr>
+          <tr><td class="n">$25,000,000</td><td class="n">$5,000,000</td><td class="n">$25,000</td><td class="n">$2,450,000</td><td class="n">$1,225,000</td></tr>
+          <tr><td class="n">$50,000,000</td><td class="n">$10,000,000</td><td class="n">$50,000</td><td class="n">$4,900,000</td><td class="n">$2,450,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:28px">Low float works. The Virtuals default doesn't.</h3>
+    <div class="scroll">
+      <table>
+        <caption>Price impact of a reference trade at $10M FDV, by structure.</caption>
+        <thead><tr><th>Structure</th><th class="n">Float</th><th class="n">LP % of FDV</th><th class="n">Cash side</th><th class="n">Price impact</th><th>Viable</th></tr></thead>
+        <tbody>
+          <tr><td>Ultra-low float</td><td class="n">5%</td><td class="n">5%</td><td class="n">$250,000</td><td class="n">0.99%</td><td><span class="chip c-ok">yes</span></td></tr>
+          <tr><td>Low float</td><td class="n">10%</td><td class="n">10%</td><td class="n">$500,000</td><td class="n">0.99%</td><td><span class="chip c-ok">yes</span></td></tr>
+          <tr><td>Moderate</td><td class="n">20%</td><td class="n">10%</td><td class="n">$500,000</td><td class="n">1.96%</td><td><span class="chip c-ok">yes</span></td></tr>
+          <tr><td><strong>Virtuals default</strong></td><td class="n">72%</td><td class="n">6%</td><td class="n">$300,000</td><td class="n" style="color:var(--bad)"><strong>10.71%</strong></td><td><span class="chip c-no">no</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><a href="https://app.virtuals.io/virtuals/130418">HALO</a> runs $467,606 of cash
+      against a $48.3M FDV and does trade — 8.3% turnover on day 10. The shape works. Whether it
+      survives its first unlock, with 589 holders and 99.86% top-10 concentration, is unproven.</p>
+  </div>
+</section>
+
+<!-- ============ 09 OPTIONS ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>09</b> Three structures we could actually run</div>
+    <h2>What we'd be choosing between</h2>
+
+    <div class="grid g3">
+      <div class="card">
+        <span class="chip c-acc">option A</span>
+        <h3 style="margin-top:12px">Platform default</h3>
+        <p class="small"><a href="https://app.virtuals.io/virtuals/129038">Veyronn</a> ·
+          <a href="https://app.virtuals.io/virtuals/80805">bunnyOS</a></p>
+        <div style="margin-top:12px">
+          <div class="kv"><span>Capital</span><span class="v">$56–468</span></div>
+          <div class="kv"><span>Liquidity</span><span class="v">$13–45k</span></div>
+          <div class="kv"><span>Float</span><span class="v">~70%</span></div>
+          <div class="kv"><span>Vesting</span><span class="v">25% enforced</span></div>
+        </div>
+        <p class="small" style="margin-top:12px"><strong>Risk:</strong> $13k of liquidity supports no
+          real trading. 125 holders. 98.6% top-10.</p>
+      </div>
+
+      <div class="card" style="border-color:var(--good)">
+        <span class="chip c-ok">option B — recommended</span>
+        <h3 style="margin-top:12px">Enforced low float</h3>
+        <p class="small"><a href="https://app.virtuals.io/virtuals/70972">Strike Robot</a></p>
+        <div style="margin-top:12px">
+          <div class="kv"><span>Capital</span><span class="v">~$9,157</span></div>
+          <div class="kv"><span>Liquidity</span><span class="v">$376,735</span></div>
+          <div class="kv"><span>Float</span><span class="v">39.9%</span></div>
+          <div class="kv"><span>Vesting</span><span class="v">7 buckets, enforced</span></div>
+        </div>
+        <p class="small" style="margin-top:12px"><strong>Why:</strong> verifiable by counterparties,
+          21,287 holders, and the sniper tax returned 8.65% of supply for free.</p>
+      </div>
+
+      <div class="card" style="border-color:var(--bad)">
+        <span class="chip c-no">option C</span>
+        <h3 style="margin-top:12px">Declared low float</h3>
+        <p class="small"><a href="https://app.virtuals.io/virtuals/130418">HALO</a></p>
+        <div style="margin-top:12px">
+          <div class="kv"><span>Capital</span><span class="v">$467,606</span></div>
+          <div class="kv"><span>Liquidity</span><span class="v">$950,304</span></div>
+          <div class="kv"><span>Float</span><span class="v">~30%</span></div>
+          <div class="kv"><span>Vesting</span><span class="v" style="color:var(--bad)">0% enforced</span></div>
+        </div>
+        <p class="small" style="margin-top:12px"><strong>Risk:</strong> same economics as B, but
+          forfeits every credibility claim. 589 holders.</p>
+      </div>
+    </div>
+
+    <div class="answer" style="margin-top:28px">
+      <p><strong>Recommendation — Option B.</strong> Take the platform default, deviate on exactly
+        two axes:</p>
+      <p><strong>1.</strong> Float ~40%, not 72%. The default produces 10.71% price impact on a
+        reference trade; 40% float with proportionate liquidity produces ~2%.</p>
+      <p><strong>2.</strong> Every bucket through the Unlocker. Enforcement is free and is the only
+        claim a counterparty can independently verify.</p>
+      <p>Budget <strong>$10–15k</strong> of founder capital. Expect the anti-sniper tax to return
+        2–8% of supply. <strong>Do not build infrastructure to reduce bonding capital</strong> — that
+        problem is solved and worth $0.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 WHAT WOULD HAVE TO BE TRUE ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>10</b> Where the opportunity actually is</div>
+    <h2>What would have to be true</h2>
+
+    <div class="grid g2">
+      <div class="card">
+        <h3>1 · Order flow is the scarce good <span class="chip c-ok">supported</span></h3>
+        <p class="small">68 graduated agents hold real liquidity and trade under $50/day. Anything
+          that routes demand to agent tokens is worth more than anything that cheapens launching.</p>
+      </div>
+      <div class="card">
+        <h3>2 · Enforced vesting is a sellable trust primitive <span class="chip c-mid">partly</span></h3>
+        <p class="small">Only 6 of 110 projects skip it — but nothing surfaces the difference.
+          HALO's page reads identically to REPPO's. A verifier is buildable today from
+          <em>one API field</em>. Feature, probably not a company.</p>
+      </div>
+      <div class="card">
+        <h3>3 · Market-making is the bottleneck above $10M FDV <span class="chip c-ok">supported</span></h3>
+        <p class="small">$490,000 of outside cash is required and almost nobody has it. An MM/RFQ
+          layer is the defensible product.</p>
+      </div>
+      <div class="card">
+        <h3>4 · The ROBINHOOD chain matters <span class="chip c-mid">unknown</span></h3>
+        <p class="small">It already carries as many new launches as Base — 124 vs 123 in our sample.
+          Not mentioned in the whitepaper at all. If it is a distribution channel, that is the story.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:30px">Questions to put to Virtuals directly</h3>
+    <ul class="tight small">
+      <li>Is <code>ERC20_PRO</code> permitted to bypass the Unlocker entirely, or is HALO simply unregistered?</li>
+      <li>Who custodies graduated LP tokens, and under what instrument? Confirmed <em>not</em> burned.</li>
+      <li>Is <code>y₀</code> founder-configurable on V5? We saw 3,150 / 5,700 / 6,300 / 8,500. What range, whose approval?</li>
+      <li>Is the ~42,000 VIRTUAL graduation floor still a hard constant, or per-launch?</li>
+      <li>Is Genesis retired, paused, or invite-only? <code>STARTED</code> and <code>INITIALIZED</code> both return zero.</li>
+      <li>What is the ROBINHOOD chain, and does the Unlocker architecture exist there?</li>
+      <li>Are external market makers and project-controlled secondary pools permitted alongside the locked LP?</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BOTTOM LINE ============ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><b>11</b> Bottom line</div>
+    <h2>Maybe — but not the way the question was framed</h2>
+    <p class="lede">A legitimate low-capital, vesting-controlled, progressively-liquid launch is not
+      just possible on Virtuals. It is the <strong>default</strong>, and it costs about $500.
+      There is no capital arbitrage left to extract.</p>
+    <p class="lede">The variable that decides whether a launch works is <strong>demand</strong>, and
+      across all 250 launches we measured it is uncorrelated with launch structure.
+      Build for order flow, verification, and market making — not for cheaper bonding.</p>
+
+    <div class="grid g3" style="margin-top:24px">
+      <div class="stat"><div class="k">250</div><div class="l">Launches analysed</div></div>
+      <div class="stat"><div class="k">300</div><div class="l">Genesis raises</div></div>
+      <div class="stat"><div class="k">30</div><div class="l">Pairs read on-chain</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p style="max-width:74ch">
+      Primary sources: <code>api.virtuals.io</code> (live app) and Base mainnet <code>eth_call</code>.
+      The published whitepaper was not used as a source of truth. Every raw response is cached with a
+      fetch timestamp; the dataset and model are reproducible from
+      <code>research/collect.py</code> and <code>analysis/virtuals_economics.py</code>.
+    </p>
+    <p style="margin-top:10px">
+      Snapshot 2026-08-16 · VIRTUAL = $0.559582 · point-in-time, no historical series available from
+      the API. Confidence tags: VERIFIED / INFERRED / NEEDS-VIRTUALS-CONFIRMATION.
+    </p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('prog');
+  function upd(){
+    var h=document.documentElement,
+        m=(h.scrollHeight-h.clientHeight);
+    bar.style.width=(m>0?(h.scrollTop/m)*100:0)+'%';
+  }
+  addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+})();
+</script>

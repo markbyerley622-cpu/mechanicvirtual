@@ -1,0 +1,516 @@
+{
+ "data": {
+  "id": 53483,
+  "uid": "9a4ed56b-ff64-4745-941b-c270c6752614",
+  "createdAt": "2026-05-04T07:37:04.077Z",
+  "walletAddress": "0x2065FFb99c61961A65a80aaaF9c304bCeA3010Db",
+  "name": "Ratehopper AI",
+  "description": "Ratehopper is DeFi's first agentic self-repaying loan protocol. Your noncustodial agent finds the best rates, puts your borrowed funds to work, and uses the yield to pay back your loan. Keep your crypto, your upside, and what you borrowed. Live in beta on Base.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x37e7f26c3aad6fC9328d72b9E58EE16c681e8f80",
+  "tokenAddress": "0xE31700c6BD46638D207991fB5CC5c0daD3D1e3DA",
+  "virtualId": "1212",
+  "status": "AVAILABLE",
+  "symbol": "ROO",
+  "lpAddress": "0x09fAe307C77821332d2C477De66844213E62f4A3",
+  "veTokenAddress": "0x9e3e5900E08b34a9A2151229B0cE0B6096004e84",
+  "totalValueLocked": "83316",
+  "preToken": "0xE31700c6BD46638D207991fB5CC5c0daD3D1e3DA",
+  "preTokenPair": "0x84c81279d9D7A509C0a93ee66149cEB8F7EA69e3",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/RatehopperAI/status/2050185213851169015",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2049389205114261505/vid/avc1/1920x1080/rfEjiqUKh87hv2TJ.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2049389205114261505/img/sUimNRogOAyV4_ch.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/RatehopperAI/status/2035163764765729283",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2035163043865235457/vid/avc1/1920x1080/oiWnYO4UelkDjZ5k.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2035163043865235457/img/mc3MCRDGlZMhYNvZ.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/RatehopperAI",
+    "WEBSITE": "https://ratehopper.ai/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "RatehopperAI"
+   }
+  },
+  "tbaAddress": "0xF3311e94df9b13A7D2C6D62331bE603EA849055B",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-05-12T16:37:19.617Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": true,
+  "tokenUtility": "$ROO is the access and participation layer of the Ratehopper protocol, connecting protocol growth to token holders whether they run active positions or simply hold and stake.\n\nUsers can stake $ROO across protocol vaults, where participation and performance drive rewards. Access to yield opportunities is earned through verified savings and active use, not passive holding.\n\nA portion of protocol fees is used to acquire $ROO from the open market, reinforcing alignment.\n\nAs the protocol matures, governance progressively expands to $ROO holders.\n\n$ROO is a utility token enabling access to features, staking tiers, and participation.",
+  "showFounderVideo": false,
+  "roadmap": "## Phase 1: Live on Base (Current)\n\n* **Refinancing Engine:** Autonomous rate monitoring and refinancing across 5+ lending protocols on Base.\n* **Looper Agent:** Leveraged looping with autonomous rate switching and LTV management\n* **LP Agent:** Provides liquidity with autonomous position monitoring.\n\n**Noncustodial Architecture:** All agents operate through user-owned Safe multisig wallets with audited smart contracts.\n\n## Phase 2: Intelligence\n\n* Deploying additional agent-driven strategies\n* Expanding the capabilities of existing agents\n* Virtuals ACP integrations (offering rate optimisation as a service for agents)\n* External agent integrations\n* Yield vault and achievement gated staking\n\n## Phase 3: Expansion\n\n* Deployment on Ethereum mainnet & selected L2s\n* Agent-to-Agent commerce\n\n## Phase 4: Autonomy\n\n* Autonomous Principal Repayment\n* Predictive Risk Analytics\n* Multi-Agent DeFi Workflows\n\n**All roadmap items are indicative only and may change, be reprioritized, or be removed based on user feedback, market conditions, and performance.**",
+  "additionalDetails": "## Ethereum is for AI Hackathon by Virtuals\n\n[Ranked #6 overall](https://x.com/Hudah_Idiot/status/1984187112950751715?s=20) and selected from hundreds of submissions:\n\n* Awarded a $1,000 prize\n* Highlighted among the top emerging DeFAI protocols\n* Validated by judges on innovation, technical implementation, and real-world potential\n\nThis early traction reinforced Ratehopper as a category-defining protocol for onchain borrowing markets which are expected to reach **$231B+ by 2030**.\n\n***\n\n## Building the Full LP Stack\n\nThe self-repaying loan requires solving three problems in sequence: minimize borrowing costs, maximize yield on deployed capital, and protect those earnings from downside risk. Most teams would start from scratch. We didn't have to.\n\nMembers of the founding team built APY.Vision, the premier analytics platform for DeFi liquidity providers, tracking billions of dollars in user assets across 11+ chains for over 70,000 users. That work produced the proprietary data pipelines and multi-chain infrastructure Ratehopper\u2019s agents run on today.\n\n[SetTheTick.com](https://setthetick.com/): An LP range optimizer using options market data and on-chain volatility to recommend Uniswap V3/V4 ranges and backtest fee APYs.\n\n[DefendTheTick.com](http://defendthetick.com/): A downside protection layer, letting LPs calculate hedging costs using put options and stress-test outcomes across scenarios.\u00a0\n\nTogether, SetTheTick and DefendTheTick form the analytical foundation that makes LP-funded self-repayment viable in volatile markets.\n\nRatehopper takes those proprietary pipelines, volatility models, and risk frameworks and combines them with autonomous AI agents. The result is a protocol that manages both sides of your position, the debt and the yield, continuously and without intervention, until the loan pays itself off.\n\nThis is not a team that discovered DeFi and built an agent. It is a team that spent years inside the problem, built the analytical foundation the ecosystem relies on, and is now deploying that knowledge as autonomous execution.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 9.91,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-05-12T15:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x3BE7256B47757535bd1947d4ada73e2f3d1E5699",
+  "overview": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Change_the_colour_202603221622_010e1f6c21.png)\n\n***\n\n## The Problem\n\nSelling crypto to access liquidity is the most expensive mistake in DeFi. Every sale triggers a taxable event, permanently closes your position, and cuts you off from future upside.\n\nThe smarter alternative is to borrow against your crypto, keep your exposure, and deploy the borrowed funds into a strategy that earns a return. If done right, the yield covers your interest and over time pays down your principal. Your loan pays itself back.\n\nUntil now, executing this reliably required constant attention and deep technical expertise. A self-repaying loan has always been theoretically possible. Ratehopper makes it practical.\n\n***\n\n## The Opportunity\n\nDeFi lending TVL already exceeds $52B. Aave alone has originated more than $1T in cumulative loans. Tokenized RWAs surpassed $12B onchain in March 2026, with projections reaching $2T to $30T by the early 2030s, each a new class of collateral to borrow against and optimize.\n\nThe market is also fragmenting rapidly. Morpho now operates across 32 chains. Aave V4 is introducing hub-and-spoke architecture. Every new protocol and chain increases rate dispersion and increases the value of refinancing. In TradFi, refinancing captures $10\u201320T annually. In DeFi, that infrastructure has never existed. Until now.\n\nEvery crypto holder sitting on unrealized gains is a potential borrower. The market for automated refinancing is large. The market for self-repaying loans is transformational.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Recreate_a_high_202603221623_0576ffb2ac.png)\n\n***\n\n## How Ratehopper Works\n\nUsers deploy a noncustodial Ratehopper agent that runs 24/7 inside their own Safe multisig wallet, managing both the debt and the deployed capital autonomously. The goal is simple: a loan that manages itself, costs as little as possible, earns a return on borrowed funds and over time, pays itself back.\n\n* **Rate Monitoring -** Ratehopper agents continuously index historical rate data across every supported protocol, acting on trend signals rather than snapshots. Structural shifts trigger execution, while noise is ignored.\n* **Refinancing -** When a better rate is available at a sufficiently secure protocol, the agent acts immediately, repositioning debt in a single transaction.\n* **Capital Deployment -** Borrowed funds are routed into user-selected earning strategies such as LP positions or leveraged looping, all within your Safe wallet. Capital stays productive from day one.\n* **The Self-Repaying Loop -** Returns generated by earning strategies are routed back to pay down your principal. The spread between borrowing cost and yield amortizes your loan automatically, with no action required from you.\n* **Collateral Protection -** If your LTV approaches a dangerous level, the agent automatically deleverages, unwinding positions or rotating collateral to protect you before liquidation.\n* **Hack Detection -** Agents monitor integrated protocols for anomalies. If a threat is detected, positions are rotated away from compromised venues before damage is done.\n\nYou maintain full custody through Safe multisig infrastructure and audited smart contracts.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Ratehopper_AI_Agent_Cards_002_ec6fdc371b.jpg)\n\n***\n\n## Agent Skills\n\n* Ratehopper agent skills handle three core jobs: minimize what you pay, maximize what you earn, and route the difference to pay back your loan. The result is a capital efficient strategy that returns your collateral and lets you keep what was borrowed.\n*\n* **LP Agent -** Deploys borrowed capital into Uniswap V3/V4 liquidity positions, autonomously monitoring and rebalancing to maximize fee income. Those fees offset and can eventually eliminate borrowing costs.\n* **Looper Agent -** Amplifies capital efficiency through leveraged looping while managing LTV and switching to the cheapest available rate. Autonomous exit signals are in active development.\n* **Arb Agent -** Captures the spread between borrowing costs and higher-yield vaults. Currently in development; we are building proprietary data feeds to ensure execution integrity before deployment.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 48710,
+    "isAccepted": true,
+    "title": "Head of AI",
+    "createdAt": "2026-03-19T04:48:30.784Z",
+    "updatedAt": "2026-05-13T10:07:16.458Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 53483,
+     "creator": {
+      "id": 580569
+     }
+    },
+    "user": {
+     "id": 580569,
+     "socials": {
+      "VERIFIED_LINKS": {},
+      "VERIFIED_USERNAMES": {}
+     },
+     "bio": "DeFi's first agentic self-repaying loan protocol. Built by the team that worked on APY Vision: https://ratehopper.ai",
+     "avatar": {
+      "id": 88916,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/ratehopper_icon_orange_7d37d01167.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 63554,
+    "isAccepted": true,
+    "title": "BD & Growth",
+    "createdAt": "2026-03-25T13:28:05.546Z",
+    "updatedAt": "2026-05-13T10:07:16.426Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 53483,
+     "creator": {
+      "id": 580569
+     }
+    },
+    "user": {
+     "id": 216841,
+     "socials": {
+      "VERIFIED_LINKS": {},
+      "VERIFIED_USERNAMES": {}
+     },
+     "bio": "",
+     "avatar": {
+      "id": 85419,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/o_Qr_Rh_O5q_400x400_4_4246280d2c.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 69681,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2026-04-30T16:20:50.023Z",
+    "updatedAt": "2026-05-13T10:07:16.440Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 53483,
+     "creator": {
+      "id": 580569
+     }
+    },
+    "user": {
+     "id": 499461,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/TomDeFiGuns"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "TomDeFiGuns"
+      }
+     },
+     "bio": "Founder @RatehopperAI | DeFi Data Expert | Prev APY Vision & Archive Protocol | Gunning for Smart Borrowing and Smarter Repaying",
+     "avatar": {
+      "id": 88915,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/tom_avatar26_p_s_6b2c7fcb6c.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 71291,
+    "isAccepted": true,
+    "title": "Ecosystem / Community",
+    "createdAt": "2026-05-11T20:52:10.166Z",
+    "updatedAt": "2026-05-13T10:07:16.470Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 53483,
+     "creator": {
+      "id": 580569
+     }
+    },
+    "user": {
+     "id": 581561,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/DeFi2099"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "DeFi2099"
+      }
+     },
+     "bio": "Helped grow APY.Vision during DeFi summer. Archive Protocol and now Ratehopper. Market research, partnerships and keeping the DeFi community together. A decade in crypto - never leaving!",
+     "avatar": {
+      "id": 85420,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Zs_I_Bn_ZC_400x400_e4a514c844.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 71535,
+    "isAccepted": true,
+    "title": "Contracts Developer",
+    "createdAt": "2026-05-13T10:07:16.484Z",
+    "updatedAt": "2026-05-14T03:42:08.161Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 53483,
+     "creator": {
+      "id": 580569
+     }
+    },
+    "user": {
+     "id": 587799,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/CryptoIbuki"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "CryptoIbuki"
+      }
+     },
+     "bio": "Smart contract dev",
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 19363,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-05-04T07:15:52.818Z",
+    "project": {
+     "id": 1613,
+     "unlockerAddress": "0x54F8cdfE764E935F2c9e9a7a9134Dafae05c90eb",
+     "futureTokenAddress": "0x397a88ef2cD256985Dd281002440C54d9978c796",
+     "trackerTokenAddress": "0x33a0182c884EA888532b5E1397909f70F4215DE7",
+     "tokenAddress": "0xE31700c6BD46638D207991fB5CC5c0daD3D1e3DA",
+     "createdAt": "2026-05-12T15:00:26.317Z",
+     "updatedAt": "2026-05-13T04:40:11.477Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 27686,
+      "recipientAddress": "0x2065FFb99c61961A65a80aaaF9c304bCeA3010Db",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-03-30T10:33:23.964Z",
+      "updatedAt": "2026-05-12T15:00:38.541Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 27617,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-05-04T07:15:52.818Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-03-30T10:33:23.938Z",
+      "updatedAt": "2026-05-04T07:15:52.893Z"
+     }
+    ]
+   },
+   {
+    "id": 21809,
+    "name": "Ecosystem Growth",
+    "description": "Integrations, partnerships, and protocol rewards.",
+    "isLocked": true,
+    "amount": 225000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     7947900,
+     7947901
+    ],
+    "linearEndTimestampRelative": 36459901,
+    "linearBips": [
+     500,
+     0,
+     791,
+     8709
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     11
+    ],
+    "startsAt": "2026-05-12T15:15:00.000Z",
+    "project": {
+     "id": 1613,
+     "unlockerAddress": "0x54F8cdfE764E935F2c9e9a7a9134Dafae05c90eb",
+     "futureTokenAddress": "0x397a88ef2cD256985Dd281002440C54d9978c796",
+     "trackerTokenAddress": "0x33a0182c884EA888532b5E1397909f70F4215DE7",
+     "tokenAddress": "0xE31700c6BD46638D207991fB5CC5c0daD3D1e3DA",
+     "createdAt": "2026-05-12T15:00:26.317Z",
+     "updatedAt": "2026-05-13T04:40:11.477Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 30316,
+      "recipientAddress": "0x46638d28C72355087AB2983bFA768c1830f3Ac9D",
+      "amount": 225000000,
+      "actualId": "1",
+      "createdAt": "2026-05-04T14:52:54.529Z",
+      "updatedAt": "2026-05-12T15:00:38.550Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 30338,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-05-12T15:15:00.000Z",
+      "bips": 500,
+      "durationUnit": null,
+      "createdAt": "2026-05-04T14:52:54.446Z",
+      "updatedAt": "2026-05-04T14:52:54.446Z"
+     },
+     {
+      "id": 30339,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2026-08-12T15:00:00.000Z",
+      "bips": 9500,
+      "durationUnit": "months",
+      "createdAt": "2026-05-04T14:52:54.486Z",
+      "updatedAt": "2026-05-04T14:52:54.486Z"
+     }
+    ]
+   },
+   {
+    "id": 21810,
+    "name": "VCs & Angel Investors (4 Year Vest)",
+    "description": "Long-term aligned supporters. 1-Year Cliff and 36 month vesting.",
+    "isLocked": true,
+    "amount": 175000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     60,
+     61
+    ],
+    "linearEndTimestampRelative": 90720061,
+    "linearBips": [
+     2500,
+     0,
+     208,
+     7292
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     35
+    ],
+    "startsAt": "2027-05-12T15:00:00.000Z",
+    "project": {
+     "id": 1613,
+     "unlockerAddress": "0x54F8cdfE764E935F2c9e9a7a9134Dafae05c90eb",
+     "futureTokenAddress": "0x397a88ef2cD256985Dd281002440C54d9978c796",
+     "trackerTokenAddress": "0x33a0182c884EA888532b5E1397909f70F4215DE7",
+     "tokenAddress": "0xE31700c6BD46638D207991fB5CC5c0daD3D1e3DA",
+     "createdAt": "2026-05-12T15:00:26.317Z",
+     "updatedAt": "2026-05-13T04:40:11.477Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 30322,
+      "recipientAddress": "0x46760a26Cc039188a362B30f326e7F86B8c8A8d4",
+      "amount": 175000000,
+      "actualId": "2",
+      "createdAt": "2026-05-04T15:02:16.401Z",
+      "updatedAt": "2026-05-12T15:00:38.561Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 30347,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2027-05-12T15:00:00.000Z",
+      "bips": 2500,
+      "durationUnit": null,
+      "createdAt": "2026-05-04T15:02:16.323Z",
+      "updatedAt": "2026-05-04T15:02:16.323Z"
+     },
+     {
+      "id": 30348,
+      "type": "LINEAR",
+      "duration": 36,
+      "startsAt": "2027-05-12T15:01:00.000Z",
+      "bips": 7500,
+      "durationUnit": "months",
+      "createdAt": "2026-05-04T15:02:16.361Z",
+      "updatedAt": "2026-05-04T15:02:16.361Z"
+     }
+    ]
+   },
+   {
+    "id": 22495,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 66622154,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-08-13T15:00:00.000Z",
+    "project": {
+     "id": 1613,
+     "unlockerAddress": "0x54F8cdfE764E935F2c9e9a7a9134Dafae05c90eb",
+     "futureTokenAddress": "0x397a88ef2cD256985Dd281002440C54d9978c796",
+     "trackerTokenAddress": "0x33a0182c884EA888532b5E1397909f70F4215DE7",
+     "tokenAddress": "0xE31700c6BD46638D207991fB5CC5c0daD3D1e3DA",
+     "createdAt": "2026-05-12T15:00:26.317Z",
+     "updatedAt": "2026-05-13T04:40:11.477Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 30869,
+      "recipientAddress": "0x2065FFb99c61961A65a80aaaF9c304bCeA3010Db",
+      "amount": 66622154,
+      "actualId": "3",
+      "createdAt": "2026-05-13T04:40:11.454Z",
+      "updatedAt": "2026-05-13T04:40:23.568Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 30943,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-08-13T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-13T04:40:11.427Z",
+      "updatedAt": "2026-05-13T04:40:11.427Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 2,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": null
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "400000000000000000000000000",
+  "initialPurchase": "25455000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1974169904120390",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 89229.49,
+  "volume24h": 24.71,
+  "holderCount": 433,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.23,
+  "mcapInVirtual": 635054.4522182498,
+  "fdvInVirtual": 1987767.309401102,
+  "top10HolderPercentage": 99.05,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 24.71,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 321681761.48,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:37.614450+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/53483"
+}

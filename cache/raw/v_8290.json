@@ -1,0 +1,130 @@
+{
+ "data": {
+  "id": 8290,
+  "uid": "5a6c7bf3-ff3b-4fa4-878d-c2bdeef7e13e",
+  "createdAt": "2024-11-29T03:37:31.946Z",
+  "walletAddress": "0x7C037a078f62AB4D8aa3d8E5B7052C1Bf1819541",
+  "name": "Shekel Agentic Capital",
+  "description": "Kosher Capital is an Ai Fund Manager Launchpad, taking Ai Managed Investment Funds to the next level. Users can launch fully customized, permissionless fund manager agents to manage their personal investments. Kosher agents not only have trading capacity but also the ability to read and rebalance your portfolio based on market conditions. Select one of our pre-configured Fund Manager agents or completely customzie your own tailored to your personal investment style and risk tolerance. Let your agent manage your crypto portfolio emotionlessly and in a data driven manner. SHEKEL stakers earn a continuous share of profits and fees from every fund. \n\nThe flagship agent of Kosher Capital is Rabbi Schlomo, an agent who autonomously trades with a Warren Buffet value investment style applied to crypto. He manages the first fund, The Digital Gold Fund, a proof of concept for Investment Funds managed purely by Ai. The Digital Gold Fund is BTC centric, with a goal of outperforming BTC in the long term. \n\nX:  @KosherCapital\n    @RabbiSchlomo_Ai\nTg: t.me/SchlomosSynagogue",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x893A44F0B7F53e449C14152dB7FB621435AA4E46",
+  "tokenAddress": "0x5F6a682A58854C7fBE228712aEEFfcCDe0008Ac0",
+  "virtualId": "724",
+  "status": "AVAILABLE",
+  "symbol": "SHEKEL",
+  "lpAddress": "0xdEd72b40970af70720aDBc5127092f3152392273",
+  "veTokenAddress": "0x9C8eB0426ED74b9De28100b9E5dA2EcB79c46cB1",
+  "totalValueLocked": "61200",
+  "preToken": "0x365119d015112a70C79EECf65A4451E7973d311a",
+  "preTokenPair": "0xF42732626cD72c78597F817e74FD3340fD3f375A",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "TWITTER": "",
+   "TELEGRAM": "",
+   "USER_LINKS": {
+    "TWITTER": "https://x.com/RabbiSchlomo_Ai",
+    "WEBSITE": "",
+    "TELEGRAM": "https://t.me/SchlomosSynagogue"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Shekel_Agentic"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Shekel_Agentic"
+   }
+  },
+  "tbaAddress": "0xdED3eF909c98D61c3963eCb997DEB31f345b6e20",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": null,
+  "mindshare": 0,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2024-12-22T22:12:25.000Z",
+  "stakingAddress": "0xad5b6c09A4EdABB2c1bE1fF4aB98eA59C4071FfF",
+  "agentStakingContract": "0x8Df4D6D4f0C684c38ddFB6cD4c01F478817d44E2",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": "0x0359C74BEe3ec2b960bCd489cDB3E993D186324C",
+  "acpAgentId": 619,
+  "v3AcpAgentId": null,
+  "netVolume24h": 30.31,
+  "factory": "BONDING",
+  "launchedAt": "2024-12-22T22:12:25.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": null,
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 5179,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:01:13.520Z",
+    "updatedAt": "2025-04-17T09:01:13.520Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 8290,
+     "creator": {
+      "id": 476185
+     }
+    },
+    "user": {
+     "id": 44187,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TELEGRAM": "https://t.me/SonofAdam777"
+      }
+     },
+     "bio": "Building in Web3 since 2021. First project was an arbitrage app built on Terra V1, survived Terra crash and kept building. Launched an L1 in the Cosmos Ecosystem and a system of interchain DEXs in Cosmos on Osmosis, Injective, Terra, Juno, Migaloo, Sei. Advised several projects from NFT launches to DAOs. ",
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 999899981.5,
+  "displayRevenue": true,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "301677495875003",
+  "priceChangePercent24h": 12.27,
+  "liquidityUsd": 121456.85,
+  "volume24h": 2382.84,
+  "holderCount": 10419,
+  "devHoldingPercentage": 5.68,
+  "holderCountPercent24h": 0.7,
+  "mcapInVirtual": 306785.0478913509,
+  "fdvInVirtual": 306785.0478913509,
+  "top10HolderPercentage": 54.42,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -2.56,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 380.12,
+  "virtualsPoolVol24h": 2382.83,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 380.12,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ }
+}

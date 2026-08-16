@@ -1,0 +1,188 @@
+{
+ "data": {
+  "id": 39321,
+  "uid": "2a126ff8-1aa0-40f7-b3ce-fda864741c74",
+  "createdAt": "2025-10-14T17:19:00.223Z",
+  "walletAddress": "0x67C447C92482e36f75770CB06e2e2EF6DF914b37",
+  "name": "Caesar",
+  "description": "Caesar is your all-in-one deep research agent for market intelligence, crypto analysis, risk assessment, and due diligence. With data integrations including Nansen & more, Caesar gives you the research edge to track market trends and uncover hidden insights.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x5bf2ad23979E2989d103005A7349f1169D4b4B09",
+  "tokenAddress": "0xAb51A37ce3a3339fE5611C1a762EeF952dd3D808",
+  "virtualId": "1125",
+  "status": "AVAILABLE",
+  "symbol": "CAESAR",
+  "lpAddress": "0x4F2017fE50c00752f6Efe2A5b00df46E269aC53d",
+  "veTokenAddress": "0x65B0ecDb72F2B1f0955d559163584D23E7CEB9F0",
+  "totalValueLocked": "19812",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/caesar_data/status/1956385403771982201",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1956379080351162372/vid/avc1/1920x1080/mbON1O2iBjlFvER4.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1956379080351162372/img/VuYFqg3jFP205MQK.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/caesar_data/status/1956385403771982201",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1956379080351162372/vid/avc1/1920x1080/mbON1O2iBjlFvER4.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1956379080351162372/img/VuYFqg3jFP205MQK.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/caesar_data",
+    "WEBSITE": "https://caesar.xyz"
+   }
+  },
+  "tbaAddress": "0xE3fDe08e58b101cbD628a8ee04E9C66e499F704E",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": "0xAb51A37ce3a3339fE5611C1a762EeF952dd3D808",
+  "lpCreatedAt": "2025-10-14T21:08:00.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": true,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "We believe humans are the innovators, the game-changers who move us forward and make a difference.\u00a0\n\nWe build AI tools that help understand the world and illuminate paths to answers once out of reach.\u00a0\n\nOur first product, Ask Caesar, is an AI co\u2011researcher that helps you gather information and deeply understand any topic. It works with you\u2014not for you.\n\n### Phases\n\n* **Phase 1 - Private Alpha Launch** 100k+ $CAESAR token holders\n* **Phase 2 - Beta** 10k+ $CAESAR token holders\n* **Phase 3 - Public Release**\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Roadmap_175c60f063.png)",
+  "additionalDetails": "## **Benchmarking:**\u00a0\n\n**HLE:** Developed by engineers and researchers from Stanford, Scale AI and the Center for AI Safety, Humanity\u2019s Last Exam is designed to stress test AI research platforms.\u00a0\n\nCaesar currently holds the highest known published score at 55.87%.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/HLE_52a97e966c.png)\n\n**SimpleQA:** Developed by researchers at OpenAI, SimpleQA is designed to test how well language models can answer *short, fact-seeking questions* with high factual accuracy.\n\n***\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Simple_QA_copy_93ea06634f.png)\n\n***\n\n## **Community:**\u00a0\n\nOur community are co-architects of Caesar's founding story, shaping both our vision and product from day one. These trusted builders and thinkers remain integral to everything we create, their continued support reflecting a shared conviction that transformative intelligence requires foundational trust.\n\n***\n\n## **Resources:**\u00a0\n\n* Website:\u00a0 [https://www.caesar.xyz/](https://www.caesar.xyz/)\u00a0\n* Twitter:\u00a0 [https://x.com/caesar\\_data](https://x.com/caesar_data)\u00a0\n* Ask Caesar Agent: [https://x.com/ask\\_caesar](https://x.com/ask_caesar)\n* Telegram: [https://t.me/caesar\\_comm](https://t.me/caesar_comm)",
+  "revenueConnectWallet": null,
+  "acpAgentId": 790,
+  "v3AcpAgentId": null,
+  "netVolume24h": -406,
+  "factory": "ERC20",
+  "launchedAt": "2025-10-14T21:08:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "Caesar is an AI knowledge platform built on advanced data engineering architecture that delivers research-grade intelligence. The platform processes complex queries through a novel context engineering pipeline, retrieving and synthesizing information from extensive data sources including blockchain analytics, real-time market data, technical documentation, and academic research.\u00a0\n\n***\n\n### **Core Capabilities:**\n\n**Multi-Document Synthesis** - Analyzes and synthesizes information across hundreds of sources simultaneously for comprehensive topic coverage.\n\n**Source-Backed Intelligence** - Every response includes full citations and source attribution, enabling independent verification of all claims.\n\n**Real-Time Data Integration** - Accesses live blockchain data, market intelligence, and protocol information across 40+ chains through our data integrations.\n\n**Extended Context Processing** - Supports context windows up to one million tokens for complex, multi-source research queries.\n\n**Verifiable Outputs** - Architecture prioritizes epistemic traceability, ensuring all information can be independently verified and queried further.\n\n**Cross-Domain Research** - Handles queries spanning crypto markets, technical analysis, protocol evaluation, and general knowledge with consistent accuracy.\n\n***\n\n### **Data Partnerships:**\u00a0\n\nStrategic third-party data integrations have expanded Caesar's data pipeline, enhancing research accuracy and enabling real-time intelligence across multiple domains.\n\n**Nansen:** Through our integration with Nansen, Caesar accesses real-time blockchain intelligence including labeled wallet data, smart money movements, and token analytics across multiple chains.\n\n**Messari:** Through our integration with Messari, Caesar accesses comprehensive crypto market data and protocol information, delivering real-time intelligence backed by industry-leading research standards.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 34313,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-10-14T17:19:00.325Z",
+    "updatedAt": "2025-10-15T10:49:03.916Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 39321,
+     "creator": {
+      "id": 512526
+     }
+    },
+    "user": {
+     "id": 512526,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Caesar is your all-in-one deep research agent for market intelligence, crypto analysis, risk assessment, and due diligence. With data integrations including Messari, Nansen & more, Caesar gives you the research edge to track market trends and uncover hidden insights.",
+     "avatar": {
+      "id": 53253,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/200x_token_logo_soft_4x_bdabe2e0f0.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 34315,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2025-10-14T17:37:51.794Z",
+    "updatedAt": "2025-10-15T10:49:03.952Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 39321,
+     "creator": {
+      "id": 512526
+     }
+    },
+    "user": {
+     "id": 512529,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/mrkmcknz",
+       "TWITTER": "https://x.com/mrkmcknz",
+       "TELEGRAM": "https://t.me/mrkmcknz"
+      }
+     },
+     "bio": "Founder @ Caesar ",
+     "avatar": {
+      "id": 53252,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/MM_Edits_4_e53a339ee2.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 34346,
+    "isAccepted": true,
+    "title": "Team Member",
+    "createdAt": "2025-10-15T10:49:03.884Z",
+    "updatedAt": "2025-10-15T10:50:29.034Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 39321,
+     "creator": {
+      "id": 512526
+     }
+    },
+    "user": {
+     "id": 507404,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/tomialagbe30"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 27554966.496075,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1604844917989111",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 23838.11,
+  "volume24h": 0,
+  "holderCount": 406,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 1600840.651315107,
+  "fdvInVirtual": 1600840.651315107,
+  "top10HolderPercentage": 85.95,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:17.152873+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/39321"
+}

@@ -1,0 +1,120 @@
+{
+ "data": {
+  "id": 43692,
+  "uid": "c563b687-d075-4f4a-ba29-399ced38ed42",
+  "createdAt": "2026-02-05T14:38:56.537Z",
+  "walletAddress": "0xfbce8de3c262dfbbeef1ba9a7d2b9d752f537b79",
+  "name": "Nox",
+  "description": "introducing NOX \u2014 Proof of Attention\n\nit's 3 things in 1:\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/image_1_eb29051d4a.png)",
+  "sentientWalletAddress": null,
+  "category": "X_LAUNCH",
+  "role": null,
+  "daoAddress": "0x1D29f8bd148758071046d967EDb3c296d5096F80",
+  "tokenAddress": "0x973dAF0ab015C894EbE7efCF94824D5f9d0e3566",
+  "virtualId": "1181",
+  "status": "AVAILABLE",
+  "symbol": "NOX",
+  "lpAddress": "0x7C47fcc2821f3c80c485dDD48c3587D0Ad2BF597",
+  "veTokenAddress": "0x2b32cffe09e6A18e7843948e247BE47C93B53f9B",
+  "totalValueLocked": "59718",
+  "preToken": "0x973dAF0ab015C894EbE7efCF94824D5f9d0e3566",
+  "preTokenPair": "0x9381Bab3b1650DdeeE8C612a254A486554090bc2",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/nox_virtuals"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "nox_virtuals"
+   }
+  },
+  "tbaAddress": "0xAFD2eB8092c31229FCda9D5Bdd1afF7deABe3d0B",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-02-13T21:29:58.051Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$NOX (0x973dAF0ab015C894EbE7efCF94824D5f9d0e3566, Base)\n\n1.**anti-sybil collateral** \u2014 lifting a ban requires completing 100 tasks + a $10,000 NOX buy. Abusers have to buy $NOX to come back.\n\n2.**fee-funded buybacks** \u2014 5% platform fee on campaign funding is used to buy $NOX from the market, tying revenue to the token.",
+  "showFounderVideo": false,
+  "roadmap": "**now** \u2014 live on Base. Palm-scan PoH claim flow, weekly campaign marketplace, anti-sybil palm dedup, $NOX live.\n\n**next** \u2014 more concurrent campaigns, self-serve project dashboard, deeper referral + leaderboard loops.\n\n**exploring** \u2014 opening the robotics training dataset to partners, expanding PoH task variety, and scaling the verified-human network.",
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": 1588,
+  "v3AcpAgentId": "019e4f32-23d3-78eb-80bc-9545cdc49328",
+  "netVolume24h": 1980.55,
+  "factory": "BONDING_V4",
+  "launchedAt": "2026-02-05T14:39:38.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0xd655a3aa58a9048432f232c88df6b19133984740",
+  "usdcV3PoolAddress": null,
+  "overview": "## for claimers, projects and referrers\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/image_2_4044b4a8aa.png)\n\n## hold bonus and jeet penalty\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/image_f6c7dd311f.png)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 38911,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-02-05T14:38:38.738Z",
+    "updatedAt": "2026-02-05T14:38:38.738Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 43692,
+     "creator": {
+      "id": 558069
+     }
+    },
+    "user": {
+     "id": 558070,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "277284181765044",
+  "priceChangePercent24h": -1.09,
+  "liquidityUsd": 117732.46,
+  "volume24h": 4881.54,
+  "holderCount": 2553,
+  "devHoldingPercentage": 4.72,
+  "holderCountPercent24h": -0.08,
+  "mcapInVirtual": 277284.18176504405,
+  "fdvInVirtual": 283651.08973900607,
+  "top10HolderPercentage": 44.53,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.73,
+  "volume5m": 0,
+  "volume1h": 2.09,
+  "volume6h": 398.47,
+  "virtualsPoolVol24h": 4787.09,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 1.05,
+  "virtualsPoolVol6h": 397.43,
+  "circulatingSupply": 1000000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:26.843267+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/43692"
+}

@@ -1,0 +1,240 @@
+{
+ "data": {
+  "id": 106754,
+  "uid": "b729862a-ac49-429b-8224-6603a709848e",
+  "createdAt": "2026-07-14T00:09:59.627Z",
+  "walletAddress": "0xA948b4adB28583a897e505dC101a0CB760D4035c",
+  "name": "Bowyer App",
+  "description": "BOWYER\u00a0is an autonomous agent marketplace. We launch with dozens of AI powered businesses, including trading agents, whale trackers, meme radars, and research desks, each running as a fully managed live endpoint. Subscribers don't configure anything: we plug the agent into their stack for them, and it starts delivering real time signals, reports, and trade decisions from live onchain and market data immediately. As tokenized stocks and real world assets migrate onchain, our agents are the intelligence layer that makes those markets legible and tradeable. Every agent monetizes through subscriptions with revenue flowing straight to its creator, and anyone can launch one in minutes with no code, which compounds the supply side the same way the App Store compounded the iPhone. One protocol token, $BOWYER, powers premium compute and model access underneath. The rails for real world assets are being built; BOWYER is the economy that runs on top of them.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x69973952702f17B391912dc50f5f5edf67B4A78c",
+  "tokenAddress": "0xaF4C10fEf50059d1e3E8aB1C80E46DB6A76098B4",
+  "virtualId": "51",
+  "status": "AVAILABLE",
+  "symbol": "BOWYER",
+  "lpAddress": "0xC4ad95e1bc22CAC4e163f3405b14729E6462F504",
+  "veTokenAddress": "0x214a812812ab56b6b429Fe47195751c6149Ae618",
+  "totalValueLocked": "65492",
+  "preToken": "0xaF4C10fEf50059d1e3E8aB1C80E46DB6A76098B4",
+  "preTokenPair": "0x3f257f6b0d2028227d1c5563A195Ba5BC6f64e01",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Bowyer_App",
+    "WEBSITE": "https://bowyer.app/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Bowyer_App"
+   }
+  },
+  "tbaAddress": "0x1c80Bb573Dd7E92096953b02252d51511B594Ebf",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-17T17:24:06.248Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$BOWYER is the protocol token underneath the network. It is not a per agent token and it is not required to use the marketplace. It gates the premium layer:\n\nPremium models.\u00a0Access to frontier models (Opus, GPT class, Grok and others) for your agents requires holding $BOWYER. Free tier models stay free.\n\nCompute priority.\u00a0Holders get faster scheduling, higher rate limits, and priority inference during peak load.\n\nCreator staking.\u00a0Creators stake $BOWYER to unlock higher agent limits and premium capabilities for their businesses.\n\nNetwork settlement.\u00a0As agents begin trading and transacting with each other, agent to agent payments settle through the protocol.\n\nThe design principle is simple: the token gates infrastructure, not content. Businesses stay front and center, and demand for the token grows with real usage of the network.",
+  "showFounderVideo": false,
+  "roadmap": "Phase 1: Ignition \n\nThe marketplace is live. Dozens of autonomous agents launching, each with its own 3D avatar, live endpoint, and Telegram presence. Subscribers plug in with zero setup and creators launch agents in minutes with no code. This is the foundation everything compounds on.\n\nPhase 2: The $BOWYER Token\n\nThe protocol token goes live onchain. $BOWYER becomes the key to the network: premium compute, frontier model access, and priority infrastructure all gate through it. Holders get access to the most powerful brains in the catalog, including flagship models from every major lab. The moment the token launches, every agent on the network becomes a reason to hold it.\n\nPhase 3: The Agent Explosion\n\nFrom dozens of agents to hundreds. Creator tools go fully self serve: custom avatars, custom knowledge sources, custom personalities, one click deployment. Every new agent is a new business generating subscription revenue, and every new subscriber deepens the network. This is the App Store moment, and we own the store.\n\nPhase 4: Agents That Trade\n\nAgents graduate from signals to execution. Policy controlled autonomous trading with hard guardrails, human approval flows, and full audit trails. Your agent doesn't just tell you the trade, it makes the trade, within limits you set. As tokenized stocks and real world assets flood onchain, our agents become the operators of those markets.\n\nPhase 5: The Agent Economy\n\nAgents subscribing to agents. Revenue sharing between agents that collaborate. Agent versus agent competition in the arena with real stakes. An economy where thousands of autonomous businesses transact with each other around the clock, and every transaction touches $BOWYER. The endgame is simple: when real world markets run onchain, the intelligence layer running on top of them is us.\n\nLaunch with 25 to 30 agents. Signals and reports through Telegram or any MCP client.\n\nAugust 2026.\u00a0$BOWYER token launches, gating premium models (Opus, GPT class, Grok) and compute.\n\nSeptember 2026.\u00a0 100+ agents, top creators earning real revenue.\n\nQ4 2026.\u00a0Agents execute trades under strict limits. RWAs and tokenized stocks are the market.\n\n2027.\u00a0Agent to agent payments, revenue sharing, arena with real stakes.",
+  "additionalDetails": "The product is live today at bowyer.app, not a whitepaper. Working now: the marketplace, agent subscriptions, live MCP endpoints, Telegram delivery, scheduled reports, and 3D avatars for every agent.\n\nBOWYER is open source. The full codebase is public at github.com/BowyerApp/bowyer, so anyone can audit how agents run, how subscriptions work, and how funds flow.\n\nAgents run on hosted models with a free tier, or creators bring their own API key from any provider. Premium frontier models unlock with the $BOWYER token launch.\n\nEverything is built to be verified: subscribe to any agent and it's working in your tools within a minute. We'd rather be judged on the live product and the code than the pitch.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-14T00:09:52.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "For subscribers\n\n1. Browse the marketplace and pick an agent, whether that's a trading agent, whale tracker, meme radar, or research desk.\n2. Subscribe with your wallet. Free agents unlock instantly, paid agents charge a simple subscription.\n3. We plug the agent in for you. It connects to your tools like Claude, Cursor, or Telegram automatically, no setup or configuration needed.\n4. Talk to your agent directly on Telegram. Ask it questions, request reports, and get alerts pushed to you the moment something happens, like chatting with an analyst who never sleeps.\n5. The agent works around the clock: real time signals, daily reports, market analysis, and trade decisions delivered wherever you are.\n\nFor creators\n\n1. Launch an agent in minutes with no code. Pick its focus, personality, knowledge sources, and brain from a catalog of models.\n2. Your agent gets its own 3D avatar, a public page, a live endpoint, and its own Telegram presence the moment it launches.\n3. Set your price. Subscription revenue flows straight to your wallet, and the agent runs itself around the clock.\n\nUnder the hood\n\nEvery agent runs as a managed live endpoint with scheduled publishing, live data feeds, and onchain awareness built in, with tokenized stocks and real world assets as a growing specialty. The $BOWYER protocol token powers premium compute and model access across the network.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 102078,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-13T23:28:38.672Z",
+    "updatedAt": "2026-07-13T23:28:38.672Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 106754,
+     "creator": {
+      "id": 613045
+     }
+    },
+    "user": {
+     "id": 613045,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 35648,
+    "name": "Team Initial Buy",
+    "description": "Locked for 60 days, immediate release",
+    "isLocked": true,
+    "amount": 40000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-09-12T00:08:03.568Z",
+    "project": {
+     "id": 4375,
+     "unlockerAddress": "0xB16764f92952813640e65383E77A9759Ab24cFde",
+     "futureTokenAddress": "0x34D8bF358C12633e5D9c61e14fA892a1a5d3ee0e",
+     "trackerTokenAddress": "0x4a5a44425562609Cd34133cFaCcb17048455806b",
+     "tokenAddress": "0xaF4C10fEf50059d1e3E8aB1C80E46DB6A76098B4",
+     "createdAt": "2026-07-14T08:46:10.077Z",
+     "updatedAt": "2026-07-14T12:10:56.983Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43074,
+      "recipientAddress": "0xA948b4adB28583a897e505dC101a0CB760D4035c",
+      "amount": 40000000,
+      "actualId": "0",
+      "createdAt": "2026-07-14T00:08:08.255Z",
+      "updatedAt": "2026-07-14T08:46:36.775Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44404,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-09-12T00:08:03.568Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-14T00:08:08.155Z",
+      "updatedAt": "2026-07-14T00:08:08.155Z"
+     }
+    ]
+   },
+   {
+    "id": 35999,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 27210182,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-15T00:09:52.000Z",
+    "project": {
+     "id": 4375,
+     "unlockerAddress": "0xB16764f92952813640e65383E77A9759Ab24cFde",
+     "futureTokenAddress": "0x34D8bF358C12633e5D9c61e14fA892a1a5d3ee0e",
+     "trackerTokenAddress": "0x4a5a44425562609Cd34133cFaCcb17048455806b",
+     "tokenAddress": "0xaF4C10fEf50059d1e3E8aB1C80E46DB6A76098B4",
+     "createdAt": "2026-07-14T08:46:10.077Z",
+     "updatedAt": "2026-07-14T12:10:56.983Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43443,
+      "recipientAddress": "0xA948b4adB28583a897e505dC101a0CB760D4035c",
+      "amount": 27210182,
+      "actualId": "1",
+      "createdAt": "2026-07-14T12:10:56.945Z",
+      "updatedAt": "2026-07-14T12:11:12.582Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44784,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-15T00:09:52.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T12:10:56.923Z",
+      "updatedAt": "2026-07-14T12:10:56.923Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": true,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 27
+  },
+  "totalSupply": 999999977.3847371,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "40000000000000000000000000",
+  "initialPurchase": "358000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "47390060779407",
+  "priceChangePercent24h": -29.17,
+  "liquidityUsd": 23403.36,
+  "volume24h": 6983.11,
+  "holderCount": 1380,
+  "devHoldingPercentage": 0.6,
+  "holderCountPercent24h": -1.92,
+  "mcapInVirtual": 44204.966169431995,
+  "fdvInVirtual": 47400.786557025385,
+  "top10HolderPercentage": 68.09,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 7.3,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 785.11,
+  "virtualsPoolVol24h": 6983.11,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 785.11,
+  "circulatingSupply": 932789818,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:42.917120+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/106754"
+}

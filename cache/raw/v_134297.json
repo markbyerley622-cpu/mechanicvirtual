@@ -1,0 +1,141 @@
+{
+ "data": {
+  "id": 134297,
+  "uid": "f5b3a9d6-3803-46ee-b745-cccc6ea62e8b",
+  "createdAt": "2026-08-15T18:45:45.296Z",
+  "walletAddress": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328",
+  "name": "OmniHood.Market by Virtuals",
+  "description": "\ud83d\ude80 Introducing OmniHood\n\nThe fastest way to move across chains.\n\nOmniHood simplifies cross-chain swaps, letting you bridge assets between Robinhood Chain, Solana, Base, Ethereum, and more\u2014all from one seamless interface. No complicated bridges, no wrapped assets, just fast and secure transactions.\n\n\u26a1 One-tap cross-chain swaps\n\ud83c\udf10 Multi-chain support\n\ud83d\udd12 Secure & seamless experience\n\ud83d\ude80 Built for the next generation of DeFi users",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "OMHD",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x19300a92CDE66B35296bDF4daE6d1559ebe7b947",
+  "preTokenPair": "0xfA02318940b78f0d2d12A0f033C573d46A801c43",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/0mniMarketHood",
+    "WEBSITE": "http://omni-hood.xyz/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "0mniMarketHood"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Token Utility (OMHD)\nThe OMNIMARKET token powers the OmniHood ecosystem and is designed to support long-term platform growth.\nUtilities include:\nReduced fees for swaps and platform services.\nGovernance voting on ecosystem proposals and future upgrades.\nStaking rewards for long-term supporters.\nAccess to premium features and advanced routing tools.\nCommunity incentives, campaigns, and ecosystem rewards.\nFuture integrations with partner applications across supported blockchains.\nAs the OmniHood ecosystem expands, OMHD is intended to become the core utility asset connecting users, liquidity, and cross-chain infrastructure.",
+  "showFounderVideo": false,
+  "roadmap": "Roadmap\nPhase 1 \u2014 Foundation\nLaunch OmniHood platform\nRobinhood Chain integration\nInitial cross-chain swap support\nCommunity building\nPhase 2 \u2014 Expansion\nBase integration\nEthereum integration\nSolana integration\nFaster routing engine\nImproved user interface\nPhase 3 \u2014 Ecosystem\nAdditional blockchain support\nCross-chain liquidity optimization\nAPI & SDK for developers\nStrategic ecosystem partnerships\nPhase 4 \u2014 Future\nAdvanced routing algorithm\nMobile application\nDAO governance\nGlobal ecosystem expansion",
+  "additionalDetails": "Additional Details\nOmniHood is a next-generation cross-chain infrastructure designed to make moving digital assets between blockchains simple, fast, and secure.\nInstead of relying on complicated bridge processes, OmniHood provides a seamless experience through intelligent routing technology that helps users swap assets across multiple ecosystems from a single interface.\nThe protocol focuses on:\nFast execution\nLow-friction user experience\nMulti-chain interoperability\nSecure transactions\nScalable infrastructure for future blockchain integrations",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T18:45:40.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328",
+  "usdcV3PoolAddress": null,
+  "overview": "How It Works\n\nConnect Your Wallet\nConnect your preferred wallet on Robinhood Chain or any supported network.\nChoose Your Assets\nSelect the token you want to swap and choose the destination chain and asset.\nSmart Cross-Chain Routing\nOmniHood automatically finds the most efficient route, removing the complexity of traditional bridges and minimizing unnecessary steps.\nConfirm & Execute\nApprove the transaction once. OmniHood handles the routing, execution, and settlement behind the scenes.\nReceive Your Tokens\nYour assets arrive directly on the destination chain, ready to use in seconds.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129694,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T18:42:00.390Z",
+    "updatedAt": "2026-08-15T18:42:00.390Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134297,
+     "creator": {
+      "id": 626950
+     }
+    },
+    "user": {
+     "id": 626950,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/0mniMarketHood"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "0mniMarketHood"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x7c9BA0F75ab3583844DAA07ebBe3d90BfF171328",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8500000000002",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9509.8,
+  "volume24h": 553.81,
+  "holderCount": 3,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8500.000000002,
+  "fdvInVirtual": 8500.000000002,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 553.81,
+  "virtualsPoolVol24h": 553.81,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 553.81,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:11.567147+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134297"
+}

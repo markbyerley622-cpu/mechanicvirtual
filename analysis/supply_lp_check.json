@@ -1,0 +1,25 @@
+{
+  "REPPO": {
+    "virtual_id": 41356,
+    "app_url": "https://app.virtuals.io/virtuals/41356",
+    "token": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+    "lp_or_pair": "0x357C620F454f3b37a67e0231255b479654778580",
+    "note": "BONDING_V2 + Genesis",
+    "erc20_total_supply": 1000000000.0,
+    "lp_holds_agent_token": 0.0,
+    "lp_holds_virtual": 0.0,
+    "lp_token_total_supply": null
+  },
+  "HALO": {
+    "virtual_id": 130418,
+    "app_url": "https://app.virtuals.io/virtuals/130418",
+    "token": "0xbbd27C575fB0e113219D610cc787B02Eeff71d42",
+    "lp_or_pair": "0x85900924bD09898C73EF8B931691D069a943e54A",
+    "note": "ERC20_PRO, declared-only vesting",
+    "erc20_total_supply": 1000000000.0,
+    "lp_holds_agent_token": 9872209.846114913,
+    "lp_holds_virtual": 835679.1568046628,
+    "lp_token_total_supply": 2872281.3232690142,
+    "lp_held_by_burn_dead": 0.0
+  }
+}

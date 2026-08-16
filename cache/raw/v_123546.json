@@ -1,0 +1,324 @@
+{
+ "data": {
+  "id": 123546,
+  "uid": "20e4a47a-67fc-4c7d-bbac-5ace105e7de5",
+  "createdAt": "2026-07-28T05:56:07.504Z",
+  "walletAddress": "0x4D8190aa71A16D0DB9f89367A5d35438519333b0",
+  "name": "Nakama Health by Virtuals",
+  "description": "Traditional health insurance keeps plans, reserves, and decisions inside closed systems. Nakama is building the onchain health insurance layer: organizations launch tailored, funded plans; members claim privately; AI lowers operating costs; reserves and payouts are verifiable; and approved excess capital can earn yield. $NAKAMA coordinates the people, agents, and capital growing these plans into an open global insurance network.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x414Cb394F06e1b7142D92875CBF2A5ccADeE7660",
+  "tokenAddress": "0x2e098dC880E3c63B057E6ee83dC9Ef6945F7E370",
+  "virtualId": "76",
+  "status": "AVAILABLE",
+  "symbol": "NAKAMA",
+  "lpAddress": "0x81D268D21cb450BC7d3ADF05cFC48E209D7e4041",
+  "veTokenAddress": "0x10FbE7b617eC1eEb68Fe9BDfdF2cE89DD9EF76Ba",
+  "totalValueLocked": null,
+  "preToken": "0x2e098dC880E3c63B057E6ee83dC9Ef6945F7E370",
+  "preTokenPair": "0xFA94b5e86cc5B4E87e62012bCe72D40568784889",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/nakama_health/status/2081758115222159723",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2081755680919457792/vid/avc1/1920x1080/uL2Iz3Uvre0F4LNo.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2081755680919457792/img/KoJfh42IUn6gB8IW.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/nakama_health",
+    "WEBSITE": "https://nakama.health"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "nakama_health"
+   }
+  },
+  "tbaAddress": "0x5A7B73604afDe376D639B382EE9A964063B6cb8f",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-29T15:35:15.021Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$NAKAMA helps transform Nakama from a product operated by one company into an insurance network built and improved by many participants. It supports capital formation, network coordination, contributor incentives, and operator accountability.\n\nThrough ACF, part of the token supply is progressively converted into USDC as the project reaches higher valuations. This gives Nakama growth capital for product development, operations, ecosystem expansion, and sponsored health plans.\n\nHolders can help shape policy standards, agent upgrades, grants, treasury priorities, and the direction of the network. Builders, researchers, operators, and other contributors can earn $NAKAMA for useful, verifiable work. As the network matures, qualified operators and evaluators can lock tokens behind their service commitments, creating a portable reputation and accountability layer for the people and agents running Nakama.",
+  "showFounderVideo": false,
+  "roadmap": "Day Zero puts the first Nakama health insurance layer onchain through Virtuals Protocol on Robinhood Chain. Nakama begins with trusted web3 teams and globally distributed communities because they already coordinate people and capital online and can adopt the model early.\n\nDuring the first 90 days, Nakama will operate funded plans end to end, from enrollment and reserve management to claims, decisions, payments, and transparent reporting. ACF progressively converts part of the token allocation into USDC as the project grows, providing capital to improve the platform, expand operations, and sponsor new plans.\n\nNext, Nakama will turn what works into reusable policies, software, APIs, and a network of qualified operators, evaluators, care partners, and capital providers. Licensed insurance and reinsurance partners will expand plan sizes, locations, and supported risks. Over time, regulated capital providers will be able to supply underwriting capacity and earn from premiums and reserve yield.\n\nThe destination is an open global market where organizations can launch programmable health insurance, members can carry protection across traditional boundaries, and capital can support health risk transparently onchain.",
+  "additionalDetails": "Nakama began with a question founder Marino Sabijan repeatedly encountered as a physician: why is financial help during a health crisis still difficult to understand, slow to arrive, and impossible to verify? He has spent two years turning that problem into a working product. Nakama\u2019s earlier chapter reached more than 3,000 users, hundreds have joined the waitlist, and the core plan creation, member, agent, claims, and payment journeys are working.\n\nNakama\u2019s main advantage is not simply putting insurance records onchain. It combines customizable plans, sponsored or shared funding, private claims, AI-assisted administration, transparent reserves, programmable payments, and productive capital in one system. This can lower operating costs, give organizations greater control, and make smaller or more specialized plans economically possible.\n\nNakama earns through plan launches, recurring administration, software, and agent operations. As the network matures, revenue can expand into licensed underwriting infrastructure, reserve management, reinsurance coordination, and capital-market services.\n\nRobinhood Chain provides the open financial and RWA infrastructure for reserves, yield strategies, and programmable settlement. Virtuals provides tokenization, Automated Capital Formation, agent distribution, and ecosystem coordination. The planned one-billion-token supply allocates 50% to liquidity, 25% to ACF, and 25% to the vested team allocation.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-29T15:30:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x40Ea824C927AEA56aA8BB436fF0bf54D34B55Eba",
+  "overview": "Nakama starts with the people an organization wants to protect, rather than forcing them into a fixed insurance product. The organizer defines who is covered, which acute health events qualify, the dates, limits, and funding model. A plan can be fully sponsored, jointly funded, or member-funded. Its required claims reserve is secured in stable value before coverage begins, while approved capital above the required liquidity threshold can earn yield through selected stablecoin or RWA strategies.\n\nMembers see their coverage clearly and submit claims privately. The Nakama Operator checks the policy, gathers missing information, and processes straightforward claims within pre-approved limits. Qualified people handle larger decisions, exceptions, and appeals. The chain records the plan\u2019s rules, reserves, yield, and settlements, while personal health information remains private.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 118917,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-27T06:52:30.432Z",
+    "updatedAt": "2026-07-28T03:15:37.898Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 123546,
+     "creator": {
+      "id": 623179
+     }
+    },
+    "user": {
+     "id": 623179,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/nakama_health"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "nakama_health"
+      }
+     },
+     "bio": "Traditional health insurance keeps plans, reserves, and decisions inside closed systems. Nakama is building the onchain health insurance layer: organizations launch tailored, funded plans; members claim privately; AI lowers operating costs; reserves and payouts are verifiable; and approved excess capital can earn yield. $NAKAMA coordinates the people, agents, and capital growing these plans into an open global insurance network.",
+     "avatar": {
+      "id": 135859,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/nakama_pfp_1024_padded_3fb2069c16.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 118918,
+    "isAccepted": true,
+    "title": "Marino Sabijan, MD (Founder)",
+    "createdAt": "2026-07-27T06:52:46.799Z",
+    "updatedAt": "2026-07-28T06:01:10.238Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 123546,
+     "creator": {
+      "id": 623179
+     }
+    },
+    "user": {
+     "id": 622794,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/marinosabijan",
+       "TWITTER": "https://x.com/dr_sabijan",
+       "TELEGRAM": "https://t.me/dr_sabijan"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "marinosabijan",
+       "TWITTER": "dr_sabijan",
+       "TELEGRAM": "dr_sabijan"
+      }
+     },
+     "bio": "Marino \u0160abijan, MD, is a medical doctor, published neuroscience researcher, and hands-on AI product builder working across healthcare, software, and onchain systems. Over eight years, he has shipped 30+ product and technology projects across mental health, cardiovascular care, medical devices, and AI, with products reaching 20,000+ downloads. As founder of Nakama Health, he leads the product, clinical model, protocol design, and vision for a global onchain health insurance layer.",
+     "avatar": {
+      "id": 134985,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/IMG_0152_1_76392e981e.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 119623,
+    "isAccepted": true,
+    "title": "Whale Coin Talk (Co-Founder)",
+    "createdAt": "2026-07-28T03:15:37.923Z",
+    "updatedAt": "2026-07-28T06:02:02.321Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 123546,
+     "creator": {
+      "id": 623179
+     }
+    },
+    "user": {
+     "id": 623573,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/WhaleCoinTalk"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "WhaleCoinTalk"
+      }
+     },
+     "bio": "IYKYK.",
+     "avatar": {
+      "id": 135809,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/a_Vl18iwc_400x400_6b4bc1ba8a.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 48568,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-29T15:30:00.000Z",
+    "project": {
+     "id": 8626,
+     "unlockerAddress": "0x79eF3628FAb8212B9607Ea5Db080929b316C33f2",
+     "futureTokenAddress": "0x01e0363545C7738c8Fe02c58b40fd904f6A0c47b",
+     "trackerTokenAddress": "0x02C1ebe112A04351Bd268aFe963f4856317Be031",
+     "tokenAddress": "0x2e098dC880E3c63B057E6ee83dC9Ef6945F7E370",
+     "createdAt": "2026-07-29T15:31:29.964Z",
+     "updatedAt": "2026-07-30T14:15:23.419Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 56315,
+      "recipientAddress": "0x4D8190aa71A16D0DB9f89367A5d35438519333b0",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-28T03:34:19.541Z",
+      "updatedAt": "2026-07-29T15:31:45.475Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 57866,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-29T15:30:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-28T03:34:19.500Z",
+      "updatedAt": "2026-07-28T03:34:19.500Z"
+     }
+    ]
+   },
+   {
+    "id": 49864,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 169646160,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-30T15:30:00.000Z",
+    "project": {
+     "id": 8626,
+     "unlockerAddress": "0x79eF3628FAb8212B9607Ea5Db080929b316C33f2",
+     "futureTokenAddress": "0x01e0363545C7738c8Fe02c58b40fd904f6A0c47b",
+     "trackerTokenAddress": "0x02C1ebe112A04351Bd268aFe963f4856317Be031",
+     "tokenAddress": "0x2e098dC880E3c63B057E6ee83dC9Ef6945F7E370",
+     "createdAt": "2026-07-29T15:31:29.964Z",
+     "updatedAt": "2026-07-30T14:15:23.419Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 57645,
+      "recipientAddress": "0x4D8190aa71A16D0DB9f89367A5d35438519333b0",
+      "amount": 169646160,
+      "actualId": "1",
+      "createdAt": "2026-07-30T14:15:23.371Z",
+      "updatedAt": "2026-07-30T14:15:29.521Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 59197,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-30T15:30:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-30T14:15:23.351Z",
+      "updatedAt": "2026-07-30T14:15:23.351Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 75
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "55551588718315",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 18462.44,
+  "volume24h": 0.02,
+  "holderCount": 104,
+  "devHoldingPercentage": 0.02,
+  "holderCountPercent24h": 1.96,
+  "mcapInVirtual": 32239.57783077479,
+  "fdvInVirtual": 55555.15887183149,
+  "top10HolderPercentage": 99.63,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0.02,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 580353840,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:37.442961+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/123546"
+}

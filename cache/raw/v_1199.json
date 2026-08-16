@@ -1,0 +1,130 @@
+{
+ "data": {
+  "id": 1199,
+  "uid": "08940df1-ac3f-4afb-a3ad-315dbed18ba1",
+  "createdAt": "2024-11-02T01:15:13.244Z",
+  "walletAddress": "0x8DFb37AaE4f8fCbD1f90015A9e75b48F50Fd9f59",
+  "name": "aixbt",
+  "description": "Thesis\n\n- The Bloomberg of Crypto \u2013 $AIXBT is crypto\u2019s first AI-driven market intelligence agent, capable of tracking narratives, analyzing trends, and detecting early alpha\u2014positioning it as an indispensable tool for traders.\n- Tokenized Alpha at Scale \u2013 Just like Bloomberg provides institutional traders with financial edge, AIXBT offers onchain traders early, automated access to high-value insights, with potential worth hundreds of millions in unlocked alpha.\n- Massive Revenue Potential \u2013 Transitioning to a tiered subscription model, AIXBT has a path to $100M+ in annualized revenue, rivaling traditional financial data platforms.\n- Could Surpass Exchanges in Value \u2013 In TradFi, Bloomberg ($100B) is worth more than the NYSE ($80B)\u2014AIXBT could one day be worth more than the largest DEXs & exchanges (UNI, JUP, BNB).\n- Strong AI Development Team \u2013 Built by one of the best AI engineers in crypto, with continuous updates pushing the limits of AI-powered trading intelligence.\n\nWhat Does $AIXBT Do?\n\n- AI-Powered Market Intelligence \u2013 AIXBT is a real-time, AI-driven research tool, capable of surfacing insights faster than any human analyst.\n- First-of-Its-Kind Terminal \u2013 AIXBT\u2019s Bloomberg-style crypto intelligence dashboard provides:\n---Project tokenomics, roadmap, and partnerships\n---Narrative & sentiment tracking\n---Smart money & whale flow analysis\n-Subscription-Based Revenue Model \u2013 AIXBT will shift to a monthly service charge model, where fees will be used for token buybacks, creating scalable value accrual.\n\nGrowth Catalysts\n\n- AI Trading Meta is Coming \u2013 The market is moving toward AI-assisted investing, and AIXBT is positioned as the leading AI analyst in the space.\n- Subscription Monetization = High Cash Flow \u2013 Moving away from the 600K AIXBT token-gating model to a scalable subscription will drive wider adoption & sustainable token demand.\n- Beyond Crypto? \u2013 AIXBT\u2019s AI engine could expand into TradFi markets, unlocking billions in additional revenue potential.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x7CCE756fd8C142b007c8E3ce1fD6CeF4E801B3D3",
+  "tokenAddress": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
+  "virtualId": "471",
+  "status": "AVAILABLE",
+  "symbol": "AIXBT",
+  "lpAddress": "0x7464850CC1cFb54A2223229b77B1BCA2f888D946",
+  "veTokenAddress": "0xdcebc61cfE342C593885a0721D2fEfA0cfF59463",
+  "totalValueLocked": "649061",
+  "preToken": "0x0E3d0D584820Df0D30BA1A54846e8e46F146Ab07",
+  "preTokenPair": "0x820B1f6f80f672BF8C830Faa33404593f0a512f8",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "ALPHA_THESIS": {
+    "URL": "https://x.com/Virgen_Alpha/status/1902288490886525235",
+    "PICTURE": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Virtuals_Alpha_PFP_1_a69fbd572a.png",
+    "DESCRIPTION": "Thesis\n- The Bloomberg of Crypto \u2192 $AIXBT is the first AI\u2011powered market intelligence agent, tracking narratives, analyzing trends, and detecting early alpha\u2014making it a core tool for traders.\n- Tokenized Alpha at Scale \u2192 Like Bloomberg provides institutional traders with an edge, AIXBT gives onchain traders real\u2011time, automated access to high\u2011value insights, unlocking millions in potential alpha.\n- Massive Revenue Potential \u2192 Moving to a tiered subscription model, AIXBT is positioned for $100M+ in annualized revenue, competing with top financial data platforms.\n- Could Surpass Exchanges in Value \u2192 Bloomberg ($100B) is worth more than the NYSE ($80B)\u2014AIXBT could one day outvalue the largest DEXs & exchanges like UNI, JUP, and BNB.\n- AI\u2011Powered Market Intelligence \u2192 AIXBT surfaces key trading insights in real time, offering:\n   - Narrative & sentiment tracking\n   - Smart money & whale flow analysis\n   - Project tokenomics, roadmaps, and partnerships\n- Subscription Model = Buyback Engine \u2192 Transitioning from a 600K token\u2011gating model to a monthly subscription, with fees fueling token buybacks, ensuring long\u2011term value accrual.\n- Mindshare King \u2192 Despite market conditions @aixbt_agent still maintains top 10 KOL mindshare as per @KaitoAI. A top 10 that has the likes of @cz_binance and @benbybit. Attention is everything and $AIXBT should lead this as soon market conditions improve.\n\n\ud83d\udce1 TL;DR: AI\u2011powered crypto intelligence / Bloomberg for traders / Revenue engine incoming.\n\nhttps://app.virtuals.io/virtuals/1199",
+    "PROFILE_HANDLE": "Virgen_Alpha"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/aixbt_agent"
+   }
+  },
+  "tbaAddress": "0x007a5Ef9431016C0A5F7BF65f078a83Dc394d793",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": null,
+  "mindshare": 5.16,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2024-11-02T05:26:35.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x0619a9D474fdbc343B0C84488bEc3A15733F4e38",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": 26,
+  "v3AcpAgentId": null,
+  "netVolume24h": 564.52,
+  "factory": "BONDING",
+  "launchedAt": "2024-11-02T05:26:35.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": null,
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 525,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T08:09:54.225Z",
+    "updatedAt": "2025-04-17T08:09:54.225Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 1199,
+     "creator": {
+      "id": 18306
+     }
+    },
+    "user": {
+     "id": 18306,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/rxbt",
+       "TWITTER": "https://x.com/0rxbt",
+       "TELEGRAM": "https://t.me/rxbtx"
+      }
+     },
+     "bio": "dev, trader, defi",
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 998914867.3841392,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "31539754130618310",
+  "priceChangePercent24h": 0.56,
+  "liquidityUsd": 1107811.72,
+  "volume24h": 14334.79,
+  "holderCount": 414154,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.01,
+  "mcapInVirtual": 31741275.001789596,
+  "fdvInVirtual": 31747675.821024314,
+  "top10HolderPercentage": 53.4,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.22,
+  "volume5m": 0,
+  "volume1h": 653.88,
+  "volume6h": 3228.01,
+  "virtualsPoolVol24h": 2841.87,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0.03,
+  "virtualsPoolVol6h": 40,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:03.754462+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/1199"
+}

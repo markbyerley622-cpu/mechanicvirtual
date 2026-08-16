@@ -1,0 +1,502 @@
+{
+ "data": {
+  "id": 23397,
+  "uid": "4eed3d29-8b05-44d7-b644-fa376f8a3698",
+  "createdAt": "2025-05-11T15:58:12.273Z",
+  "walletAddress": "0x831A97E402955EFB4C72E96B80490A4E45a1D02c",
+  "name": "Capminal",
+  "description": "Capminal is set to revolutionize DeFi with its cutting-edge AI Terminal while Captain Dackie is a part of Capminal, the smart AI Agent active on social platforms. Register an account on Capminal now and unlock the ability to trade simply by tagging Captain Dackie on X or Farcaster. \n\nThe $CAP token is the backbone of Capminal, capturing all the value the platform creates. This is a game-changing opportunity\u2014you won\u2019t want to miss out on what could be the next big thing in DeFAI sector!",
+  "sentientWalletAddress": "0xCbeC73646426b0DaB8fff2178a79C63d474D7fBc",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0xA5eF49F9C07916fA607E5FF73A26D69064448a8d",
+  "tokenAddress": "0xbfa733702305280F066D470afDFA784fA70e2649",
+  "virtualId": "981",
+  "status": "AVAILABLE",
+  "symbol": "CAP",
+  "lpAddress": "0xC19fb7AF58B67a072Ce23362c2fb1d61ebE6d4CA",
+  "veTokenAddress": "0xcf7A093eD17AF34480DE308E91ACB9C35Ab41e3C",
+  "totalValueLocked": "93340",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/capminal/status/1970843234797801651",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1970843171023433728/vid/avc1/1280x720/gfcxEDSNFnAy8_xe.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1970843171023433728/img/ELm5kOOoRgYZXM4i.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/capminal",
+    "WEBSITE": "https://capminal.ai/"
+   }
+  },
+  "tbaAddress": "0x7875b61CDC539ce0c96b80a607030383522f31D5",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-05-23T16:01:12.726Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0xFf66dff30A8ddda7E1E11541D21e8ecCAc026973",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": "0xeE2AA22CE46ae1D2cBB2f98705f682b499ec9886",
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": 1924,
+  "v3AcpAgentId": "019f428d-f3da-73ab-8568-78e3fc4ec8ed",
+  "netVolume24h": -1635.35,
+  "factory": "BONDING",
+  "launchedAt": "2025-05-23T16:01:12.726Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "# Capminal Introduction\n\n**Capminal** is set to revolutionize DeFi with its cutting-edge AI Terminal while **Captain Dackie** is a part of Capminal, the smart AI Agent active on social platforms. Register an account on Capminal now and unlock the ability to trade simply by tagging Captain Dackie on X or Farcaster. This is a game-changing opportunity\u2014you won\u2019t want to miss out on what could be the next big thing in DeFAI sector!\n\nWith Capminal, you can trade smarter and win bigger. Our platform offers:\n\n* Gas-free model\n* Lightning-fast swaps via Capminal or via tag Captain Dackie on socials\n* Secure portfolio control\n* Seamless token deployment via Clanker\n* Real-time DeFi insights built on n8n automation flow.\n\n**Our socials:**\n\n* Website: [https://capminal.ai](https://capminal.ai)\n* Capminal X: [https://x.com/capminal](https://x.com/capminal)\n* AI Agent X: [https://x.com/captain\\_dackie](https://x.com/captain_dackie)\n* Warpcast: [https://warpcast.com/capminal.eth](https://warpcast.com/capminal.eth)\n* Whitepaper: [https://capminal.gitbook.io/docs](https://capminal.gitbook.io/docs)\n* Link3: [https://link3.to/capminal](https://link3.to/capminal)\n* Discord: [https://discord.gg/dackieofficial](https://discord.gg/dackieofficial)\n\n# Distribution\n\n## **$CAP Token**\n\n**Launch:** May 22th, 2025 on Virtuals Genesis Launches | **Supply:** 1B tokens (fixed)\n\n* 37.5% Public Launch\n* 12.5% DEX Listing (10-year liquidity lock)\n* 3% VIRTUAL Stakers and Yappers, 100% 1-month cliff followed by immediate unlocks\n* 2% CAP Points, 100% 1-month cliff followed by immediate unlocks\n* 2% DACKIE Premium, 100% 1-month cliff followed by immediate unlocks\n* 5% CEX Liquidity, 100% 2-month cliff followed by immediate unlocks\n* 3% Marketing (KOL & Media)\n* 50% 1-month cliff followed by immediate unlocks\n* 50% 12-week unlocks\n* 15% Team Reserve, 100% 3-month cliff followed by 6-month unlocks\n* 15% DAO Treasury, 100% 6-month cliff followed by 6-month unlocks\n\n# **Token Utility**\n\n* Monthly buyback and burn of CAP using trading fees and Clanker UI fees.\n* Main payment token within the Capminal ecosystem:\n\n1. VIP subscriptions to reduced trading fees.\n2. Future services payment (To be updated soon).\n\n* Holding to receive airdrops from partner projects.\n* CAP will be fully supported by DackieSwap Yield Farming.\n* Governance.\n\n# Where does Capminal's revenue come from?\n\nCapminal generates income from two main sources:\n\n* **SWAP FEE:** Capminal charges a **0.5%** swap fee for each SWAP transaction based on volume. We will begin applying a swap fee reduction model based on subscription once the product has passed the alpha stage and successful TGE.\n* **TRADING FEE via Clanker model:** When deploying a token via Capminal, it will add LP 1% on Uniswap with a 1% trading fee. The fee structure is as follows: Creator: 60%, Capminal: **20%**, Clanker Team: 20%.\n\n> *\u201cImaging if we have $1,000,000 volume trading, there will be $5,000 income for Capminal. if we have a token deployed via Capminal and has $1,000,000 volume trading, there will be $5,000 (trading fee) + $2,000 (Clanker UI fee) income for Capminal\"*\n\n# Users and Community Metrics\n\nIn just 15 days since our launch, Capminal has achieved impressive user and community metrics:\n\n* 150 active users\n* $52,200 trading volume\n* 21 deployed tokens\n* 90,210 Discord members (leverage Dackie resouces to build a strong base of early supporters for Capminal from the beginning)\n* 23,433 subscribers of telegram channel (leverage Dackie resouces to build a strong base of early supporters for Capminal from the beginning)\n* 5,604 followers on Capminal and Captain Dackie's X account\n\n# Product Features\n\n## 1. AI Terminal: Capminal\n\n* **TRANSFER**: Instantly send tokens to any wallet with a simple command. No more manual approvals or confirmation pop-ups\u2014just type your instruction and let the AI Agent handle everything securely and automatically.\n* **MULTISEND**: Capminal also supports the multi-send feature via the command below. This is a useful tool for distributing tokens to the community, whether for rewards or airdrops.\n* **SWAP**: Effortlessly swap any supported tokens within your wallet by typing your swap command. All transactions are executed by the AI Agent\u2014skip the hassle of approvals and confirmations.\n* **DEPLOY TOKEN**: Instantly deploy your own token in seconds using Capminal, integrated with Clanker for token deployment. Just type your deployment command\u2014no coding, no complex setup, no approvals required.\n* **CAP POINTS AND REFERRALS**: Earn points by swapping on Capminal. Boost your CAP Points through referrals. Each referral with a swap volume greater than 10 USD will increase your boosted percentage by 1%, up to a maximum of 20%. The rules are simple: 1 USD \\= 1 CAP Points + x% boosted (maximum 20%). ETH/WETH is not calculated in CAP Points.\n\n## 2. AI Agent: Captain Dackie\n\n* **TAG TO ACTION**: After signing in with your X account on Capminal, you can tag @captain\\_dackie on X to execute DeFi actions automatically within 15 seconds. For tokens launched via Clanker, tagging Captain Dackie also boosts your token\u2019s visibility and community engagement 1.\n* **MARKET INSIGHTS**: Captain Dackie is integrated with reputable and fast information sources on Base and Superchain to continuously deliver the latest market insights to the community, that built based on n8n automation flow.\n\n# Technology Highlights\n\n## 1. Smart Wallet\n\n* Social Login & Smart Wallet Capminal integrates with Privy.io for social login service and Coinbase Smart Wallet for wallet infrastructure. Your Smart Wallet will be securely deployed automatically following the ERC-4337 Account Abstraction standard.\n\n## 2. Gas Sponsorship via Paymaster\n\n* You don't need to pay any ETH as gas, Capminal sponsors gas fees for transactions via Coinbase Paymaster. Gas-sponsored transaction types include all SWAP, DEPLOY, TRANSFER and MULTISEND transactions for DACKIE, USDC, VIRTUAL, and CLANKER.\n\n# Product Roadmap\n\n## Quarter 1, 2025\n\n* [x] Comprehensive implementation of the Capminal platform\n* [x] Establishment of official social media presence\n* [x] Formation and cultivation of a vibrant user community.\n\n## Quarter 2, 2025\n\n* [x] Development of scalable Capminal infrastructure\n* [x] Public launch of the Capminal platform\n* [x] Introduction of referrals program and CAP Points incentive system.\n* [x] Release Multisend Feature\n* [ ] **TGE on Virtual Genesis**\n\n## Quarter 3, 2025\n\n* [ ] Release client Farcaster.\n* [ ] Releasing advanced onchain query capabilities\n* [ ] Integration of multisend transaction functionality\n* [ ] Rollout of limit order trading mechanisms\n* [ ] Releasing copy trading features\n\n## Quarter 4, 2025\n\n* [ ] Support multichain trading\n* [ ] Onboarding more Superchain\n* [ ] Rollout of bridging assets across Superchain\n* [ ] Releasing AI-driven trading signals.\n\n# About Dackie Labs\n\nDackie Labs is an anonymous group with three years of experience in the crypto industry. Our team is youthful, resilient, and deeply passionate about the crypto market. We are dedicated to continuous learning and strive to deliver valuable products that cater to the needs of our community. One of our core interests is developing AI Agents, as we firmly believe they will play a transformative role in the future of web3 and decentralized communities.\n\n> *\u201cAs a full-stack developer with 11+ years of experience and 4 years in the crypto space, I\u2019m committed to Optimism\u2019s growth and the \u201cimpact \\= profit\u201d vision. Currently building on the Superchain, especially Base, I focus on sustainable ecosystem development, strategic governance, and pioneering new technologies.One of my core interests is developing AI Agents, as I firmly believe they will play a transformative role in the future of web3 and decentralized communities. By integrating AI Agents with onchain infrastructure, I aim to empower users, automate complex processes, and unlock new forms of value creation across the Superchain ecosystem.\"*\n\n*AndreaPN | Dackie Founder*\n\n* [https://github.com/andreapn](https://github.com/andreapn)\n* [https://x.com/andreapn\\_](https://x.com/andreapn_)\n* [https://warpcast.com/andreapn.eth](https://warpcast.com/andreapn.eth)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 17521,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2025-05-11T15:58:12.483Z",
+    "updatedAt": "2025-06-21T16:12:57.138Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 23397,
+     "creator": {
+      "id": 269024
+     }
+    },
+    "user": {
+     "id": 269024,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/andreapn",
+       "TWITTER": "https://x.com/AndreaPN",
+       "TELEGRAM": "https://t.me/andreapn_dackielabs"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "AndreaPN"
+      }
+     },
+     "bio": "Building Capminal, DackieSwap, DackieVerse\r\n\r\nDM for work https://t.me/andreapn_dackielabs\r\nCapminal: https://link3.to/capminal\r\n\r\nAs a full-stack developer with 11+ years experience and 4 years in crypto space,  I'm committed to Optimism's growth and the 'impact=profit' vision. Currently building on the Superchain, I focus on sustainable ecosystem development and strategic governance.  \r\n\r\nIf you believe in building a stronger Optimism ecosystem, consider delegating your $OP voting power to me.  \r\n\r\nhttps://vote.optimism.io/delegates/andreapn.eth",
+     "avatar": {
+      "id": 38444,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/avtcap08_7063f9f9e4.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 18728,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-05-16T09:57:19.978Z",
+    "updatedAt": "2025-06-21T16:12:57.154Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 23397,
+     "creator": {
+      "id": 269024
+     }
+    },
+    "user": {
+     "id": 304921,
+     "socials": {
+      "VERIFIED_LINKS": {},
+      "VERIFIED_USERNAMES": {}
+     },
+     "bio": "Ambassador at Dackie| Work as Researcher and Trader | My Warpcast: https://warpcast.com/tonydackie.eth",
+     "avatar": {
+      "id": 27470,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/avt001_2df32337e6.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 18767,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-05-16T13:45:28.246Z",
+    "updatedAt": "2025-06-21T16:12:57.173Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 23397,
+     "creator": {
+      "id": 269024
+     }
+    },
+    "user": {
+     "id": 306104,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/kokocodes"
+      }
+     },
+     "bio": "Ecosystem growth strategist @base in Africa | I build Families | Cofounder @baseafricaa | building @EverybNeedsBase | Spacehost |Workshop| @base KOL | Advisor\ud83c\udf33",
+     "avatar": {
+      "id": 27581,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/IMG_3104_9f3ecf143a.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 18770,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-05-16T13:52:17.703Z",
+    "updatedAt": "2025-06-21T16:12:57.123Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 23397,
+     "creator": {
+      "id": 269024
+     }
+    },
+    "user": {
+     "id": 120978,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/AzFlin"
+      }
+     },
+     "bio": "farmer, dev, and degen \ud83e\uddd9 // founder @daosdotworld // \ud83c\udd70\ufe0f\ud83c\udd71\ufe0f\u00a9\ufe0f (Always Be Coding)",
+     "avatar": {
+      "id": 27674,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/azflin_pfp_4ba06fee5a.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 28118,
+    "isAccepted": true,
+    "title": "Strategic Partnerships Lead",
+    "createdAt": "2025-06-21T16:12:57.190Z",
+    "updatedAt": "2025-06-21T16:13:25.551Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 23397,
+     "creator": {
+      "id": 269024
+     }
+    },
+    "user": {
+     "id": 402479,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/dustinverse"
+      }
+     },
+     "bio": "Strategic Partnerships Lead  @DackieVerse and @capminal and @DackieSwap \r\n\r\nDM for work https://t.me/dustindang\r\nDackieSwap: https://link3.to/dackieswap\r\nDackieverse: link3.to/dackie_official\r\nCapminal: https://link3.to/capminal",
+     "avatar": {
+      "id": 43389,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/evx_I_Rol7_400x400_1_8fd21faa5a.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 553,
+    "name": "Marketing (KOL & Media)",
+    "description": "Marketing (KOL & Media)",
+    "isLocked": true,
+    "amount": 10000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-09-01T00:00:00.000Z",
+    "project": {
+     "id": 25,
+     "unlockerAddress": "0x749431B7C6Ef1F011107a9Fa4725A14FB36BB09B",
+     "futureTokenAddress": "0x6f772b6bA4BDCF4b1A2127eF0Fe0bE99205aC8E7",
+     "trackerTokenAddress": "0xF1ABF9122414EC5Bc7E938E321ACd0471961F56B",
+     "tokenAddress": "0xbfa733702305280F066D470afDFA784fA70e2649",
+     "createdAt": "2025-05-23T16:04:52.730Z",
+     "updatedAt": "2025-05-23T16:05:32.131Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 8195,
+      "recipientAddress": "0x085ccCd6AaA2F22078dC64303D7a4B8B07D5b49D",
+      "amount": 10000000,
+      "actualId": "15",
+      "createdAt": "2025-06-08T03:33:50.090Z",
+      "updatedAt": "2025-06-08T03:33:58.847Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 8426,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-01T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-06-08T03:33:50.043Z",
+      "updatedAt": "2025-06-08T03:33:50.043Z"
+     }
+    ]
+   },
+   {
+    "id": 1453,
+    "name": "VIRTUAL Stakers and Yappers",
+    "description": "VIRTUAL Stakers and Yappers",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-09-01T00:00:00.000Z",
+    "project": {
+     "id": 25,
+     "unlockerAddress": "0x749431B7C6Ef1F011107a9Fa4725A14FB36BB09B",
+     "futureTokenAddress": "0x6f772b6bA4BDCF4b1A2127eF0Fe0bE99205aC8E7",
+     "trackerTokenAddress": "0xF1ABF9122414EC5Bc7E938E321ACd0471961F56B",
+     "tokenAddress": "0xbfa733702305280F066D470afDFA784fA70e2649",
+     "createdAt": "2025-05-23T16:04:52.730Z",
+     "updatedAt": "2025-05-23T16:05:32.131Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 8191,
+      "recipientAddress": "0xa3689Fb0383561A44817748737B4Bc6940AAFaCe",
+      "amount": 30000000,
+      "actualId": "12",
+      "createdAt": "2025-06-08T03:21:53.377Z",
+      "updatedAt": "2025-06-08T03:21:57.822Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 8422,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-01T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-06-08T03:21:53.341Z",
+      "updatedAt": "2025-06-08T03:21:53.341Z"
+     }
+    ]
+   },
+   {
+    "id": 1464,
+    "name": "CAP Points",
+    "description": "CAP Points",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-09-01T00:00:00.000Z",
+    "project": {
+     "id": 25,
+     "unlockerAddress": "0x749431B7C6Ef1F011107a9Fa4725A14FB36BB09B",
+     "futureTokenAddress": "0x6f772b6bA4BDCF4b1A2127eF0Fe0bE99205aC8E7",
+     "trackerTokenAddress": "0xF1ABF9122414EC5Bc7E938E321ACd0471961F56B",
+     "tokenAddress": "0xbfa733702305280F066D470afDFA784fA70e2649",
+     "createdAt": "2025-05-23T16:04:52.730Z",
+     "updatedAt": "2025-05-23T16:05:32.131Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 8193,
+      "recipientAddress": "0x2c67Ff55Fe5171bBE1d5007480b637aF2f2A342E",
+      "amount": 30000000,
+      "actualId": "13",
+      "createdAt": "2025-06-08T03:31:11.759Z",
+      "updatedAt": "2025-06-08T03:31:16.155Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 8424,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-01T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-06-08T03:31:11.637Z",
+      "updatedAt": "2025-06-08T03:31:11.637Z"
+     }
+    ]
+   },
+   {
+    "id": 1465,
+    "name": "DACKIE Premium",
+    "description": "DACKIE Premium",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-09-01T00:00:00.000Z",
+    "project": {
+     "id": 25,
+     "unlockerAddress": "0x749431B7C6Ef1F011107a9Fa4725A14FB36BB09B",
+     "futureTokenAddress": "0x6f772b6bA4BDCF4b1A2127eF0Fe0bE99205aC8E7",
+     "trackerTokenAddress": "0xF1ABF9122414EC5Bc7E938E321ACd0471961F56B",
+     "tokenAddress": "0xbfa733702305280F066D470afDFA784fA70e2649",
+     "createdAt": "2025-05-23T16:04:52.730Z",
+     "updatedAt": "2025-05-23T16:05:32.131Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 8194,
+      "recipientAddress": "0x06083870461fb1bFD52eB1CC2D3c3b00bF4aCb9d",
+      "amount": 30000000,
+      "actualId": "14",
+      "createdAt": "2025-06-08T03:32:28.420Z",
+      "updatedAt": "2025-06-08T03:32:33.286Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 8425,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-01T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-06-08T03:32:28.383Z",
+      "updatedAt": "2025-06-08T03:32:28.383Z"
+     }
+    ]
+   },
+   {
+    "id": 4678,
+    "name": "Burned",
+    "description": "Burned",
+    "isLocked": true,
+    "amount": 400000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-09-01T00:00:00.000Z",
+    "project": {
+     "id": 25,
+     "unlockerAddress": "0x749431B7C6Ef1F011107a9Fa4725A14FB36BB09B",
+     "futureTokenAddress": "0x6f772b6bA4BDCF4b1A2127eF0Fe0bE99205aC8E7",
+     "trackerTokenAddress": "0xF1ABF9122414EC5Bc7E938E321ACd0471961F56B",
+     "tokenAddress": "0xbfa733702305280F066D470afDFA784fA70e2649",
+     "createdAt": "2025-05-23T16:04:52.730Z",
+     "updatedAt": "2025-05-23T16:05:32.131Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 8197,
+      "recipientAddress": "0x81F7cA6AF86D1CA6335E44A2C28bC88807491415",
+      "amount": 400000000,
+      "actualId": "16",
+      "createdAt": "2025-06-08T03:42:15.136Z",
+      "updatedAt": "2025-06-08T03:42:23.931Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 8428,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-01T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-06-08T03:42:15.111Z",
+      "updatedAt": "2025-06-08T03:42:15.111Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1211506076421188",
+  "priceChangePercent24h": 10.96,
+  "liquidityUsd": 114328,
+  "volume24h": 6755.01,
+  "holderCount": 13365,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.01,
+  "mcapInVirtual": 723914.5494551841,
+  "fdvInVirtual": 1211506.076421188,
+  "top10HolderPercentage": 55.15,
+  "priceChangePercent5m": -0.64,
+  "priceChangePercent1h": -0.26,
+  "priceChangePercent6h": -1.03,
+  "volume5m": 21.67,
+  "volume1h": 106.3,
+  "volume6h": 537.83,
+  "virtualsPoolVol24h": 6513.01,
+  "virtualsPoolVol5m": 21.67,
+  "virtualsPoolVol1h": 92.7,
+  "virtualsPoolVol6h": 498.89,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:51.103774+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/23397"
+}

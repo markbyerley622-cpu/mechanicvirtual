@@ -1,0 +1,249 @@
+{
+ "data": {
+  "id": 80805,
+  "uid": "9c319da0-ab92-4ad4-a7ae-12a776dd911b",
+  "createdAt": "2026-05-28T17:47:48.284Z",
+  "walletAddress": "0xCefDbAF8f9A38f485ef8ecF7e518e762Ee4Cb38A",
+  "name": "bunnyOS",
+  "description": "bunnyOS is a small-model agent and inference platform designed to make efficient AI agents useful in everyday life. At the center of bunnyOS is Bunny, your general AI agent. Bunny can assist with tasks, record meetings, remember information, use apps, and act as your personal assistant.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_07_08_08_59_51_1199b2e6e1.jpg)\n\nBunny is powered by bunnyCompute, a decentralized inference network built for efficient small language models. Together, bunnyOS gives users a simple way to use AI agents while providing the infrastructure needed to power them at scale.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xDbDa123Ce28B8c81B3e0A54723611Ce8487e956e",
+  "tokenAddress": "0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B",
+  "virtualId": "1222",
+  "status": "AVAILABLE",
+  "symbol": "OS",
+  "lpAddress": "0x525A1f4DB6384434A9C9d413C6D86eBbF432a47b",
+  "veTokenAddress": "0x2dF4dA5c4245229EDf881fa550D4fb327214F8F8",
+  "totalValueLocked": "36340",
+  "preToken": "0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B",
+  "preTokenPair": "0x6490c141FEAB1A6E60127138E175965b32b15329",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/adamwebthree/status/2060048056314380372",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2060047178140368896/vid/avc1/1280x720/oU9Q7ekqUwvoudf3.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2060047178140368896/img/_uREYphHwU8jGFWM.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/adamwebthree",
+    "WEBSITE": "https://bunnyos.ai/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "adamwebthree"
+   }
+  },
+  "tbaAddress": "0x4DB5656c63C9636FA4022D86b13A43DB658A6023",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-06-07T00:28:29.872Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$OS represents service capacity within the bunnyOS network.\n\nUsers acquire and stake $OS to access a continuous allocation of carrots, the usage credits that power bunnyOS. Carrots can be used for inference, agent tasks, apps, data, and other services across the ecosystem.\n\nThis creates a capacity-based model similar to pre-purchasing access to the network. Instead of paying separately for every service, users stake $OS to receive carrots and use them across bunnyOS.\n\nAs more people use Bunny, apps, and network services, more carrots are consumed. Increased demand for carrots increases the demand for service capacity, creating greater utility for $OS.\n\n**Stake $OS \u2192 Earn Carrots \u2192 Use Services \u2192 Carrot Demand Grows \u2192 $OS Capacity Becomes More Valuable**\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_07_05_22_20_47_ef1d742e3b.jpg)",
+  "showFounderVideo": false,
+  "roadmap": "Our roadmap is centered around three priorities: growing bunny usage, scaling the network, and building an ecosystem around Bunny. We intend to expand bunny beyond software through robotics and dedicated hardware. Our goal is to make Bunny accessible wherever users are, from their computers and phones to physical companions and devices.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -923.27,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-05-28T17:47:43.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x4909BD0bE39E7E5D5aa31df132eF75A6a49FCdb0",
+  "overview": "bunnyOS brings agents, apps, and inference together in one platform.\n\nUsers interact with Bunny, a general AI agent that can remember context, perform tasks, record meetings, and use apps on their behalf. Bunny is built on a small-model optimised agent harness designed to help efficient language models reason, use tools, and complete multi-step tasks.\n\nWhen Bunny or an app needs intelligence, requests can be processed through bunnyCompute, our decentralized inference network. Compute providers contribute available resources to run small language models and earn carrots in return.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_07_08_09_01_14_9bdb0cdb7d.jpg)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 76090,
+    "isAccepted": true,
+    "title": "lead contributor",
+    "createdAt": "2026-05-28T12:34:12.098Z",
+    "updatedAt": "2026-05-28T17:20:47.433Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 80805,
+     "creator": {
+      "id": 590010
+     }
+    },
+    "user": {
+     "id": 590010,
+     "socials": null,
+     "bio": "",
+     "avatar": {
+      "id": 92963,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Bunny_OS_Logo_14_f8b3f252d1.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 24227,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-05-29T17:45:42.000Z",
+    "project": {
+     "id": 2374,
+     "unlockerAddress": "0x0C5fb08e094E14902ADa9e136246Ec0a97bD0dB0",
+     "futureTokenAddress": "0xb506C95c58267AaE437B83Fc940223EC24F28699",
+     "trackerTokenAddress": "0x9e212f136Bb71CCDa8bC4BFd528cF52Ee39974C4",
+     "tokenAddress": "0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B",
+     "createdAt": "2026-05-29T05:48:56.399Z",
+     "updatedAt": "2026-06-05T06:02:34.654Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32592,
+      "recipientAddress": "0xCefDbAF8f9A38f485ef8ecF7e518e762Ee4Cb38A",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-05-28T12:36:17.465Z",
+      "updatedAt": "2026-05-29T05:49:10.910Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32712,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-05-29T17:45:42.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T12:36:17.444Z",
+      "updatedAt": "2026-05-28T17:31:50.027Z"
+     }
+    ]
+   },
+   {
+    "id": 24311,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 70355,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-08-29T17:47:43.000Z",
+    "project": {
+     "id": 2374,
+     "unlockerAddress": "0x0C5fb08e094E14902ADa9e136246Ec0a97bD0dB0",
+     "futureTokenAddress": "0xb506C95c58267AaE437B83Fc940223EC24F28699",
+     "trackerTokenAddress": "0x9e212f136Bb71CCDa8bC4BFd528cF52Ee39974C4",
+     "tokenAddress": "0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B",
+     "createdAt": "2026-05-29T05:48:56.399Z",
+     "updatedAt": "2026-06-05T06:02:34.654Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32700,
+      "recipientAddress": "0xCefDbAF8f9A38f485ef8ecF7e518e762Ee4Cb38A",
+      "amount": 70355,
+      "actualId": "1",
+      "createdAt": "2026-05-29T05:48:43.036Z",
+      "updatedAt": "2026-05-29T05:49:10.921Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32829,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-08-29T17:47:43.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-29T05:48:43.019Z",
+      "updatedAt": "2026-05-29T05:48:43.019Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": true,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 13
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "100000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "386932848121885",
+  "priceChangePercent24h": 28.6,
+  "liquidityUsd": 45100.2,
+  "volume24h": 3042.34,
+  "holderCount": 923,
+  "devHoldingPercentage": 0.72,
+  "holderCountPercent24h": 0.22,
+  "mcapInVirtual": 290172.41343088413,
+  "fdvInVirtual": 386932.848121885,
+  "top10HolderPercentage": 81.2,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -3.21,
+  "priceChangePercent6h": 16.94,
+  "volume5m": 81.51,
+  "volume1h": 215.86,
+  "volume6h": 2139.91,
+  "virtualsPoolVol24h": 3041.64,
+  "virtualsPoolVol5m": 81.51,
+  "virtualsPoolVol1h": 215.86,
+  "virtualsPoolVol6h": 2139.23,
+  "circulatingSupply": 749929645,
+  "isDelegatedOwner": false
+ }
+}

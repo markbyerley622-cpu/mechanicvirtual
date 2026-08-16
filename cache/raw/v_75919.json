@@ -1,0 +1,393 @@
+{
+ "data": {
+  "id": 75919,
+  "uid": "9b2cc101-219e-4ff0-bc9a-cb352a45cf3f",
+  "createdAt": "2026-05-11T03:22:30.428Z",
+  "walletAddress": "0x7D2f221D51B504B070Fa505E86C9840C947aa1e8",
+  "name": "XMAQUINA",
+  "description": "Robotics is becoming the next trillion-dollar asset class, yet access remains concentrated within institutions, private capital, and closed networks.\n\nXMAQUINA is designed to address this structural gap. It introduces governance-led infrastructure that enables broader participation in the robotics capital markets, aligning capital formation with transparent, onchain coordination.\n\nThrough its integrated ecosystem, XMAQUINA facilitates exposure to the real-world automation economy while maintaining disciplined capital allocation and long-term alignment.\n\nHumanoid robotics represents a generational shift in industrial capability. XMAQUINA exists to make that shift accessible within a credible and durable market framework.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": "0x940a319b75861014a220d9c6c144d108552b089b",
+  "virtualId": null,
+  "status": "AVAILABLE",
+  "symbol": "DEUS",
+  "lpAddress": "0x3E97c5EC8c73e7d566aCA606472141a9b9a8C1Fa",
+  "veTokenAddress": null,
+  "totalValueLocked": "603202",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/xmaquina/status/2048688725442597049",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2048688660820975616/vid/avc1/1280x720/5WHXCWwhs1aB2T7v.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2048688660820975616/img/MtW56sPZObs9vn6G.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/xmaquina"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "xmaquina"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": "0x940A319B75861014A220D9c6c144d108552B089B",
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xa3Ac486CDEFA1044a9488c09276542B0Dcea360D",
+  "isDevCommitted": false,
+  "tokenUtility": "1. Treasury Exposure\n2. Governance\n3. Value Distribution\n4. RCM Protocol Integration\n5. DAO Spinouts",
+  "showFounderVideo": false,
+  "roadmap": "**XMAQUINA\u2019s Roadmap:**\n[https://www.xmaquina.io/road-map](https://www.xmaquina.io/road-map)",
+  "additionalDetails": "## **DEUS Token Utility**\n\n**1. Treasury Exposure**\n\nDEUS provides access to a high-conviction portfolio of the world\u2019s leading robotics companies. These opportunities are typically gated to insiders, but now accessible through the DAO.\n\n**2. Governance**\n\nHolders use DEUS to vote on treasury strategy, portfolio updates, and protocol development. This gives the community direct control over XMAQUINA\u2019s direction.\n\n**3. Value Distribution**\n\nHolders govern how value generated across the ecosystem is allocated. This includes revenue from protocol fees, DAO incubations, and exits. Proposals can direct this value toward buybacks, staking rewards, or acquiring assets.\n\n**4. RCM Protocol Integration**\n\nEvery asset listed through the Robotics Capital Markets protocol is paired against DEUS, creating constant demand. Protocol fees flow back to the DAO.\n\n**5. DAO Spinouts**\n\nIncubations like Robotico expand the ecosystem and integrate DEUS to unlock new layers of utility. The DAO retains significant stakes in these companies, giving DEUS holders exposure to long-term upside as they scale.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 1749.4,
+  "factory": "ERC20_PRO",
+  "launchedAt": "2026-05-27T13:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "# **Inside the XMAQUINA Ecosystem**\n\nSince early 2024, XMAQUINA has been building at the intersection of robotics and crypto, well before it became a trend. As one of the first projects in this category, the DAO holds a clear first-mover advantage, with an established contributor network, institutional backing, and a growing portfolio of top-tier robotics companies.\n\nThe DAO has raised over $10 million across five sold-out public auctions. Venture funds and individual contributors participated on equal terms, with no preferential access. To date, the DAO has secured positions in Apptronik, Figure AI, 1X Technologies, Agility Robotics, Neura Robotics and Sanctuary AI. Treasury deployment is ongoing, with additional opportunities under review as the portfolio continues to grow. All treasury activity, proposals, and performance data are publicly accessible at [dao.xmaquina.io](http://dao.xmaquina.io)\ufffc&nbsp;\n\nTo expand its impact, XMAQUINA is launching the **Robotics Capital Markets (RCM) Protocol**, new infrastructure that breaks open the private robotics market and brings it onchain.\n\nRCM brings highly sought-after private robotics companies, once illiquid and closed to the public, onchain as permissionless tokens tradable 24/7. The protocol generates trading fees for the DAO, which can be used to acquire additional assets and grow the treasury. Future upgrades may introduce perpetuals and prediction markets to enable deeper access and insight into the robotics economy.\n\nThe ecosystem is also supported by DEUS Labs, XMAQUINA\u2019s in-house development studio. Its first incubation, [Robotico](https://robotico.market/), is building the intelligence layer for the humanoid robotics market. Think of it as a CoinMarketCap for humanoids, with deeper research and analytics. Robotico is the first of many DAO-powered spinouts designed to strengthen the ecosystem, expand visibility, and make the DAO a significant stakeholder in more of the companies building the humanoid age.\n\nXMAQUINA is backed by leading funds including Borderless Capital, Moonrock Capital, MH Ventures, and Generative Ventures, alongside a [world-class lineup of strategic advisors](https://www.xmaquina.io/blog/the-voices-behind-the-daos-scoring-committee).\n\nWhat began as an open experiment is now a full-stack decentralized ecosystem, designed to unlock the robotics economy at scale.",
+  "metadata": null,
+  "launchParams": {
+   "submittedAt": "2026-04-15T15:28:02.964Z",
+   "launchTxHash": "0xe3d8d91e7521678c99c58d7441f4807a1cb1645638acc36e3f48ef4d59c414c5",
+   "launchedOnChainAt": "2026-05-27T13:23:37.529Z",
+   "bizNotificationSent": true,
+   "bizNotificationSentAt": "2026-05-27T12:00:11.875Z"
+  },
+  "projectMembers": [
+   {
+    "id": 71184,
+    "isAccepted": true,
+    "title": "XMAQUINA Foundation",
+    "createdAt": "2026-05-11T03:22:30.703Z",
+    "updatedAt": "2026-05-12T02:43:28.391Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 75919,
+     "creator": {
+      "id": 587389
+     }
+    },
+    "user": {
+     "id": 587389,
+     "socials": null,
+     "bio": "XMAQUINA Foundation Member",
+     "avatar": {
+      "id": 88926,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/XMAQ_b8b6a23135.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 71322,
+    "isAccepted": true,
+    "title": "Co-founder & CEO",
+    "createdAt": "2026-05-12T02:17:40.803Z",
+    "updatedAt": "2026-05-12T02:27:13.604Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 75919,
+     "creator": {
+      "id": 587389
+     }
+    },
+    "user": {
+     "id": 544304,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/ZolKilla"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "ZolKilla"
+      }
+     },
+     "bio": "Mauricio leads XMAQUINA with a clear mission: to open access to the robotics capital markets and make one of the most transformative opportunities of our time available to all. He holds a Master\u2019s in International Business and brings a strong background in blockchain, robotics, and strategic growth.\r\n\r\nBefore founding XMAQUINA, Mauricio played a key role in expanding some of the industry\u2019s leading ecosystems, including Cosmos, Ripple, and peaq.\r\n\r\nAs CEO, Mauricio is responsible for driving the DAO\u2019s long-term vision and operational execution. He oversees the development of XMAQUINA\u2019s decentralized governance systems, leads growth initiatives across the ecosystem, and ensures alignment between DEUS token holders, the protocol, and its mission to build an open and accessible robot economy.",
+     "avatar": {
+      "id": 88898,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Screenshot_2026_05_11_at_12_02_37_08eccfa09e.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 71323,
+    "isAccepted": true,
+    "title": "Co-founder & CMO",
+    "createdAt": "2026-05-12T02:18:08.348Z",
+    "updatedAt": "2026-05-12T02:26:27.835Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 75919,
+     "creator": {
+      "id": 587389
+     }
+    },
+    "user": {
+     "id": 587477,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/dharmafibot"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "dharmafibot"
+      }
+     },
+     "bio": "Jessica leads marketing and communications at XMAQUINA, where she drives the company\u2019s narrative, brand strategy, and global visibility. With over a decade of experience in content marketing, SEO, and storytelling, she brings sharp creative direction and strategic clarity to every campaign.\r\n\r\nBefore entering Web3, Jessica led marketing teams in the pharmaceutical and education industries, building high-impact campaigns in competitive and regulated environments.\r\n\r\nAt XMAQUINA, she has shaped the brand from the ground up. Her work has helped position the project as a standout in the robotics space, ensuring the mission resonates with builders, contributors, and the broader robotics industry.",
+     "avatar": {
+      "id": 88924,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Screenshot_2026_05_11_at_19_37_02_efa7f9f5f1.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 71324,
+    "isAccepted": true,
+    "title": "Co-founder & CPO",
+    "createdAt": "2026-05-12T02:18:31.462Z",
+    "updatedAt": "2026-05-12T06:09:28.521Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 75919,
+     "creator": {
+      "id": 587389
+     }
+    },
+    "user": {
+     "id": 587446,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/xmercuryone",
+       "TWITTER": "https://x.com/xmercury_one"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "xmercuryone",
+       "TWITTER": "xmercury_one"
+      }
+     },
+     "bio": "Mercury One leads product strategy at XMAQUINA, bringing over 20 years of experience across product management, design, and web-based services. \r\n\r\nHe has a proven track record of building and scaling products, with products reaching 200M users globally. His previous roles include Vice President of Product Management and Chief Product Officer. \r\n\r\nAt XMAQUINA, Mercury drives humanoid robotics research and product development, ensuring that everything built is technically robust, market-ready, and aligned with the DAO\u2019s strategic vision and stakeholder expectations.\r\n\r\nHe was also the creative person behind the Humanoid Cards (humanoid.cards), the official trading cards collection of XMAQUINA.",
+     "avatar": {
+      "id": 88886,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/D_Bsnl_DL_400x400_5e15f6818e.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 71325,
+    "isAccepted": true,
+    "title": "CTO",
+    "createdAt": "2026-05-12T02:18:54.934Z",
+    "updatedAt": "2026-05-12T21:30:02.698Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 75919,
+     "creator": {
+      "id": 587389
+     }
+    },
+    "user": {
+     "id": 587455,
+     "socials": {
+      "VERIFIED_LINKS": {},
+      "VERIFIED_USERNAMES": {}
+     },
+     "bio": "Bedrock leads technology at Xmaquina DAO, bringing more than 7 years experience in smart contracts and blockchain to the table. ",
+     "avatar": {
+      "id": 88903,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Bedrock_d9da3359b3.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 22295,
+    "name": "DEUS Development Lab",
+    "description": "Allocated to the DAO\u2019s internal innovation hub incubating robotics and Web3 ventures, enabling DAO-backed spin-outs that expand ecosystem reach and DEUS utility.",
+    "isLocked": false,
+    "amount": 75000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22296,
+    "name": "Genesis Auctions",
+    "description": "Allocated to the community through the Genesis auction process, establishing initial governance participation and seeding the DAO treasury.",
+    "isLocked": false,
+    "amount": 232400000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22297,
+    "name": "DAO Treasury",
+    "description": "Reserved for long-term capital allocation under DAO governance. Deployment requires approved governance proposals.",
+    "isLocked": false,
+    "amount": 300000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22298,
+    "name": "RCM Protocol",
+    "description": "Allocated to fund development, legal structuring, and expansion of the Robotics Capital Markets (RCM) Protocol.",
+    "isLocked": false,
+    "amount": 20000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22299,
+    "name": "Liquidity & Ecosystem Growth",
+    "description": "Allocated for exchange listings, market-making, liquidity provisioning, and targeted ecosystem growth initiatives.",
+    "isLocked": false,
+    "amount": 82600000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22300,
+    "name": "Strategic Contributor Fundraise",
+    "description": "Allocated to strategic contributors who participated in the early fundraising round supporting initial DAO and infrastructure development.",
+    "isLocked": false,
+    "amount": 80000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22301,
+    "name": "Advisors",
+    "description": "Allocated to advisors providing strategic guidance and ecosystem support to the DAO.",
+    "isLocked": false,
+    "amount": 10000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22302,
+    "name": "Core contributors",
+    "description": "Allocated to founding builders and core developers responsible for protocol development and transition to decentralized governance.",
+    "isLocked": false,
+    "amount": 125000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 22303,
+    "name": "Foundation",
+    "description": "Allocated to the foundation entity supporting operational execution, service providers, and ecosystem coordination under DAO oversight.",
+    "isLocked": false,
+    "amount": 75000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "41566693104880946",
+  "priceChangePercent24h": -0.01,
+  "liquidityUsd": 815705.53,
+  "volume24h": 43435.32,
+  "holderCount": 3742,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.03,
+  "mcapInVirtual": 22113728.83403468,
+  "fdvInVirtual": 41566693.104880944,
+  "top10HolderPercentage": 89.77,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -2.01,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 1962.74,
+  "virtualsPoolVol24h": 27734.81,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 677.76,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:58.275664+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/75919"
+}

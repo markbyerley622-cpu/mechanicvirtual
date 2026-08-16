@@ -1,0 +1,131 @@
+{
+ "data": {
+  "id": 15734,
+  "uid": "86cc31e1-0a87-430f-84de-b8f5696e0a4c",
+  "createdAt": "2024-12-23T10:10:08.571Z",
+  "walletAddress": "0x090cFf46Ed8655673Ef8605126e757EEFB90db7b",
+  "name": "S.A.N.T.A by Virtuals",
+  "description": "S.A.N.T.A. = Swarm of Autonomous Networked Task Agents\n",
+  "sentientWalletAddress": "0x609B654eb6664A2e7b005f7dc79D6af0Cf9c954f",
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0x0F474301A9E1cf96c6A48a8b88724Cb4c90E85FE",
+  "tokenAddress": "0x815269D17C10f0F3dF7249370E0c1B9efe781aa8",
+  "virtualId": "730",
+  "status": "AVAILABLE",
+  "symbol": "SANTA",
+  "lpAddress": "0xc5D0305435B1389EdAe6babd9260b1a5c19f1606",
+  "veTokenAddress": "0xC2142B089C88aa8810B6d6E30F6D1BeaBf7b15d4",
+  "totalValueLocked": "78068",
+  "preToken": "0xF6f3236aDAbb420832DD9331ba74d3B8EEE90bD2",
+  "preTokenPair": "0x6e5711019E81e7b6EdE53d29aA6AcDcFF6593f44",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "TWITTER": "https://x.com/santavirtuals",
+   "TELEGRAM": "",
+   "USER_LINKS": {
+    "TWITTER": "https://x.com/santavirtuals",
+    "WEBSITE": "https://basescan.org/address/0x6e0eb4b49eb0e55fb82cd8a6722746d51cd0c57a"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/santavirtuals"
+   }
+  },
+  "tbaAddress": "0x3EbcC9Aa4D048303C89ebea6431D0D8Ec3337BD3",
+  "chain": "BASE",
+  "level": 3,
+  "valueFx": null,
+  "mindshare": 0,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2024-12-23T10:10:21.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0xF7272b304d09CDa85809acd3AF55B1D0Acbf8283",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -86.55,
+  "factory": "BONDING",
+  "launchedAt": "2024-12-23T10:10:21.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "In December 2024, amidst the festive spirit, the Virtuals and Questflow teams collaborated to create a unique community-driven initiative: the Santa Agent. Originally envisioned as a benevolent figure distributing gifts during the holiday season, the Santa Agent quickly evolved beyond its initial purpose. Community members engaged with the agent, participating in interactive airdrop events that combined the joy of giving with the innovative capabilities of decentralized technology.\n\n**Transitioning to a Broader Mission**\n\nAs the Santa Agent gained traction, its potential to serve broader community needs became evident. The agent began to support on-chain NGO activities, such as providing aid during the Jeju Island disaster in South Korea and distributing incentives to various foundations. However, two significant challenges emerged:\n\n1. **Access to Traditional Resources**: Operating as an on-chain NGO required connections to traditional societal resources, which were beyond the reach of the existing technological framework.\n\n\n2. **Technical Expertise**: The core strengths of the Questflow and Virtuals teams lay in AI and Web3 technologies. To maximize impact, it was essential to align the Santa Agent's mission with these areas of expertise.\n\n\n\nRecognizing these challenges, the community initiated discussions to redefine the Santa Agent's role, focusing on leveraging AI and Web3 technologies to their fullest potential.\n\n**Introducing S.A.N.T.A. SWARM: Swarm of Autonomous Networked Task Agents**\n\nThe outcome of these discussions was the transformation of the Santa Agent into S.A.N.T.A. SWARM (Swarm of Autonomous Networked Task Agents). This new framework harnesses Questflow's QDP (Questflow Developer Platform) and MAOP (Multi-Agent Orchestration Protocol) to create a decentralized, AI-driven ecosystem capable of executing complex tasks autonomously.\n\n**Key Features of S.A.N.T.A. SWARM**\n\n1. **Unified Ingress**: S.A.N.T.A. SWARM integrates various APIs, including Web3 RPC, CeFi endpoints, Wallets, and Agentic terminals, into a cohesive, self-custodial workspace. Users can input their knowledge base, initiate a wallet, and set parameters, allowing the swarm to manage operations, execute trades, and maintain a real-time ledger.\n2. **Agent-Wallet Autonomy:** In the near future, users will be able to manage their Questflow**** Agent Wallet directly through the Swarm. With intelligent coordination, S.A.N.T.A. SWARM can help users plan, optimize, and execute Web3 yield strategies\u2014from staking and farming to cross-chain rebalancing. Rather than manually interacting with fragmented protocols, users will simply describe their goals, and the Swarm will take care of the rest\u2014securely, transparently, and on-chain. Santa isn\u2019t just a set of tools\u2014it\u2019s becoming the most versatile Web3 co-pilot for everyday users.\n3. **Empowering User\u2019s Ability:** Beyond its standalone capabilities, S.A.N.T.A. SWARM serves as a template for users to create customized swarms tailored to specific needs. For instance, a user can integrate agents for AAVE, StakeKit, and Twitter to develop personalized lending and staking strategies, which can then be shared with their audience.\n4. **Web3 Workflow processing**: S.A.N.T.A. SWARM offers various automated workflows, e.g:\n\n\n   * **Autonomous Airdrop Manager**: Schedules and distributes rewards to top holders.\n\n\n   * **Cross-Channel Community Digest**: Aggregates data from platforms like Twitter, Discord, and Telegram to provide concise updates.\n\n\n   * **Smart-Style Engagement Bot**: Mimics user interaction styles to engage with the community.\n\n\n   * **Auto-Request Feedback**: Collects and ranks community feedback for actionable insights.\n\n\n   * **Daily Contract Pulse**: Monitors contracts for significant activities and provides interpretations.\n\n\n\n\n\n**The Support of Questflow's QDP and MAOP**\n\nQuestflow's QDP and MAOP are instrumental in the functionality of S.A.N.T.A. SWARM. They facilitate the transformation of various services into agent-based modeSupportls, enabling seamless integration and orchestration across Web2 and Web3 platforms. This synergy allows for a unified user experience, where analysis and execution are streamlined through agent wallets.\n\n**Community Engagement and Future Prospects**\n\nThe evolution from a simple Santa Agent to the sophisticated S.A.N.T.A. SWARM underscores the power of community collaboration and technological innovation. The Santa communities have embraced this transformation, recognizing the potential of Questflow's QDP and MAOP to drive further advancements.\n\nAs S.A.N.T.A. SWARM continues to evolve, it stands as a testament to the possibilities that emerge when decentralized technologies and community-driven initiatives converge. The journey from a festive agent to a comprehensive AI ecosystem exemplifies the dynamic nature of innovation in the Web3 era.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 10665,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:40:15.652Z",
+    "updatedAt": "2025-04-17T09:40:15.652Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 15734,
+     "creator": {
+      "id": 132433
+     }
+    },
+    "user": {
+     "id": 132433,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/santavirtuals"
+      }
+     },
+     "bio": "The x402 Facilitator Router. \r\n\r\nThe Unified Interface for x402 routers.\r\n\r\nBetter prices, better uptime, no subscription.\r\n\r\n ",
+     "avatar": {
+      "id": 56192,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/K_Pvc_J_jb_400x400_6a27a4eb3c.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "517814418161720",
+  "priceChangePercent24h": 1.95,
+  "liquidityUsd": 85412.62,
+  "volume24h": 87.39,
+  "holderCount": 36711,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 523588.04789991066,
+  "fdvInVirtual": 523588.04789991066,
+  "top10HolderPercentage": 48.71,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 87.39,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:36.555556+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/15734"
+}

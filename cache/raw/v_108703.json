@@ -1,0 +1,196 @@
+{
+ "data": {
+  "id": 108703,
+  "uid": "bf578608-9a22-4c84-9b3e-c055f8c3ca77",
+  "createdAt": "2026-07-15T07:58:39.970Z",
+  "walletAddress": "0x21511Ed42C20138650171B56804151da3Fe7c30F",
+  "name": "robinlaunchpad",
+  "description": "Count the apps holding your money right now.\n\nThe marketplace sitting on your NFT. The launchpad you aped into. A DEX with an LP position three tabs deep. A bridge still showing \"pending\" from Tuesday. Each took custody somewhere, and each has a withdraw button you're trusting a stranger to honor. That's the real tax on being onchain. Not gas. Custody.\n\nRobinLaunchpad's whole argument: the number should be one, and the custodian should be nobody.\n\nIt's live at robinlaunchpad.com, on Robinhood Chain \u2014 an Arbitrum L2, chainId 4663, where native ETH is both the gas and the money you trade with. No wrapped stand-in to buy first. Desktop and mobile wallets, a 3D \"onchain void,\" \u2318K to jump anywhere. The UI's the fun part, not the thesis. The thesis is one load-bearing phrase: approval, not custody. You sign; the platform never holds your funds.\n\nThe NFT marketplace is where that gets tested. List at a fixed price and the NFT never leaves your wallet \u2014 the buyer pulls it the second they pay, and that's the only power the contract has. Offers and bids are the exception, because a bid nobody can enforce is just a tweet, so those get escrowed. Auctions run English with anti-snipe: bid in the final seconds and the clock adds ten minutes, so you win by bidding more, not by refreshing faster. Royalties are EIP-2981 up to 10%, auto-split at settlement. Floor sweep clears the bottom shelf in one tx.\n\nInscriptions use the chain as storage. You write data straight into a transaction as calldata \u2014 a data: URI that lives there forever \u2014 and it comes back stamped with a sequential ordinal number. Text, images, JSON. Sell a 1/1 through an escrow market that holds it only while it's listed; delist and it's home the same block. No server to go dark on you. There isn't one.\n\nrh-20 stacks a fungible standard on that, BRC-20 in spirit, and the rule that matters is fair launch by construction: no presale, no team bag. Deploy a ticker, mints go first-come-first-served, and you can't sell until it's fully minted out \u2014 the deployer crosses the line with everyone else. NFT Drops aim the same discipline at creators: an ERC-721 with a paid public mint in one tx, you set price, supply, per-wallet cap and royalty, you own the contract, proceeds land instantly, overpay refunds itself, no trading until it's 100% minted.\n\nThe memecoin launchpad is the pump.fun shape. A token trades the instant it exists with zero seed liquidity, because price runs off a constant-product bonding curve, not a pool someone had to fund. Every buy walks it up. Dev-buy in the launch tx and snipers eat your dust. Creator takes 1% of every trade. At 80% bought it graduates: leftover tokens plus all raised ETH lock into a pool for good \u2014 keeps trading, nobody can pull it. There's a shareable PnL card whose art shifts by tier. Mooning, in profit, rekt. Same button for bragging and coping.\n\nLiquidity & Pools is where non-custodial turns into math. A live, auto-detected map of every V2 and V3 pair. Add or remove from the UI, signing each move. V2 fees auto-compound; V3 concentrates a range and shows the exact claimable fees plus whether you're in range or just cosplaying an LP. Swap fees go 100% to LPs, no skim. LP PnL is the honest kind, rebuilt from onchain history with impermanent loss counted, in ETH \u2014 and it all rolls into one portfolio, memecoins and NFTs and inscriptions and LP, with allocation and all-time PnL.\n\nThe Bridge does a bridge's one job: LI.FI routing through audited bridges from Ethereum, Base, Arbitrum, BSC and more into RH Chain. RobinLaunchpad hosts the interface. That's it.\n\nTrading Agents are in beta, and the honest version is short: bring your own AI key, agents pitch trades in character \u2014 Degen, Sniper, LP Farmer, ten providers \u2014 and they recommend, full stop. Your wallet signs, the key never leaves your browser. Worst case, one talks you into a trade you'd have found by 3am anyway.\n\nNotice what none of it does. The marketplace won't hold your NFT. The launchpads won't sit on the mint. The bridge won't hold your bridge. The agents won't hold your keys. The graduated pool is locked so tight the founders can't reach in. No withdraw button anywhere, because there's nothing to withdraw from. The money was never anywhere but your own wallet.\n\nGo poke at it: robinlaunchpad.com. And @robinlaunchpad if you feel like yelling at us.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x41C0088a8ABE2974c89A642Ff89582E1197DdB2f",
+  "tokenAddress": "0xdded0ED3f605b6D6215fDf64A36eA5D8C121eC80",
+  "virtualId": "31",
+  "status": "AVAILABLE",
+  "symbol": "ROBIN",
+  "lpAddress": "0x77534ac8214248E054889Ba3Eb1DCd6220D019A9",
+  "veTokenAddress": "0x5C81655E512E29726b0901A285286178Dbc0d712",
+  "totalValueLocked": "7242",
+  "preToken": "0xdded0ED3f605b6D6215fDf64A36eA5D8C121eC80",
+  "preTokenPair": "0x3496f5e9849280eCd1c2294057362D15BF447a40",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/robinlaunchpad",
+    "WEBSITE": "https://robinlaunchpad.com/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "robinlaunchpad"
+   }
+  },
+  "tbaAddress": "0x37a9ac36170B9cE96BA643ad5AC642f9298BA18c",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-15T11:49:14.484Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-15T07:58:33.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 104048,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-15T07:48:42.580Z",
+    "updatedAt": "2026-07-15T07:48:42.580Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 108703,
+     "creator": {
+      "id": 614445
+     }
+    },
+    "user": {
+     "id": 614445,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/robinlaunchpad"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "robinlaunchpad"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 37969,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 2280602,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-16T07:58:33.000Z",
+    "project": {
+     "id": 4761,
+     "unlockerAddress": "0x32cae499FB09039A611839bdA8e8888C19E8CbA3",
+     "futureTokenAddress": "0x07FaDf2a46491303c1e7EAc9EFFe6e880E768890",
+     "trackerTokenAddress": "0x51B7e36b3f3B0FE359fB127c887FE5801558b4dD",
+     "tokenAddress": "0xdded0ED3f605b6D6215fDf64A36eA5D8C121eC80",
+     "createdAt": "2026-07-15T21:36:48.309Z",
+     "updatedAt": "2026-07-15T21:36:48.309Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45573,
+      "recipientAddress": "0x21511Ed42C20138650171B56804151da3Fe7c30F",
+      "amount": 2280602,
+      "actualId": "0",
+      "createdAt": "2026-07-15T21:36:35.024Z",
+      "updatedAt": "2026-07-15T21:37:04.710Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 46903,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-16T07:58:33.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T21:36:35.003Z",
+      "updatedAt": "2026-07-15T21:36:35.003Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 3,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 61
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "7632331902718",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 7958.63,
+  "volume24h": 0.19,
+  "holderCount": 192,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -1.54,
+  "mcapInVirtual": 7614.925591315999,
+  "fdvInVirtual": 7634.12017167382,
+  "top10HolderPercentage": 98.45,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0.19,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 997719398,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:54.122692+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/108703"
+}

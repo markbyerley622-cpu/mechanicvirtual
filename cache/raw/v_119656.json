@@ -1,0 +1,535 @@
+{
+ "data": {
+  "id": 119656,
+  "uid": "4e7afbab-3cee-460f-8d24-848d4db38d47",
+  "createdAt": "2026-07-22T11:51:50.895Z",
+  "walletAddress": "0x2B0156853d4e546c4f6e3dC9eA49B0d24C94a798",
+  "name": "Mandate",
+  "description": "Robinhood tokenized the world. Mandate tokenizes your financial goals.\n\nSet by you. Explained by your agent. Enforced by your contract.\n\nEveryone gets a personal mandate. The agent explains every move and answers anything you ask. Nothing changes without your signature.\n\nShare it. Others can back it. Your financial goals, made into a market.\n\nLive on Base; $MANDATE on Robinhood Chain, the app follows next. Official contract only on @Mandate_AI. No wallet, no gas, just email.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x5D56448A526b05Dc689451De56B6381119075086",
+  "tokenAddress": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+  "virtualId": "63",
+  "status": "AVAILABLE",
+  "symbol": "MANDATE",
+  "lpAddress": "0x6af1F927497FD20248b776ed5Dee120481Fe3d06",
+  "veTokenAddress": "0x09B2BA8ed142bA163D42c6B7c0E8EA9cc87c2D57",
+  "totalValueLocked": "72214",
+  "preToken": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+  "preTokenPair": "0x4Be365D48053C56A0A7497dC55d0f8439DD7dB06",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/Mandate_AI/status/2052364814853251516",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2052362717680279558/vid/avc1/1280x720/0IofJGKA7fyCajom.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2052362717680279558/img/nCFn_tTd0JmYAXK3.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Mandate_AI",
+    "WEBSITE": "https://mandate.finance/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Mandate_AI"
+   }
+  },
+  "tbaAddress": "0x912be3549935b286c411342893Af2A1D0C2337c1",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-23T12:13:05.047Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-23T12:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x7f892B81A5914cd2D79a87e8918a80a7Bdb70763",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 115012,
+    "isAccepted": true,
+    "title": "Mandate",
+    "createdAt": "2026-07-22T10:48:29.143Z",
+    "updatedAt": "2026-07-22T11:43:34.678Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 119656,
+     "creator": {
+      "id": 620654
+     }
+    },
+    "user": {
+     "id": 620654,
+     "socials": null,
+     "bio": null,
+     "avatar": {
+      "id": 130848,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_260f510fb7.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 115015,
+    "isAccepted": true,
+    "title": "Co-Founder / CTO",
+    "createdAt": "2026-07-22T10:49:53.962Z",
+    "updatedAt": "2026-07-23T07:34:06.999Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 119656,
+     "creator": {
+      "id": 620654
+     }
+    },
+    "user": {
+     "id": 606203,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/Andrea0xeth",
+       "TWITTER": "https://x.com/Andrea0x_eth",
+       "TELEGRAM": "https://t.me/Andrea0x_eth"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "Andrea0xeth",
+       "TWITTER": "Andrea0x_eth",
+       "TELEGRAM": "Andrea0x_eth"
+      }
+     },
+     "bio": "Founding engineer on Mandate's execution infrastructure; MSc in Blockchain Systems. Contributor to two major DeFi protocol DAOs. Builder of on-chain financial products end-to-end.",
+     "avatar": {
+      "id": 130795,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/R_Pjq_Vy_NL_400x400_130fc5040f.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 115016,
+    "isAccepted": true,
+    "title": "Co-Founder / CDO",
+    "createdAt": "2026-07-22T10:50:16.865Z",
+    "updatedAt": "2026-07-23T07:35:51.917Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 119656,
+     "creator": {
+      "id": 620654
+     }
+    },
+    "user": {
+     "id": 620638,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/AwKaiShin"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "AwKaiShin"
+      }
+     },
+     "bio": "Enterprise blockchain and DeFi specialist \u2014 prior experience at a global bank and a major enterprise tech company. DeFi strategist background across on-chain trading infrastructure. Mandate's market intelligence and on-chain strategy layer.",
+     "avatar": {
+      "id": 132061,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/headshot_9f3f899413.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 115018,
+    "isAccepted": true,
+    "title": "Co-Founder / CEO",
+    "createdAt": "2026-07-22T10:50:32.345Z",
+    "updatedAt": "2026-07-23T07:39:54.231Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 119656,
+     "creator": {
+      "id": 620654
+     }
+    },
+    "user": {
+     "id": 620665,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Kurapika_DeFi"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Kurapika_DeFi"
+      }
+     },
+     "bio": "Founded a DeFi execution platform - $7.5M raised, $30M+ TVL. Founded a crypto research firm (2017). Led research at an AI-driven index platform (2018). 10+ years spanning institutional fintech and DeFi.\r\n\r\nTry Mandate: https://mandate.finance",
+     "avatar": {
+      "id": 130803,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Kurapika_Mnadate_6c3f1bc4ea.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 45350,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-23T12:00:00.000Z",
+    "project": {
+     "id": 7422,
+     "unlockerAddress": "0x5F1Fe22C4d9ec17e7af346038Dc4eCBB2AC3C526",
+     "futureTokenAddress": "0xEc9b47EbdB52243a97d63Fe4AECb76A30Dbd5F58",
+     "trackerTokenAddress": "0x9bF8A55e7cE9074d507DD8ce4001541c17422B85",
+     "tokenAddress": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+     "createdAt": "2026-07-23T12:00:31.555Z",
+     "updatedAt": "2026-07-24T00:10:07.257Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53030,
+      "recipientAddress": "0x2B0156853d4e546c4f6e3dC9eA49B0d24C94a798",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-22T11:01:22.515Z",
+      "updatedAt": "2026-07-23T12:00:48.032Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54563,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-23T12:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T11:01:22.461Z",
+      "updatedAt": "2026-07-22T11:01:22.461Z"
+     }
+    ]
+   },
+   {
+    "id": 45359,
+    "name": "Marketing",
+    "description": "Marketing",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     604800,
+     604801,
+     604802,
+     604803
+    ],
+    "linearEndTimestampRelative": 16070403,
+    "linearBips": [
+     0,
+     3000,
+     0,
+     38,
+     6962
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     1,
+     179
+    ],
+    "startsAt": "2026-07-30T12:00:00.000Z",
+    "project": {
+     "id": 7422,
+     "unlockerAddress": "0x5F1Fe22C4d9ec17e7af346038Dc4eCBB2AC3C526",
+     "futureTokenAddress": "0xEc9b47EbdB52243a97d63Fe4AECb76A30Dbd5F58",
+     "trackerTokenAddress": "0x9bF8A55e7cE9074d507DD8ce4001541c17422B85",
+     "tokenAddress": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+     "createdAt": "2026-07-23T12:00:31.555Z",
+     "updatedAt": "2026-07-24T00:10:07.257Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53798,
+      "recipientAddress": "0x126D1E7C45f3F813d5636cf2b7042419889F83cf",
+      "amount": 50000000,
+      "actualId": "1",
+      "createdAt": "2026-07-23T07:26:44.708Z",
+      "updatedAt": "2026-07-23T12:00:48.043Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 55339,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-30T12:00:00.000Z",
+      "bips": 3000,
+      "durationUnit": null,
+      "createdAt": "2026-07-23T07:26:44.596Z",
+      "updatedAt": "2026-07-23T07:26:44.596Z"
+     },
+     {
+      "id": 55340,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-07-30T12:00:02.000Z",
+      "bips": 7000,
+      "durationUnit": "DAYS",
+      "createdAt": "2026-07-23T07:26:44.677Z",
+      "updatedAt": "2026-07-23T07:26:44.677Z"
+     }
+    ]
+   },
+   {
+    "id": 45360,
+    "name": "Ecosystem Growth",
+    "description": "Ecosystem Growth",
+    "isLocked": true,
+    "amount": 70000000,
+    "linearStartTimestampRelative": [
+     0,
+     604800,
+     604801
+    ],
+    "linearEndTimestampRelative": 32054401,
+    "linearBips": [
+     0,
+     27,
+     9973
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     364
+    ],
+    "startsAt": "2026-07-30T12:00:00.000Z",
+    "project": {
+     "id": 7422,
+     "unlockerAddress": "0x5F1Fe22C4d9ec17e7af346038Dc4eCBB2AC3C526",
+     "futureTokenAddress": "0xEc9b47EbdB52243a97d63Fe4AECb76A30Dbd5F58",
+     "trackerTokenAddress": "0x9bF8A55e7cE9074d507DD8ce4001541c17422B85",
+     "tokenAddress": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+     "createdAt": "2026-07-23T12:00:31.555Z",
+     "updatedAt": "2026-07-24T00:10:07.257Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53800,
+      "recipientAddress": "0x57E0D27156be272d2F63b2Edbf00f4DB786a97e1",
+      "amount": 70000000,
+      "actualId": "2",
+      "createdAt": "2026-07-23T07:31:07.792Z",
+      "updatedAt": "2026-07-23T12:00:48.053Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 55342,
+      "type": "LINEAR",
+      "duration": 365,
+      "startsAt": "2026-07-30T12:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "DAYS",
+      "createdAt": "2026-07-23T07:31:07.652Z",
+      "updatedAt": "2026-07-23T07:31:07.652Z"
+     }
+    ]
+   },
+   {
+    "id": 45361,
+    "name": "Treasury",
+    "description": "Treasury",
+    "isLocked": true,
+    "amount": 80000000,
+    "linearStartTimestampRelative": [
+     0,
+     2678400,
+     2678401
+    ],
+    "linearEndTimestampRelative": 34128001,
+    "linearBips": [
+     0,
+     27,
+     9973
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     364
+    ],
+    "startsAt": "2026-08-23T12:00:00.000Z",
+    "project": {
+     "id": 7422,
+     "unlockerAddress": "0x5F1Fe22C4d9ec17e7af346038Dc4eCBB2AC3C526",
+     "futureTokenAddress": "0xEc9b47EbdB52243a97d63Fe4AECb76A30Dbd5F58",
+     "trackerTokenAddress": "0x9bF8A55e7cE9074d507DD8ce4001541c17422B85",
+     "tokenAddress": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+     "createdAt": "2026-07-23T12:00:31.555Z",
+     "updatedAt": "2026-07-24T00:10:07.257Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53799,
+      "recipientAddress": "0x7A34Ad594E77f40EDe0B543c9F4eD17674AA4A11",
+      "amount": 80000000,
+      "actualId": "3",
+      "createdAt": "2026-07-23T07:29:13.918Z",
+      "updatedAt": "2026-07-23T12:00:48.063Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 55341,
+      "type": "LINEAR",
+      "duration": 365,
+      "startsAt": "2026-08-23T12:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "DAYS",
+      "createdAt": "2026-07-23T07:29:13.722Z",
+      "updatedAt": "2026-07-23T07:29:13.722Z"
+     }
+    ]
+   },
+   {
+    "id": 46584,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 122703175,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-24T12:00:00.000Z",
+    "project": {
+     "id": 7422,
+     "unlockerAddress": "0x5F1Fe22C4d9ec17e7af346038Dc4eCBB2AC3C526",
+     "futureTokenAddress": "0xEc9b47EbdB52243a97d63Fe4AECb76A30Dbd5F58",
+     "trackerTokenAddress": "0x9bF8A55e7cE9074d507DD8ce4001541c17422B85",
+     "tokenAddress": "0x51cbDD4980D60A579A0793dfA28045fE751bdC9f",
+     "createdAt": "2026-07-23T12:00:31.555Z",
+     "updatedAt": "2026-07-24T00:10:07.257Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54308,
+      "recipientAddress": "0x2B0156853d4e546c4f6e3dC9eA49B0d24C94a798",
+      "amount": 122703175,
+      "actualId": "4",
+      "createdAt": "2026-07-24T00:10:07.222Z",
+      "updatedAt": "2026-07-24T00:10:23.410Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 55852,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-24T12:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-24T00:10:07.195Z",
+      "updatedAt": "2026-07-24T00:10:07.195Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "200000000000000000000000000",
+  "initialPurchase": "12122000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "285583600142934",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 46551.44,
+  "volume24h": 0,
+  "holderCount": 100,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 128144.54089487664,
+  "fdvInVirtual": 285583.600142934,
+  "top10HolderPercentage": 99.91,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 448711133.38,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:25.917143+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/119656"
+}

@@ -1,0 +1,198 @@
+{
+ "data": {
+  "id": 106006,
+  "uid": "dceaf801-e7b0-4bc1-9e46-1f038a109f4a",
+  "createdAt": "2026-07-13T17:14:58.429Z",
+  "walletAddress": "0x57b47Bd1D6a844C22d42F1bCA14A2620398bb0ab",
+  "name": "Privacy Hood",
+  "description": "Say you hold tokenized NVDA and a stack of USDG. Onchain, anyone can pull up your wallet and see the whole position, when you entered, how much you're up, and every address you pay. Your broker never showed the world that. A public chain does, by default.\n\nPrivacy Hood closes it. A shielded pool hides your amounts and counterparties, stealth addresses break the link to your wallet, and pooled relayers wipe the gas trail.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x736C03c37454672378F67f9c46C2233b11672F16",
+  "tokenAddress": "0x26C41B10527DE2Dc870fa5C9D5f4A8dBAA966cDf",
+  "virtualId": "22",
+  "status": "AVAILABLE",
+  "symbol": "PHOOD",
+  "lpAddress": "0x27eaA4899098f0566eE995391dB0DA49cA60be27",
+  "veTokenAddress": "0xa7C4F4f8f6658B1955523cb47E48666b8A8D2107",
+  "totalValueLocked": "37122",
+  "preToken": "0x26C41B10527DE2Dc870fa5C9D5f4A8dBAA966cDf",
+  "preTokenPair": "0xa32c037CCe20C213D3225e6e455437B2271219C9",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/PrivacyHood"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "PrivacyHood"
+   }
+  },
+  "tbaAddress": "0x0F067B5FF124239e40aF61963786aA60A49D13DE",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-13T17:21:26.548Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-13T17:14:52.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 101328,
+    "isAccepted": true,
+    "title": "Privacy Hood",
+    "createdAt": "2026-07-13T17:12:46.292Z",
+    "updatedAt": "2026-07-14T14:43:04.039Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 106006,
+     "creator": {
+      "id": 613292
+     }
+    },
+    "user": {
+     "id": 613292,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/PrivacyHood"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "PrivacyHood"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 117817,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/2026_07_09_10_07_53_1faa21f7c7.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 35770,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 9353,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-14T17:14:52.000Z",
+    "project": {
+     "id": 4317,
+     "unlockerAddress": "0x84DEDBC877825651E19694820EE8cD80BEd4BFf3",
+     "futureTokenAddress": "0x6baA6355fDc1463631FA83B42Cf9502b2A7BbBfe",
+     "trackerTokenAddress": "0xFF3282BFC3a282af15afEcB00353b3646077C638",
+     "tokenAddress": "0x26C41B10527DE2Dc870fa5C9D5f4A8dBAA966cDf",
+     "createdAt": "2026-07-14T05:20:20.945Z",
+     "updatedAt": "2026-07-14T05:20:20.945Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43183,
+      "recipientAddress": "0x57b47Bd1D6a844C22d42F1bCA14A2620398bb0ab",
+      "amount": 9353,
+      "actualId": "0",
+      "createdAt": "2026-07-14T05:20:08.000Z",
+      "updatedAt": "2026-07-14T05:20:37.215Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44526,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-14T17:14:52.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T05:20:07.976Z",
+      "updatedAt": "2026-07-14T05:20:07.976Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 59
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "81462281015374",
+  "priceChangePercent24h": -8.23,
+  "liquidityUsd": 29441.27,
+  "volume24h": 2752.84,
+  "holderCount": 1144,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 81461.51909865967,
+  "fdvInVirtual": 81462.281015374,
+  "top10HolderPercentage": 52.19,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.89,
+  "priceChangePercent6h": -10.05,
+  "volume5m": 0,
+  "volume1h": 58.06,
+  "volume6h": 754.62,
+  "virtualsPoolVol24h": 2752.84,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 58.06,
+  "virtualsPoolVol6h": 754.62,
+  "circulatingSupply": 999990647,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:38.104234+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/106006"
+}

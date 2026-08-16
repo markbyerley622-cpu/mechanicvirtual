@@ -1,0 +1,250 @@
+{
+ "data": {
+  "id": 107686,
+  "uid": "26b276df-5926-43c8-bf6a-011ed799140c",
+  "createdAt": "2026-07-14T17:28:35.415Z",
+  "walletAddress": "0x0a130D1b00aeCb498ad85dA19f60943cA62d0437",
+  "name": "Vimen",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/outro1_f3ee77cac5.png)\n\n>\n\n> *The stock market is one of the best wealth machines ever built, and most of the world still can't reach it. Robinhood Chain changed the first half of that problem by putting real, fully backed stock tokens on-chain: Apple, NVIDIA, Tesla, ETFs, trading around the clock. Vimen exists for the second half: owning the market, not just single names, without trusting a manager.*",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x7e42e2C5c72e8C14BccCC6E09c3F0034E357c1B8",
+  "tokenAddress": "0x43E7Cb9984aD95aA808ac21998cc8D5f909e47aF",
+  "virtualId": "27",
+  "status": "AVAILABLE",
+  "symbol": "VIM",
+  "lpAddress": "0x3b2C7B54e928e23478F75481FCdd600851A9355b",
+  "veTokenAddress": "0x001d67011EE32569DEa73bd0804Fd150a9b4CC3a",
+  "totalValueLocked": "48294",
+  "preToken": "0x43E7Cb9984aD95aA808ac21998cc8D5f909e47aF",
+  "preTokenPair": "0x2fce43f4C724EA058E069A1Cdf040AeE3aDE95FF",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/vimenprotocol",
+    "WEBSITE": "https://www.vimen.org"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "vimenprotocol"
+   }
+  },
+  "tbaAddress": "0x8708e6420C111eAd2afC0fA6400F004D2F036255",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-14T18:27:09.640Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$VIM is the token that opens the protocol up. Until now, Vimen picked the indexes. With $VIM, anyone will be able to: burn it for a curator license, publish your own basket on the same immutable rails, and earn the fees it generates.\n\nVimen doesn't want to be an asset manager. It wants to be the factory where the market's indexes get made: by people, and soon by AI agents. $VIM is the license to the factory floor.",
+  "showFounderVideo": false,
+  "roadmap": "**Phase 1: the baskets (live now)**\n\n$MAG7, $AI6 and $HOOD6 minting and redeeming on Robinhood Chain at app.vimen.org, with live NAV, one-click zap minting, and on-chain verifiable backing.\n\n**Phase 2: the Index Factory (next)**\n\nThe curator system opens. Burn 5,000-25,000 $VIM for a license, then compose and publish your own basket from the asset universe: pick constituents, set weights, watch the live backtest price your recipe against real Chainlink history, publish on-chain. Curated baskets run on the same immutable contract as first-party ones, wired so curators can never touch funds or redirect fees. 60 percent of every mint fee flows to the curator's staking pool, 40 percent to the Vimen treasury, enforced by constants.\n\n**Phase 3: agents join the factory**\n\nAn MCP server exposes the Index Factory to AI agents: research, compose, backtest and publish indexes autonomously, under the same license and staking rules as human curators. A thousand strategies, all fully backed, none able to rug.\n\n**Phase 4: perps on indexes**\n\nPerpetual markets on Vimen baskets, with the basket's on-chain NAV as the reference price. Long or short an entire index in one position.\n\n**Throughout**\n\nDeposit caps rising with volume and audit ($100K per basket at launch, then $500K, $2M, $10M+), more first-party baskets, deeper DEX liquidity, and integrations across wallets, DEXes and lending markets, because baskets are plain ERC-20s that anything can build on.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-14T17:28:27.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x843ddDcB3de221b04c1E94B133fE379A51466292",
+  "overview": "Vimen is an index protocol on Robinhood Chain. A Vimen basket is a plain ERC-20 token backed by fixed quantities of real tokenized assets, held by an immutable smart contract. Buy one $MAG7 and you hold a token backed by actual Apple, Microsoft, Alphabet, Amazon, Meta, NVIDIA and Tesla tokens sitting in a contract that nobody can touch. Not the team, not a guardian, not anyone: there are no admin keys over funds and no oracle in the core. When you want out, you redeem the token and the exact same assets land back in your wallet. That redemption is free, permissionless and cannot be paused.\n\nThree baskets are live today: $MAG7 (the Magnificent Seven), $AI6 (the AI giants) and $HOOD6 (the top projects born on Robinhood Chain). Behind them sits a universe of tokenized stocks, ETFs and chain natives.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 103028,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-14T15:39:11.237Z",
+    "updatedAt": "2026-07-14T15:39:11.237Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 107686,
+     "creator": {
+      "id": 613990
+     }
+    },
+    "user": {
+     "id": 613990,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/vimenprotocol"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "vimenprotocol"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 36500,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-14T17:09:25.593Z",
+    "project": {
+     "id": 4434,
+     "unlockerAddress": "0x0700841093d48EE0089ac5F52F5fdE93881d6ae6",
+     "futureTokenAddress": "0xf3792C34B47d61Eb62aDF7041ce6c70F994C1774",
+     "trackerTokenAddress": "0xd31C9Fd365f6834b75b73E2C12D8A2cD0e9CafD1",
+     "tokenAddress": "0x43E7Cb9984aD95aA808ac21998cc8D5f909e47aF",
+     "createdAt": "2026-07-14T17:29:33.564Z",
+     "updatedAt": "2026-07-15T05:29:27.175Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 44014,
+      "recipientAddress": "0x0a130D1b00aeCb498ad85dA19f60943cA62d0437",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-14T17:09:25.957Z",
+      "updatedAt": "2026-07-14T17:29:49.776Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 45372,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-14T17:09:25.593Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T17:09:25.935Z",
+      "updatedAt": "2026-07-14T17:09:25.935Z"
+     }
+    ]
+   },
+   {
+    "id": 36926,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 3360107,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-15T17:28:27.000Z",
+    "project": {
+     "id": 4434,
+     "unlockerAddress": "0x0700841093d48EE0089ac5F52F5fdE93881d6ae6",
+     "futureTokenAddress": "0xf3792C34B47d61Eb62aDF7041ce6c70F994C1774",
+     "trackerTokenAddress": "0xd31C9Fd365f6834b75b73E2C12D8A2cD0e9CafD1",
+     "tokenAddress": "0x43E7Cb9984aD95aA808ac21998cc8D5f909e47aF",
+     "createdAt": "2026-07-14T17:29:33.564Z",
+     "updatedAt": "2026-07-15T05:29:27.175Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 44497,
+      "recipientAddress": "0x0a130D1b00aeCb498ad85dA19f60943cA62d0437",
+      "amount": 3360107,
+      "actualId": "1",
+      "createdAt": "2026-07-15T05:29:27.141Z",
+      "updatedAt": "2026-07-15T05:29:44.264Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 45827,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-15T17:28:27.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T05:29:27.118Z",
+      "updatedAt": "2026-07-15T05:29:27.118Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 60
+  },
+  "totalSupply": 999755000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "178494815874151",
+  "priceChangePercent24h": 1.55,
+  "liquidityUsd": 35966.73,
+  "volume24h": 623.03,
+  "holderCount": 622,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.16,
+  "mcapInVirtual": 133271.3502253308,
+  "fdvInVirtual": 178457.2756524848,
+  "top10HolderPercentage": 80.36,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -1.47,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 166.24,
+  "virtualsPoolVol24h": 623.03,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 166.24,
+  "circulatingSupply": 746639893,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:48.720979+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/107686"
+}

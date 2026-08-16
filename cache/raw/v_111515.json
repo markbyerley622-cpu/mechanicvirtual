@@ -1,0 +1,292 @@
+{
+ "data": {
+  "id": 111515,
+  "uid": "1f861ccb-4e83-4624-8a01-7b6ecf38aea8",
+  "createdAt": "2026-07-17T04:02:14.055Z",
+  "walletAddress": "0xA61bB91270133C27A2CA3fe886ba4297C2E838b3",
+  "name": "Karma by Virtuals",
+  "description": "Trading is becoming social. Assets are becoming universal. Karma is where the two meet: a non-custodial mobile app where communities discover, trade and spend together, and creators earn from the volume they create. Live on the Apple App Store & Google Play with swaps, credit cards and EUR/USD accounts. Swap fees buy $KARMA on-market and nothing bought is ever sold: it funds creator rewards, a locked ecosystem reserve, and a monthly charity donation. Every trade earns good karma. Literally.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xee2296f7b5e66e3a83E980e3f950F19b9c78200b",
+  "tokenAddress": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+  "virtualId": "44",
+  "status": "AVAILABLE",
+  "symbol": "KARMA",
+  "lpAddress": "0xC5178e5fF03Be87B7b21416a354c7A4f9FB1d04E",
+  "veTokenAddress": "0xF84E88C000f0441D59fe94c3F7650547F9018eb1",
+  "totalValueLocked": "144450",
+  "preToken": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+  "preTokenPair": "0xadc72A650Dc084cb82F253B15f2531D3E554073b",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/KarmaWallet",
+    "WEBSITE": "https://trykarma.app/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "KarmaWallet"
+   }
+  },
+  "tbaAddress": "0xCb50573090160d0c835a63b787CeA7f724167D63",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-17T04:16:09.585Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-17T04:02:07.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x6129799477bD4e40d31119d3CA2Cef50cEc36F85",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 106864,
+    "isAccepted": true,
+    "title": "Karma",
+    "createdAt": "2026-07-16T15:34:48.242Z",
+    "updatedAt": "2026-07-16T21:59:33.395Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 111515,
+     "creator": {
+      "id": 613587
+     }
+    },
+    "user": {
+     "id": 613587,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 39127,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-16T15:34:53.977Z",
+    "project": {
+     "id": 5233,
+     "unlockerAddress": "0x2bdff5d719E4F11a12B415aFa3CB79b4D6310561",
+     "futureTokenAddress": "0xFB67F4a32c25c66F3A2d6080d83fE625B4F519dE",
+     "trackerTokenAddress": "0xA55a7e150c25A4E63f9e8f439997c88B5aDA3362",
+     "tokenAddress": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+     "createdAt": "2026-07-17T04:03:36.862Z",
+     "updatedAt": "2026-07-17T16:15:19.070Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 46697,
+      "recipientAddress": "0xA61bB91270133C27A2CA3fe886ba4297C2E838b3",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-16T15:34:54.262Z",
+      "updatedAt": "2026-07-17T04:03:52.841Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 48094,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-16T15:34:53.977Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-16T15:34:54.193Z",
+      "updatedAt": "2026-07-16T15:34:54.193Z"
+     }
+    ]
+   },
+   {
+    "id": 39747,
+    "name": "V1 Holders",
+    "description": "Reserved for eligible KARMA v1 holders, distributed pro-rata.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-18T04:02:41.000Z",
+    "project": {
+     "id": 5233,
+     "unlockerAddress": "0x2bdff5d719E4F11a12B415aFa3CB79b4D6310561",
+     "futureTokenAddress": "0xFB67F4a32c25c66F3A2d6080d83fE625B4F519dE",
+     "trackerTokenAddress": "0xA55a7e150c25A4E63f9e8f439997c88B5aDA3362",
+     "tokenAddress": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+     "createdAt": "2026-07-17T04:03:36.862Z",
+     "updatedAt": "2026-07-17T16:15:19.070Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 47318,
+      "recipientAddress": "0x07Cd9A8597Fc4D00a3690992A1b7151131F76758",
+      "amount": 200000000,
+      "actualId": "1",
+      "createdAt": "2026-07-16T22:26:30.536Z",
+      "updatedAt": "2026-07-17T04:03:52.852Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 48739,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-18T04:02:41.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-16T22:26:30.501Z",
+      "updatedAt": "2026-07-17T04:01:41.615Z"
+     }
+    ]
+   },
+   {
+    "id": 40957,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 23658443,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-18T04:02:07.000Z",
+    "project": {
+     "id": 5233,
+     "unlockerAddress": "0x2bdff5d719E4F11a12B415aFa3CB79b4D6310561",
+     "futureTokenAddress": "0xFB67F4a32c25c66F3A2d6080d83fE625B4F519dE",
+     "trackerTokenAddress": "0xA55a7e150c25A4E63f9e8f439997c88B5aDA3362",
+     "tokenAddress": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+     "createdAt": "2026-07-17T04:03:36.862Z",
+     "updatedAt": "2026-07-17T16:15:19.070Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 48546,
+      "recipientAddress": "0xA61bB91270133C27A2CA3fe886ba4297C2E838b3",
+      "amount": 23658443,
+      "actualId": "2",
+      "createdAt": "2026-07-17T16:15:19.036Z",
+      "updatedAt": "2026-07-17T16:15:35.246Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 50033,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-18T04:02:07.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-17T16:15:19.012Z",
+      "updatedAt": "2026-07-17T16:15:19.012Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "200000000000000000000000000",
+  "initialPurchase": "12122000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1781529117541979",
+  "priceChangePercent24h": 9.89,
+  "liquidityUsd": 129976.79,
+  "volume24h": 7190.77,
+  "holderCount": 1487,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.07,
+  "mcapInVirtual": 1293998.633076277,
+  "fdvInVirtual": 1781632.725973562,
+  "top10HolderPercentage": 71.34,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.49,
+  "priceChangePercent6h": -0.65,
+  "volume5m": 0,
+  "volume1h": 7.39,
+  "volume6h": 965.89,
+  "virtualsPoolVol24h": 7190.77,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 7.39,
+  "virtualsPoolVol6h": 965.89,
+  "circulatingSupply": 726341557,
+  "isDelegatedOwner": false
+ }
+}

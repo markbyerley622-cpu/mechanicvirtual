@@ -1,0 +1,125 @@
+{
+ "data": {
+  "id": 36124,
+  "uid": "fc77ea1d-0402-480b-b98a-dd4a1d06c5e9",
+  "createdAt": "2025-08-15T07:28:49.514Z",
+  "walletAddress": "0x6D0e3bB34cA128DC29dB4b76B61D798695741fae",
+  "name": "Altcoinist",
+  "description": "Altcoinist is a Base-native onchain trading ecosystem, building tools like the Trench Bot to give traders real-time intelligence, coordinated execution, and access to the Base Trench Alliance \u2014 an ecosystem of AI agents, strategies, and infrastructure designed to turn fragmented onchain trading into a unified, profitable force.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0x44AB6BaeE0f7b813dD7B6B74070B3fd210a3816d",
+  "tokenAddress": "0x1B5cE2a593a840E3ad3549a34D7b3dEc697c114D",
+  "virtualId": null,
+  "status": "AVAILABLE",
+  "symbol": "ALTT",
+  "lpAddress": "0xfD612E33F07f1070f8f325Bc25fFf94FbeFbd372",
+  "veTokenAddress": "0x6856C2d2Beb8f8CF694D235DFe7A5284080db41f",
+  "totalValueLocked": "64661",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Altcoinist_com"
+   }
+  },
+  "tbaAddress": "0x720af51D39aFd521b18977545289F77fCa102290",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": "0x1B5cE2a593a840E3ad3549a34D7b3dEc697c114D",
+  "lpCreatedAt": "2025-08-15T02:47:00.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x92E1d6777f5F28da720b56D0414B73BFa2ba0E14",
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x0bB675eA145d3fb651f07EbA6b7062594d4953dB",
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 900.26,
+  "factory": "ERC20",
+  "launchedAt": "2025-08-15T02:47:00.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "**Altcoinist** is a Base-native trading ecosystem designed to give onchain traders the same edge, coordination, and tools traditionally reserved for top-tier market players. At its core is the **Trench Bot**, a powerful execution and intelligence platform that connects traders directly to the **Base Trench Alliance (BTA)** \u2014 a network of AI agents, curated strategies, and trading infrastructure.\n\nThrough BTA, Altcoinist transforms fragmented, competitive \u201cPvP\u201d trading into coordinated \u201cPvE\u201d campaigns against the market. Traders gain access to high-conviction intelligence, such as smart-money-backed calls from AI agents like **SQDGN**, and can act on them instantly through automated features like **auto-sniping**, advanced order types, and integrated risk controls.\n\nThe Altcoinist ecosystem aligns incentives via the $ALTT token, **which powers entry priority, execution tiers, gated community access, and trading incentives.** By concentrating the liquidity of the trenches around the best market opportunities and enabling rapid, unified action, Altcoinist creates a flywheel effect \u2014 improving trade outcomes, strengthening agent performance, and driving continuous growth in the network.\n\nWith **Virtuals\u2019 Agent Commerce Protocol (ACP)** as the AI backbone, Altcoinist is building the Base chain\u2019s most connected, intelligence-driven trading alliance \u2014 one interface, many agents, all working toward the same goal: giving real traders the tools, speed, and coordination to consistently win onchain.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 30893,
+    "isAccepted": true,
+    "title": "Co-founder",
+    "createdAt": "2025-08-15T07:28:49.698Z",
+    "updatedAt": "2025-08-15T08:00:22.825Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36124,
+     "creator": {
+      "id": 489663
+     }
+    },
+    "user": {
+     "id": 489663,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/KonstantinSebeo"
+      }
+     },
+     "bio": "Co-founder & Head of Research of Altcoinist.com\r\n\r\n8+ years in crypto, fundamental analyst, investor, and crypto growth marketing lead.\r\n\r\n",
+     "avatar": {
+      "id": 49848,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Pguzz_FG_5_400x400_aea9ed4cb3.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "21318853296241152",
+  "priceChangePercent24h": 8.13,
+  "liquidityUsd": 240608.45,
+  "volume24h": 7130.58,
+  "holderCount": 17183,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.12,
+  "mcapInVirtual": 5223119.055863425,
+  "fdvInVirtual": 21318853.296241153,
+  "top10HolderPercentage": 90.92,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0.23,
+  "priceChangePercent6h": 0.65,
+  "volume5m": 0,
+  "volume1h": 167.78,
+  "volume6h": 719.53,
+  "virtualsPoolVol24h": 1385.8,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 79.11,
+  "virtualsPoolVol6h": 132.79,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:56.635307+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/36124"
+}

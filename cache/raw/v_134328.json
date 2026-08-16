@@ -1,0 +1,141 @@
+{
+ "data": {
+  "id": 134328,
+  "uid": "df922fae-89cd-4358-886f-50d6f4bed076",
+  "createdAt": "2026-08-15T20:37:03.121Z",
+  "walletAddress": "0xBd08D96205d9F0D90fa41be75f4bE58ea3aCc14d",
+  "name": "Keystone Finance by Virtuals",
+  "description": "Introducing Keystone Finance \u2699\ufe0f\n\nA new carry-backed dollar built for the Base ecosystem.\n\n\ud83d\udcb5 ksUSD\n\u26a1 Yield-focused\n\ud83d\udee1\ufe0f Hedged ETH exposure\n\nKeystone Finance \u2014 putting idle dollars to work.\n\n\ud83d\udd17 https://keystonefi.org/",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "KEYSTONEFI",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x5188F3a33BbA6884E86509e9Ce64215238Dc3B34",
+  "preTokenPair": "0x9E86BE1B1F59386F8bF2e9720BC3E402d38518F3",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Keystone_0nBase",
+    "WEBSITE": "https://keystonefi.org/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Keystone_0nBase"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Token Utility \u2699\ufe0f\n\n\u2022 Governance \u2014 Participate in protocol decisions\n\u2022 Staking \u2014 Support the Keystone ecosystem\n\u2022 Incentives \u2014 Reward liquidity and ecosystem participation\n\u2022 Protocol Access \u2014 Unlock future Keystone features\n\u2022 Ecosystem Utility \u2014 Power integrations across the Keystone ecosystem",
+  "showFounderVideo": false,
+  "roadmap": "Keystone Finance Roadmap \u2699\ufe0f\n\nPhase 1 \u2014 Foundation\n\u2022 Protocol development\n\u2022 ksUSD architecture\n\u2022 Devnet launch\n\nPhase 2 \u2014 Mainnet\n\u2022 Security audit\n\u2022 Mainnet launch\n\u2022 USDC \u2192 ksUSD deposits\n\nPhase 3 \u2014 Growth\n\u2022 Liquidity expansion\n\u2022 More DeFi integrations\n\u2022 Keystone ecosystem growth\n\nPhase 4 \u2014 Scale\n\u2022 Advanced yield strategies\n\u2022 Broader Base adoption\n\u2022 Keystone as a core carry layer",
+  "additionalDetails": "Additional Details \u2699\ufe0f\n\n\u2022 Built for the Base ecosystem\n\u2022 ksUSD is the core dollar asset\n\u2022 Focused on market-neutral carry strategies\n\u2022 Designed for automated yield accrual\n\u2022 Capital can be deployed into lending when carry opportunities are limited\n\u2022 Security and sustainable growth are core priorities",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T20:36:57.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0xBd08D96205d9F0D90fa41be75f4bE58ea3aCc14d",
+  "usdcV3PoolAddress": null,
+  "overview": "How It Works \u2699\ufe0f\n\n1. Deposit USDC \u2014 Supply USDC into Keystone.\n2. Receive ksUSD \u2014 Your USDC is converted into the ksUSD position.\n3. Earn Carry \u2014 Keystone uses hedged strategies to capture market carry.\n4. Yield Accrues \u2014 Returns are reflected in the value of ksUSD.\n5. Redeem \u2014 Withdraw back into USDC when you\u2019re ready.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129725,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T20:34:53.062Z",
+    "updatedAt": "2026-08-15T20:34:53.062Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134328,
+     "creator": {
+      "id": 627423
+     }
+    },
+    "user": {
+     "id": 627423,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Keystone_0nBase"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Keystone_0nBase"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0xBd08D96205d9F0D90fa41be75f4bE58ea3aCc14d",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8500000000000",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9514.9,
+  "volume24h": 0,
+  "holderCount": 1,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8500,
+  "fdvInVirtual": 8500,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:38.123116+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134328"
+}

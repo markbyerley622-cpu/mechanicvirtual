@@ -1,0 +1,393 @@
+{
+ "data": {
+  "id": 37813,
+  "uid": "ae9e3dc1-2a25-4f71-b2b6-89bdbe8dd918",
+  "createdAt": "2025-09-07T11:42:34.681Z",
+  "walletAddress": "0x8aaC54BB75e3ff909e1FcCf1950bD49EFbb53502",
+  "name": "Waveform",
+  "description": "Waveform is an autonomous, AI-powered cryptocurrency trading platform that enables users to create profitable AI trading agents in just minutes.",
+  "sentientWalletAddress": "0x761BFA372e9a58792C98e3539a3c5D7A5512cD06",
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0x2AB548f96F849CE73693aBA5022c7CfFf1649a41",
+  "tokenAddress": "0x64712FbDF19aE8b5B3B6D0478750E3D5e1A17718",
+  "virtualId": "1114",
+  "status": "AVAILABLE",
+  "symbol": "WAVE",
+  "lpAddress": "0x909487c43334D6d43790CC8A4F73d0BfAdb52F00",
+  "veTokenAddress": "0xe18C837a459DB963265a5A38D72C54A697f026C6",
+  "totalValueLocked": "114763",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/WaveformBackup/status/1900331780194140597",
+    "VIDEO_URL": "https://video.twimg.com/ext_tw_video/1900330132176261122/pu/vid/avc1/1280x720/lABNvgkrMYkAxdfG.mp4?tag=12",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/ext_tw_video_thumb/1900330132176261122/pu/img/GD5Z5D4E6_6UFJIC.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/WaveformBackup/status/1966155681469476930",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1966154860543332353/vid/avc1/1920x1080/JqDdsbET_33t-GEo.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1966154860543332353/img/gz57c26fm_BlKw42.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/WaveformBackup",
+    "WEBSITE": "https://waveform.finance"
+   }
+  },
+  "tbaAddress": "0x75A19814070E5766E6794A24507198Df49174BB5",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-09-18T16:02:41.460Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x22BE2B7ED02948A72D042b0E300220c5eC677c64",
+  "merkleDistributor": "0x2Da56fE2d672B29f0C94Dd2C4C8464F1b0A41073",
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x2210E193EAffEF02321940A2FB006122e0d7f9C5",
+  "isDevCommitted": false,
+  "tokenUtility": "$WAVE will be used in our plugin marketplace. Developers will be able to require $WAVE to purchase their plugins. A fee of this $WAVE will be taken and automatically burned creating a deflationary effect on the $WAVE token.\nAlong with this, we\u2019ve slowly been introducing governance votes for holders of $WAVE. Notably, our last vote informed our decision to migrate to Base/ Virtuals Genesis.\nWe\u2019re constantly adding more utility to the $WAVE token, and our move to Base will only amplify this effort.\n",
+  "showFounderVideo": false,
+  "roadmap": "We're proud to say we've completed nearly two roadmaps and are now releasing our third in light of our Base token migration:![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/longterm_roadmap_3842cbd4fe.png)",
+  "additionalDetails": "# Migration and Buybacks\n\n$WAVE is in the process migrating from Solana to Base. In preparation for this move, we've requested users to send their tokens in via our web app. With over 78% of total supply retrieved, we will be draining our Solana liquidity pool through a manual sell on September 11th.\n\nThe more than $140,000 USD resulting from this drain will be used as a war-chest by our team to support the new token on Base. This includes operation and development costs, marketing expenses, and, of course, token buy-backs through multiple DCA (dollar cost average) orders.\n\n## Links:\n\nWebsite: [https://waveform.finance/](https://waveform.finance/)\n\nDashboard: [https://docs.waveform.finance/](https://docs.waveform.finance/)\n\nX: [https://x.com/WaveformBackup](https://x.com/WaveformBackup)\n\nDiscord: [https://discord.com/invite/nuykFP5MXP](https://discord.com/invite/nuykFP5MXP)\n\nTelegram: [https://t.me/Waveform\\_Pub](https://t.me/Waveform_Pub)",
+  "revenueConnectWallet": null,
+  "acpAgentId": 18375,
+  "v3AcpAgentId": null,
+  "netVolume24h": -131.76,
+  "factory": "BONDING",
+  "launchedAt": "2025-09-18T16:02:41.460Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "# **Introduction**\n\nWaveform combines the power of Large Language Models, like GPT-4 and Claude, with its proprietary Wave-a1 sentiment analysis model and a large user-provided dataset to transform vast amounts of unstructured data into actionable insights.\n\nWaveform is the first platform to use AI to successfully assist traders in becoming more profitable. With thousands of data points collected from the Solana ecosystem, and hundreds of agents created, Waveform is now making its grand move to Base.\n\n# **Getting Started**\n\nOur mission at Waveform has always been to allow users with little technical knowledge to create profitable AI trading agents.\n\nTo create an agent, simply go to https://waveform.finance/deploy and complete the setup configuration. Inputs include agent type, name, and description. After inputting that information our agent is created- it really is that simple!\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/1_00e85389fe.png)\n\nLIke any LLM, the performance of your agent is determined by where it gets its information. Waveform enables your agent to digest selected Telegram chats and X profiles into actionable alpha.\n\nFor some of our more technical traders, you can create more granular strategies by accessing the advanced panel and editing settings such as maximum FDV or minimum liquidity.\n\n# **The Wave-a1 Sentiment Analysis Model**\n\nLike most AI startups and projects, Waveform began by building on top of preexisting models like GPT, Claude, and Deepseek. However, in March of 2025, we started to transition our market analysis to be done by a model made inhouse by our team: Wave-a1.\n\nBuilding Wave-a1 allowed us to analyze more data, quicker, cheaper, and more accurately than we could using an out-of-the-box LLM.\n\nWe released the model weights and open sourced the model in March so that our community could adapt and build with what we had already made.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/2_1881e1267c.png)\n\nYou can read our full whitepaper on the model[ here](https://demo.waveform.finance/whitepaper.pdf).\n\n# **Base Agents**\n\nWe launched on Solana in January of 2025, and have created a top agentic trading platform on the network. With the migration of our token to Virtuals Genesis, we\u2019ll be adding support for Base trading agents.\u00a0\n\nThis will allow anyone to create and maintain an AI agent that actively trades tokens launched on Base - expanding Waveform\u2019s scope and increasing the rate at which Wave-a1 improves.\u00a0\n\nWith this change, we\u2019ve rebuilt our infrastructure to support the Ethereum Virtual Machine (EVM). Since many major blockchains are built on the EVM, this foundation will make it easy to quickly add other chains in the future, including Ethereum and Avalanche.\n\n# **The Plugin Marketplace**\n\nAt Waveform, we\u2019ve always strived to make creating profitable AI trading agents as simple as possible. However, this has caused some of our more advanced users to hit a ceiling in terms of how well their agents perform. To enable our community to leverage Waveform to its full potential, we\u2019ve builta developer SDK for creating plugins and a marketplace to accompany it.\u00a0\n\nThe plugin system allows users to enable community-created and official plugins that **enhance their trading agents** with external data sources and analysis capabilities. Plugins can fetch market data, social sentiment, technical analysis, news feeds, and custom API integrations.\u00a0\n\n**Key Feature:** The system supports both PRE-processing and POST-processing plugins, allowing for comprehensive trading workflows.\u00a0\n\n\u00a0\n\n## **Plugin Workflow Example**\n\nAn example of an expected workflow of an average plugin:\n\n1. **Pre-Processing**: Dither Recent Predictions fetches latest AI predictions\n2. **Analysis**: Social media + plugin data \u2192 market analysis \u2192 token selection\n3. **Post-Processing**: Dither Token Forecast analyzes each selected token\n4. **Enhanced Results**: Buy recommendations enriched with forecasts and probabilities\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/3_66246d4149.png)\n\n## **Plugin Categories**\n\nThe following are supported plugin types/ categories:\n\n* **market\\_data** - Market prices, trending coins, volume data\n* **social\\_sentiment** - Fear & greed index, social media sentiment\n* **technical\\_analysis** - RSI, moving averages, technical indicators\n* **news\\_feed** - Crypto news aggregation and analysis\n* **price\\_alerts** - Price monitoring and alert systems\n* **portfolio\\_tracking** - Portfolio performance tracking\n* **custom\\_api** - Flexible API integrations\n\n# **The $WAVE Token**\n\nLaunched on Solana in January of 2025, $WAVE is the native token of Waveform. In the past, $WAVE was required to create agents on the platform, but we\u2019re currently in the process of revamping our token\u2019s utility.\u00a0\n\nUsers will now be able to create on-chain trading agents for no cost. Instead, $WAVE will be used in our plugin marketplace. Developers will be able to require $WAVE to purchase their plugins. A fee of this $WAVE will be taken and automatically burned creating a deflationary effect on the $WAVE token.\n\nAlong with this, we\u2019ve slowly been introducing governance votes for holders of $WAVE. Notably, our last vote informed our decision to migrate to Base/ Virtuals Genesis.\n\nWe\u2019re constantly adding more utility to the $WAVE token, and our move to Base will only amplify this effort.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 32727,
+    "isAccepted": true,
+    "title": "Waveform",
+    "createdAt": "2025-09-07T11:42:34.835Z",
+    "updatedAt": "2025-09-16T15:27:12.872Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37813,
+     "creator": {
+      "id": 502973
+     }
+    },
+    "user": {
+     "id": 502973,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/WaveformBackup"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 52140,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_fa6185706e.webp"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 32868,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2025-09-11T13:48:34.948Z",
+    "updatedAt": "2025-09-16T15:27:12.857Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37813,
+     "creator": {
+      "id": 502973
+     }
+    },
+    "user": {
+     "id": 502846,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/ickyhayden"
+      }
+     },
+     "bio": "Hello! I'm Hayden, the founder of Waveform. Here to build \ud83d\udee0\ufe0f",
+     "avatar": {
+      "id": 51832,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/tn_S1_KO_Px_400x400_38d663d3f1.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 32870,
+    "isAccepted": true,
+    "title": "Lead Developer",
+    "createdAt": "2025-09-11T14:02:30.042Z",
+    "updatedAt": "2025-09-16T15:27:12.887Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37813,
+     "creator": {
+      "id": 502973
+     }
+    },
+    "user": {
+     "id": 503798,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/owof"
+      }
+     },
+     "bio": "lead developer @ waveform.finance",
+     "avatar": {
+      "id": 51834,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/div7o35_3b36ed3c_9e7b_4c38_a00d_87fb91e0b300_1_124d96a5fb.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33094,
+    "isAccepted": true,
+    "title": "Developer",
+    "createdAt": "2025-09-16T15:22:34.341Z",
+    "updatedAt": "2025-09-16T15:27:12.913Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37813,
+     "creator": {
+      "id": 502973
+     }
+    },
+    "user": {
+     "id": 505102,
+     "socials": null,
+     "bio": "Developer at Waveform.",
+     "avatar": {
+      "id": 52137,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/batman_a973c03131.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33095,
+    "isAccepted": true,
+    "title": "Developer",
+    "createdAt": "2025-09-16T15:27:12.935Z",
+    "updatedAt": "2025-09-16T15:28:02.876Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37813,
+     "creator": {
+      "id": 502973
+     }
+    },
+    "user": {
+     "id": 505105,
+     "socials": null,
+     "bio": "Software and EVM developer. Currently working on Waveform",
+     "avatar": {
+      "id": 52135,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/hjmh_C6_Lq_400x400_f60526c3ef.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 9968,
+    "name": "Airdrop to Previous Holders",
+    "description": "Tokens taken from our old Solana token that are to be airdropped 1:1 back to holders.",
+    "isLocked": false,
+    "amount": 540000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [
+     {
+      "id": 16913,
+      "recipientAddress": "0x09BbEdFc9E5b7749cc6B3FBb7fE10D9b9092897d",
+      "amount": 540000000,
+      "actualId": null,
+      "createdAt": "2025-09-16T15:39:02.537Z",
+      "updatedAt": "2025-09-16T15:39:02.537Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": []
+   },
+   {
+    "id": 9971,
+    "name": "Marketing Tokens",
+    "description": "Tokens that will be primarily used for marketing",
+    "isLocked": true,
+    "amount": 60000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     86386,
+     86387
+    ],
+    "linearEndTimestampRelative": 7775987,
+    "linearBips": [
+     5000,
+     0,
+     55,
+     4945
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     89
+    ],
+    "startsAt": "2025-09-25T04:00:40.932Z",
+    "project": {
+     "id": 136,
+     "unlockerAddress": "0xfcAC5e6C4b39bc25DdfBd223D38aa1B86815c406",
+     "futureTokenAddress": "0x7c963dc4e8d8FC493f776acb165AF9352f577F2F",
+     "trackerTokenAddress": "0xe15FE83110CC7cE29888B1C0811A2586D46801c0",
+     "tokenAddress": "0x64712FbDF19aE8b5B3B6D0478750E3D5e1A17718",
+     "createdAt": "2025-09-18T16:03:06.343Z",
+     "updatedAt": "2025-09-18T16:03:06.343Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16909,
+      "recipientAddress": "0x09BbEdFc9E5b7749cc6B3FBb7fE10D9b9092897d",
+      "amount": 60000000,
+      "actualId": "0",
+      "createdAt": "2025-09-16T15:32:36.976Z",
+      "updatedAt": "2025-09-18T16:03:23.003Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16868,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-25T04:00:40.932Z",
+      "bips": 5000,
+      "durationUnit": null,
+      "createdAt": "2025-09-16T15:32:36.471Z",
+      "updatedAt": "2025-09-16T15:32:36.471Z"
+     },
+     {
+      "id": 16869,
+      "type": "LINEAR",
+      "duration": 90,
+      "startsAt": "2025-09-26T04:00:27.400Z",
+      "bips": 5000,
+      "durationUnit": "days",
+      "createdAt": "2025-09-16T15:32:36.710Z",
+      "updatedAt": "2025-09-16T15:32:36.710Z"
+     }
+    ]
+   },
+   {
+    "id": 9985,
+    "name": "Team & VC Investor Tokens",
+    "description": "Tokens that will be distributed to team members. May be used for marketing, operations, and research & development. Also includes tokens previously purchased on the previous token by venture capitalist FinTech Collective",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-12-18T05:00:07.443Z",
+    "project": {
+     "id": 136,
+     "unlockerAddress": "0xfcAC5e6C4b39bc25DdfBd223D38aa1B86815c406",
+     "futureTokenAddress": "0x7c963dc4e8d8FC493f776acb165AF9352f577F2F",
+     "trackerTokenAddress": "0xe15FE83110CC7cE29888B1C0811A2586D46801c0",
+     "tokenAddress": "0x64712FbDF19aE8b5B3B6D0478750E3D5e1A17718",
+     "createdAt": "2025-09-18T16:03:06.343Z",
+     "updatedAt": "2025-09-18T16:03:06.343Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16911,
+      "recipientAddress": "0x09BbEdFc9E5b7749cc6B3FBb7fE10D9b9092897d",
+      "amount": 80000000,
+      "actualId": "1",
+      "createdAt": "2025-09-16T15:38:48.766Z",
+      "updatedAt": "2025-09-18T16:03:23.013Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 16912,
+      "recipientAddress": "0x0672f6146DF25F3cc3BBB3F786d8a98C410Dc0f6",
+      "amount": 170000000,
+      "actualId": "2",
+      "createdAt": "2025-09-16T15:38:48.772Z",
+      "updatedAt": "2025-09-18T16:03:23.023Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16870,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-12-18T05:00:07.443Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-09-16T15:38:48.735Z",
+      "updatedAt": "2025-09-16T15:38:48.735Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1944025347238369",
+  "priceChangePercent24h": 27.08,
+  "liquidityUsd": 177554.33,
+  "volume24h": 7568.72,
+  "holderCount": 5387,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 1978439.322730522,
+  "fdvInVirtual": 1978439.322730522,
+  "top10HolderPercentage": 80.49,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 21.03,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 6492.5,
+  "virtualsPoolVol24h": 7568.72,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 6492.5,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ }
+}

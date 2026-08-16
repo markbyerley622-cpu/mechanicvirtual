@@ -1,0 +1,141 @@
+{
+ "data": {
+  "id": 134294,
+  "uid": "f88d438e-790d-4f2f-b1b3-bd7e83fbfa61",
+  "createdAt": "2026-08-15T18:18:09.390Z",
+  "walletAddress": "0xD97FAAe5428928650d941364fE3663FC976613Cb",
+  "name": "Seed.Verse by Virtuals",
+  "description": "\ud83c\udf31 Introducing SeedVerse\n\nSeedVerse is a next-generation Web3 ecosystem built on the Robinhood Network, designed to empower users with decentralized tools, digital ownership, and a thriving community-driven experience.\n\nWhether you're exploring blockchain applications, interacting with digital assets, or participating in ecosystem activities, SeedVerse provides a secure, scalable, and seamless platform for the next generation of Web3 innovation.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "SEEDVERSE",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x50dAa987Ca11601c7904A297baE3f8734c509329",
+  "preTokenPair": "0x788628BE06A528567A1b04aF89B49eCAdE60e624",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Seed_AgentVerse",
+    "WEBSITE": "https://seeedverse.xyz/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Seed_AgentVerse"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Seedverse \u2014 Venture Token Utility\n\n\ud83d\uddf3\ufe0f Governance\n\nVenture Tokens provide governance rights within their respective Venture DAO, allowing holders to participate in treasury-related decisions.\n\n\ud83c\udfdb\ufe0f Treasury Rights\n\nEach Venture DAO is structured around a treasury holding the startup's SAFE. Venture Tokens represent governance over that treasury rather than direct ownership of the startup.\n\n\ud83d\udcc8 Equity-Backed Exposure\n\nVenture Tokens are designed around an underlying SAFE rather than relying solely on speculative token economics.\n\n\ud83d\udd04 On-Chain Liquidity\n\nVenture Tokens can be traded on Base DEXs, giving holders the ability to enter or exit positions when market liquidity is available.\n\n\ud83d\ude80 Follow-On Participation\n\nToken holders can participate in governance surrounding potential future fundraising rounds and treasury expansion.\n\n\ud83d\udcb0 Exit Redemption\n\nIf the underlying company experiences a qualifying liquidity event such as an acquisition or IPO, the Venture DAO can liquidate its equity position and eligible holders may redeem their proportional share of proceeds.\n\n\ud83c\udf10 Community Alignment\n\nVenture Tokens align founders and their communities by giving participants governance exposure and an incentive to support the long-term growth of the projects they back.\n\nSeedverse turns startup fundraising into an on-chain community experience \u2014 connecting founders, capital, governance, and liquidity through Venture DAOs on Base",
+  "showFounderVideo": false,
+  "roadmap": "Seedverse \u2014 Roadmap\n\nPhase 1 \u2014 Foundation\n\nBuild the Seedverse community-round infrastructure\n\nDeploy Venture DAOs on Base\n\nEstablish SAFE-backed treasury architecture\n\nLaunch founder application and investor onboarding\n\nIntroduce Venture Tokens\n\nPhase 2 \u2014 Community Rounds\n\nOnboard vetted Web3 and Web3-adjacent startups\n\nLaunch community-backed fundraising rounds\n\nEnable transparent on-chain token trading\n\nExpand the Venture DAO ecosystem\n\nImprove founder and investor dashboards\n\nPhase 3 \u2014 Governance & Liquidity\n\nExpand Venture DAO governance capabilities\n\nEnable community voting on treasury decisions\n\nSupport follow-on fundraising rounds\n\nImprove liquidity infrastructure across Base\n\nStrengthen transparency around treasury activity\n\nPhase 4 \u2014 Scale\n\nGrow the network of founders and investors\n\nExpand access to high-quality startup opportunities\n\nBuild a larger marketplace of equity-backed Venture Tokens\n\nIntroduce deeper integrations across the Base ecosystem\n\nEstablish Seedverse as a leading infrastructure layer for community-driven startup fundraising",
+  "additionalDetails": "Seedverse \u2014 Additional Details\n\nBuilt on BaseSeedverse uses Base for fast, low-cost on-chain transactions while leveraging Ethereum\u2019s security.\n\nSAFE-BackedVenture DAOs hold SAFEs from participating startups, creating a connection between community participation and underlying equity instruments.\n\nCommunity-First FundraisingSeedverse gives founders an alternative to traditional VC fundraising while allowing communities to participate in early-stage opportunities.\n\nClean Cap TablesHundreds of community participants can be consolidated through a single Venture DAO/SPV rather than appearing individually on a founder\u2019s cap table.\n\nMarket-Driven LiquidityUnlike traditional startup equity, Venture Tokens are designed to provide a tradable on-chain layer before a company reaches an IPO or acquisition.\n\nTransparent GovernanceVenture DAO members can participate in treasury-related decisions, follow-on rounds, liquidity events, and other governance matters.\n\n3% Success FeeSeedverse charges a 3% success fee on capital raised, with no upfront cost according to the platform.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T18:18:03.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0xD97FAAe5428928650d941364fE3663FC976613Cb",
+  "usdcV3PoolAddress": null,
+  "overview": "Seedverse \u2014 How It Works\n01. Founder Applies\nFounders submit their project, fundraising target, valuation cap, team details, and the percentage of the raise they want to tokenize through Seedverse.\n02. Seedverse Creates a Venture DAO\nOnce approved, Seedverse structures a dedicated Venture DAO around the founder\u2019s SAFE. The DAO acts as an SPV that holds the equity instrument while keeping the founder\u2019s cap table clean.\n03. Community Invests\nThe community can participate in the fundraising round by purchasing Venture Tokens on Base. These tokens represent governance rights over the Venture DAO treasury.\n04. Treasury Holds the SAFE\nThe capital raised is used to fund the SAFE, which is held inside the Venture DAO treasury. Instead of launching a speculative token, Seedverse connects the token to an equity-backed structure.\n05. Trade, Govern & Redeem\nVenture Tokens can be traded on Base DEXs, while holders can participate in treasury governance. If the underlying startup reaches a liquidity event such as an acquisition or IPO, the DAO can liquidate its equity position and eligible token holders can redeem their proportional proceeds.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129691,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T18:13:48.529Z",
+    "updatedAt": "2026-08-15T18:13:48.529Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134294,
+     "creator": {
+      "id": 627231
+     }
+    },
+    "user": {
+     "id": 627231,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Seed_AgentVerse"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Seed_AgentVerse"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0xD97FAAe5428928650d941364fE3663FC976613Cb",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8500000000028",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9509.8,
+  "volume24h": 737.67,
+  "holderCount": 3,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8500.000000028,
+  "fdvInVirtual": 8500.000000028,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 737.67,
+  "virtualsPoolVol24h": 737.67,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 737.67,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:08.571732+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134294"
+}

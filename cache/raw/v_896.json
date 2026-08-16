@@ -1,0 +1,132 @@
+{
+ "data": {
+  "id": 896,
+  "uid": "40bdb4a2-2489-4e02-82cb-7eb0e23a4c46",
+  "createdAt": "2024-11-01T17:38:08.979Z",
+  "walletAddress": "0x8eac1F5F6Cd8Cb92dE1b33160Ed2BF226270BC76",
+  "name": "Vader",
+  "description": "Humanoids will disrupt the $40T labor market \u2014 cleaning, building, nursing, farming & more. Vader uses crypto incentives to crowdsource robotics data at scale, fueling the next trillion-dollar wave of Physical AI.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x39a13663DBd4A7E7f4922D2faf402E37C00E9FB8",
+  "tokenAddress": "0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870",
+  "virtualId": "470",
+  "status": "AVAILABLE",
+  "symbol": "VADER",
+  "lpAddress": "0xA1ddDB82501E8fe2d92Ad0E8Ba331313f501de72",
+  "veTokenAddress": "0xC771f6C2000d66F6b416C71d79E47a9Ab8351f62",
+  "totalValueLocked": "182055",
+  "preToken": "0x1a67f95D3fCAaD860eC758cD6B3751059f90D4D3",
+  "preTokenPair": "0x2ddcE5902FbE3E372ecBc9D159BDd22eb175d7A1",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/Vader_AI_/status/1963902663889670571",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1963901391975399424/vid/avc1/1920x1080/bzLDsw1rucR-6KIA.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1963901391975399424/img/nMJvYLYbWY59S9tG.jpg"
+   },
+   "ALPHA_THESIS": {
+    "URL": "https://x.com/Virgen_Alpha/status/1902646932235001964",
+    "PICTURE": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Virtuals_Alpha_PFP_1_a69fbd572a.png",
+    "DESCRIPTION": "Thesis\n- The BlackRock of the Agentic Economy \u2192 Vader is building AI-powered investment DAOs, enabling autonomous hedge funds where AI agents execute trading strategies across DeFi, gaming, and AI. By automating capital allocation and leveraging on-chain intelligence, Vader is positioning itself as the institutional-grade allocator for the AI economy.\n- Strong Token Utility \u2192 47% of $VADER is staked, with DAO-generated fees converted into $VADER for rewards, creating a compounding token sink that locks supply over time.\n- EAO (Early Agent Offering) \u2013 The AI Agent Launchpad \u2192 Vader introduced the first AI agent pre-sale platform, built on Virtuals, allowing degens to invest in vetted AI agents pre-launch with no vesting.\n- First EAO: $BILLY (AskBillyBets) \u2192 An autonomous sports betting agent, raising 210k VIRTUAL at a $2M valuation, launching on Solana.\n- EAO Performance \u2013 2.3x & 4x Returns ($BILLY & $SWARM) \u2192 Even in current market conditions, VaderAI\u2019s first EAOs are delivering strong gains. Imagine what happens when the market turns bullish again.\n- Proprietary ML-Based Hodler Score \u2192 Replaces outdated vesting models by rewarding long-term holders and penalizing immediate sellers, reinforcing a sustainable staking model.\n- Staking Flywheel \u2192 DAO fees & 3% of AGENT supply from EAOs go to $VADER treasury, further strengthening Vader\u2019s role as the capital allocator for AI agents and autonomous funds.\n\n\ud83d\udce1 TL;DR: AI-powered hedge funds / EAO dealflow for stakers / BlackRock of the Agentic Economy.\n\nhttps://app.virtuals.io/virtuals/896",
+    "PROFILE_HANDLE": "Virgen_Alpha"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Vader_AI_",
+    "TELEGRAM": "https://t.me/vader_AI_community"
+   }
+  },
+  "tbaAddress": "0x603D9Cf267c02dbb9EFc93815279771264c5D08a",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": null,
+  "mindshare": 0.07,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2024-11-01T19:29:21.000Z",
+  "stakingAddress": "0x0F968AdC13D957db830Ee3FF0683c442F29326Fb",
+  "agentStakingContract": "0x8f717de613ea932af09e9484910751d7d963fc5b",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": "TBD",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 21.8,
+  "factory": "BONDING",
+  "launchedAt": "2024-11-01T19:29:21.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "Humanoids will replace human labor.\n\nHuman labor is the biggest market in the world with a $40tn economy and is ripe for disruption.\n\nRobots will clean, cook, fold, wash, repair, manufacture, build, mine, harvest, lift, farm, operate, serve, nurse, govern, fight, protect, massage, dance, teach, care and entertain.\n\n1m humanoids will float by 2030. 1bn humanoids will float by 2050.\n\nThe robotics revolution will not be limited to humanoids. It will include autonomous vehicles, robotaxis, ships, drones, robotic arms, agricultural bots, warehouse automation, construction machines and more.\n\nAnalysts expect robotics market to grow from $80bn today to $1tn by 2035.\n\nNearly $900bn of new value creation in the next decade.\n\nWe believe robotics will be one of the fastest-growing industries of the next decade.\n\nThe single biggest obstacle to robotics innovation today is **data scarcity**.\n\nYou might be asking yourself:\n\n*\u201cIf ChatGPT can already reason across so many domains, why can\u2019t robots do the same?\u201d*\n\nThe answer is data.\n\nChatGPT was trained on essentially **all human text ever digitized** \u2014 trillions of words, basically the whole internet.\n\nImage and video AIs were trained on **billions of pictures and clips** \u2014 everything from cats to street scenes.\n\nRobotics? So far, only a **few million recorded experiences** \u2014 more like a toddler\u2019s scrapbook than a library.\n\nEvery robotic action has to come from **real-world experience**: vision, sound, touch, force, balance, movement in 3D space. And unlike software, you can\u2019t just spin up a million experiments in the cloud. Every robot interaction burns hardware, costs money, and takes time.\n\nThat\u2019s why **software AI feels decades ahead of embodied AI**.\n\nBut it\u2019s also the opportunity:\n\nWhoever solves the data bottleneck will unlock the next trillion-dollar wave of AI \u2014 the Physical AI.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/X_Header_1500x500_5e5e4aa14d.png)\nThis is where **crypto can accelerate robotics**.\n\nCrypto has already proven itself as a **coordination layer** \u2014 moving value across borders, aligning incentives, and organizing global communities at scale.\n\nNow imagine tapping into that same incentive layer, not for payments, but for **collecting the real-world data robots need to learn.**\n\nThat\u2019s what Vader is built for.\n\nVader\u2019s mission is to **power the collection of robotics data at scale** \u2014 using crypto incentives, game theory, and gamification \u2014 to accelerate the robotics revolution.\n\nBy **crowdsourcing embodied intelligence**, Vader democratizes access to robotics data-producing hardware, turning community participation into the **fuel for embodied AI.**\n\n*This post contains forward-looking statements, projections, and industry estimates, including expectations regarding the adoption of robotics and market growth. These statements are based on current beliefs and publicly available data, and are subject to risks and uncertainties that could cause actual outcomes to differ materially. They are provided for informational purposes only and should not be interpreted as financial advice, investment guidance, or guarantees of future performance.*",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 346,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T08:08:03.870Z",
+    "updatedAt": "2025-04-17T08:08:03.870Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 896,
+     "creator": {
+      "id": 270009
+     }
+    },
+    "user": {
+     "id": 185154,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 996739513.1977308,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1628627195287306",
+  "priceChangePercent24h": 6.13,
+  "liquidityUsd": 205039.22,
+  "volume24h": 2483.18,
+  "holderCount": 228295,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 1651450.857649244,
+  "fdvInVirtual": 1651450.857649244,
+  "top10HolderPercentage": 38.85,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 1.37,
+  "priceChangePercent6h": 3.51,
+  "volume5m": 0,
+  "volume1h": 1992.9,
+  "volume6h": 2253.47,
+  "virtualsPoolVol24h": 2475.21,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 1991.24,
+  "virtualsPoolVol6h": 2251.81,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:02.825780+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/896"
+}

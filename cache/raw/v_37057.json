@@ -1,0 +1,436 @@
+{
+ "data": {
+  "id": 37057,
+  "uid": "2e3485f5-5dcb-44ba-ae7e-49c5ded95fea",
+  "createdAt": "2025-08-25T01:36:09.109Z",
+  "walletAddress": "0x655df3565e533fA0BE63F62195E80847ca8aA9c7",
+  "name": "Faibles",
+  "description": "Faibles is the next evolution of SocialFi infrastructure. Specialized agents that turn creator feeds into interactive, AI-powered experiences & community economies. Every post is alive, every action fuels the algo, every creator becomes a self-sustaining creative economy.",
+  "sentientWalletAddress": "0x010D68DF1b787443f1C1Af9894aB67A690244718",
+  "category": "IP MIRROR",
+  "role": "CREATIVE",
+  "daoAddress": "0x6bf064D40615574922d60fE9bAc6c759E5D63b5D",
+  "tokenAddress": "0xa3a8b391b5Fec523ff9797597A60c38E66E97c77",
+  "virtualId": "1109",
+  "status": "AVAILABLE",
+  "symbol": "FAIBL",
+  "lpAddress": "0x4b94702a6ec325E8476fA3460efb9FaA99004B8A",
+  "veTokenAddress": "0xFB67ED1448A22B308A70db81404843C6e5Ade6A9",
+  "totalValueLocked": "57005",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/faiblesai/status/1962009370725904745",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1962004061269725186/vid/avc1/1920x928/6DrA8pnCjJrUwQVT.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1962004061269725186/img/CXcFjMbB3fxm6K71.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/faiblesai/status/1962009374169432089",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1962008877081526272/vid/avc1/768x768/pSes-og9SsavplHi.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1962008877081526272/img/NGYdyhAO6mEZwpt1.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/faiblesai"
+   }
+  },
+  "tbaAddress": "0x57732A875965878E3C09a5A6292C4151591a34b2",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-09-11T12:02:02.254Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0xD5f893180f08dc17c0339Eb965F807eb5c001F49",
+  "merkleDistributor": "0x014720C259315fC59069a3df34271E5Eae90E944",
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x9f2E204BdA97830cCf9Dda3c5A37e63AEC16b289",
+  "isDevCommitted": false,
+  "tokenUtility": "$FAIBL is the governing ecosystem token of Faibles, capturing value from every creator, every deal, and every game across the network. A percentage of every transaction, from creator brand deals to community participation, routes fees into $FAIBL buy-and-burn, shrinking supply while demand scales. As more creators launch tokens and communities engage, $FAIBL compounds as the alpha coin on the entire Faibles economy: the attention, the volume, and the creativity of thousands of micro-economies all flowing into one deflationary token.",
+  "showFounderVideo": true,
+  "roadmap": "Public Beta (users can test our product out to close out final testing of game play and agent deployment): **LIVE**\n\nClosed Alpha (selected user to run the first launched FAIBLx token and game with prize pool: **OCT 2025**\n\nLaunchPad V1: **OCT 2025**\n\nVideo introduced to gameplay modes as a premium add on: **OCT 2025**\n\nWarpcast Intergration: **NOV 2025**\n\nMatchmaker Mode: **DEC 2025**\n\nBookie Mode: **DEC 2025**\n\nWeb Treasure Hunt Mode: **JAN 2026**\n\nZone Intergration: **FEB 2026**",
+  "additionalDetails": "Our agents are providing data from every output and input that plays out across any game deployed. They use this to self improve and spin up new selected modes for gameplays.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING",
+  "launchedAt": "2025-09-11T12:02:02.254Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "A Faible is a living digital extension of a creator, operating as an AI-powered agent that transforms a creator\u2019s personality, voice, culture and creativity into a self-sustaining tokenized ecosystem. It is simultaneously a story engine, business model, and community market, designed for long-term growth.\n\nWith Faibles, creators don\u2019t just post content. They launch living economies that evolve alongside them and reward both themselves and their communities, each one as unique as a thumbprint and all natively deployed on social media platforms.\n\n**How It Works for Creators**\n\n*Step 1: Launch*\nA creator deploys a Faible with one click. This automatically:\n\n* Issues their FBLx token (a dedicated Faible agent token).\n* Activates an AI agent that embodies their brand and launches the business or interactive experience.\n\n*Step 2: Engage*\nThe Faible generates interactive adventures, games, and markets tied to the creator\u2019s cultural persona. Fans participate in real-time, not as spectators but as players or users and the agent stimulates engagement by leveraging the platform\u2019s algorithm as a matter of natural business process.\n\n*Step 3: Own*\nFans buy, hold, and trade the FBLx token. Every interaction strengthens demand. Revenues from markets and experiences are recycled into buying and burning FBLx, reducing supply and boosting scarcity.\n\n*Step 4: Earn*\nCreators benefit in three ways:\n\n1. Direct Revenue \u2013 Transaction fees, betting markets, and in-experience commerce.\n2. Speculative Premium \u2013 FBLx tokens can appreciate like memecoins but with real cultural and behavioral loops driving them.\n3. Cultural Depth \u2013 Their brand becomes a living, participatory economy rather than a disposable content feed.\n\n*Step 5: Scale*\nAs Faibles multiply, creators unlock:\n\n* Crossovers: Multi-creator universes, cosponsored branded events and token-linked collaborations.\n* Gamified Enterprise \u2013 Crowdsourced matchmaking, betting markets, or community-driven games.\n* Macro Prosperity \u2013 All Faibles feed back into the FAIBL token, the master governing body ensuring growth and sustainability.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 31893,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-08-25T01:36:09.256Z",
+    "updatedAt": "2025-08-31T09:37:19.647Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37057,
+     "creator": {
+      "id": 497677
+     }
+    },
+    "user": {
+     "id": 497677,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/faiblesai"
+      }
+     },
+     "bio": "I am Faible.",
+     "avatar": {
+      "id": 51328,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Fai_BLE_Character_1920_x_1080_255182e49a.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 32381,
+    "isAccepted": true,
+    "title": "CVO",
+    "createdAt": "2025-08-31T05:06:39.227Z",
+    "updatedAt": "2025-09-01T02:12:42.174Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37057,
+     "creator": {
+      "id": 497677
+     }
+    },
+    "user": {
+     "id": 75867,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/mizzysworld"
+      }
+     },
+     "bio": "creative systems architect & infrastructure artist weaving culture, capital, tech & creativity into living ecosystems \r\n",
+     "avatar": {
+      "id": 51269,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Cyber_Runners_Style_Image_3_080687eb3d.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 32382,
+    "isAccepted": true,
+    "title": "Architect",
+    "createdAt": "2025-08-31T05:06:39.248Z",
+    "updatedAt": "2025-08-31T22:35:37.145Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37057,
+     "creator": {
+      "id": 497677
+     }
+    },
+    "user": {
+     "id": 497667,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Unbankt",
+       "TELEGRAM": "https://t.me/certifiedrare"
+      }
+     },
+     "bio": "Economics, Finance, DeFi and token theory geek. I invest in and build things that work and actually make sense in the crypto space. Faibles Architect and Financier. \r\nI share my half baked rants here https://paulmak.substack.com/",
+     "avatar": {
+      "id": 51330,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Whats_App_Image_2025_08_31_at_15_47_11_1794b30156.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 32394,
+    "isAccepted": true,
+    "title": "Growth & Marketing",
+    "createdAt": "2025-08-31T09:37:19.662Z",
+    "updatedAt": "2025-09-01T13:00:09.352Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 37057,
+     "creator": {
+      "id": 497677
+     }
+    },
+    "user": {
+     "id": 500878,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/transcendlab"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 51422,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/IMG_20250902_WA_0007_e0424dcb95.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 9608,
+    "name": "Bonus Incentive",
+    "description": "Genesis Incentive",
+    "isLocked": true,
+    "amount": 210000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-03-10T11:00:35.289Z",
+    "project": {
+     "id": 133,
+     "unlockerAddress": "0x394490eF777096154C335ce26633923E88c7e439",
+     "futureTokenAddress": "0x755738Ce40e214e69F06c03573125d559c1AC8C1",
+     "trackerTokenAddress": "0xC22e98b1BD00418c7aAB99f6b024797e0e19F4Df",
+     "tokenAddress": "0xa3a8b391b5Fec523ff9797597A60c38E66E97c77",
+     "createdAt": "2025-09-11T12:02:46.645Z",
+     "updatedAt": "2025-09-11T12:02:46.645Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16081,
+      "recipientAddress": "0x5FAE2Fa174881c7440FE3a246DC916148ebe08b7",
+      "amount": 210000000,
+      "actualId": "0",
+      "createdAt": "2025-08-31T09:34:18.044Z",
+      "updatedAt": "2025-09-11T12:08:18.433Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15999,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-03-10T11:00:35.289Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-31T09:34:18.017Z",
+      "updatedAt": "2025-08-31T09:34:18.017Z"
+     }
+    ]
+   },
+   {
+    "id": 9609,
+    "name": "KOLs & Marketing",
+    "description": "User Acquisition",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 5184001,
+    "linearBips": [
+     3333,
+     6667
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     2
+    ],
+    "startsAt": "2025-11-10T11:00:14.052Z",
+    "project": {
+     "id": 133,
+     "unlockerAddress": "0x394490eF777096154C335ce26633923E88c7e439",
+     "futureTokenAddress": "0x755738Ce40e214e69F06c03573125d559c1AC8C1",
+     "trackerTokenAddress": "0xC22e98b1BD00418c7aAB99f6b024797e0e19F4Df",
+     "tokenAddress": "0xa3a8b391b5Fec523ff9797597A60c38E66E97c77",
+     "createdAt": "2025-09-11T12:02:46.645Z",
+     "updatedAt": "2025-09-11T12:02:46.645Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16077,
+      "recipientAddress": "0xeeD04eD3BC43A496730c5D9Dd39D85e227905F72",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2025-08-31T09:07:06.503Z",
+      "updatedAt": "2025-09-11T12:08:18.445Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15995,
+      "type": "LINEAR",
+      "duration": 3,
+      "startsAt": "2025-11-10T11:00:14.052Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-31T09:07:06.478Z",
+      "updatedAt": "2025-08-31T09:07:06.478Z"
+     }
+    ]
+   },
+   {
+    "id": 9610,
+    "name": "Treasury",
+    "description": "Grow & Scale",
+    "isLocked": true,
+    "amount": 340000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 44064001,
+    "linearBips": [
+     555,
+     9445
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     17
+    ],
+    "startsAt": "2025-11-10T11:00:30.094Z",
+    "project": {
+     "id": 133,
+     "unlockerAddress": "0x394490eF777096154C335ce26633923E88c7e439",
+     "futureTokenAddress": "0x755738Ce40e214e69F06c03573125d559c1AC8C1",
+     "trackerTokenAddress": "0xC22e98b1BD00418c7aAB99f6b024797e0e19F4Df",
+     "tokenAddress": "0xa3a8b391b5Fec523ff9797597A60c38E66E97c77",
+     "createdAt": "2025-09-11T12:02:46.645Z",
+     "updatedAt": "2025-09-11T12:02:46.645Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16079,
+      "recipientAddress": "0x143242beB6d96792265e8084Ef1fef7ca92E0837",
+      "amount": 340000000,
+      "actualId": "2",
+      "createdAt": "2025-08-31T09:17:44.999Z",
+      "updatedAt": "2025-09-11T12:08:18.456Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15997,
+      "type": "LINEAR",
+      "duration": 18,
+      "startsAt": "2025-11-10T11:00:30.094Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-31T09:17:44.959Z",
+      "updatedAt": "2025-08-31T09:17:44.959Z"
+     }
+    ]
+   },
+   {
+    "id": 9611,
+    "name": "Team",
+    "description": "Team Allocation",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2026-03-10T11:00:29.783Z",
+    "project": {
+     "id": 133,
+     "unlockerAddress": "0x394490eF777096154C335ce26633923E88c7e439",
+     "futureTokenAddress": "0x755738Ce40e214e69F06c03573125d559c1AC8C1",
+     "trackerTokenAddress": "0xC22e98b1BD00418c7aAB99f6b024797e0e19F4Df",
+     "tokenAddress": "0xa3a8b391b5Fec523ff9797597A60c38E66E97c77",
+     "createdAt": "2025-09-11T12:02:46.645Z",
+     "updatedAt": "2025-09-11T12:02:46.645Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16080,
+      "recipientAddress": "0x328D73aEE30e9C8F2Bbd650137D7E63E6Be5d866",
+      "amount": 200000000,
+      "actualId": "3",
+      "createdAt": "2025-08-31T09:30:07.604Z",
+      "updatedAt": "2025-09-11T12:08:18.467Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15998,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2026-03-10T11:00:29.783Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-31T09:30:07.563Z",
+      "updatedAt": "2025-08-31T09:30:07.563Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "528943996215290",
+  "priceChangePercent24h": 0.3,
+  "liquidityUsd": 64394.42,
+  "volume24h": 7.76,
+  "holderCount": 3784,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 534110.2084592145,
+  "fdvInVirtual": 534110.2084592145,
+  "top10HolderPercentage": 97.82,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.3,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 7.76,
+  "virtualsPoolVol24h": 7.76,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 7.76,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:05.876994+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/37057"
+}

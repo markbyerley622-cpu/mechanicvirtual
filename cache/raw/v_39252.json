@@ -1,0 +1,459 @@
+{
+ "data": {
+  "id": 39252,
+  "uid": "f9ed2420-11d4-43e7-a4d0-8a3b998f50ea",
+  "createdAt": "2025-10-13T10:55:56.257Z",
+  "walletAddress": "0xd15DdBFE770D4764C278126688F6D8f1fe258f66",
+  "name": "A.T.M.",
+  "description": "A.T.M. by BaseVol is your onchain Morgan St(AI)nley. It\u2019s an Autonomous Trading Machine designed to democratize 0DTE options trading and intelligent yield generation for everyone.",
+  "sentientWalletAddress": "0x00deBF733038B0162F376B0F309B415D875634fD",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xd4038ee4aA5048065A6cbF197fdBC9Dd5B1552Bc",
+  "tokenAddress": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+  "virtualId": "1124",
+  "status": "AVAILABLE",
+  "symbol": "ATM",
+  "lpAddress": "0xdEBabD6Ea3C380d20052cD206F12cAc12EdF6E36",
+  "veTokenAddress": "0xFB55249fe77a6891Bb9833FD18286479dF189fe9",
+  "totalValueLocked": "57649",
+  "preToken": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+  "preTokenPair": "0x61c6B3Ae3798F400d3dD8003e102a0e20B8cEdC9",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/BaseVolApp/status/1975601929779880315",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1975601835676463104/vid/avc1/1280x720/f8nXO5dcZKBwz_b8.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1975601835676463104/img/dvb0BVzPpdfnz75j.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/BaseVolApp/status/1978042649606066247",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1978042564155695104/vid/avc1/1280x720/L6JHgMqdoPuQ5UWh.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1978042564155695104/img/CgHeQQFAWxNUgrQz.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/BaseVolApp"
+   }
+  },
+  "tbaAddress": "0xC43b091d2CB31ccE435C876D424BaE3DB6f4eD53",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-10-14T12:38:08.065Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xA71Ae5Cbdf23e658F3b9B80CF9c9947562c743c1",
+  "isDevCommitted": true,
+  "tokenUtility": "Agent $ATM manages the options vault on BaseVol \u2014 and grows as the Genesis Vault\u2019s TVL and performance grow.\n\nCheck the \"Additional Details\" section for detailed tokenomics and distributon plans.",
+  "showFounderVideo": false,
+  "roadmap": "Agentic Roadmap\n\n**Stage 1: Limited Autonomous**\n\n* Launch of single-strategy genesis vault, on training wheels (conservative risk parameters)\n* Data support through analysis of BaseVol\u2019s onchain options market and pricing\n* Focus on proving product-market fit with high-frequency 0DTE strategies\n* Composable yield generator to Virtuals ACP Yield Cluster, from Day 1\n\n**Stage 2: Semi-Autonomous**\n\n* Expansion to multi-asset, multi-strategy vaults (e.g. OTM selling, straddles, momentum calls)\n* Partial automation of vault, using rule-based logic & pre-trained market signals\n* Enhanced strategy backtesting & risk projections using onchain data\n* Direct execution & portfolio management on BaseVol enabled\n\n**Stage 3: Fully Autonomous**\n\n* Fully onchain AI vaults, capable of:\n* Creating, testing, and deploying new trading strategies on BaseVol\n* Managing positions end-to-end with dynamic risk control\n* Collaboration with other Agents (e.g. $MAMO) to maximize passive yield from idle assets\n\nVault & Product Roadmap\n\n\\[ Q4 2025 ]\n\n* Genesis Vault launch with ATM Genesis Strategy\n* ATM VolSmart v1: data support for vault with onchain options market analysis\n* Implement demand-side mechanisms (such as buybacks or burns) to drive sustainable utility\n* Audits complete for BaseVol trading platform & Genesis Vault\n\n\\[ Q1 2026 ]\n\n* ACP Yield Cluster integration, providing high composable options yields for agents\n* Flash trading on BaseVol is available through Butler\n* Telegram & Base App integration for personalized vault management\n\n\\[ Q2 2026 ]\n\n* Expansion to multi-asset, multi-strategy vaults\n* ATM VolSmart v2: Enhanced strategy backtesting & risk projections using onchain data\n* Tiered token holder utilities\n* New yield optimization algorithm applied for idle assets management\n\n\\[ 2027+ ]\n\n* ATM is fully autonomous, creates and deploys new strategies\n* Managing positions end-to-end with dynamic risk control\n* Collaboration with other Agents (e.g. $MAMO) to manage idle assets",
+  "additionalDetails": "**BaseVol has raised a total of $3M, recently closing its Seed Round**\u00a0\u2014 led by\u00a0**Neoclassic Capital**, whose vision of bridging East and West makes them the perfect partner for us. Other investors include\u00a0**Baboon VC, Altos Ventures, family offices, and strategic partners**\u00a0across regions.\n[https://x.com/BaseVolApp/status/1972913314058604933](https://x.com/BaseVolApp/status/1972913314058604933)\nAlso supported by\u00a0**Virtuals Ventures,**\u00a0our strategic partner for the coming era of Agentic Finance. From launching our first AI Agent to embedding BaseVol\u2019s options infra as the\u00a0*yield engine*\u00a0within Virtuals\u2019 Agentic Commerce Protocol, we share a joint vision: building the rails of options markets for agents.\n**Base Grantees: BaseVol**\u00a0was proudly the\u00a0**global 2nd prize winner**\u00a0for\u00a0**Base Batches 001.**\u00a0Coinbase and Base provided financial and strategic support for our goal to make build options for everyone.\nAudits & Security\n\n* All smart contracts undergoing audit processes from multiple top-tier security firms. Final report expected before Genesis Vault launch, to ensure user funds are secured from Day 1.\n\n\\[Team Background]\n\n**Meet The Dream Team:**\u00a0When we say we're capturing the options infra stack, we mean it.\n\nA.T.M. team members are battle-tested builders. The options engine is designed by ex-Morgan Stanley & UBS traders, who know the product and the market inside-out.\n\nSeasoned in structuring & pricing such derivatives, the core team is poised to solve TradFi options inefficiencies through onchain solutions.\n\nOur Dev team? Also goated. Backed by multiple exit experiences in Web2 & Web3, the BaseVol contract is designed from scratch - no forks. This originality of code played a crucial part in winning Base Batched #001.\n\nTogether, we\u2019re bringing the full options stack onchain \u2014 crypto-native, transparent, and fast.\n\nOur innovation started with 0DTE trading on BaseVol. Now we\u2019re expanding to AI agents that trade for you.\n\n**KD (@KDragon\\_Vol)**\u00a0| Core Contributor: Building the business-side of BaseVol and $ATM. Ex-derivatives structurer at Morgan Stanley.\n\n**Sean**\u00a0| Core Contributor: Options magician bringing his experience as a derivatives trader at UBS, Bank of America, and BNP to building onchain options vaults.\n\nJun (@still\\_otm) | Core Contributor: a chill nerd that loves crypto and options.\n\n\\---\n\n\\[Backtest data for\u00a0[$ATM](https://x.com/search?q=%24ATM\\&src=cashtag_click)\u00a0Genesis Vault]\n\nStrategy: Daily 0DTE BTC Options Selling (powered by\u00a0[@basevolapp](https://x.com/basevolapp)) with dynamic risk control & capped drawdowns.\n\n[https://x.com/BaseVolApp/status/1977654561658794347](https://x.com/BaseVolApp/status/1977654561658794347)\n\nBacktest Period: 11/20/2023 \\~ 08/15/2025.\n\nFor \\~2 years, the vault targets 100%+ APY on stablecoins with limited downside risks.We modeled 3 cases:\n-Bull: Favorable pricing \u2192 strongest returns\n-Base: Mildly favorable \u2192 realistic scenario\n-Bear: Less favorable \u2192 risk stress test\n\nTotal Return results for the total backtest period: $10K deposited in Nov 2023 \u2192 $75,542.4 by Aug 2025 (Bull Case)\n\nRolling Avg Return on 1 year holdings: 204.79% APY (Bull Case)\n\nThis means that diamond hands with Genesis Vaults deposits for 1 year during the backtest period made 200%+ APY, on average.\n\nThe future of onchain yield is autonomous.\u00a0\n\n\\---\nTokenomics \\[To be updated]\n\n-$ATM Token Utility-\nAgent $ATM manages the options vault on BaseVol \u2014 and grows as the Genesis Vault\u2019s TVL and performance grow.\n\n1\\) Explaining the A.T.M. by @BaseVol ($ATM) Flywheel\nThe $ATM token is designed to capture and amplify the value created through the Genesis Vault, an 0DTE options selling strategy vault built on top of @BaseVolApp\nWhile details are still in the making, we're sure with one thing: users will have to contribute to $ATM in order to unlock the full benefits of Genesis Vault.\nOur team is exploring a wide range of options from better APY multipliers to leaderboard recognition and early vault access. The more $ATM you hold, the more you benefit.\nThis drives consistent demand for the token, especially among power users and early adopters seeking edge.\n\n2\\) How Does Vault Growth Boost $ATM?\nWhen more users deposit into the Genesis Vault, the TVL (Total Value Locked) increases \u2014 which translates to more value generated.\nA portion of the vault\u2019s management and performance attributions may be redirected back into the ecosystem to support $ATM\u2019s long-term utility.\nMore details to be revealed soon.\n\n3\\) Flywheel in Motion: Utility, Demand, and Growth\nHolders buy and stake $ATM to access full benefits of Genesis Vault\n\u2192 Genesis Vault TVL grows\n\u2192 Vaults generate more value\n\u2192 Attributions are redistributed to $ATM community's long-term growth\n\u2192 $ATM price & demand increase\n\u2192 Flywheel initiated!\nBonus mechanisms like mindshare rewards and reward campaigns will be executed to bring in new users and deepen this token flywheel.\n\nOver time, this creates a feedback loop between Genesis Vault's performance and $ATM growth \u2014 a self-reinforcing system where community pushes the flywheel forward.\nNote: $ATM is not a governance token for the entire BaseVol platform. It is the native token of the A.T.M. Agent and its surrounding products (including \"Genesis Vault\"), hence a limited product line within the broader BaseVol ecosystem. The core BaseVol platform remains un-tokenized.\n\n-$ATM Allocation Plan-\n\n* Team pre-buys 31.2% of total $ATM\n* Team Initial Buy - Community 10% \\[3M cliff, vested linearly over 6M]\n* To fund Genesis Vault and BaseVol incentives, including vault liquidity and trader rewards, mindshare campaigns and events.\n* Subject to further distribution schedules apart from Virtuals vesting schedule\n* Team Initial Buy - Partners 5% \\[3M cliff, vested linearly over 3M]\n* For the long-term supporters of $ATM growth\n* Subject to specific distribution schedules per partner\n* Team Initial Buy - Ecosystem 16.2% \\[Fully unlocked at TGE]\n* Allocated to support ATM and BaseVol ecosystem growth\n* Unlocked immediately to directly boost incentives of early buyers\n* Detailed plan to be unlocked soon.\n* Targeted Allocation: Over time, team has intentions to launch flexible allocation plans for contributors over epochs, starting with the first epoch of TGE \\~ first month from launch. (2% allocated for the first epoch)\n* Such rewards are subject to a vesting plan, to be announced soon.\n\nEpoch 1 Plan: 2% of $ATM allocated\n\n* 2% of total $ATM supply has been allocated to support liquidity & token staking & mindshare support for the first month of launch.\n\n\\- Allocation for Genesis Vault contributors (+ @BaseVolApp users)\n\\- Early Access for Genesis Vault for $ATM holders\n\\- Mindshare Campaign with @arbusai\n\\- Staking Rewards\n\n(1) Allocation for Genesis Vault contributors, the core component of A.T.M.\n\\- Genesis Vault TVL (0.8%): Time-weighted attribution to our very first supporters.\n\\- BaseVol traders (0.7%): \"1 Day\" product traders on BaseVol are essentially 'vol buyers,' and contribute to better liquidity for Genesis Vault.\n\n(2) Early Access for Genesis Vault for $ATM holders\n\\- TGE\\~10/20 Snapshot: Early $ATM holders gain exclusive vault access, hence exclusive Genesis Vault allocations.\n\\- Each holder will be guaranteed a chance to deposit Genesis Vault before public inflows.\n\\- After Genesis Vault launches on 10/21, any unclaimed will be decayed on a daily basis, allowing public access.\n\n(3) Mindshare Campaign with @arbusai (0.2%)\n\\- Social exposure is an essential part of agent growth.\n\\- Mindshare rewards are designed to amplify authentic community signals highlighting creators, who drive visibility for $ATM.\n\\- By rewarding quality reach over pure engagement, this campaign turns social momentum into measurable network value.\n\n(4) Staking Rewards (0.3%)\nMore details on this TBA soon.\nNote: Details in this section are not final and subject to change",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -1289.13,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-10-14T11:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x87641246c36b6B83FB2419A5920bCAbf1362621e",
+  "overview": "A.T.M. by BaseVol is your onchain Morgan St(AI)nley.\n\nIt\u2019s an Autonomous Trading Machine designed to democratize 0DTE options trading and intelligent yield generation for everyone. Built by the BaseVol team and powered by its Base-backed onchain options infrastructure, A.T.M. agents manage options strategy vaults, automate leveraged trades, and source alpha across markets in real time. From ultra-high APY vaults to seamless agentic execution, $ATM gives users a direct stake in the agent-powered future of finance \u2014 where every trade is optimized, every vault is self-managed, and every user gets institutional-grade access.\n\nA.T.M. is a specialized agent product line built on top of the BaseVol stack \u2014 not a replacement or platform-wide token. Think of it as a high-yield subprotocol within the BaseVol ecosystem, built to optimize, automate, and expand 0DTE options through autonomous vault agents.\n\nAgent Overview: A.T.M. by BaseVol\n\n* The onchain Morgan St(AI)nley \u2014 where every trade is optimized, every vault is self-managed, and every user gets institutional-grade access.\n* A.T.M. isn\u2019t just one tool. It\u2019s an interconnected suite of trading agents working across the value chain. Each sub-agent operates semi-autonomously with transparent parameters, continuously learning from onchain data.\n\nCore Features\n\nGenesis Vault \\[Scheduled to go Live 10/21]\n\n* Built atop the BaseVol platform, Genesis Vault will be the first live implementation of A.T.M. agent logic. It sells zero-day options on BTC with dynamic risk control and daily drawdown caps. Users deposit into a yield-optimized vault, while A.T.M. handles trade sizing, hedging, and settlement.\n* Also, Genesis Vault is joining the Yield Cluster for Virtuals ACP (Agentic Commerce Protocol), contributing as a high-yield solution provider for composable, agent-to-agent finance.\n\nAI Options Strategist\n\n* Autonomous options and market intelligence functionalities built around BaseVol. From managing 0DTE option selling strategies for Genesis Vault, to your personal options assistant.\n* On the vault side, ATM will be able to monitor volatility spikes via Pyth\u2019s ultra\u2011low latency feeds, track real\u2011time user flows, and enforce dynamic risk parameters such as custom drawdown caps and expected Sharpe ratios.\n* Simultaneously, ATM will ingest BaseVol and external options data to generate actionable insights for individual traders.\n\n(Bonus) Butler Integration\n\n* We\u2019re planning to connect Virtuals Butler with BaseVol to bring onchain 0DTE options trading to your X DMs. Users will be able to execute 100x trades in minutes with a single text prompt, making it even easier to trade.\n* More to come\u2026",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 34241,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-10-13T08:02:05.895Z",
+    "updatedAt": "2025-10-13T08:48:14.052Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 39252,
+     "creator": {
+      "id": 512070
+     }
+    },
+    "user": {
+     "id": 512070,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/BaseVolApp"
+      }
+     },
+     "bio": "Building $ATM by BaseVol",
+     "avatar": {
+      "id": 53175,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/shirt_logo_0e35ecc08f.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 34244,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-10-13T08:47:58.163Z",
+    "updatedAt": "2025-10-13T13:36:20.127Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 39252,
+     "creator": {
+      "id": 512070
+     }
+    },
+    "user": {
+     "id": 511319,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/KDragon_vol",
+       "TELEGRAM": "https://t.me/KD_vol"
+      }
+     },
+     "bio": "Core Contributor of ATM & BaseVol",
+     "avatar": {
+      "id": 53063,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/IMG_1898_d8168dabe0.JPG"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 34245,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-10-13T08:48:14.006Z",
+    "updatedAt": "2025-10-13T11:32:34.389Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 39252,
+     "creator": {
+      "id": 512070
+     }
+    },
+    "user": {
+     "id": 437779,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TELEGRAM": "https://t.me/still_otm"
+      }
+     },
+     "bio": "Building $ATM by BaseVol",
+     "avatar": {
+      "id": 52877,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/rjtn_A_Uj_400x400_1_d514ae6e01.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 11087,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-10-14T11:00:00.000Z",
+    "project": {
+     "id": 150,
+     "unlockerAddress": "0x9F73DFA000D985998d84595E65E52def52f03419",
+     "futureTokenAddress": "0x6acc8CBb82d84a4538734c2F000963706A0fBdC0",
+     "trackerTokenAddress": "0xE6154BBeD5f1C939D9984201d2A344bc6091B692",
+     "tokenAddress": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+     "createdAt": "2025-10-14T11:01:50.608Z",
+     "updatedAt": "2025-11-03T09:56:18.672Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 18126,
+      "recipientAddress": "0xd15DdBFE770D4764C278126688F6D8f1fe258f66",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-10-13T08:02:05.947Z",
+      "updatedAt": "2025-10-14T11:02:11.176Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 18089,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-10-13T08:02:05.907Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-10-13T08:02:05.927Z",
+      "updatedAt": "2025-10-13T08:02:05.927Z"
+     }
+    ]
+   },
+   {
+    "id": 11090,
+    "name": "Community",
+    "description": "Category for incentives and marketing",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-01-14T08:00:00.000Z",
+    "project": {
+     "id": 150,
+     "unlockerAddress": "0x9F73DFA000D985998d84595E65E52def52f03419",
+     "futureTokenAddress": "0x6acc8CBb82d84a4538734c2F000963706A0fBdC0",
+     "trackerTokenAddress": "0xE6154BBeD5f1C939D9984201d2A344bc6091B692",
+     "tokenAddress": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+     "createdAt": "2025-10-14T11:01:50.608Z",
+     "updatedAt": "2025-11-03T09:56:18.672Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 18130,
+      "recipientAddress": "0xd15DdBFE770D4764C278126688F6D8f1fe258f66",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2025-10-13T08:52:07.797Z",
+      "updatedAt": "2025-10-14T11:02:11.190Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 18093,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-01-14T08:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-10-13T08:52:07.768Z",
+      "updatedAt": "2025-10-13T08:52:07.768Z"
+     }
+    ]
+   },
+   {
+    "id": 11091,
+    "name": "Partners",
+    "description": "For our partners and long term supporters",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 5184001,
+    "linearBips": [
+     3333,
+     6667
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     2
+    ],
+    "startsAt": "2026-01-14T08:00:00.000Z",
+    "project": {
+     "id": 150,
+     "unlockerAddress": "0x9F73DFA000D985998d84595E65E52def52f03419",
+     "futureTokenAddress": "0x6acc8CBb82d84a4538734c2F000963706A0fBdC0",
+     "trackerTokenAddress": "0xE6154BBeD5f1C939D9984201d2A344bc6091B692",
+     "tokenAddress": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+     "createdAt": "2025-10-14T11:01:50.608Z",
+     "updatedAt": "2025-11-03T09:56:18.672Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 18132,
+      "recipientAddress": "0xd15DdBFE770D4764C278126688F6D8f1fe258f66",
+      "amount": 50000000,
+      "actualId": "2",
+      "createdAt": "2025-10-13T08:53:11.739Z",
+      "updatedAt": "2025-10-14T11:02:11.203Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 18095,
+      "type": "LINEAR",
+      "duration": 3,
+      "startsAt": "2026-01-14T08:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-10-13T08:53:11.709Z",
+      "updatedAt": "2025-10-13T08:53:11.709Z"
+     }
+    ]
+   },
+   {
+    "id": 11094,
+    "name": "Ecosystem",
+    "description": "Used to develop ATM and BaseVol ecosystem growth",
+    "isLocked": true,
+    "amount": 162000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-10-14T12:39:08.065Z",
+    "project": {
+     "id": 150,
+     "unlockerAddress": "0x9F73DFA000D985998d84595E65E52def52f03419",
+     "futureTokenAddress": "0x6acc8CBb82d84a4538734c2F000963706A0fBdC0",
+     "trackerTokenAddress": "0xE6154BBeD5f1C939D9984201d2A344bc6091B692",
+     "tokenAddress": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+     "createdAt": "2025-10-14T11:01:50.608Z",
+     "updatedAt": "2025-11-03T09:56:18.672Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 18134,
+      "recipientAddress": "0xd15DdBFE770D4764C278126688F6D8f1fe258f66",
+      "amount": 162000000,
+      "actualId": "3",
+      "createdAt": "2025-10-13T08:59:21.200Z",
+      "updatedAt": "2025-10-14T11:02:11.215Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 18097,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-10-14T12:39:08.065Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-10-13T08:59:21.155Z",
+      "updatedAt": "2025-10-14T12:38:08.289Z"
+     }
+    ]
+   },
+   {
+    "id": 12264,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 69901649,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-01-15T11:00:00.000Z",
+    "project": {
+     "id": 150,
+     "unlockerAddress": "0x9F73DFA000D985998d84595E65E52def52f03419",
+     "futureTokenAddress": "0x6acc8CBb82d84a4538734c2F000963706A0fBdC0",
+     "trackerTokenAddress": "0xE6154BBeD5f1C939D9984201d2A344bc6091B692",
+     "tokenAddress": "0xE095B8127823708dC07E739ef4149050aCC836E7",
+     "createdAt": "2025-10-14T11:01:50.608Z",
+     "updatedAt": "2025-11-03T09:56:18.672Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19466,
+      "recipientAddress": "0xd15DdBFE770D4764C278126688F6D8f1fe258f66",
+      "amount": 69901649,
+      "actualId": "4",
+      "createdAt": "2025-11-03T09:56:18.645Z",
+      "updatedAt": "2025-11-03T09:56:38.214Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19477,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-01-15T11:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-03T09:56:18.619Z",
+      "updatedAt": "2025-11-03T09:56:18.619Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "312000000000000000000001315",
+  "initialPurchase": "31971892841458058849364",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "520561127458687",
+  "priceChangePercent24h": 1.6,
+  "liquidityUsd": 64525.82,
+  "volume24h": 77.61,
+  "holderCount": 7615,
+  "devHoldingPercentage": 14.39,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 386602.3079910935,
+  "fdvInVirtual": 524909.1081515909,
+  "top10HolderPercentage": 98.14,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 77.61,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 742664574.05,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:16.217656+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/39252"
+}

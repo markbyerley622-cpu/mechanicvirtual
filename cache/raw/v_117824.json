@@ -1,0 +1,316 @@
+{
+ "data": {
+  "id": 117824,
+  "uid": "fc403dc0-bba7-4797-9c9d-d73952e09118",
+  "createdAt": "2026-07-21T00:20:34.690Z",
+  "walletAddress": "0x2ab26a595D2A3aBC43877803448155e7BFCa83cD",
+  "name": "Ryft",
+  "description": "Introducing Ryft : An Aggregation Layer for Perpetual execution.\n\nRyft is not a new dex or perp. It does not pool liquidity. Ryft is an aggregation layer that sits above existing perp protocols, designed to work with protocol heterogeneity.  \n\nTrades earn protocol points and Ryft points simultaneously.  \n",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x6C6E9E0495e2f4798196abc557fC755F7fD51a6F",
+  "tokenAddress": "0x1FFBab7A6aDcb1d4d352eF68B054834E6e147CD3",
+  "virtualId": "58",
+  "status": "AVAILABLE",
+  "symbol": "RYFT",
+  "lpAddress": "0xe64d11B7950d068A80003Adef0904bBc5913b4b7",
+  "veTokenAddress": "0xda9751b991349B75F2073cB12c521E85b3E12915",
+  "totalValueLocked": "38622",
+  "preToken": "0x1FFBab7A6aDcb1d4d352eF68B054834E6e147CD3",
+  "preTokenPair": "0xf05E126E05fc328E9ec1123D9104d5de2492065F",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/tradeRYFT",
+    "WEBSITE": "https://www.ryft.market/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "tradeRYFT"
+   }
+  },
+  "tbaAddress": "0x385Efd591645eF21b81cc9CF9c5e36972e2DE4Ad",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-21T00:34:17.650Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-21T00:20:28.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x47Df01a22241352F8969f647D970656C080Fb971",
+  "usdcV3PoolAddress": "0x80e9B1a4E9700fEb536a9A03451b9a9136E4EB67",
+  "overview": "",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 113178,
+    "isAccepted": true,
+    "title": "Jiggacapital",
+    "createdAt": "2026-07-20T23:16:18.737Z",
+    "updatedAt": "2026-07-21T01:18:08.678Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 117824,
+     "creator": {
+      "id": 619809
+     }
+    },
+    "user": {
+     "id": 619809,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 113244,
+    "isAccepted": true,
+    "title": "Ozzy",
+    "createdAt": "2026-07-21T01:18:08.630Z",
+    "updatedAt": "2026-07-21T01:18:33.971Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 117824,
+     "creator": {
+      "id": 619809
+     }
+    },
+    "user": {
+     "id": 615052,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 43949,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-20T23:16:24.271Z",
+    "project": {
+     "id": 6518,
+     "unlockerAddress": "0x4649C6df056B5c66F774E640542F8811c2B84F63",
+     "futureTokenAddress": "0x6f93a906F2B0413Fa8C43286D600F8f760B723ec",
+     "trackerTokenAddress": "0xCFA829441b9D500617224b3435416900bBD4941A",
+     "tokenAddress": "0x1FFBab7A6aDcb1d4d352eF68B054834E6e147CD3",
+     "createdAt": "2026-07-21T00:21:40.666Z",
+     "updatedAt": "2026-07-21T12:35:17.043Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51585,
+      "recipientAddress": "0x2ab26a595D2A3aBC43877803448155e7BFCa83cD",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-20T23:16:24.549Z",
+      "updatedAt": "2026-07-21T00:21:55.869Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 53115,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-20T23:16:24.271Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-20T23:16:24.509Z",
+      "updatedAt": "2026-07-20T23:16:24.509Z"
+     }
+    ]
+   },
+   {
+    "id": 43995,
+    "name": "User Incentives (Points System)",
+    "description": "Incentivizing Users via point system.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-27T23:00:00.000Z",
+    "project": {
+     "id": 6518,
+     "unlockerAddress": "0x4649C6df056B5c66F774E640542F8811c2B84F63",
+     "futureTokenAddress": "0x6f93a906F2B0413Fa8C43286D600F8f760B723ec",
+     "trackerTokenAddress": "0xCFA829441b9D500617224b3435416900bBD4941A",
+     "tokenAddress": "0x1FFBab7A6aDcb1d4d352eF68B054834E6e147CD3",
+     "createdAt": "2026-07-21T00:21:40.666Z",
+     "updatedAt": "2026-07-21T12:35:17.043Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51634,
+      "recipientAddress": "0x2ab26a595D2A3aBC43877803448155e7BFCa83cD",
+      "amount": 200000000,
+      "actualId": "1",
+      "createdAt": "2026-07-21T00:19:32.630Z",
+      "updatedAt": "2026-07-21T00:21:55.881Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 53164,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-27T23:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-21T00:19:32.507Z",
+      "updatedAt": "2026-07-21T00:19:32.507Z"
+     }
+    ]
+   },
+   {
+    "id": 44405,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 703727,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-22T00:20:28.000Z",
+    "project": {
+     "id": 6518,
+     "unlockerAddress": "0x4649C6df056B5c66F774E640542F8811c2B84F63",
+     "futureTokenAddress": "0x6f93a906F2B0413Fa8C43286D600F8f760B723ec",
+     "trackerTokenAddress": "0xCFA829441b9D500617224b3435416900bBD4941A",
+     "tokenAddress": "0x1FFBab7A6aDcb1d4d352eF68B054834E6e147CD3",
+     "createdAt": "2026-07-21T00:21:40.666Z",
+     "updatedAt": "2026-07-21T12:35:17.043Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 52042,
+      "recipientAddress": "0x2ab26a595D2A3aBC43877803448155e7BFCa83cD",
+      "amount": 703727,
+      "actualId": null,
+      "createdAt": "2026-07-21T12:35:17.007Z",
+      "updatedAt": "2026-07-21T12:35:17.007Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 53574,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-22T00:20:28.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-21T12:35:16.984Z",
+      "updatedAt": "2026-07-21T12:35:16.984Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x47Df01a22241352F8969f647D970656C080Fb971",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "200000000000000000000000000",
+  "initialPurchase": "12122000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "22433420300839",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 11321.63,
+  "volume24h": 0,
+  "holderCount": 54,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 16809.278222061203,
+  "fdvInVirtual": 22433.420300839,
+  "top10HolderPercentage": 99.97,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 749296273,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:20.595128+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/117824"
+}

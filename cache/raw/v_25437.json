@@ -1,0 +1,299 @@
+{
+ "data": {
+  "id": 25437,
+  "uid": "0076e442-5002-4d9a-9559-4070242021e9",
+  "createdAt": "2025-07-14T05:11:29.111Z",
+  "walletAddress": "0x26c158A4CD56d148c554190A95A921d90F00C160",
+  "name": "Mamo",
+  "description": "Mamo is your personal finance companion, built to help you grow your money quietly in the background. No spreadsheets, no stress, just smart strategies, automated and explained in plain language. You stay in control, Mamo does the work.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0xd19C9D66f243789856690fa389B89d4aBE488681",
+  "tokenAddress": "0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
+  "virtualId": "978",
+  "status": "AVAILABLE",
+  "symbol": "MAMO",
+  "lpAddress": "0x4A021bA3ab1F0121e7DF76f345C547db86Cb3468",
+  "veTokenAddress": "0x022b91ED8e85aE7CD5348F1DdaAFAa3350842Ef3",
+  "totalValueLocked": "352460",
+  "preToken": "0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Mamo_agent",
+    "WEBSITE": "https://mamo.bot"
+   }
+  },
+  "tbaAddress": "0x6c64ab49AcfEE718C9516eD6392F88759f76a59b",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": "0x7300b37dfdfab110d83290a29dfb31b1740219fe",
+  "lpCreatedAt": "2025-05-22T04:04:04.774Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x0F8D080A58BF1C4a13F538A88169a360EfFCDC6a",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 3034.65,
+  "factory": "ERC20",
+  "launchedAt": "2025-05-22T04:04:04.774Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "![Image](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfd_F4jdbxYOCtnbOLBypZVIrOiQdtlX-3QVCB57oLXrIyOF8LGSMYafP44OKIaP9hvux1tw6f8Nb0kL6gAhF-9YjpvaF94PfeZTdDkCiMKEG3PEZw-frsZuiDOIjwEKyIMmZSDDA?key=lPsNKEOYNrZDLmxCNdkQKw)\n\n# Mamo turns what used to be complex into easy, human-first routines.\n\nIt works quietly in the background, finding smart opportunities for your money while you focus on what matters in your life. Think of Mamo as your knowledgeable friend who understands how to help your money grow and explain everything in plain language.\n\nBehind the scenes, Mamo applies proven strategies and real-time data to optimize your portfolio, reinvest earnings when conditions are right, and adapt to market shifts \u2014 all with your approval and full transparency.\n\nNo noise. No confusion. Just calm, steady growth.\n\n# **What Mamo does**\n\n* Creates calm, steady progress through thoughtful, risk-aware strategies\n* Explains everything in plain language, helping you learn as you earn\n* Keeps you in control \u2014 add, pause, withdraw anytime. No lockups. No confusing rules.\n* Works quietly alongside your life, not demanding center stage\n\n# **Why Mamo exists**\n\nWe believe in smart growth that's accessible to everyone.\u00a0\n\nMamo was built for the many, not the few. For anyone who wants to build wealth one habit at a time, without turning it into another job. It's not about chasing the next big thing. It's about steady wins, consistent habits, and the power of compounding for everyone.\n\n## Your money's always a message away. Just ask Mamo.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 19645,
+    "isAccepted": true,
+    "title": "Mamo",
+    "createdAt": "2025-05-21T13:57:29.230Z",
+    "updatedAt": "2025-05-21T14:08:30.611Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 316405,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Mamo_agent"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 29544,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/X_profile_V1_c4adab4a86.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 19647,
+    "isAccepted": true,
+    "title": "ncale.eth",
+    "createdAt": "2025-05-21T14:04:12.988Z",
+    "updatedAt": "2025-05-22T22:01:04.784Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 119003,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/ncale",
+       "TWITTER": "https://x.com/nick_brodeur",
+       "TELEGRAM": "https://t.me/nbrodeur"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 29377,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/pfp_b94bb39af4.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 19648,
+    "isAccepted": true,
+    "title": "Chrizy",
+    "createdAt": "2025-05-21T14:04:14.350Z",
+    "updatedAt": "2025-05-22T07:31:17.211Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 312845,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/heyitschrizzle"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 29540,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/1828c21ac4bf8107ff44a09dc52469e2_c48953ed57.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 19649,
+    "isAccepted": true,
+    "title": "calvoney",
+    "createdAt": "2025-05-21T14:04:14.887Z",
+    "updatedAt": "2025-05-22T16:55:25.476Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 312950,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/calvoney"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 29400,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/6_F9_F4_C1_E_9744_43_A8_BAF_4_EF_2_FD_10204_F1_2f328cf805.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 19650,
+    "isAccepted": true,
+    "title": "anajuliabit",
+    "createdAt": "2025-05-21T14:04:15.964Z",
+    "updatedAt": "2025-05-22T21:41:28.912Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 313122,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/anajuliabit",
+       "TWITTER": "https://x.com/anajuliabit",
+       "TELEGRAM": "https://t.me/anajuliabit"
+      }
+     },
+     "bio": "Smart contract engineer ",
+     "avatar": {
+      "id": 29533,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/image_619a9b37bf.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 19651,
+    "isAccepted": true,
+    "title": "bprofiro",
+    "createdAt": "2025-05-21T14:04:16.338Z",
+    "updatedAt": "2025-05-22T10:48:50.289Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 313375,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/bprofiro"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 29373,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Apr_14_2025_08_22_44_PM_adf6ee6f90.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 19652,
+    "isAccepted": true,
+    "title": "Luke",
+    "createdAt": "2025-05-21T14:08:30.155Z",
+    "updatedAt": "2025-05-22T21:40:38.641Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 25437,
+     "creator": {
+      "id": 316405
+     }
+    },
+    "user": {
+     "id": 313147,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/lyoungblood",
+       "TWITTER": "https://x.com/LukeYoungblood",
+       "TELEGRAM": "https://t.me/LukeYoungblood"
+      }
+     },
+     "bio": "Luke Youngblood is a veteran DeFi builder who launched Ethereum staking at Coinbase and is the founder of Moonwell, the leading lending app on Base.\r\n\r\nHe is the lead engineer and part of the founding team of Mamo_agent/mamo.bot, your personal finance agent that helps you grow your portfolio, while keeping you in control, every step of the way.",
+     "avatar": {
+      "id": 28975,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Luke_Anime_57b71a9e1b.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "14968089301705100",
+  "priceChangePercent24h": 0.81,
+  "liquidityUsd": 393488.51,
+  "volume24h": 583.27,
+  "holderCount": 72532,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.01,
+  "mcapInVirtual": 9508500.180790294,
+  "fdvInVirtual": 15834763.240509419,
+  "top10HolderPercentage": 91.25,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.01,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 50.68,
+  "virtualsPoolVol24h": 583.27,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 50.68,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:52.116888+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/25437"
+}

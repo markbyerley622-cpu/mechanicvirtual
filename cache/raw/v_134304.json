@@ -1,0 +1,140 @@
+{
+ "data": {
+  "id": 134304,
+  "uid": "ceae5add-35b9-4393-b512-7b2b4fb1acff",
+  "createdAt": "2026-08-15T19:15:10.623Z",
+  "walletAddress": "0x122e70A3142cAcC7c75085077Df0261dE45f6AC3",
+  "name": "Cats Brokers by Virtuals",
+  "description": "cat brokers is now FREE to mint\n\nyeah you read that right\n\nmint now https://opensea.io/collection/catbrokers/overview\n",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "CATSBROKERS",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x8B1EE508eA67BDCA9403288F0F13b8720B223c21",
+  "preTokenPair": "0x537663822045Dd08A7FEF465DC499A5a22bf2026",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/catsbrokersxyz"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "catsbrokersxyz"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xd78EE14b3978fc00ed5196F987d6923130E25819",
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T19:15:05.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x122e70A3142cAcC7c75085077Df0261dE45f6AC3",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129701,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T19:11:39.077Z",
+    "updatedAt": "2026-08-15T19:11:39.077Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134304,
+     "creator": {
+      "id": 627414
+     }
+    },
+    "user": {
+     "id": 627414,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/catsbrokersxyz"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "catsbrokersxyz"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 1,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x122e70A3142cAcC7c75085077Df0261dE45f6AC3",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": true
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8585858585859",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9514.9,
+  "volume24h": 0,
+  "holderCount": 2,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8585.858585859,
+  "fdvInVirtual": 8585.858585859,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:21.332364+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134304"
+}

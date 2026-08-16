@@ -1,0 +1,300 @@
+{
+ "data": {
+  "id": 110948,
+  "uid": "12a0f7d8-d38e-4252-9ce5-9815b7facb38",
+  "createdAt": "2026-07-16T16:29:46.273Z",
+  "walletAddress": "0x1e1363ceeDD1Ca653e055D35B2980C3105bAA56D",
+  "name": "eBESS",
+  "description": "eBESS is building a next-generation electricity trading marketplace, powered by real battery storage infrastructure and operated by a dedicated energy company.\n\nX: https://x.com/eBESS_tech\nTG: https://t.me/ebess_tech\nWEB: https://ebess.tech/\n\n",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x087F77D6D3a31484627a02b4cFd3A25dFdCCAc3B",
+  "tokenAddress": "0xcA0Da673A451C84917d7dd0362109eFFf0f8825A",
+  "virtualId": "41",
+  "status": "AVAILABLE",
+  "symbol": "EBESS",
+  "lpAddress": "0x94ec3574c384447519992CF1400E2183B85ACeDe",
+  "veTokenAddress": "0xc2a1aa97C2464C318B676565e70cB739737E3243",
+  "totalValueLocked": "15798",
+  "preToken": "0xcA0Da673A451C84917d7dd0362109eFFf0f8825A",
+  "preTokenPair": "0xd4F690478DE9E623e3598dA5Ff3b39d2c60B7C01",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "WEBSITE": "https://ebess.tech/"
+   }
+  },
+  "tbaAddress": "0x03D6A9123D01aCC8057aeaC227197Da18f078d18",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-16T16:34:17.841Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-16T16:29:39.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x8E4ed85AD0dF7951515b094DE9448e70C80D5d11",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 106296,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-16T11:30:55.702Z",
+    "updatedAt": "2026-07-16T11:32:24.680Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 110948,
+     "creator": {
+      "id": 615587
+     }
+    },
+    "user": {
+     "id": 615587,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/eBESS_tech"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "eBESS_tech"
+      }
+     },
+     "bio": "eBESS is building a next-generation electricity trading marketplace, powered by real battery storage infrastructure and operated by a dedicated energy company.",
+     "avatar": {
+      "id": 120948,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/e_BESS_Turning_electricity_price_volatility_into_on_chain_yield_2_19604db31d.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 38821,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-16T13:03:36.883Z",
+    "project": {
+     "id": 5029,
+     "unlockerAddress": "0x95E913a2CbbAc3FFB90C1662d04238732B3C1c0B",
+     "futureTokenAddress": "0xAe5d2d60de24fB07807e278AF97C3fb5Cb5EE975",
+     "trackerTokenAddress": "0x2E0FFF397f5020B3cc54e2F65eD9d0F300bf680e",
+     "tokenAddress": "0xcA0Da673A451C84917d7dd0362109eFFf0f8825A",
+     "createdAt": "2026-07-16T16:30:38.766Z",
+     "updatedAt": "2026-07-17T04:30:43.826Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 46428,
+      "recipientAddress": "0x1e1363ceeDD1Ca653e055D35B2980C3105bAA56D",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-16T13:03:37.376Z",
+      "updatedAt": "2026-07-16T16:30:54.608Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 47786,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-16T13:03:36.883Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-16T13:03:37.284Z",
+      "updatedAt": "2026-07-16T13:03:37.284Z"
+     }
+    ]
+   },
+   {
+    "id": 38878,
+    "name": "Marketing",
+    "description": "Reserved for project marketing",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-16T18:00:00.000Z",
+    "project": {
+     "id": 5029,
+     "unlockerAddress": "0x95E913a2CbbAc3FFB90C1662d04238732B3C1c0B",
+     "futureTokenAddress": "0xAe5d2d60de24fB07807e278AF97C3fb5Cb5EE975",
+     "trackerTokenAddress": "0x2E0FFF397f5020B3cc54e2F65eD9d0F300bf680e",
+     "tokenAddress": "0xcA0Da673A451C84917d7dd0362109eFFf0f8825A",
+     "createdAt": "2026-07-16T16:30:38.766Z",
+     "updatedAt": "2026-07-17T04:30:43.826Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 46745,
+      "recipientAddress": "0x1e1363ceeDD1Ca653e055D35B2980C3105bAA56D",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2026-07-16T16:24:08.004Z",
+      "updatedAt": "2026-07-16T16:30:54.616Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 48143,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-16T18:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-16T16:24:07.918Z",
+      "updatedAt": "2026-07-16T16:24:07.918Z"
+     }
+    ]
+   },
+   {
+    "id": 40071,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 96537631,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-17T16:29:39.000Z",
+    "project": {
+     "id": 5029,
+     "unlockerAddress": "0x95E913a2CbbAc3FFB90C1662d04238732B3C1c0B",
+     "futureTokenAddress": "0xAe5d2d60de24fB07807e278AF97C3fb5Cb5EE975",
+     "trackerTokenAddress": "0x2E0FFF397f5020B3cc54e2F65eD9d0F300bf680e",
+     "tokenAddress": "0xcA0Da673A451C84917d7dd0362109eFFf0f8825A",
+     "createdAt": "2026-07-16T16:30:38.766Z",
+     "updatedAt": "2026-07-17T04:30:43.826Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 47622,
+      "recipientAddress": "0x1e1363ceeDD1Ca653e055D35B2980C3105bAA56D",
+      "amount": 96537631,
+      "actualId": "2",
+      "createdAt": "2026-07-17T04:30:43.790Z",
+      "updatedAt": "2026-07-17T04:30:59.745Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 49055,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-17T16:29:39.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-17T04:30:43.771Z",
+      "updatedAt": "2026-07-17T04:30:43.771Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "100000000000000000000000000",
+  "initialPurchase": "4546000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "46401536665521",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 17812.63,
+  "volume24h": 0,
+  "holderCount": 147,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 30321.658074691713,
+  "fdvInVirtual": 46401.53666844066,
+  "top10HolderPercentage": 99.7,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 653462369,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:00.484775+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/110948"
+}

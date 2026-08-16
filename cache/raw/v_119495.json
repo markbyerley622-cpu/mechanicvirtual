@@ -1,0 +1,195 @@
+{
+ "data": {
+  "id": 119495,
+  "uid": "faec454b-ce1a-4955-a02e-a3e3b2723ed3",
+  "createdAt": "2026-07-22T07:39:11.352Z",
+  "walletAddress": "0x5bAd23fc9E05aA76104AA3F9B760F279a654AC76",
+  "name": "Brier",
+  "description": "See the shape of the market, not just the price.\n\nBrier works with prediction market traders to close the gap between what a market says and what a market should say. Through distribution modeling, custom market organization, and divergence detection, we help traders spot mispriced brackets before they close.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x9556c28Bb8f03AF9413a5F2255519cf88C1CB84f",
+  "tokenAddress": "0xe02bC8b8972b67Ec1552901658a6527262BA686C",
+  "virtualId": "60",
+  "status": "AVAILABLE",
+  "symbol": "BRIER",
+  "lpAddress": "0xB47D35DC6874700211380f5bDC4374De3cE87Bd5",
+  "veTokenAddress": "0x51F4Fe05F320f602aF0b1D1Ab5D79d87c5684cA0",
+  "totalValueLocked": "10048",
+  "preToken": "0xe02bC8b8972b67Ec1552901658a6527262BA686C",
+  "preTokenPair": "0xA692309AB7D20F6AF0B86408eCa7f14dCeA6DC0A",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "WEBSITE": "https://usebrier.com"
+   }
+  },
+  "tbaAddress": "0x164324f515FCF38330138b37b484cA45BF392A7c",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-22T07:59:51.213Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-22T07:38:55.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x788026984eFfAba828561526aB5a07E5fB280447",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 114851,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2026-07-22T06:58:19.328Z",
+    "updatedAt": "2026-07-22T07:05:05.559Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 119495,
+     "creator": {
+      "id": 619917
+     }
+    },
+    "user": {
+     "id": 619917,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/UseBrier"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "UseBrier"
+      }
+     },
+     "bio": "Brier works with prediction market traders to close the gap between what a market says and what a market should say. \r\n\r\nThrough distribution modeling, custom market organization, and divergence detection, we help traders spot mispriced brackets before they close.",
+     "avatar": {
+      "id": 129046,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/profile_d8d5f2dd1b.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 45169,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-22T07:05:09.790Z",
+    "project": {
+     "id": 6992,
+     "unlockerAddress": "0x0dAF11Ee744FA397DD9Ff690B7251d9df789910c",
+     "futureTokenAddress": "0x5674fCC1Be024f3FDe744cdD4f68Bca98d1B8F26",
+     "trackerTokenAddress": "0xDDaDeA6A831Ef92fe14Ea2415447bE513BF73f20",
+     "tokenAddress": "0xe02bC8b8972b67Ec1552901658a6527262BA686C",
+     "createdAt": "2026-07-22T07:40:32.346Z",
+     "updatedAt": "2026-07-22T07:40:32.346Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 52830,
+      "recipientAddress": "0x5bAd23fc9E05aA76104AA3F9B760F279a654AC76",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-22T07:05:10.121Z",
+      "updatedAt": "2026-07-22T07:40:48.851Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54363,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-22T07:05:09.790Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T07:05:10.046Z",
+      "updatedAt": "2026-07-22T07:05:10.046Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 340
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "21793384928231",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 10969.3,
+  "volume24h": 0,
+  "holderCount": 39,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 16345.03869617325,
+  "fdvInVirtual": 21793.384928231,
+  "top10HolderPercentage": 99.99,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 750000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:24.003017+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/119495"
+}

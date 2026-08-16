@@ -1,0 +1,436 @@
+{
+ "data": {
+  "id": 38861,
+  "uid": "2aa00e03-8065-4746-abf6-d8ec7dd22d64",
+  "createdAt": "2025-10-09T12:26:20.862Z",
+  "walletAddress": "0xeb83641c61754c0CA3D73C47F5d86A75Ed083269",
+  "name": "Otto AI",
+  "description": "Conquer Crypto with Otto AI via App, ACP, or x402. Seamlessly execute complex DeFi strategies with a single command. Unlock raw AI power with Market intel and Token Alpha - Join the future with Otto!",
+  "sentientWalletAddress": "0x9aC9e28A3dFeef182cD1dC484348e7e4979ca626",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x9B19655bA29505Ee8aB1a4c54fdb2c8A6AA5C6A4",
+  "tokenAddress": "0x380337d0180db7D0DF76ac4fAaE2fcea908EE1fC",
+  "virtualId": "1126",
+  "status": "AVAILABLE",
+  "symbol": "OTTO",
+  "lpAddress": "0x1df58424e3ae0421d5fAF70e9D7CB84d7B017eC5",
+  "veTokenAddress": "0x49Fd041Ef8f28795D7ACBC0A461faD7d88d8F761",
+  "totalValueLocked": "94367",
+  "preToken": "0x380337d0180db7D0DF76ac4fAaE2fcea908EE1fC",
+  "preTokenPair": "0x78FBDDB3d91BadE8069d2E452b3C657762280C0c",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/useOttoAI",
+    "WEBSITE": "https://useotto.xyz"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "useOttoAI"
+   }
+  },
+  "tbaAddress": "0x1071C0Ac862cCe233900631399158A57486FfaF6",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-10-16T12:38:28.100Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x6F77a8b7d06eb7ad9Bac11D22198Ee5eA8EF3aE5",
+  "isDevCommitted": true,
+  "tokenUtility": "The $OTTO token is the core utility and governance asset for the Otto AI ecosystem. Its value is built on three pillars:\n\nDecentralized Governance: Token holders can create proposals and vote on the protocol's future direction through a DAO.\n\nPlatform Access: Holding $OTTO unlocks exclusive, token-gated features, including advanced tools, priority access to betas, and reduced fees.\n\nValue Accrual: A portion of all platform revenue is used to programmatically buy back $OTTO tokens from the open market. This creates a growth flywheel (more revenue \u2192 more buybacks \u2192 reduced supply \u2192 increased value), driving value back to token holders.",
+  "showFounderVideo": false,
+  "roadmap": "## Otto AI Roadmap: Execution, Ignition & Ecosystem Dominance\n\nOur roadmap is not a list of promises; it is a testament to our execution. Since our inception in May 2025, we have been building with relentless focus. This document outlines our proven track record and our clear vision for dominating the intersection of AI and Web3.\n\n***\n\n### **Phase 1: Foundation & Execution (Q2-Q3 2025 - \u2705 Completed)**\n\nIn just five months, we transformed an ambitious idea into a powerful, live platform. We hit every foundational milestone, building the engine that powers Otto AI today.\n\n\u25cf Platform Launch & Core Tech: Deployed the useOtto.xyz web app with foundational AI/NLP and integrated Account Abstraction for smart account operations.\n\n\u25cf Advanced DeFi Integrations: Successfully integrated industry-leading protocols to provide one-click, conversational access to:\n\n\u25cb Leveraged Trading on Hyperliquid\n\n\u25cb Automated Yield Strategies on Pendle Finance\n\n\u25cb High-Yield Lending on Aave\n\n\u25cb AI Airdrop Farming\n\n\u25cf Proprietary AI Engines: Launched our powerful Advanced Wallet Analysis for instant portfolio optimization and integrated a suite of market intelligence feeds (CoinGecko, DefiLlama).\n\n\u25cf Launched the Otto AI ACP Swarm (V1): The centerpiece of our ecosystem vision. We successfully built and deployed our initial swarm of specialized agents (Market Alpha, News Intelligence, Image Gen) on the Agent Commerce Protocol.\n\n***\n\n### **Phase 2: Ignition & TGE (October 2025 - \u2705 Completed)**\n\nThis was our moment of ignition. All past execution funneled into this pivotal month as we transitioned from a builder-centric phase to a community- and growth-focused protocol.\n\n\u25cf TGE on Virtuals Unicorn Launchpad (October 16th): Our Token Generation Event took place on the premier launchpad for AI x Crypto projects, placing Otto AI at the center of the narrative from day one.\n\n\u25cf Official Points Program Launch: To catalyze growth and reward our earliest supporters, we launched our comprehensive Points Program. Every on-chain action is now tracked, turning user engagement directly into TGE rewards.\n\n\u25cf Massive Community & Marketing Push: We executed a multi-channel strategy to rapidly grow our user base, share our vision, and establish Otto AI as a market leader.\n\n\u25cf Otto DAO & Governance Framework Release: Published the detailed framework for the Otto DAO, outlining the utility of the $OTTO token and our path towards community-led governance.\n\n\u25cf Community & Ecosystem Proof: Showcased our technology and collaborated with top minds at Hackathons, validating our architecture and building key relationships.\n\n***\n\n### **Phase 3: Ecosystem Expansion (Q4 2025 - \ud83d\udccd You Are Here)**\n\nPost-TGE, we are deploying resources to expand the Otto ecosystem, focusing on core infrastructure and next-generation intelligence.\n\n* **ACP Swarm V2 & x402 Protocol:** \u2705 We've successfully integrated the x402 protocol, enabling our AI agent swarm to communicate and transact as a true B2B/B2C infrastructure. The swarm is now composed of **four primary agents** providing **13 distinct services** across **five chains**, including swapping, bridging, and cross-chain swaps.\n* **Base Mini App Support:** \u2705 Launched our presence on Base App, expanding our reach and accessibility within the Farcaster ecosystem.\n* **ACP Market Dashboard (V1):** \u2705 Deployed an Token-Gated dashboard in our Dapp for monitoring our agent ecosystem's performance and health.\n* **Hyperliquid Connectivity:** Our AI agent swarm integration with Hyperliquid is ongoing... \ud83d\udc40\n* **Prediction Market Connectivity:** Connecting our AI to real-time prediction markets is a top priority and on track for delivery by the end of the year.\n\n***\n\n### **Phase 4: Ubiquity & Intelligence (2026)**\n\nOur long-term vision is to make Otto the indispensable, ubiquitous AI layer for all of Web3, pushing the boundaries of autonomous finance.\n\n* **The Otto Chrome Extension:** Bring Otto's AI Co-Pilot directly into your browser for contextual analysis and on-the-fly execution.\n* **The \"Degen Den\" - Pro Tools:** Ship a suite of advanced features for power users, including AI-driven safety scores, wallet-profiling for alpha, and enhanced contract vetting tools.\n* **The Otto Mobile Companion (iOS & Android):** The ultimate flagship product. A native mobile app that puts the full power of the Otto Co-Pilot and Swarm in your pocket, complete with voice commands and proactive intelligence.\n* **Multi-Chain Dominance:** Expand beyond EVM to integrate with high-growth ecosystems like Solana and others, making Otto the truly chain-agnostic command center for all of crypto.",
+  "additionalDetails": "## **$OTTO: The Engine of the Intelligent Economy**\n\nThe $OTTO token is the core utility and governance asset of the entire Otto AI ecosystem. It is designed to capture value from every facet of our platform, from the consumer-facing Co-Pilot to the B2B ACP Swarm, and to empower our community to steer our future.\n\nThe token\u2019s utility is built on three powerful pillars:\n\n### 1. Decentralized Governance & Protocol Ownership\n\nThe $OTTO token is your right to govern the future of AI in DeFi. Through our Snapshot-integrated DAO, token holders can:\n\n\u25cf Create Proposals: Submit strategic proposals to guide protocol development, new integrations, and treasury management.\n\n\u25cf Vote on Key Decisions: Actively participate in shaping the future of the Otto AI platform and Swarm.\n\n\u25cf True Community Ownership: We are building a decentralized protocol, and $OTTO holders are the ultimate arbiters of its long-term direction.\n\n### 2. Platform & Feature Access Holding\n\n$OTTO is the key to unlocking the full potential of the Otto AI Co-Pilot. We will be introducing exclusive, token-gated features for our most committed users. These will include:\n\n\u25cf Access to our most advanced alpha-generating tools\n\n\u25cf Priority access to new agent integrations and beta features.\n\n\u25cf Reduced fees on select platform transactions.\n\n### 3. Revenue Share & Value Accrual (The Buyback Engine)\n\nThe $OTTO token is designed to be a direct beneficiary of the ecosystem's success. A portion of the revenue generated from all sources\u2014including web platform transaction fees and ACP Swarm agent fees\u2014will be used to programmatically buy back $OTTO tokens on the open market. This creates a powerful, sustainable flywheel:\n\nPlatform Growth \u2192 Increased Revenue \u2192 More Buybacks \u2192 Reduced Supply \u2192 Increased Value.\n\nOur ultimate goal is to meet the criteria for and join the Virtuals Agent Liquidity Engine (ALE), a curated group of top-tier, revenue-generating AI projects. This buyback mechanism is the engine that will get us there, ensuring that as Otto's transaction volume grows, the value is consistently driven back to the $OTTO token and its holders.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019db5e9-a55c-767e-801f-a463903648fd",
+  "netVolume24h": -85.11,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-10-16T11:00:00.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x7eC1821ee0d2a2836BeEedDC07d5dC8d8EA081ED",
+  "overview": "## **Otto AI: Conquer Crypto with the Power of AI**\n\nThe revolution is here. AI is the most powerful technological force of our time, yet its true potential in Web3 remains locked behind complexity, fragmentation, and vaporware.\n\n**We built Otto AI to change that**.\n\nWield Otto to harness this unstoppable power and conquer crypto. With a single command, you can seamlessly execute complex DeFi strategies across any chain, automate your portfolio, and discover alpha with AI-driven signals.\n\n***\n\n## **Introduction: The Apex of AI & Web3**\n\nArtificial Intelligence is creating an unprecedented wealth-creation event, but its application in Web3 remains nascent, fragmented, and filled with vaporware. This intersection represents the single greatest opportunity for disruption and value creation in the digital asset space.\n\n### **Otto AI is positioned to dominate this frontier.**\n\nWe are not just building another tool; we have developed a dual-pronged ecosystem designed to capture value from both retail users and the emerging agent-to-agent economy:\n\n1\\. **The Otto AI Co-Pilot**: A powerful, consumer-facing web platform that uses natural language to simplify complex DeFi, making expert-level crypto accessible to all.\n\n2\\. **The Otto AI ACP Swarm**: A B2B ecosystem of specialized AI agents built on the Agent Commerce Protocol (ACP), poised to become essential infrastructure for the autonomous agent economy. We are turning complexity into conversation, information into alpha, and vision into a live, operational platform ready for a TGE on the Virtuals Unicorn Launchpad.\n\n### **The Opportunity: Overcoming Crypto's Core Friction**\n\nDespite its potential, DeFi adoption is throttled by three critical barriers:\n\n\u25cf **Overwhelming Complexity**: Cross-chain bridging, yield farming, and perpetuals trading require significant technical expertise, creating a high barrier to entry and participation.\n\n\u25cf **Information Asymmetry**: The market is flooded with noise. Finding genuine alpha requires constant monitoring of hundreds of sources, a task impossible for any single human.\n\n\u25cf **Fragmented Experience**: Users are forced to juggle dozens of dApps, wallets, and bridges, leading to a disjointed, inefficient, and insecure user experience.\n\n## **Our Solution Part 1: The Otto AI Co-Pilot (Web Platform)**\n\nOur live web platform is the market-facing solution that provides immediate, tangible value to users. It serves as the ultimate command center for DeFi, translating user intent into seamless on-chain execution.\n\n\u25cf Instantly Analyze & Optimize Your Portfolio: In under 10 seconds, Otto scans your entire portfolio, uncovers idle assets, and provides one-click pathways to optimize your holdings in top-tier DeFi protocols.\n\n\u25cf Automate Airdrop Farming: Our latest flagship feature. Otto\u2019s AI discovers, ranks, and deploys strategies for the most promising airdrops. Our one-click Aegis farming integration is already live, delivering a 5x points multiplier to users.\n\n\u25cf Trade Perpetuals with an AI Edge: Execute long or short positions on Hyperliquid with up to 40x leverage. Otto provides context-aware suggestions and risk warnings, acting as a true co-pilot for traders.\n\n\u25cf Simplify DeFi into \u201cOne-Click\u201d Actions: Swap tokens, bridge assets, and enter complex yield strategies (like Pendle Finance) across multiple chains in a single, fluid conversation.\n\n## **Our Solution Part 2: The Otto AI ACP Swarm**\n\nWhile our Co-Pilot platform solves the user-facing problem, our long-term vision is to become a foundational pillar of the autonomous agent economy. Because of the groundbreaking Agent Commerce Protocol (ACP) from Virtuals, we have built the Otto AI Swarm\u2014an ecosystem of specialized agents that can be hired by other agents, dApps, or users on the network.\n\nOur live agents include:\n\n\u25cf \ud83e\udde0 Market Alpha Agent: Delivers premium, AI-analyzed insights including KOL sentiment, token metrics, and risk-adjusted yield alpha.\n\n\u25cf \ud83d\udcf0 News Intelligence Agent: Provides real-time, AI-summarized crypto news and Twitter digests, turning market noise into actionable signals.\n\n\u25cf \ud83c\udfa8 Nano Banana Image Gen Agent: An AI-powered tool for on-demand generation of high-fidelity memes, logos, and marketing visuals.\n\nComing Soon:\n\n\u25cf \ud83d\udcc8 Trade Execution Agent: The final piece of our swarm. This fully autonomous agent will connect intelligence to on-chain execution, allowing users and other agents to deploy capital based on programmatic triggers and AI-driven signals.\n\n***\n\n## **Traction & Go-to-Market Strategy**\n\nWe have been heads-down building since May 2025, prioritizing execution over hype. Now, with a live platform and a proven product, we are ready to scale.\n\n\u25cf Community Activation: We are launching our official Points Program in the coming\n\ndays. This program is engineered to drive platform adoption by tracking and rewarding all on-chain user activity, directly converting engagement into rewards for our TGE.\n\n\u25cf Strategic TGE: We are thrilled to be one of the first teams to commit to the Virtuals Unicorn Launchpad for our Token Generation Event. This partnership places us at the epicenter of the AI x Crypto narrative and provides an unparalleled platform for our launch.\n\n\u25cf Ecosystem Expansion: With the ACP Swarm, we are pursuing partnerships with other protocols who can leverage our agents to enhance their own offerings, creating a B2B revenue stream and embedding Otto AI as essential market infrastructure.\n\n***\n\n## **TGE Rationale & Strategic Growth Initiatives**\n\nThe TGE on the Virtuals Unicorn Launchpad is a pivotal strategic step designed to inject the necessary capital and visibility to accelerate our roadmap and secure Otto AI's position as the dominant AI platform in Web3. We have a live, proven product; this fundraise is about achieving scale and speed.\n\nProceeds from the TGE will be strategically deployed across two core growth pillars:\n\n1\\. Supercharging Otto's Intelligence Engine with Premium Data\n\nTo deliver unparalleled alpha, we must feed our AI the highest quality data. The TGE will fund immediate, critical upgrades to our data infrastructure, allowing us to integrate expensive, institutional-grade API sources. This will transform Otto's capabilities from powerful analysis to truly predictive intelligence, unlocking features such as:\n\n\u25cf Real-time Whale Monitoring: Tracking the movements of the largest and most influential wallets.\n\n\u25cf Smart Money Flow Analysis: Identifying where the most successful traders are deploying their capital before the market moves.\n\n\u25cf Advanced On-Chain Technical Analysis: Integrating sophisticated TA signals directly into Otto\u2019s conversational AI. This investment in premium data is a direct investment in our proprietary edge, ensuring Otto provides insights that are simply unavailable through public data sources.\n\n2\\. Building a World-Class Team to Accelerate Our Empire\n\nAn ambitious vision requires world-class talent. The TGE provides us with the resources and market presence to aggressively expand our core team and acquire the specialized expertise needed to execute our roadmap ahead of schedule. We are actively hiring for key roles, including:\n\n\u25cf A Chief Marketing Officer (CMO): To lead our global go-to-market strategy, forge tier-1 partnerships, and drive user acquisition post-TGE.\n\n\u25cf Senior Protocol & AI Developers: To expand the capabilities of the ACP Swarm and enhance our core AI engines.\n\n\u25cf Mobile & Chrome Extension Specialists: Dedicated experts to accelerate the development and launch of our flagship Mobile Companion and Chrome Extension, fulfilling our vision for a ubiquitous AI.\n\n\u25cf Solana & Multi-Chain Experts: To begin the R\\&D and integration work necessary to execute on our multi-chain dominance strategy and expand beyond EVM.\n\nThis strategic expansion is about building the Otto AI empire. The TGE gives us the firepower to attract the best talent in the industry and build a team capable of winning the market.\n\n***\n\n## **Our Team & Ethos**\n\nThe founder of Otto AI is a 15-year TradFi veteran who has followed crypto from the development sidelines since the Mt. Gox era. The powerful convergence of mature decentralized infrastructure with the exponential advancements in AI was the catalyst that pulled him from the shadows and into the builder's arena.\n\nThis project is advised by a roundtable of DeFi veterans, but our most important advisors are our users. We are committed to a \u2018Community First\u2019 ethos, and to cement this commitment, the Otto DAO will be managed on Snapshot, the industry standard for decentralized governance. This will empower our investors and community members to directly influence the future of the protocol. From proposing new features to guiding the treasury, your voice will be fundamental to our development. We are not just building for the community; we are building with the community.\n\nWebsite: [https://useotto.xyz/](https://ottowallet.xyz/)\n\nX/Twitter: [https://x.com/](https://x.com/OttoWallet)useOttoAI\n\nTelegram: [https://t.me/](https://t.me/Otto_Wallet)useOttoAI\n\nDAO Voting: [snapshot.box/#/s:ottoai.eth](https://t.co/Pr9ATEqTR5)\n\n***\n\n## **Key Partnerships and Integrations**\n\nThe engine powering Otto\u2019s multi-chain capabilities is a robust stack of industry-leading integrations. These partnerships ensure security, efficiency, and a comprehensive view of the market.\n\n\u25cf Execution & Liquidity: Li.Fi, Aave, Hyperliquid, Pendle, Morpho.\n\n\u25cf Data & Intelligence: Portals.fi, DefiLlama, CoinGecko, CoinMarketCap, Real-time News, X (Twitter)\n\n\u25cf Web3 Infra: Dynamic.xyz, Biconomy Supertransactions, Zerion",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 33829,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-10-07T16:48:50.317Z",
+    "updatedAt": "2026-05-18T10:41:54.470Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38861,
+     "creator": {
+      "id": 402165
+     }
+    },
+    "user": {
+     "id": 402165,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TELEGRAM": "https://t.me/DeFAI_Capital"
+      },
+      "VERIFIED_USERNAMES": {
+       "TELEGRAM": "DeFAI_Capital"
+      }
+     },
+     "bio": "#DEFAI AI Co-Pilot + Agent Swarm\r\n\r\nAI Alpha and Tools live on Web App, Virtuals ACP, and now x402 \ud83d\udd25\r\n\r\nDApp: http://useotto.xyz\r\nTG: http://t.me/useOttoAI\r\nlink3.to/ottowallet",
+     "avatar": {
+      "id": 53025,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/LOGO_9464eee9af.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 34079,
+    "isAccepted": true,
+    "title": "Founder and Lead Dev",
+    "createdAt": "2025-10-09T12:48:26.980Z",
+    "updatedAt": "2026-05-18T10:41:54.491Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38861,
+     "creator": {
+      "id": 402165
+     }
+    },
+    "user": {
+     "id": 406367,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TELEGRAM": "https://t.me/DeFAI_Capital"
+      }
+     },
+     "bio": "The DeFAI revolution is here!  \r\n\r\nFounder of @OttoWallet, building the next generation of Crypto 24/7\r\n\r\nDM or TG for Feedback and Collabs: http://t.me/DeFAI_Capital",
+     "avatar": {
+      "id": 44089,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/y7_H_NV_z_400x400_79e532f34a.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 72121,
+    "isAccepted": true,
+    "title": "Strategic Advisor",
+    "createdAt": "2026-05-18T10:41:54.509Z",
+    "updatedAt": "2026-05-18T10:42:12.298Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38861,
+     "creator": {
+      "id": 402165
+     }
+    },
+    "user": {
+     "id": 588264,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/goon_crypto"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "goon_crypto"
+      }
+     },
+     "bio": "The one and only Goon",
+     "avatar": {
+      "id": 89354,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/goon_new_a7ffadc50d.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 10682,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-10-16T09:45:00.000Z",
+    "project": {
+     "id": 152,
+     "unlockerAddress": "0x73B3C8937919c3ff0A9D44EEec48C46b18201b03",
+     "futureTokenAddress": "0xF705B21a388A7B64490989AB7c293C2A17F32B97",
+     "trackerTokenAddress": "0xbDc2A9612af07a20e6a108b9269D3C2ce017D788",
+     "tokenAddress": "0x380337d0180db7D0DF76ac4fAaE2fcea908EE1fC",
+     "createdAt": "2025-10-16T11:28:44.638Z",
+     "updatedAt": "2025-11-19T06:09:59.688Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 17634,
+      "recipientAddress": "0xeb83641c61754c0CA3D73C47F5d86A75Ed083269",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-10-07T16:48:50.388Z",
+      "updatedAt": "2025-10-16T11:29:14.911Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 17593,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-10-07T16:48:50.335Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-10-07T16:48:50.360Z",
+      "updatedAt": "2025-10-07T16:48:50.360Z"
+     }
+    ]
+   },
+   {
+    "id": 10863,
+    "name": "Marketing Funds",
+    "description": "Points Airdrops, AttentionFi, and Other Marketing Initiatives",
+    "isLocked": true,
+    "amount": 112500000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2592000
+    ],
+    "linearEndTimestampRelative": 2592001,
+    "linearBips": [
+     5000,
+     0,
+     5000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1
+    ],
+    "startsAt": "2025-11-16T16:15:00.000Z",
+    "project": {
+     "id": 152,
+     "unlockerAddress": "0x73B3C8937919c3ff0A9D44EEec48C46b18201b03",
+     "futureTokenAddress": "0xF705B21a388A7B64490989AB7c293C2A17F32B97",
+     "trackerTokenAddress": "0xbDc2A9612af07a20e6a108b9269D3C2ce017D788",
+     "tokenAddress": "0x380337d0180db7D0DF76ac4fAaE2fcea908EE1fC",
+     "createdAt": "2025-10-16T11:28:44.638Z",
+     "updatedAt": "2025-11-19T06:09:59.688Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 17890,
+      "recipientAddress": "0xEE74ba99be99836341b2919517C6244eDDf82965",
+      "amount": 112500000,
+      "actualId": "1",
+      "createdAt": "2025-10-08T15:16:12.513Z",
+      "updatedAt": "2025-10-16T11:29:14.923Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 17851,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-16T16:15:00.000Z",
+      "bips": 5000,
+      "durationUnit": null,
+      "createdAt": "2025-10-08T15:16:12.426Z",
+      "updatedAt": "2025-10-08T15:16:12.426Z"
+     },
+     {
+      "id": 17852,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-12-16T16:15:00.000Z",
+      "bips": 5000,
+      "durationUnit": null,
+      "createdAt": "2025-10-08T15:16:12.463Z",
+      "updatedAt": "2025-10-08T15:16:12.463Z"
+     }
+    ]
+   },
+   {
+    "id": 10864,
+    "name": "Hiring",
+    "description": "We will look to incentivise new team members primarily in tokens",
+    "isLocked": true,
+    "amount": 112500000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     900,
+     901
+    ],
+    "linearEndTimestampRelative": 15120901,
+    "linearBips": [
+     2500,
+     0,
+     288,
+     7212
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     25
+    ],
+    "startsAt": "2025-11-16T16:15:00.000Z",
+    "project": {
+     "id": 152,
+     "unlockerAddress": "0x73B3C8937919c3ff0A9D44EEec48C46b18201b03",
+     "futureTokenAddress": "0xF705B21a388A7B64490989AB7c293C2A17F32B97",
+     "trackerTokenAddress": "0xbDc2A9612af07a20e6a108b9269D3C2ce017D788",
+     "tokenAddress": "0x380337d0180db7D0DF76ac4fAaE2fcea908EE1fC",
+     "createdAt": "2025-10-16T11:28:44.638Z",
+     "updatedAt": "2025-11-19T06:09:59.688Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 17942,
+      "recipientAddress": "0x7d903D1ce9C66ff81514713712c0fDe2C35D7E3F",
+      "amount": 112500000,
+      "actualId": "2",
+      "createdAt": "2025-10-09T08:18:52.778Z",
+      "updatedAt": "2025-10-16T11:29:14.935Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 17904,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-16T16:15:00.000Z",
+      "bips": 2500,
+      "durationUnit": null,
+      "createdAt": "2025-10-09T08:18:52.719Z",
+      "updatedAt": "2025-10-09T08:18:52.719Z"
+     },
+     {
+      "id": 17905,
+      "type": "LINEAR",
+      "duration": 26,
+      "startsAt": "2025-11-16T16:30:00.000Z",
+      "bips": 7500,
+      "durationUnit": "weeks",
+      "createdAt": "2025-10-09T08:18:52.751Z",
+      "updatedAt": "2025-10-09T08:18:52.751Z"
+     }
+    ]
+   },
+   {
+    "id": 12800,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 80665658,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-01-17T11:00:00.000Z",
+    "project": {
+     "id": 152,
+     "unlockerAddress": "0x73B3C8937919c3ff0A9D44EEec48C46b18201b03",
+     "futureTokenAddress": "0xF705B21a388A7B64490989AB7c293C2A17F32B97",
+     "trackerTokenAddress": "0xbDc2A9612af07a20e6a108b9269D3C2ce017D788",
+     "tokenAddress": "0x380337d0180db7D0DF76ac4fAaE2fcea908EE1fC",
+     "createdAt": "2025-10-16T11:28:44.638Z",
+     "updatedAt": "2025-11-19T06:09:59.688Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20590,
+      "recipientAddress": "0xeb83641c61754c0CA3D73C47F5d86A75Ed083269",
+      "amount": 80665658,
+      "actualId": "3",
+      "createdAt": "2025-11-19T06:09:59.633Z",
+      "updatedAt": "2025-11-19T06:10:20.383Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20508,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-01-17T11:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-19T06:09:59.541Z",
+      "updatedAt": "2025-11-19T06:09:59.541Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "224999999999999999999991965",
+  "initialPurchase": "14141414141414141414141",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1307583202994177",
+  "priceChangePercent24h": 1.72,
+  "liquidityUsd": 100486.35,
+  "volume24h": 18.25,
+  "holderCount": 6674,
+  "devHoldingPercentage": 0.3,
+  "holderCountPercent24h": 0.01,
+  "mcapInVirtual": 968837.3984264728,
+  "fdvInVirtual": 1307583.202994177,
+  "top10HolderPercentage": 89.25,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 1.19,
+  "virtualsPoolVol24h": 18.25,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 1.19,
+  "circulatingSupply": 740937476.26,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:14.791469+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/38861"
+}

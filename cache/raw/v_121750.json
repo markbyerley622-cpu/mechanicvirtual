@@ -1,0 +1,481 @@
+{
+ "data": {
+  "id": 121750,
+  "uid": "452d538e-a5d4-481a-ac98-eb192b2e318c",
+  "createdAt": "2026-07-24T15:21:48.341Z",
+  "walletAddress": "0xFCB37ba91B441a47193087b2C083e006cE81A3De",
+  "name": "BetSonic by Virtuals",
+  "description": "OFFICIAL RELAUNCH OF BETSONIC\n\nBetSonic is building the real human behavioral data layer for AI agents and robotics. Through real-stakes gameplay, every decision generates structured data on risk tolerance, decision-making, and behavioral patterns. This creates a scalable source of human risk intelligence to train and evaluate the next generation of autonomous systems.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xF681711bbef1bbd4019D0cfDb3b415C91C7892ec",
+  "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+  "virtualId": "69",
+  "status": "AVAILABLE",
+  "symbol": "SONIC",
+  "lpAddress": "0x1139d7825e2e51D7822979af61eB1B49147e4324",
+  "veTokenAddress": "0x2FFe3ed76919d5985965c83DD48b9B76c1A101B1",
+  "totalValueLocked": null,
+  "preToken": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+  "preTokenPair": "0x243451D2Ef3068b71Ad2a3CcA1f325c824701f8f",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/betsonic_io/status/2080674415457558629",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2080674385816350720/vid/avc1/1920x1080/xwezN5eaikaoma3u.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2080674385816350720/img/9KZ3IdC65wpQq2NB.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/betsonic_io",
+    "WEBSITE": "https://labs.betsonic.io/roadmap"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "betsonic_io"
+   }
+  },
+  "tbaAddress": "0x049dBa196885caA78144C412493179F0309dD74c",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-27T14:13:33.720Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$SONIC powers the BetSonic ecosystem through staking, governance, data generation incentives, premium data access, ecosystem rewards, simulation participation, and future AI and robotics integrations. The token aligns the incentives of players, contributors, developers, and data consumers within a single behavioral intelligence network.",
+  "showFounderVideo": false,
+  "roadmap": "https://labs.betsonic.io/roadmap\n\nQ3 2026 \u2014 Foundation\n\n\u2022\u2060  \u2060Launch BetSonic platform\n\u2022\u2060  \u2060Launch the $SONIC ecosystem\n\u2022\u2060  \u2060Scale real-stakes gameplay\n\u2022\u2060  \u2060Expand behavioral data collection\n\nQ4 2026 \u2014 Intelligence\n\n\u2022\u2060  \u2060Launch behavioral analytics\n\u2022\u2060  \u2060Introduce Human vs Agent competitions\n\u2022\u2060  \u2060Expand the data generation network\n\u2022\u2060  \u2060Launch contributor incentives\n\nQ1 2027 \u2014 Simulation\n\n\u2022\u2060  \u2060Launch Agent vs Agent environments\n\u2022\u2060  \u2060Enable custom behavioral simulations\n\u2022\u2060  \u2060Expand enterprise data access\n\u2022\u2060  \u2060Onboard AI research partners\n\n2027+ \u2014 Robotics\n\n\u2022\u2060  \u2060Integrate with AI and robotics projects\n\u2022\u2060  \u2060Scale the behavioral intelligence layer\n\u2022\u2060  \u2060Expand global data collection\n\u2022\u2060  \u2060Become the leading provider of real human behavioral data",
+  "additionalDetails": "Traditional AI models learn from synthetic simulations, historical datasets, and surveys. BetSonic captures how people actually behave when real value is at stake. By combining live gameplay with structured behavioral analysis, the platform creates a continuously expanding source of real human decision data for AI agents, robotics, and autonomous systems.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-27T14:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xFfd745d2B7Fd1D05c3757c4A2E426D51b6F3E09D",
+  "overview": "BetSonic transforms real-stakes gameplay into structured human behavioral data. Every decision made on the platform contributes to a continuously growing dataset that captures risk tolerance, decision-making, timing, probability response, and behavioral patterns. This data is used to help train and evaluate AI agents and future autonomous robotics.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 117115,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-24T14:43:12.067Z",
+    "updatedAt": "2026-07-24T14:43:12.067Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 121750,
+     "creator": {
+      "id": 616871
+     }
+    },
+    "user": {
+     "id": 616871,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/betsonic_io"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "betsonic_io"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 133806,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/coin_icon_2_d73cdaa0a8.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 46850,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-27T14:00:00.000Z",
+    "project": {
+     "id": 8186,
+     "unlockerAddress": "0x55317Fae4B9d73F80c387BeAA735a575B7005c87",
+     "futureTokenAddress": "0x6F90bC3D6D07A0AA32Ad97eD0Aa586A67547CE80",
+     "trackerTokenAddress": "0xd8418D811f0ea74ff2B27B263e352AEDE3506a7B",
+     "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+     "createdAt": "2026-07-27T14:00:57.733Z",
+     "updatedAt": "2026-07-28T02:10:29.253Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54598,
+      "recipientAddress": "0xFCB37ba91B441a47193087b2C083e006cE81A3De",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-24T14:45:47.911Z",
+      "updatedAt": "2026-07-27T14:01:20.575Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56129,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-27T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-24T14:45:47.833Z",
+      "updatedAt": "2026-07-24T14:45:47.833Z"
+     }
+    ]
+   },
+   {
+    "id": 46854,
+    "name": "Datanet Rewards",
+    "description": "Datanet rewards pool and partnership reserve",
+    "isLocked": true,
+    "amount": 170000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     86400,
+     86401
+    ],
+    "linearEndTimestampRelative": 1900801,
+    "linearBips": [
+     8500,
+     0,
+     375,
+     1125
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "startsAt": "2026-08-02T22:00:00.000Z",
+    "project": {
+     "id": 8186,
+     "unlockerAddress": "0x55317Fae4B9d73F80c387BeAA735a575B7005c87",
+     "futureTokenAddress": "0x6F90bC3D6D07A0AA32Ad97eD0Aa586A67547CE80",
+     "trackerTokenAddress": "0xd8418D811f0ea74ff2B27B263e352AEDE3506a7B",
+     "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+     "createdAt": "2026-07-27T14:00:57.733Z",
+     "updatedAt": "2026-07-28T02:10:29.253Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54604,
+      "recipientAddress": "0x020b0122f4F4f14A3d33C803cBeC1BA585c476b0",
+      "amount": 170000000,
+      "actualId": "1",
+      "createdAt": "2026-07-24T14:49:22.480Z",
+      "updatedAt": "2026-07-27T14:01:20.585Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56136,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-08-02T22:00:00.000Z",
+      "bips": 8500,
+      "durationUnit": null,
+      "createdAt": "2026-07-24T14:49:22.373Z",
+      "updatedAt": "2026-07-24T14:49:22.373Z"
+     },
+     {
+      "id": 56137,
+      "type": "LINEAR",
+      "duration": 4,
+      "startsAt": "2026-08-03T22:00:00.000Z",
+      "bips": 1500,
+      "durationUnit": "weeks",
+      "createdAt": "2026-07-24T14:49:22.436Z",
+      "updatedAt": "2026-07-24T14:49:22.436Z"
+     }
+    ]
+   },
+   {
+    "id": 46855,
+    "name": "Early Contributors",
+    "description": "Angels and early ecosystem participants",
+    "isLocked": true,
+    "amount": 25000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-08-21T22:00:00.000Z",
+    "project": {
+     "id": 8186,
+     "unlockerAddress": "0x55317Fae4B9d73F80c387BeAA735a575B7005c87",
+     "futureTokenAddress": "0x6F90bC3D6D07A0AA32Ad97eD0Aa586A67547CE80",
+     "trackerTokenAddress": "0xd8418D811f0ea74ff2B27B263e352AEDE3506a7B",
+     "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+     "createdAt": "2026-07-27T14:00:57.733Z",
+     "updatedAt": "2026-07-28T02:10:29.253Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54612,
+      "recipientAddress": "0x020b0122f4F4f14A3d33C803cBeC1BA585c476b0",
+      "amount": 25000000,
+      "actualId": "2",
+      "createdAt": "2026-07-24T15:02:39.337Z",
+      "updatedAt": "2026-07-27T14:01:20.592Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56146,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-08-21T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-24T15:02:39.304Z",
+      "updatedAt": "2026-07-24T15:02:39.304Z"
+     }
+    ]
+   },
+   {
+    "id": 46856,
+    "name": "Treasury",
+    "description": "Treasury reserve for liquidity support, operations and development",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-08-16T22:00:00.000Z",
+    "project": {
+     "id": 8186,
+     "unlockerAddress": "0x55317Fae4B9d73F80c387BeAA735a575B7005c87",
+     "futureTokenAddress": "0x6F90bC3D6D07A0AA32Ad97eD0Aa586A67547CE80",
+     "trackerTokenAddress": "0xd8418D811f0ea74ff2B27B263e352AEDE3506a7B",
+     "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+     "createdAt": "2026-07-27T14:00:57.733Z",
+     "updatedAt": "2026-07-28T02:10:29.253Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54607,
+      "recipientAddress": "0x020b0122f4F4f14A3d33C803cBeC1BA585c476b0",
+      "amount": 100000000,
+      "actualId": "3",
+      "createdAt": "2026-07-24T14:52:51.217Z",
+      "updatedAt": "2026-07-27T14:01:20.600Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56141,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-08-16T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-24T14:52:51.143Z",
+      "updatedAt": "2026-07-24T14:52:51.143Z"
+     }
+    ]
+   },
+   {
+    "id": 46863,
+    "name": "Solana Pair",
+    "description": "Setting up a pool paired with SOL (Betsonic has a huge community on SOL)",
+    "isLocked": true,
+    "amount": 25000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-28T10:00:00.000Z",
+    "project": {
+     "id": 8186,
+     "unlockerAddress": "0x55317Fae4B9d73F80c387BeAA735a575B7005c87",
+     "futureTokenAddress": "0x6F90bC3D6D07A0AA32Ad97eD0Aa586A67547CE80",
+     "trackerTokenAddress": "0xd8418D811f0ea74ff2B27B263e352AEDE3506a7B",
+     "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+     "createdAt": "2026-07-27T14:00:57.733Z",
+     "updatedAt": "2026-07-28T02:10:29.253Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54617,
+      "recipientAddress": "0x020b0122f4F4f14A3d33C803cBeC1BA585c476b0",
+      "amount": 25000000,
+      "actualId": "4",
+      "createdAt": "2026-07-24T15:08:16.876Z",
+      "updatedAt": "2026-07-27T14:01:20.607Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56151,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-28T10:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-24T15:08:16.827Z",
+      "updatedAt": "2026-07-24T15:08:16.827Z"
+     }
+    ]
+   },
+   {
+    "id": 48552,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 32887948,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-28T14:00:00.000Z",
+    "project": {
+     "id": 8186,
+     "unlockerAddress": "0x55317Fae4B9d73F80c387BeAA735a575B7005c87",
+     "futureTokenAddress": "0x6F90bC3D6D07A0AA32Ad97eD0Aa586A67547CE80",
+     "trackerTokenAddress": "0xd8418D811f0ea74ff2B27B263e352AEDE3506a7B",
+     "tokenAddress": "0x2A8811A6F6D6281d4D04F468a1dFF636a810c1C9",
+     "createdAt": "2026-07-27T14:00:57.733Z",
+     "updatedAt": "2026-07-28T02:10:29.253Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 56299,
+      "recipientAddress": "0xFCB37ba91B441a47193087b2C083e006cE81A3De",
+      "amount": 32887948,
+      "actualId": "5",
+      "createdAt": "2026-07-28T02:10:29.167Z",
+      "updatedAt": "2026-07-28T02:10:49.396Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 57850,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-28T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-28T02:10:29.107Z",
+      "updatedAt": "2026-07-28T02:10:29.107Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "320000000000000000000000000",
+  "initialPurchase": "32324000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "55029277855624",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 19001.63,
+  "volume24h": 0,
+  "holderCount": 38,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 32092.784599527087,
+  "fdvInVirtual": 55029.277862056806,
+  "top10HolderPercentage": 99.96,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 583194725.61,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:31.750857+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/121750"
+}

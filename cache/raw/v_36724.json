@@ -1,0 +1,144 @@
+{
+ "data": {
+  "id": 36724,
+  "uid": "deac439e-030a-4d16-a08a-ac4abe93cbde",
+  "createdAt": "2025-08-20T17:22:31.826Z",
+  "walletAddress": "0xd375D5a8699821a908A10e36FFed30F7284f28B3",
+  "name": "MUTE SWAP ",
+  "description": "Mute Swap enables private, seamless cross-chain swaps into virtuals. Using AI agents; Whisper, zero-knowledge proofs, and stealth relayers, it avoids custody, metadata leaks, and allows swaps between dozens of chains in a privacy centric way. Powered by Whisper AI \ud83e\udd16  ",
+  "sentientWalletAddress": "0x5015B5eAC861Fca75339A7aC4685C9768A11ff9F",
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0xB0AF0f239BF473B1ED8508361De58Da9173fBE14",
+  "tokenAddress": "0xa023316FA5c85dADF008C611790B3235433e781e",
+  "virtualId": "1089",
+  "status": "AVAILABLE",
+  "symbol": "MUTE",
+  "lpAddress": "0x6ee050f3DA4Cb50BE42129d43D3fFe66C0EcbA54",
+  "veTokenAddress": "0xb1b54c2BF39eF4d29897BA0e58a996e5B765040c",
+  "totalValueLocked": "95789",
+  "preToken": "0x2B399f7dD4Ae45d067F44c32a43e160b931a7C34",
+  "preTokenPair": "0x75bF179487F25312142b074a0d4626a449B09899",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": "0x28A70757715D007512AbAB772AD804D5EC5dC2CD",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-08-20T17:23:15.906Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x8a52B94722b856562e9d7850F0E71d18Ac4d85dD",
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "Phase 1: Product live on Day 1, A ZK focused privacy swap with access to dozens of chains, LIVE on TGE, Launch of USDC APY Staking pool\n\nPhase 2: Integration of Whisper AI Agent, allowing users to interact with the agent and complete swaps on the GO.\n\nPhase 3: Voice activation of Whisper, allowing users to speak to the AI Agent; Whisper and execute swaps, while the Agent talks back.\n\nPhase 4: DEX Focused Privacy swaps and full integration with ACP.",
+  "additionalDetails": "100% LAUNCH ON TGE.\n\n60% Total supply locked for 1 year on sablier\n\n$100k Worth of MUTE Tokens bought on market and locked on TGE\n\n100% of tokens launch at TGE with no delays. 60% of the total supply is locked for a full year on Sablier, guaranteeing stability and trust. Products go live from Day 1, driving real utility and demand. To prove commitment, the dev team will buy $100K worth of $MUTE tokens directly from the market and lock them at TGE. Holders can stake MUTE to earn $USDC stablecoins, creating instant value and strong incentives from the very start.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 36.24,
+  "factory": "BONDING",
+  "launchedAt": "2025-08-20T17:23:15.906Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "With Mute, experiencing seamless privacy takes just three steps:\\*\\*\\*\\*\n\nfirst, create your swap order by choosing from over 70 blockchains and sending your assets to our secure wallet\u2014no wallet connection required.\n\nNext, let Mute handle the process using advanced zero-knowledge privacy technology that ensures complete anonymity with no logs and no questions.\n\nFinally, withdraw privately as your assets are delivered directly to your wallet, fully protected and leaving no trace behind.\n\n\\* On average privacy swaps take from 10-25 minutes",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 31539,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2025-08-20T17:10:06.622Z",
+    "updatedAt": "2025-08-20T17:12:39.131Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36724,
+     "creator": {
+      "id": 495543
+     }
+    },
+    "user": {
+     "id": 495543,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Privacy is not a privilege, It's a right. \r\n\r\nBuilding freedom products since '17",
+     "avatar": {
+      "id": 50389,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/White_279fcf23fa.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31541,
+    "isAccepted": true,
+    "title": null,
+    "createdAt": "2025-08-20T17:12:39.111Z",
+    "updatedAt": "2025-08-20T17:25:59.050Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36724,
+     "creator": {
+      "id": 495543
+     }
+    },
+    "user": {
+     "id": 73154,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Passionate about revolutionizing the news and insights landscape. With AI Rocket, I am dedicated to building the most advanced terminal on the market. With a deep-rooted expertise in blockchain technology, having earned a PhD in the field, I\u2019ve been actively involved in the crypto space since 2018. In addition to my work in crypto, I have successfully led AI transformations at major tech companies, driving innovation and strategic growth.",
+     "avatar": {
+      "id": 35993,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Untitled_7_7d0e2de80f.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1057301391170560",
+  "priceChangePercent24h": -2.68,
+  "liquidityUsd": 110291.02,
+  "volume24h": 2851.84,
+  "holderCount": 6888,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.01,
+  "mcapInVirtual": 431225.0792992492,
+  "fdvInVirtual": 1077906.5464988344,
+  "top10HolderPercentage": 82.72,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -5.47,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 1684.92,
+  "virtualsPoolVol24h": 2851.84,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 1684.92,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:03.090325+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/36724"
+}

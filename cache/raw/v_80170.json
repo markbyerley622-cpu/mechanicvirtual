@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 80170,
+  "uid": "41610f99-31fd-4a20-8380-5f3b9c68f500",
+  "createdAt": "2026-05-26T12:08:10.088Z",
+  "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+  "name": "ONEDOLLAR",
+  "description": "ONEDOLLAR token",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "ONEDOLLAR",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": "0",
+  "preToken": "0xd4F4dC6b8a73e8376bc2E70519Ce104775a8bf54",
+  "preTokenPair": "0x34Ad06694E7b98bDE91Bcf158cEC5460Ff615Dca",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": null,
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-05-26T12:08:05.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0xF645E88574C2eC4f939566B69aE9EbFBb3ed250d",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 75455,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-05-26T12:08:01.212Z",
+    "updatedAt": "2026-05-26T12:08:01.212Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 80170,
+     "creator": {
+      "id": 588579
+     }
+    },
+    "user": {
+     "id": 588579,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/OxTrenchor"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "OxTrenchor"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 24025,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 45559,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-08-27T12:08:05.000Z",
+    "project": {
+     "id": 2274,
+     "unlockerAddress": "0xF2b81c50446C5fe2EE81322a56353Fc63ce5030C",
+     "futureTokenAddress": "0x548803d92fAc5c09D21CcD59879F81413a566907",
+     "trackerTokenAddress": "0x9237c06E8e87E7D170BFe611d4E056b14eF2211e",
+     "tokenAddress": "0xd4F4dC6b8a73e8376bc2E70519Ce104775a8bf54",
+     "createdAt": "2026-05-27T00:09:17.912Z",
+     "updatedAt": "2026-05-27T00:09:17.912Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32397,
+      "recipientAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+      "amount": 45559,
+      "actualId": "0",
+      "createdAt": "2026-05-27T00:09:05.658Z",
+      "updatedAt": "2026-05-27T00:09:30.188Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32510,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-08-27T12:08:05.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-27T00:09:05.262Z",
+      "updatedAt": "2026-05-27T00:09:05.262Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "twitter",
+   "feeDelegatedRecipient": "Defi_Aura",
+   "feeDelegationVaultAddress": "0xF645E88574C2eC4f939566B69aE9EbFBb3ed250d",
+   "feeDelegationClaimed": false,
+   "feeDelegatedRecipientId": "1820216345956630528"
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 11
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "6300574085496",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 7109.24,
+  "volume24h": 0,
+  "holderCount": 2,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 6300.287037641238,
+  "fdvInVirtual": 6300.5740854959995,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 999954441,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:59.395206+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/80170"
+}

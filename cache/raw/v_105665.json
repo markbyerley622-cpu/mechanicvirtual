@@ -1,0 +1,418 @@
+{
+ "data": {
+  "id": 105665,
+  "uid": "9c4159d6-6208-43c4-8621-985384f63a7c",
+  "createdAt": "2026-07-13T16:02:47.549Z",
+  "walletAddress": "0xC2f80E9e036FaDe5607E75c5A4DA6159A9BeBBa8",
+  "name": "BLEEEP",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/500x1500_5c8f1c6a44.png)",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x66c5Cf5f23B85eC54C1C0e6bae22cfDaF5d2942A",
+  "tokenAddress": "0x6E7e0dB14D23144ef3e78d3294aA408aC38427b8",
+  "virtualId": "20",
+  "status": "AVAILABLE",
+  "symbol": "BLEP",
+  "lpAddress": "0xD442400Da03acA056E19836366dfC660FD160450",
+  "veTokenAddress": "0xbd0645Ef6d182fDd65d639032C702125F1a44946",
+  "totalValueLocked": "37846",
+  "preToken": "0x6E7e0dB14D23144ef3e78d3294aA408aC38427b8",
+  "preTokenPair": "0xCa56E89686d2694ad223d07c2825abF578108895",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/bleeep_xyz",
+    "WEBSITE": "https://www.bleeep.xyz"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "bleeep_xyz"
+   }
+  },
+  "tbaAddress": "0xa6FD2179c62389a0d1450de45Ba2D2F3E5C92775",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-13T16:09:30.719Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$BLEP is the utility and settlement token of the BLEEEP verification economy. Its published functions are:\n\nVerification payments and credits: Checking a public record is always free. New verification work (validating a fresh claim, running the gates on a new strategy, machine-metered checks) is paid, and $BLEP settles it alongside USDC as metered credits.\n\n$BLEP discount: Fees and subscriptions are payable in USDC at par, or in $BLEP at an oracle-checked rate for a discount.\n\nTransparency collateral: A creator stakes $BLEP behind a marketplace listing, and the stake is slashed on-chain if forward performance breaches a floor committed to in advance. This makes a false claim economically expensive, not merely reputational.\n\nBuyback-and-burn sink: A share of protocol fees (about 10% of marketplace subscriptions) routes to a $BLEP buyback-and-burn, and the receipt is anchored like any other record.\n\nMachine access (x402 / ACP): Agents pay per-call, metered access to signals and verification through x402 / ACP.",
+  "showFounderVideo": false,
+  "roadmap": "Roadmap \\[In sequence]\n\nCurrent - Docs & early access: Public documentation, the litepaper, and the early-access waitlist are open\n\nNext - Sealed track & public verification: Calls sealed commit-before-outcome, exposed through a public verification console and NO-GO archive\n\nScheduled - On-chain anchoring: Daily Merkle root anchored to Robinhood Chain; a second resilience chain is planned for later\n\nScheduled - Standards & reputation: Track record and NO-GOs written to the ERC-8004 reputation registry; a verifiable, pre-committed prediction scoreboard\n\nScale - Verification economy: Verification API sold per call (x402 / ACP), resolution-risk radar, institutional-grade safety guardrails",
+  "additionalDetails": "1\\. Build in chat.\n\nDescribe a strategy to BLEEEPY in plain language: \u201cfade funding when it goes past this level on BTC and ETH, size flat, no leverage, exit after N hours.\u201d It compiles the description into a BleeepSpec, the frozen definition the engine runs. Users can read the compiled spec, edit any field, or write the spec directly. The natural-language step is a convenience, not a black box. The spec is the source of truth, and every line is inspectable before it runs.\n\n2\\. Test it before any capital is at risk.\n\nRun the frozen spec through the validation gate and get a GO, NO\\_GO, or INSUFFICIENT verdict with the metrics behind it, before any capital is at risk. A NO-GO indicates which specific test the strategy failed, making clear why it would have died, not just that it did. The user revises and resubmits. What cannot be done is move the passing bar: it is fixed and public.\n\n3\\. Set the terms.\n\nChoose the markets, the parameters, the risk limits, and the position sizing.\n\nGo from paper to live, safely. Paper forward-testing runs on real prices with no real orders, on the exact decision path live execution uses, so the paper record is comparable to live behavior, while still being clearly labeled as simulated. Promotion to live capital is a human decision, and live is off by default. When it is on, the Safety Vault sits between the strategy and user funds: session keys, spend caps, a destination whitelist, a circuit breaker, a daily-loss auto-pause, and reconciliation against the exchange.\n\n4\\. Subscribe to forward-verified strategies. Allocate to any user\u2019s strategy on the strength of a sealed, on-chain track record rather than a +300% screenshot. A subscription is non-custodial: the subscriber receives the strategy\u2019s live signals and deploys them on their own funds, through their own Safety Vault and a human deploy gate, never an automatic mirror. Browse listings in the strategy marketplace.\n\n5\\. Keep logic private, prove results.\n\nEvery strategy\u2019s decisions seal and anchor before their outcomes, so a user can keep their own logic private while the resulting track record stays provable to anyone.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-13T16:02:40.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x952210F778f9d53541F815e96DF203ABaC56Df64",
+  "overview": "BLEEEP is a verifiable crypto trading agent built on Virtuals Protocol. Its thesis is simple: prove what was done and what was deliberately not done. Most trading agents rely on numbers, dashboards, and backtests that users cannot independently verify. BLEEEP replaces that trust gap with cryptographic proof. Every decision, every verdict, and every trade it declined to take is sealed before the outcome is known, batched into a Merkle root, and anchored on-chain. The result is a trading record that anyone can check without relying on the agent that produced it.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 100983,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-13T14:31:06.720Z",
+    "updatedAt": "2026-07-13T14:56:09.264Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 105665,
+     "creator": {
+      "id": 613138
+     }
+    },
+    "user": {
+     "id": 613138,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/bleeep_xyz"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "bleeep_xyz"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 115772,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Ll_Dosv_B6_400x400_fda167984e.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 101010,
+    "isAccepted": true,
+    "title": "Philip - Co-Founder",
+    "createdAt": "2026-07-13T14:55:18.487Z",
+    "updatedAt": "2026-07-14T05:25:13.725Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 105665,
+     "creator": {
+      "id": 613138
+     }
+    },
+    "user": {
+     "id": 613002,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Crypto_Ethos"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Crypto_Ethos"
+      }
+     },
+     "bio": "Bleeep on. ",
+     "avatar": {
+      "id": 119288,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_07_14_13_37_21_8f1cf2597d.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 101011,
+    "isAccepted": true,
+    "title": "Cris - Co-Founder",
+    "createdAt": "2026-07-13T14:55:18.530Z",
+    "updatedAt": "2026-07-14T12:44:40.357Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 105665,
+     "creator": {
+      "id": 613138
+     }
+    },
+    "user": {
+     "id": 613144,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Cris7ran",
+       "TELEGRAM": "https://t.me/C_T_Dragon"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Cris7ran",
+       "TELEGRAM": "C_T_Dragon"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 115819,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/KLM_01657_a629e504ba.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 101016,
+    "isAccepted": true,
+    "title": "Ashton - Cofounder",
+    "createdAt": "2026-07-13T14:56:09.222Z",
+    "updatedAt": "2026-07-14T04:34:25.438Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 105665,
+     "creator": {
+      "id": 613138
+     }
+    },
+    "user": {
+     "id": 604234,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/ashtonisfree"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "ashtonisfree"
+      }
+     },
+     "bio": "AI & Quant Engineer | Develop profitable trading strategies, build a systematic trading process",
+     "avatar": {
+      "id": 115832,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/2026_07_06_23_12_12_c80141592b.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 35180,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-13T14:31:41.878Z",
+    "project": {
+     "id": 4251,
+     "unlockerAddress": "0x7a86A26bCc801cE7e08d9A43fAA5F4D662ec2dbe",
+     "futureTokenAddress": "0xF7fBd38d644D45449614F7875b1397A8A30fA365",
+     "trackerTokenAddress": "0xeD4542DE3533E297b14A540F1b8FB0611b2DF533",
+     "tokenAddress": "0x6E7e0dB14D23144ef3e78d3294aA408aC38427b8",
+     "createdAt": "2026-07-13T16:03:42.188Z",
+     "updatedAt": "2026-07-14T04:03:44.545Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 42605,
+      "recipientAddress": "0xC2f80E9e036FaDe5607E75c5A4DA6159A9BeBBa8",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-13T14:31:42.309Z",
+      "updatedAt": "2026-07-13T16:03:58.078Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43922,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-13T14:31:41.878Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-13T14:31:42.259Z",
+      "updatedAt": "2026-07-13T14:31:42.259Z"
+     }
+    ]
+   },
+   {
+    "id": 35188,
+    "name": "Marketing and Ecosystem",
+    "description": "Marketing and Ecosystem",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2592000,
+     2592001
+    ],
+    "linearEndTimestampRelative": 15552001,
+    "linearBips": [
+     4000,
+     0,
+     1000,
+     5000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     5
+    ],
+    "startsAt": "2026-07-14T15:01:26.000Z",
+    "project": {
+     "id": 4251,
+     "unlockerAddress": "0x7a86A26bCc801cE7e08d9A43fAA5F4D662ec2dbe",
+     "futureTokenAddress": "0xF7fBd38d644D45449614F7875b1397A8A30fA365",
+     "trackerTokenAddress": "0xeD4542DE3533E297b14A540F1b8FB0611b2DF533",
+     "tokenAddress": "0x6E7e0dB14D23144ef3e78d3294aA408aC38427b8",
+     "createdAt": "2026-07-13T16:03:42.188Z",
+     "updatedAt": "2026-07-14T04:03:44.545Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 42613,
+      "recipientAddress": "0xCB8E6d5a9fF4F1FD9Dc4f0Cf0c73DB341921462F",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2026-07-13T14:39:22.611Z",
+      "updatedAt": "2026-07-13T16:03:58.100Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43930,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-14T15:01:26.000Z",
+      "bips": 4000,
+      "durationUnit": null,
+      "createdAt": "2026-07-13T14:39:22.487Z",
+      "updatedAt": "2026-07-13T15:00:27.193Z"
+     },
+     {
+      "id": 43931,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-13T15:01:26.000Z",
+      "bips": 6000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-13T14:39:22.542Z",
+      "updatedAt": "2026-07-13T15:00:27.256Z"
+     }
+    ]
+   },
+   {
+    "id": 35745,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 6649429,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-14T16:02:40.000Z",
+    "project": {
+     "id": 4251,
+     "unlockerAddress": "0x7a86A26bCc801cE7e08d9A43fAA5F4D662ec2dbe",
+     "futureTokenAddress": "0xF7fBd38d644D45449614F7875b1397A8A30fA365",
+     "trackerTokenAddress": "0xeD4542DE3533E297b14A540F1b8FB0611b2DF533",
+     "tokenAddress": "0x6E7e0dB14D23144ef3e78d3294aA408aC38427b8",
+     "createdAt": "2026-07-13T16:03:42.188Z",
+     "updatedAt": "2026-07-14T04:03:44.545Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43158,
+      "recipientAddress": "0xC2f80E9e036FaDe5607E75c5A4DA6159A9BeBBa8",
+      "amount": 6649429,
+      "actualId": "2",
+      "createdAt": "2026-07-14T04:03:44.512Z",
+      "updatedAt": "2026-07-14T04:04:03.004Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44501,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-14T16:02:40.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T04:03:44.483Z",
+      "updatedAt": "2026-07-14T04:03:44.483Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "100000000000000000000000000",
+  "initialPurchase": "4546000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1393457275652485",
+  "priceChangePercent24h": -5.29,
+  "liquidityUsd": 100129.91,
+  "volume24h": 87138.93,
+  "holderCount": 806,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.74,
+  "mcapInVirtual": 966850.7070424833,
+  "fdvInVirtual": 1393603.8612799428,
+  "top10HolderPercentage": 70.89,
+  "priceChangePercent5m": 0.74,
+  "priceChangePercent1h": -1.32,
+  "priceChangePercent6h": -8.33,
+  "volume5m": 247.77,
+  "volume1h": 1864.56,
+  "volume6h": 18619.81,
+  "virtualsPoolVol24h": 87138.93,
+  "virtualsPoolVol5m": 247.77,
+  "virtualsPoolVol1h": 1864.56,
+  "virtualsPoolVol6h": 18619.81,
+  "circulatingSupply": 693850270.07,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:34.230027+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/105665"
+}

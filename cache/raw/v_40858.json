@@ -1,0 +1,565 @@
+{
+ "data": {
+  "id": 40858,
+  "uid": "87d2e8ed-4c3c-4cbc-9156-b15da76cc523",
+  "createdAt": "2025-11-07T05:29:22.717Z",
+  "walletAddress": "0xE622e4E758827008a774f4AD3d8578FE0b0Be989",
+  "name": "ReplyCorp",
+  "description": "ReplyCorp turns social media posts into viral storefronts, onboarding, and more through AI-powered flows right in the comments, avoiding the need to immediately direct users to a website, & virally marketing these apps with every interaction. It's apps with the virality of memes.",
+  "sentientWalletAddress": "0x50E4c30D70382ab048A09AD09422Bb3EB52Fc4BF",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x9ACf0936D99c45e525F1bc856De8a40A557352B1",
+  "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+  "virtualId": "1139",
+  "status": "AVAILABLE",
+  "symbol": "REPLY",
+  "lpAddress": "0x68B34fD640EE48e93B9D81EAf4CBd4e489D5d17F",
+  "veTokenAddress": "0xce7099C83D773890a3d5046C3165c453016C9b56",
+  "totalValueLocked": "128283",
+  "preToken": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+  "preTokenPair": "0xED968f42C39B6B33CbBf4c9aD44267eFf10F3cCb",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/ReplyCorp/status/1986150269378568267",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1986143491043315712/vid/avc1/1920x1080/cupl_tAVPGicC5wN.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1986143491043315712/img/MaVaWQRya9mtJaPB.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/ReplyCorp/status/1986451284615176565",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1986449963040026624/vid/avc1/1920x1080/YzdpYyp1PL9fdr7w.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1986449963040026624/img/UzajV-JqIMnzRBZZ.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/ReplyCorp",
+    "WEBSITE": "https://www.replycorp.io/"
+   }
+  },
+  "tbaAddress": "0x8758B8361f3fD2A9b749990bb29A3A2447C330E0",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-11-12T16:38:13.932Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x258522275b5B1198c13968419E20Edbfe700bd98",
+  "isDevCommitted": true,
+  "tokenUtility": "Every interaction with Social Super-Apps consumes credits. These aren't tokens, they're our platform's internal usage-based credit system, like many SaaS products have.\n\nCustomers (and, once we launch the open platform, creators) buy these credits to keep their balance topped-up, based on their own app's usage.\n\nCredit purchases are routed into an open-market buy of $REPLY & burned to unlock the customer's balance.\n\nThat means all our customers, from web3 to retail, buy and burn $REPLY at the scale of their usage, without even thinking about it.\n\nThey're just using the product that's growing their business.",
+  "showFounderVideo": false,
+  "roadmap": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck10_f4ddef0b32.jpg)",
+  "additionalDetails": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Pool_Update_6df842d34c.png)\n\n**The ReplyPool**\n**ReplyCorp\u2019s unique, gamified staking system.**\n\nIt\u2019s a giant leaderboard, ranking everyone by how much $REPLY they have deposited.\n\nWe take the entire 0.7% trading fee from the Virtuals Launchpad and distribute it daily to participants, directly into their balance, proportionately by how much $REPLY they have deposited.\n\nThe ReplyPool is split into 2 halves, each getting half of the daily fees:\n\n1. **Alpha ReplyPool**\n2. **Public ReplyPool**\n\n**1) ALPHA REPLYPOOL:**\n\n* Only for presalers &amp; airdroppers \u2013 your tokens will already be deposited at launch!\n* Visit the upcoming ReplyPool page after TGE and connect to view your balance.\n* Withdraw any amount at any time, but you can **NEVER DEPOSIT ANY BACK IN**.\n* When people withdraw, it leaves more daily fees for those who stay.\n* And every day, new fees get added, potentially affecting your rank.\n\n**2) PUBLIC REPLYPOOL:**\n\n* Open to everyone from TGE onward\n* Deposit or withdraw freely and earn your proportionate share of daily fees based on your currently deposited $REPLY\n\n**NOTE: DAILY FEE BONUS MULTIPLIERS:**\n\nYou can outperform your daily fee split based on how much attributed $REPLY is attributed to you in either pool through ReplyWeb attribution system!\n\n1. Tag @ReplyCorp in a post or comment to activate that post!\n2. Everyone who engages (comments, likes, etc.) with the post gets connected to it.\n3. All connected deposits are attributed to you and counted towards your daily bonus multiplier!\n\n***\n\n**REPLYWEB PRODUCT WALKTHROUGH:**\n\nIf you want to see our founder Jordan Feinstein demo ReplyWeb in action, [here's a link](https://www.loom.com/share/b3b2e69d218b4e4283ade5c933c3c1d3) to our customer-facing loom video!",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 733.47,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-11-12T15:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xD382d910469B96D0E6c809A48D169E848F6cA3eC",
+  "overview": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck_bea7473f03.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck2_8c223c7a45.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck3_cb9d5fa71f.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck4_33c1d9a427.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck5_823af11fcb.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck6_0b6c063d0c.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck7_e0d263d8e8.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck8_3f8f58d726.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck9_842ab7520f.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck11_75d6a27dd4.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_Pitch_Deck12_e5b13e83c6.jpg)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 35918,
+    "isAccepted": true,
+    "title": "ReplyCorp",
+    "createdAt": "2025-11-06T20:41:16.996Z",
+    "updatedAt": "2025-11-06T22:18:20.598Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40858,
+     "creator": {
+      "id": 523296
+     }
+    },
+    "user": {
+     "id": 523296,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "ReplyCorp turns social media posts into viral storefronts, onboarding experiences, and more through AI-powered flows right in the comments, not only avoiding the need to immediately direct users to a website, but virally marketing the posts with every interaction.",
+     "avatar": {
+      "id": 55009,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Reply_Corp_PFP_7883496fe0.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 35920,
+    "isAccepted": true,
+    "title": "Jordan Feinstein - CEO",
+    "createdAt": "2025-11-06T21:16:56.347Z",
+    "updatedAt": "2025-11-07T05:30:56.500Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40858,
+     "creator": {
+      "id": 523296
+     }
+    },
+    "user": {
+     "id": 523300,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/JordanEureka_",
+       "TELEGRAM": "https://t.me/jordanfeinstein"
+      }
+     },
+     "bio": "Jordan Feinstein is the founder and CEO of ReplyCorp, a technology company transforming social media from an engagement platform into a frictionless application engine. ReplyCorp builds \u201cSocial Super-Apps\" \u2013 interactive experiences that run natively within normal posts on social platforms \u2013 enabling brands to onboard, reward, and convert right where 5.5B people already are, with no redirects, downloads, or sign-ups.\r\n\r\nUnder Jordan\u2019s leadership, ReplyCorp is pioneering a new layer of the internet: where posts become apps, engagement becomes usage, and every interaction can drive real-world outcomes.\r\n\r\nBefore founding ReplyCorp, Jordan created Eureka, a web3 frontier-era survival game that turned the Twitter timeline into a shared, persistent world. Players \u201cmined\u201d Gold Nuggets through replies and built communities across an imaginary continent \u2013 a viral demonstration of what social-native gameplay could be which powered Eureka's initial viral growth from 2,000 to 16,000 signups in just 3 weeks. The success of Eureka\u2019s experiments in real-time, social-based interactivity became the foundation for ReplyCorp\u2019s platform.\r\n\r\nJordan began his career as an architect, designing supertall towers across Southeast Asia and the Middle East before transitioning into creative entrepreneurship with a music blog and production studio. His work today continues to sit at the intersection of creativity, systems design, and behavior \u2013 reimagining how technology and social interaction can empower each other in increasingly integrated and powerful ways.",
+     "avatar": {
+      "id": 55007,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Jordan_PFP_New_57f1adf77b.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 35921,
+    "isAccepted": true,
+    "title": "Riya Jain - Sr. Dev",
+    "createdAt": "2025-11-06T21:18:02.985Z",
+    "updatedAt": "2025-11-07T09:49:05.191Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40858,
+     "creator": {
+      "id": 523296
+     }
+    },
+    "user": {
+     "id": 523301,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/jriyyya",
+       "TWITTER": "https://x.com/jriyyya"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 55010,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/1000181335_f09d008c5a.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 35923,
+    "isAccepted": true,
+    "title": "Tim Hoerner - CTO",
+    "createdAt": "2025-11-06T21:43:45.782Z",
+    "updatedAt": "2025-11-07T12:33:56.128Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40858,
+     "creator": {
+      "id": 523296
+     }
+    },
+    "user": {
+     "id": 106965,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/thoerner",
+       "TWITTER": "https://x.com/crypt0potamus",
+       "TELEGRAM": "https://t.me/cryptopotamus"
+      }
+     },
+     "bio": "Senior full-stack engineer and systems architect with 10+ years of experience leading end-to-end development across Web2 and Web3 products. As CTO, I bring deep technical expertise across modern web frameworks (React, Next.js, Node.js), smart contract development (Solidity, EVM-compatible chains), and cloud infrastructure (AWS, EC2, S3, Redis, Postgres).\r\n\r\nHave led the buildout of high-performance NFT platforms, complex Merkle-proof systems for token gating and refunds, cross-chain auction protocols, and social-integrated gameplay experiences. Work focuses on resilient backend design, secure contract architectures, and seamless user-facing applications.\r\n\r\nKnown for shipping production-ready code under tight timelines and maintaining reliable, scalable technical foundations. Additional experience includes integrating AI tooling, real-time event monitoring, and wallet-based identity systems for next-generation applications.",
+     "avatar": {
+      "id": 55012,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/tim720_6123680b70.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 35924,
+    "isAccepted": true,
+    "title": "Kiefer Zang - CRO",
+    "createdAt": "2025-11-06T22:18:20.557Z",
+    "updatedAt": "2025-11-07T05:56:32.002Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 40858,
+     "creator": {
+      "id": 523296
+     }
+    },
+    "user": {
+     "id": 35945,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/KieferZang"
+      }
+     },
+     "bio": "CoFounder & CRO at ReplyCorp leveraging his incentive design and economics background to maximize the growth-hacking potential of ReplyCorp's products for customers and the company itself. Former token and incentive design consultant for teams like Ubisoft, Cardano, and Scopely. In crypto since 2014 with additional prior experience creating the first paid NFT Alpha Group, incentive design and gamification for Web2 and Web3 casinos, and launching one of the first exchanges in the Tron ecosystem. https://www.linkedin.com/in/kieferzang/ \r\n\r\n\r\n",
+     "avatar": {
+      "id": 55015,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/replycorp_pfp_bigger_40d1ff9d18.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 12471,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-11-12T15:00:00.000Z",
+    "project": {
+     "id": 180,
+     "unlockerAddress": "0xf4e3b70FfaFe46a4995f0BA9E21B11811Baba824",
+     "futureTokenAddress": "0x85Ec6B5d2Ca126792186Bd5b87e41a2C81078cC4",
+     "trackerTokenAddress": "0xA7bB5962E18AfA62c844e0e14A28458Ab2275688",
+     "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+     "createdAt": "2025-11-12T15:01:27.146Z",
+     "updatedAt": "2025-11-13T07:10:21.262Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19740,
+      "recipientAddress": "0xE622e4E758827008a774f4AD3d8578FE0b0Be989",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-11-06T20:41:17.095Z",
+      "updatedAt": "2025-11-12T15:01:46.806Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19748,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-11-12T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-06T20:41:17.072Z",
+      "updatedAt": "2025-11-07T05:29:23.115Z"
+     }
+    ]
+   },
+   {
+    "id": 12484,
+    "name": "Equity Holders",
+    "description": "Board Members & Early Investors",
+    "isLocked": true,
+    "amount": 121000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-05-12T14:00:00.000Z",
+    "project": {
+     "id": 180,
+     "unlockerAddress": "0xf4e3b70FfaFe46a4995f0BA9E21B11811Baba824",
+     "futureTokenAddress": "0x85Ec6B5d2Ca126792186Bd5b87e41a2C81078cC4",
+     "trackerTokenAddress": "0xA7bB5962E18AfA62c844e0e14A28458Ab2275688",
+     "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+     "createdAt": "2025-11-12T15:01:27.146Z",
+     "updatedAt": "2025-11-13T07:10:21.262Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19762,
+      "recipientAddress": "0xe622e4e758827008a774f4ad3d8578fe0b0be989",
+      "amount": 121000000,
+      "actualId": "1",
+      "createdAt": "2025-11-07T04:05:33.987Z",
+      "updatedAt": "2025-11-12T15:01:46.819Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19770,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-05-12T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-07T04:05:33.936Z",
+      "updatedAt": "2025-11-07T04:05:33.936Z"
+     }
+    ]
+   },
+   {
+    "id": 12485,
+    "name": "Ecosystem",
+    "description": "Community Initiatives & Support, CEX Listings, Market Making, Strategic Partnerships",
+    "isLocked": true,
+    "amount": 92700000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-12T15:02:27.164Z",
+    "project": {
+     "id": 180,
+     "unlockerAddress": "0xf4e3b70FfaFe46a4995f0BA9E21B11811Baba824",
+     "futureTokenAddress": "0x85Ec6B5d2Ca126792186Bd5b87e41a2C81078cC4",
+     "trackerTokenAddress": "0xA7bB5962E18AfA62c844e0e14A28458Ab2275688",
+     "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+     "createdAt": "2025-11-12T15:01:27.146Z",
+     "updatedAt": "2025-11-13T07:10:21.262Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19764,
+      "recipientAddress": "0xe622e4e758827008a774f4ad3d8578fe0b0be989",
+      "amount": 92700000,
+      "actualId": "2",
+      "createdAt": "2025-11-07T04:07:37.496Z",
+      "updatedAt": "2025-11-12T15:01:46.831Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19772,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-12T16:39:13.932Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-07T04:07:37.456Z",
+      "updatedAt": "2025-11-13T07:05:34.842Z"
+     }
+    ]
+   },
+   {
+    "id": 12486,
+    "name": "Presale",
+    "description": "Private & Public Presale",
+    "isLocked": true,
+    "amount": 54300000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-12T15:02:27.164Z",
+    "project": {
+     "id": 180,
+     "unlockerAddress": "0xf4e3b70FfaFe46a4995f0BA9E21B11811Baba824",
+     "futureTokenAddress": "0x85Ec6B5d2Ca126792186Bd5b87e41a2C81078cC4",
+     "trackerTokenAddress": "0xA7bB5962E18AfA62c844e0e14A28458Ab2275688",
+     "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+     "createdAt": "2025-11-12T15:01:27.146Z",
+     "updatedAt": "2025-11-13T07:10:21.262Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19766,
+      "recipientAddress": "0xe622e4e758827008a774f4ad3d8578fe0b0be989",
+      "amount": 54300000,
+      "actualId": "3",
+      "createdAt": "2025-11-07T04:09:51.243Z",
+      "updatedAt": "2025-11-12T15:01:46.844Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19774,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-12T15:02:27.164Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-07T04:09:51.213Z",
+      "updatedAt": "2025-11-12T15:01:27.226Z"
+     }
+    ]
+   },
+   {
+    "id": 12487,
+    "name": "ReplyCorp Community Airdrop",
+    "description": "Airdrop to participants in ReplyWeb campaigns",
+    "isLocked": true,
+    "amount": 52000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-12T15:02:27.164Z",
+    "project": {
+     "id": 180,
+     "unlockerAddress": "0xf4e3b70FfaFe46a4995f0BA9E21B11811Baba824",
+     "futureTokenAddress": "0x85Ec6B5d2Ca126792186Bd5b87e41a2C81078cC4",
+     "trackerTokenAddress": "0xA7bB5962E18AfA62c844e0e14A28458Ab2275688",
+     "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+     "createdAt": "2025-11-12T15:01:27.146Z",
+     "updatedAt": "2025-11-13T07:10:21.262Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19768,
+      "recipientAddress": "0xe622e4e758827008a774f4ad3d8578fe0b0be989",
+      "amount": 52000000,
+      "actualId": "4",
+      "createdAt": "2025-11-07T04:12:25.671Z",
+      "updatedAt": "2025-11-12T15:01:46.857Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19776,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-12T15:02:27.164Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-07T04:12:25.573Z",
+      "updatedAt": "2025-11-12T15:01:27.274Z"
+     }
+    ]
+   },
+   {
+    "id": 12650,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 62195069,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-02-13T15:00:00.000Z",
+    "project": {
+     "id": 180,
+     "unlockerAddress": "0xf4e3b70FfaFe46a4995f0BA9E21B11811Baba824",
+     "futureTokenAddress": "0x85Ec6B5d2Ca126792186Bd5b87e41a2C81078cC4",
+     "trackerTokenAddress": "0xA7bB5962E18AfA62c844e0e14A28458Ab2275688",
+     "tokenAddress": "0x05B1266DDCeE093cE060DBF697e230EA9B453633",
+     "createdAt": "2025-11-12T15:01:27.146Z",
+     "updatedAt": "2025-11-13T07:10:21.262Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20078,
+      "recipientAddress": "0xE622e4E758827008a774f4AD3d8578FE0b0Be989",
+      "amount": 62195069,
+      "actualId": "5",
+      "createdAt": "2025-11-13T07:05:34.757Z",
+      "updatedAt": "2025-11-13T07:10:41.120Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20083,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-02-13T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-13T07:05:34.728Z",
+      "updatedAt": "2025-11-13T07:05:34.728Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "319999999999999999999998556",
+  "initialPurchase": "34809634809634809634810",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1536679424715810",
+  "priceChangePercent24h": -10.78,
+  "liquidityUsd": 193479.34,
+  "volume24h": 12953.23,
+  "holderCount": 7916,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.01,
+  "mcapInVirtual": 978369.341558989,
+  "fdvInVirtual": 1571573.8258848768,
+  "top10HolderPercentage": 89.15,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.98,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 378.74,
+  "virtualsPoolVol24h": 12491.28,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 378.74,
+  "circulatingSupply": 636677582.73,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:19.507561+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/40858"
+}

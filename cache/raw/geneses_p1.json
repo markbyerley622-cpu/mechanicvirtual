@@ -1,0 +1,6251 @@
+{
+ "data": [
+  {
+   "id": 8371,
+   "status": "CANCELLED",
+   "genesisId": "401",
+   "genesisTx": "0x83f902b7dce2004a73695ccef17d3893257f177634987e65a8ba74e8748e5b9e",
+   "genesisAddress": "0x97330D4580A81d9235a1A7CdbA643166FEbCbA5A",
+   "startsAt": "2033-12-29T10:26:22.000Z",
+   "endsAt": "2033-12-30T10:26:22.000Z",
+   "virtual": {
+    "id": 37777,
+    "chain": "BASE",
+    "name": "tt",
+    "symbol": "PBT",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "...",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/Pulsebot0x/status/1964375378853843136",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1964375322813480960/vid/avc1/1280x720/-HCpnYbcg6FRwQHu.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1964375322813480960/img/uVYFW1dcYUbHvYjk.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/Pulsebot0x/status/1964375378853843136",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1964375322813480960/vid/avc1/1280x720/-HCpnYbcg6FRwQHu.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1964375322813480960/img/uVYFW1dcYUbHvYjk.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Pulsebot0x"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xD00bb3ff38C41e6262D4C1aDFd15A207438b98ab",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37777_pulse_3245ba2638.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 9837,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16350,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2033-12-30T10:27:22.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-06T16:08:31.228Z",
+        "updatedAt": "2025-09-06T16:58:15.008Z"
+       }
+      ]
+     },
+     {
+      "id": 9839,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16353,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2033-12-30T10:27:22.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-06T16:10:29.467Z",
+        "updatedAt": "2025-09-06T16:58:15.041Z"
+       }
+      ]
+     },
+     {
+      "id": 9841,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16356,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2033-12-30T10:27:22.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-06T16:15:42.627Z",
+        "updatedAt": "2025-09-06T16:58:15.079Z"
+       }
+      ]
+     },
+     {
+      "id": 9842,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16361,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2033-12-30T10:27:22.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-06T16:27:59.032Z",
+        "updatedAt": "2025-09-06T16:58:15.137Z"
+       }
+      ]
+     },
+     {
+      "id": 9845,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16363,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2034-01-29T10:26:22.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-06T17:12:09.005Z",
+        "updatedAt": "2025-09-06T17:12:09.005Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 6306,
+   "status": "CANCELLED",
+   "genesisId": "292",
+   "genesisTx": "0xbfb2ff9bb118556ed2f6ccae9b042389ece8d6bb43cc889a94f6100a35375c18",
+   "genesisAddress": "0xFe4b7Cc7CCB3c40DeBb28476EADDc753011FC672",
+   "startsAt": "2026-12-31T14:04:00.000Z",
+   "endsAt": "2027-01-01T14:04:00.000Z",
+   "virtual": {
+    "id": 34268,
+    "chain": "BASE",
+    "name": "test_case",
+    "symbol": "ALY",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": ".......\n",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/AiYields"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xD2d98Cb941acB30aAB80Fdf062ABE4152Ebe4e47",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/34268_test_case_52db661e0d.png"
+    },
+    "tokenomics": [
+     {
+      "id": 7202,
+      "bips": 1200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16299,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2027-01-01T14:05:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-05T09:09:34.011Z",
+        "updatedAt": "2025-09-10T16:28:45.465Z"
+       }
+      ]
+     },
+     {
+      "id": 9789,
+      "bips": 900,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16298,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2027-01-01T14:05:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-05T09:09:01.726Z",
+        "updatedAt": "2025-09-10T16:28:45.546Z"
+       }
+      ]
+     },
+     {
+      "id": 9791,
+      "bips": 1900,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16301,
+        "type": "LINEAR",
+        "duration": 2,
+        "startsAt": "2027-01-01T14:05:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-05T09:10:16.862Z",
+        "updatedAt": "2025-09-10T16:28:45.599Z"
+       }
+      ]
+     },
+     {
+      "id": 9794,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16302,
+        "type": "LINEAR",
+        "duration": 3,
+        "startsAt": "2027-01-01T14:05:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-05T09:11:22.859Z",
+        "updatedAt": "2025-09-10T16:28:45.647Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 6688,
+   "status": "CANCELLED",
+   "genesisId": "330",
+   "genesisTx": "0x3d6154ffb4df503761f8f3dc31810ca47722861c5dbb7dc5d92d09ff182e0e54",
+   "genesisAddress": "0xCaB0bAd192C03303016FC56E0C98831dDb138462",
+   "startsAt": "2026-08-18T21:36:00.000Z",
+   "endsAt": "2026-08-19T21:36:00.000Z",
+   "virtual": {
+    "id": 34994,
+    "chain": "BASE",
+    "name": "BUY",
+    "symbol": "BUY",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "BuyFi - An AI-powered WEB3 Shopping Extension & Agent that allow you to purchase from any online store with cryptocurrency.\n\n$BUY is now available on all Base compatible DEXs and will soon be launching on Tier 2 CEXs.\n\nWebsite: https://buyfi.app/\n\n",
+    "socials": null,
+    "lpCreatedAt": null,
+    "walletAddress": "0xe336Ed58A18cD5a9f7500585FdD16BCe7dE808F1",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/34994_BUY_0acd5f5f95.png"
+    },
+    "tokenomics": [
+     {
+      "id": 7703,
+      "bips": 1700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13935,
+        "type": "LINEAR",
+        "duration": 3,
+        "startsAt": "2026-12-19T21:37:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-04T21:33:20.296Z",
+        "updatedAt": "2025-08-04T21:33:20.296Z"
+       }
+      ]
+     },
+     {
+      "id": 7737,
+      "bips": 900,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13936,
+        "type": "LINEAR",
+        "duration": 7,
+        "startsAt": "2026-12-19T21:37:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-04T21:33:32.022Z",
+        "updatedAt": "2025-08-04T21:33:32.022Z"
+       }
+      ]
+     },
+     {
+      "id": 7741,
+      "bips": 900,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13933,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2026-12-19T01:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-08-04T21:32:25.551Z",
+        "updatedAt": "2025-08-04T21:32:25.551Z"
+       }
+      ]
+     },
+     {
+      "id": 7742,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13937,
+        "type": "LINEAR",
+        "duration": 7,
+        "startsAt": "2026-12-19T21:37:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-04T21:33:43.176Z",
+        "updatedAt": "2025-08-04T21:33:43.176Z"
+       }
+      ]
+     },
+     {
+      "id": 7744,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13934,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2026-12-19T21:37:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-08-04T21:33:02.815Z",
+        "updatedAt": "2025-08-04T21:33:02.815Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 121
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 5645,
+   "status": "CANCELLED",
+   "genesisId": "253",
+   "genesisTx": "0xe8420b57eed5d0fa399df538d8f16d704842546a8a95da948a1e9c8c974fb734",
+   "genesisAddress": "0xcCD68CbEaeF095D081dCc039DC18b910CFEb4332",
+   "startsAt": "2026-06-28T07:00:00.000Z",
+   "endsAt": "2026-06-29T07:00:00.000Z",
+   "virtual": {
+    "id": 32860,
+    "chain": "BASE",
+    "name": "AiphaBae",
+    "symbol": "AIBAE",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "AiphaBae offers a simplified yet powerful AI-driven solution for liquidity provision management. It focuses on the core essentials that matter most to DeFi farmers: automated LP management, intelligent rebalancing, and auto-compounding strategies. In addition, the AI strategies help enhance returns and reduce risks. By making the sophisticated DeFi realm accessible to all users, AiphaBae will represent the next evolution in DeFAI.",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Aipha_Bae",
+      "WEBSITE": "https://www.aiphabae.xyz/"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xCfa6aC286EA7E6097c17FeC673C42D5F92f4F8B4",
+    "role": "ON_CHAIN",
+    "isVerified": true,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/32860_Aipha_Bae_27c784fd2e.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 6264,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 11638,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-09-29T07:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-24T11:17:21.246Z",
+        "updatedAt": "2025-06-24T11:17:21.246Z"
+       }
+      ]
+     },
+     {
+      "id": 6266,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 11637,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-07-29T07:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-24T11:16:41.517Z",
+        "updatedAt": "2025-06-24T11:16:41.517Z"
+       }
+      ]
+     },
+     {
+      "id": 6268,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 11635,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2026-08-29T07:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-24T11:16:00.856Z",
+        "updatedAt": "2025-06-24T11:16:00.856Z"
+       }
+      ]
+     },
+     {
+      "id": 6269,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 11636,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2026-07-29T07:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-24T11:16:28.296Z",
+        "updatedAt": "2025-06-24T11:16:28.296Z"
+       }
+      ]
+     },
+     {
+      "id": 6270,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 11639,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-09-29T07:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-24T11:17:34.474Z",
+        "updatedAt": "2025-06-24T11:17:34.474Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8397,
+   "status": "CANCELLED",
+   "genesisId": "402",
+   "genesisTx": "0x067eca6cbd9ab6e45326983971b55569df67cc5c9306eed609aedc6dea01f0e8",
+   "genesisAddress": "0xaD4534A4d8E485a4A845073b0a38E87F6d429d8c",
+   "startsAt": "2025-12-31T16:47:00.000Z",
+   "endsAt": "2026-01-01T16:47:00.000Z",
+   "virtual": {
+    "id": 37815,
+    "chain": "BASE",
+    "name": "SHOPX",
+    "symbol": "SHX",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "..",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/Shopxdev/status/1964716993950753211",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1964716832377466880/vid/avc1/1920x1080/NWuUWOdqHMoBGKWo.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1964716832377466880/img/SYtFYJKRU1sIHw1x.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Shopxdev"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x0BE3Cd8E7E2B80F4E3243616B41673698AF8a4c8",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37815_d9faa6b3_2a14_460e_a110_4f3b913f9b4e_44c254a34b.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 10746,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17659,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-01-31T16:47:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-10-07T20:10:12.932Z",
+        "updatedAt": "2025-10-07T20:10:12.932Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 3043,
+   "status": "CANCELLED",
+   "genesisId": "308",
+   "genesisTx": "0x2221cfbcd14861c31ed511d719145d8aee19339065cc218668f1d4eda71e4037",
+   "genesisAddress": "0x4F338B3816413fF8dFf0c8ea794Ec90E9FFAC753",
+   "startsAt": "2025-11-30T09:00:00.000Z",
+   "endsAt": "2025-12-01T09:00:00.000Z",
+   "virtual": {
+    "id": 26712,
+    "chain": "BASE",
+    "name": "STEMina",
+    "symbol": "STMN",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "STEMina is where ambition meets code. We're the AI agent for women in STEM, using our collective insight to see the details everyone else overlooks.\nBefore you spend your points, trust the community that analyzes every angle. We\u2019re leading the charge to a smarter Web3.\nUnapologetically smart, proudly on-chain.",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/SteminaVirtuals"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x2248C839B39ad03E4578FB40a756Ad1C9bcA41ff",
+    "role": "INFORMATION",
+    "isVerified": null,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/26712_STE_Mina_Mentor_c9a8c161aa.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 3072,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13910,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-12-30T09:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-04T09:02:55.423Z",
+        "updatedAt": "2025-08-04T09:02:55.423Z"
+       }
+      ]
+     },
+     {
+      "id": 6313,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13911,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-12-01T09:01:00.000Z",
+        "bips": 3000,
+        "durationUnit": null,
+        "createdAt": "2025-08-04T09:03:22.370Z",
+        "updatedAt": "2025-09-24T13:23:18.172Z"
+       },
+       {
+        "id": 13912,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2026-03-01T09:01:00.000Z",
+        "bips": 7000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-04T09:03:22.406Z",
+        "updatedAt": "2025-09-24T13:23:18.184Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 4387,
+   "status": "CANCELLED",
+   "genesisId": "309",
+   "genesisTx": "0x42898b8a7e6c8cbf838c002814c1915c7327d9f951ab66d48508ee63690eae1f",
+   "genesisAddress": "0x72EE1B5813ee5661CAB0C26538247a6bC47c367f",
+   "startsAt": "2025-10-31T15:30:00.000Z",
+   "endsAt": "2025-11-01T15:30:00.000Z",
+   "virtual": {
+    "id": 30229,
+    "chain": "BASE",
+    "name": "VEBONK",
+    "symbol": "VEBONK",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "VEBONK Army \u2014 For the Ones Who Missed BONK\n\nCREATOR FACE REVEAL \u2014 AFTER LAUNCH\n\nHold Vebonk, earn a share of the revenue.\nThe more trading, the more holders earn.\nWe\u2019re building a community-driven roadmap and inviting early contributors to join the mission.\nTransparency. Trust. Real builders.\nGet ready for the unmasking.",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/vebonk"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x2aa1123478FADf5bDC8e01188B1cbE87027DEaa3",
+    "role": "ENTERTAINMENT",
+    "isVerified": null,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/30229_VEBONK_44a4a47082.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 4769,
+      "bips": 4500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 8573,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-01T15:31:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-06-08T20:27:29.854Z",
+        "updatedAt": "2025-07-22T19:33:09.069Z"
+       },
+       {
+        "id": 8574,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-11-02T15:31:00.000Z",
+        "bips": 9000,
+        "durationUnit": "days",
+        "createdAt": "2025-06-08T20:27:29.894Z",
+        "updatedAt": "2025-07-22T19:33:09.082Z"
+       }
+      ]
+     },
+     {
+      "id": 4770,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 8564,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2025-12-30T18:30:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-06-08T19:49:34.993Z",
+        "updatedAt": "2025-06-08T19:49:34.993Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 6585,
+   "status": "CANCELLED",
+   "genesisId": "318",
+   "genesisTx": "0xff26fc293f19982cfcd91057689548c3401c715a43f4820ede595cfb75ab9c9c",
+   "genesisAddress": "0x1a7b2364598cdf7264519d03779A5644272FB5C1",
+   "startsAt": "2025-10-31T09:14:00.000Z",
+   "endsAt": "2025-11-01T09:14:00.000Z",
+   "virtual": {
+    "id": 34838,
+    "chain": "BASE",
+    "name": "PropVerse",
+    "symbol": "PPV",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "PropVerse is the decentralized AI-native protocol that redefines how humans interact with property.",
+    "socials": null,
+    "lpCreatedAt": null,
+    "walletAddress": "0x0505117f9127aCE7381c7BDa1fE7011C2Ce270b7",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/34838_Propverse_AI_a070d11158.png"
+    },
+    "tokenomics": [
+     {
+      "id": 7566,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 12706,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-01T09:15:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-07-07T08:39:58.460Z",
+        "updatedAt": "2025-07-07T11:27:49.475Z"
+       }
+      ]
+     },
+     {
+      "id": 7567,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 12707,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-01T09:15:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-07-07T08:40:07.506Z",
+        "updatedAt": "2025-07-07T11:27:49.565Z"
+       }
+      ]
+     },
+     {
+      "id": 7568,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 12708,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-01T09:15:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-07-07T08:40:14.177Z",
+        "updatedAt": "2025-07-07T11:27:49.603Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 2070,
+   "status": "CANCELLED",
+   "genesisId": "230",
+   "genesisTx": "0x3ef5fd7b9c21fc467ffd59067447bc3009cfb6e3a03a4afbbd80534becec3455",
+   "genesisAddress": "0x985f2bc28b80f7ACB48d681BD03D4319709f66b2",
+   "startsAt": "2025-10-31T03:00:00.000Z",
+   "endsAt": "2025-11-01T03:00:00.000Z",
+   "virtual": {
+    "id": 24834,
+    "chain": "BASE",
+    "name": "AIxFI",
+    "symbol": "AIXFI",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "AIxFI is a generative DeFi yield agent for stablecoins. AIxFI produces yield strategies by continuously analyzing Defi protocols and DeFi data. The stablecoin market is entering a parabolic growth phase and AIxFI agent will provide real time alpha for a trillion dollar market. ",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/aixfi_"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x3978F65E7FeC3179f7ede30c6c7F827469C0f329",
+    "role": "ON_CHAIN",
+    "isVerified": true,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/24834_A_Ix_FI_f202e1e23b.png"
+    },
+    "tokenomics": [
+     {
+      "id": 4470,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16119,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2026-09-25T03:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T05:13:11.704Z",
+        "updatedAt": "2025-09-02T05:13:11.704Z"
+       }
+      ]
+     },
+     {
+      "id": 4471,
+      "bips": 100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16121,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-01T03:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T05:13:50.668Z",
+        "updatedAt": "2025-09-10T16:05:03.812Z"
+       }
+      ]
+     },
+     {
+      "id": 4474,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16117,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-01-01T03:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-02T05:12:05.779Z",
+        "updatedAt": "2025-09-02T05:12:05.779Z"
+       }
+      ]
+     },
+     {
+      "id": 4476,
+      "bips": 400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16115,
+        "type": "LINEAR",
+        "duration": 3,
+        "startsAt": "2025-11-01T03:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-02T05:05:47.575Z",
+        "updatedAt": "2025-09-10T16:05:03.868Z"
+       }
+      ]
+     },
+     {
+      "id": 4483,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16205,
+        "type": "LINEAR",
+        "duration": 9,
+        "startsAt": "2026-09-25T03:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-03T15:18:16.544Z",
+        "updatedAt": "2025-09-03T15:18:16.544Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8117,
+   "status": "CANCELLED",
+   "genesisId": "396",
+   "genesisTx": "0xc150996d8f2de05991365c714a131b1588525d5725c723193dad4e046cec28ca",
+   "genesisAddress": "0xB01c9781bFa02693eaC3f3ce051787Cfa7288E3d",
+   "startsAt": "2025-10-30T12:55:27.000Z",
+   "endsAt": "2025-10-31T12:55:27.000Z",
+   "virtual": {
+    "id": 37410,
+    "chain": "BASE",
+    "name": "Weave AI",
+    "symbol": "WEAVE",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "Weave AI: Build cross-platform data systems with a single sentence. We break down data silos, connect your workflows across Notion & Lark, and infuse them with AI to unlock your team's true productivity.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/WeaveAI_xyz/status/1960649059489788360",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960648899825426434/vid/avc1/1280x720/Rye1MGuu7v7Vqu7v.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960648899825426434/img/vJgfIJ5G4p7yLerD.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/WeaveAI_xyz/status/1960991364428001280",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960990494080823296/vid/avc1/1280x720/Gp8QhRSC_pb9G31o.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960990494080823296/img/KzzFIxrzM6XGI3jy.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/WeaveAI_xyz",
+      "WEBSITE": "https://www.weaveai.tech/"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x428bb0b7954e663B55ef00C56A3aD143C37b01db",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": true,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37410_8cf7623a_096f_4d99_ace9_0e71da49fa90_70873bc3ff.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9541,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15896,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-10-31T12:56:27.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-29T13:03:49.409Z",
+        "updatedAt": "2025-09-04T13:16:58.204Z"
+       }
+      ]
+     },
+     {
+      "id": 9542,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16027,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-10-31T12:56:27.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T06:24:36.127Z",
+        "updatedAt": "2025-09-04T13:16:58.330Z"
+       }
+      ]
+     },
+     {
+      "id": 9543,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16028,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-31T12:56:27.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-01T06:24:57.442Z",
+        "updatedAt": "2025-09-04T13:16:58.417Z"
+       }
+      ]
+     },
+     {
+      "id": 9544,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15902,
+        "type": "LINEAR",
+        "duration": 72,
+        "startsAt": "2025-12-07T16:00:03.355Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-29T13:17:55.655Z",
+        "updatedAt": "2025-08-29T13:17:55.655Z"
+       }
+      ]
+     },
+     {
+      "id": 9545,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15903,
+        "type": "LINEAR",
+        "duration": 104,
+        "startsAt": "2025-10-31T12:56:27.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-29T13:19:44.947Z",
+        "updatedAt": "2025-09-04T13:16:58.530Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 5373,
+   "status": "CANCELLED",
+   "genesisId": "244",
+   "genesisTx": "0x3baa27492771721c3e53a27643b8e58327f4fd233f26342a3e6da5514aaa6065",
+   "genesisAddress": "0xFF5A25f5fbA971deE78C179EC0E9c64B247E6c7C",
+   "startsAt": "2025-10-28T16:00:00.000Z",
+   "endsAt": "2025-10-29T16:00:00.000Z",
+   "virtual": {
+    "id": 32297,
+    "chain": "BASE",
+    "name": "Otto AI",
+    "symbol": "OTTO",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "The revolution is here - AI is the most powerful force of our time.\u00a0Wield Otto to harness this unstoppable power and conquer crypto. Seamlessly execute complex DeFi strategies across any chain with a single command. Automate your portfolio, discover alpha with AI-driven signals, and navigate Web3 with an AI Co-Pilot by your side. Otto makes expert-level DeFi effortless and secure. Unlock the future with Otto - Are you in?",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/DeFAI_Capital",
+      "WEBSITE": "http://ottowallet.xyz"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xeb83641c61754c0CA3D73C47F5d86A75Ed083269",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/32297_Otto_AI_80f68f09d0.png"
+    },
+    "tokenomics": [
+     {
+      "id": 5924,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10517,
+        "type": "LINEAR",
+        "duration": 8,
+        "startsAt": "2025-10-29T16:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-06-15T23:34:26.011Z",
+        "updatedAt": "2025-08-19T07:18:13.944Z"
+       }
+      ]
+     },
+     {
+      "id": 5926,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10518,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-10-29T16:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-15T23:35:54.259Z",
+        "updatedAt": "2025-08-19T07:18:13.998Z"
+       }
+      ]
+     },
+     {
+      "id": 5927,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10510,
+        "type": "LINEAR",
+        "duration": 26,
+        "startsAt": "2025-10-29T16:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-06-15T23:20:45.962Z",
+        "updatedAt": "2025-08-19T07:18:14.044Z"
+       }
+      ]
+     },
+     {
+      "id": 6150,
+      "bips": 100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10514,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-29T16:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-06-15T23:27:40.197Z",
+        "updatedAt": "2025-08-19T07:18:14.102Z"
+       }
+      ]
+     },
+     {
+      "id": 6151,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10515,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-29T16:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-06-15T23:27:46.628Z",
+        "updatedAt": "2025-08-19T07:18:14.150Z"
+       }
+      ]
+     },
+     {
+      "id": 6152,
+      "bips": 1400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10512,
+        "type": "LINEAR",
+        "duration": 26,
+        "startsAt": "2025-10-29T16:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-06-15T23:23:04.881Z",
+        "updatedAt": "2025-08-19T07:18:14.196Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 7655,
+   "status": "CANCELLED",
+   "genesisId": "381",
+   "genesisTx": "0xa210f78c773dcf407f20d73d94a16806d914a6fdbc9ab63f4aa4c303425493fc",
+   "genesisAddress": "0x02a575e8a73C1F84a5De0273B1aE61b8430E3bf3",
+   "startsAt": "2025-10-24T15:00:00.000Z",
+   "endsAt": "2025-10-25T15:00:00.000Z",
+   "virtual": {
+    "id": 36743,
+    "chain": "BASE",
+    "name": "Mindshare Mining AI",
+    "symbol": "UMIND",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "The first all-in-one platform for Everything Mindshare Mining. First Mindshare Mining AI Copilot + First Mindshare Mining Industry Marketplace. In the AI Era, Mindshare is the new Gold and Mindshare Mining is the META of AI-Marketing. ",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/MindsharedotAI/status/1969439707361919415",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1969439626164387844/vid/avc1/848x480/1QGvAqFzLptLULgV.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1969439626164387844/img/fPasH9YemjPyGLIK.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/MindsharedotAI",
+      "WEBSITE": "https://mindsharemining.ai"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x5Bf89BB7584ee52Ab6B704DC14A7AcDd6689A51a",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36743_Mindshare_Mining_AI_cf81c8cbdf.png"
+    },
+    "tokenomics": [
+     {
+      "id": 8978,
+      "bips": 100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16844,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-15T16:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-16T13:11:00.146Z",
+        "updatedAt": "2025-09-16T13:11:00.146Z"
+       }
+      ]
+     },
+     {
+      "id": 8979,
+      "bips": 1200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16852,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 500,
+        "durationUnit": null,
+        "createdAt": "2025-09-16T13:24:59.254Z",
+        "updatedAt": "2025-10-06T13:11:27.745Z"
+       },
+       {
+        "id": 16853,
+        "type": "LINEAR",
+        "duration": 25,
+        "startsAt": "2025-10-26T15:01:09.700Z",
+        "bips": 9500,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:24:59.293Z",
+        "updatedAt": "2025-10-06T13:11:27.760Z"
+       }
+      ]
+     },
+     {
+      "id": 8980,
+      "bips": 100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16847,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:16:21.054Z",
+        "updatedAt": "2025-10-06T13:11:27.826Z"
+       }
+      ]
+     },
+     {
+      "id": 8981,
+      "bips": 1300,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16850,
+        "type": "LINEAR",
+        "duration": 100,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:19:23.066Z",
+        "updatedAt": "2025-10-06T13:11:27.893Z"
+       }
+      ]
+     },
+     {
+      "id": 8982,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16855,
+        "type": "LINEAR",
+        "duration": 40,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:27:51.921Z",
+        "updatedAt": "2025-10-06T13:11:27.945Z"
+       }
+      ]
+     },
+     {
+      "id": 8983,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16846,
+        "type": "LINEAR",
+        "duration": 40,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:15:35.625Z",
+        "updatedAt": "2025-10-06T13:11:28.002Z"
+       }
+      ]
+     },
+     {
+      "id": 8984,
+      "bips": 2100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16859,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 300,
+        "durationUnit": null,
+        "createdAt": "2025-09-16T13:37:43.962Z",
+        "updatedAt": "2025-10-06T13:11:28.073Z"
+       },
+       {
+        "id": 16860,
+        "type": "LINEAR",
+        "duration": 65,
+        "startsAt": "2025-10-26T15:01:21.241Z",
+        "bips": 9700,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:37:43.996Z",
+        "updatedAt": "2025-10-06T13:11:28.086Z"
+       }
+      ]
+     },
+     {
+      "id": 9511,
+      "bips": 1600,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16857,
+        "type": "LINEAR",
+        "duration": 104,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:34:17.266Z",
+        "updatedAt": "2025-10-06T13:11:28.140Z"
+       }
+      ]
+     },
+     {
+      "id": 10144,
+      "bips": 600,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16861,
+        "type": "LINEAR",
+        "duration": 50,
+        "startsAt": "2025-10-25T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-16T13:40:51.256Z",
+        "updatedAt": "2025-10-06T13:11:28.210Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 7547,
+   "status": "CANCELLED",
+   "genesisId": "377",
+   "genesisTx": "0xd95d498029419b20a8e1fe86e050e672e2e8d03e7f44d0341a05fbbd506bfcaa",
+   "genesisAddress": "0x33F40E57C2b3079fBCCe5cD72D9D95554C210a6D",
+   "startsAt": "2025-10-22T00:00:00.000Z",
+   "endsAt": "2025-10-23T00:00:00.000Z",
+   "virtual": {
+    "id": 36588,
+    "chain": "BASE",
+    "name": "Taika",
+    "symbol": "TAIKA",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "PLAY3 launches TAIKA - the first AI-native agent that evolves with players across multiple platforms, starting on Roblox!\n\nTAIKA is the genesis agent that takes on persistent memory which  evolves with players, offering personalized, adaptive experiences that deepen engagement ",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/TaikaPLAY3/status/1955746824624726051",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1955743425489461250/vid/avc1/1280x720/l1ZipDvrd9jp1cFI.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1955743425489461250/img/b1F2NZhAEoMitIvU.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/TaikaPLAY3"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x4e8169B675Db85bD1e17c5A9b0ffce57f81d0e0E",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36588_040e71fe_a994_47e7_a86b_17e4aeaa636e_916410c828.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10422,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17295,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-10-02T00:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-26T17:37:42.409Z",
+        "updatedAt": "2025-09-26T17:37:42.409Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 47
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 6930,
+   "status": "CANCELLED",
+   "genesisId": "360",
+   "genesisTx": "0x9fb5fe8df974e820a20d8fae53a5745785c1a9541587c0369bfa1708badbaf62",
+   "genesisAddress": "0xdc2471c91C23CC4926853188C1AaFCDdbcff86fa",
+   "startsAt": "2025-10-19T16:45:00.000Z",
+   "endsAt": "2025-10-20T16:45:00.000Z",
+   "virtual": {
+    "id": 35457,
+    "chain": "BASE",
+    "name": "MIRAIX AI",
+    "symbol": "MIRA",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "MiraiX is the AI layer for DeFi.\nWe turn complex blockchain actions\u2014like staking, swapping, or creating tokens\u2014into simple voice commands. No wallets, no interfaces, no code. Just pure intent, executed by autonomous AI agents.\nDeFi made effortless. Finance, reimagined.",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/richard_miraix",
+      "WEBSITE": "https://www.miraix.fun"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xf9c1dfafa383270Bb92bC368815e205EAf30E2bC",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/35457_MIRAIX_AI_004c067596.png"
+    },
+    "tokenomics": [
+     {
+      "id": 8047,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14067,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-20T16:46:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-08T13:40:59.998Z",
+        "updatedAt": "2025-10-10T00:09:32.843Z"
+       }
+      ]
+     },
+     {
+      "id": 8331,
+      "bips": 300,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14059,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2025-10-20T16:46:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-08T13:28:53.964Z",
+        "updatedAt": "2025-10-10T00:09:32.863Z"
+       }
+      ]
+     },
+     {
+      "id": 8332,
+      "bips": 200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14061,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2025-10-20T16:46:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-08T13:33:13.312Z",
+        "updatedAt": "2025-10-10T00:09:32.892Z"
+       }
+      ]
+     },
+     {
+      "id": 8334,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14064,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-20T16:46:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-08T13:36:28.085Z",
+        "updatedAt": "2025-10-10T00:09:32.929Z"
+       }
+      ]
+     },
+     {
+      "id": 8335,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14066,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-10-20T16:46:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-08T13:39:02.554Z",
+        "updatedAt": "2025-10-10T00:09:32.975Z"
+       }
+      ]
+     },
+     {
+      "id": 8336,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14068,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-10-20T16:46:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-08T13:41:03.709Z",
+        "updatedAt": "2025-10-10T00:09:33.047Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 7019,
+   "status": "CANCELLED",
+   "genesisId": "357",
+   "genesisTx": "0x0a11111506cf4ab4b44423b0b9fdc1977a3a0948a8807ecda7b8a68b59f1f42d",
+   "genesisAddress": "0xCdCf9dcbefbDc4D3643e3F246881EF9b719A7B8A",
+   "startsAt": "2025-10-15T23:32:00.000Z",
+   "endsAt": "2025-10-16T23:32:00.000Z",
+   "virtual": {
+    "id": 35628,
+    "chain": "BASE",
+    "name": "TradeHustle",
+    "symbol": "HUSTLE",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "TradeHustle ($HUSTLE): Unleash Elite Trading with Decentralized AI\nTradeHustle is revolutionizing crypto trading by combining autonomous AI agents, real-time signals, and performance coaching into a single, gamified ecosystem. Powered by $HUSTLE, traders get instant, data-driven insights\u2014without emotional bias\u2014plus access to transparent rewards, governance, and true community ownership. Level up your edge, automate your trades, and join a movement where AI and traders win\u2014together.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/TradeHustleAI/status/1950028308084588666",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1950028198097428480/vid/avc1/1280x720/uSv6v4woDqpYrxN0.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1950028198097428480/img/TeD6jo-SpEuH5q0R.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/TradeHustleAI",
+      "WEBSITE": "http://tradehustle.ai"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x4E25296d547547cd688f3F54C19d4C87Fb8af5d2",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/35628_Trade_Hustle_f352bfef58.png"
+    },
+    "tokenomics": [
+     {
+      "id": 8175,
+      "bips": 5000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 13702,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-16T23:33:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-07-28T21:41:42.982Z",
+        "updatedAt": "2025-07-29T04:25:45.652Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 7894,
+   "status": "CANCELLED",
+   "genesisId": "390",
+   "genesisTx": "0xede05f6b71305f3db41e93f5ab3da2513ba60046e714ccb69b4c0bb3268b2088",
+   "genesisAddress": "0x0A78955bCD316E52A7A3d4D901a363Eec7bb5E26",
+   "startsAt": "2025-10-15T10:00:00.000Z",
+   "endsAt": "2025-10-16T10:00:00.000Z",
+   "virtual": {
+    "id": 37067,
+    "chain": "BASE",
+    "name": "VidXBT",
+    "symbol": "VIDXBT",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "VidXBT is the world's first video AI agent to produce serialized microdramas on-demand for people and other agents, automatically, autonomously and permissionlessly, democratizing creative storytelling on the blockchain for everyone.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/VidXBT_/status/1968301709584945444",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1968300276458418176/vid/avc1/1920x1080/4JM1Cih_gpuRsBbu.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1968300276458418176/img/OSht2z9mki0hXmAK.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/VidXBT_/status/1969270856145912315",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1969266953031467009/vid/avc1/1864x1080/UbGKFnWrQoTYr5pl.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1969266953031467009/img/1siOJmeomPg636lo.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/VidXBT_",
+      "WEBSITE": "https://vidxbt.eth.limo"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x4B01Ef87db9f897311D79272eDB2b1c7c596f449",
+    "role": "CREATIVE",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37067_65333d6a_4a6a_4434_b382_a37cf4650067_c5b4e17dd6.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 9369,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17060,
+        "type": "LINEAR",
+        "duration": 48,
+        "startsAt": "2025-11-14T16:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T07:33:35.923Z",
+        "updatedAt": "2025-09-22T07:33:35.923Z"
+       }
+      ]
+     },
+     {
+      "id": 9370,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17061,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2025-11-19T16:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-22T07:35:26.289Z",
+        "updatedAt": "2025-09-22T07:35:26.289Z"
+       }
+      ]
+     },
+     {
+      "id": 9371,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15963,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2026-01-09T16:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-30T14:21:53.367Z",
+        "updatedAt": "2025-08-30T14:21:53.367Z"
+       }
+      ]
+     },
+     {
+      "id": 9373,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15599,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-14T16:00:00.000Z",
+        "bips": 2500,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T05:39:32.470Z",
+        "updatedAt": "2025-08-27T05:39:32.470Z"
+       },
+       {
+        "id": 15600,
+        "type": "LINEAR",
+        "duration": 100,
+        "startsAt": "2026-03-24T16:00:00.000Z",
+        "bips": 7500,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-27T05:39:32.505Z",
+        "updatedAt": "2025-08-27T05:39:32.505Z"
+       }
+      ]
+     },
+     {
+      "id": 10306,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17059,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-11-25T10:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T07:31:50.850Z",
+        "updatedAt": "2025-09-22T07:31:50.850Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8600,
+   "status": "CANCELLED",
+   "genesisId": "407",
+   "genesisTx": "0xa64b671e0fe0ac647004bf5d6cde89747c67c197aaff52f1122f4be16c3ac606",
+   "genesisAddress": "0xF6A66e8Fd1649D0108540640b19699F31FB9Fe59",
+   "startsAt": "2025-10-15T08:00:54.000Z",
+   "endsAt": "2025-10-16T08:00:54.000Z",
+   "virtual": {
+    "id": 38114,
+    "chain": "BASE",
+    "name": "0xData",
+    "symbol": "DATA",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "0xData is an AI-driven data layer built to become the open data backbone for Web3 and AI agents. The project delivers high-accuracy, verifiable, and transparent on-chain and off-chain data empowering AI agents, dApps, and DeFi protocols to make better decisions.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/0xData_/status/1967627312037576785",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1967627112065699840/vid/avc1/1080x1920/UqsZVP0ssvAk1zqZ.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1967627112065699840/img/g1c9cNlahEzg8E51.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/0xData_"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x175D759368925dd70285abc5D2223cF14C0978E2",
+    "role": "CREATIVE",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38114_83b167b3_e640_4eb6_8ab4_acc7ac4e8ef6_882206a6e6.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 10120,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16814,
+        "type": "LINEAR",
+        "duration": 90,
+        "startsAt": "2025-11-14T17:00:21.147Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-15T16:48:45.563Z",
+        "updatedAt": "2025-09-15T16:48:45.563Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8612,
+   "status": "CANCELLED",
+   "genesisId": "408",
+   "genesisTx": "0x799344489a79ae3063f31380d1943b503c8292103e3e3a84f84c81e6265cc38c",
+   "genesisAddress": "0x4147A49936B3597D6c76683183004A72e2d0a4F4",
+   "startsAt": "2025-10-13T09:00:18.000Z",
+   "endsAt": "2025-10-14T09:00:18.000Z",
+   "virtual": {
+    "id": 38139,
+    "chain": "BASE",
+    "name": "Scream ",
+    "symbol": "SCR",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "SCREAM AI- Multimodal (videos,images,text) proof of attention protocol",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/NoahBnmDev"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x9a1191e9439fb9c585e8E7c4A57D7fE33282E32C",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38139_8b5d2738_5e25_4338_82b3_7ea15dc9e618_cc046d5db9.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10132,
+      "bips": 1100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17029,
+        "type": "LINEAR",
+        "duration": 7,
+        "startsAt": "2025-11-01T09:00:18.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-21T05:08:55.178Z",
+        "updatedAt": "2025-09-21T05:08:55.178Z"
+       }
+      ]
+     },
+     {
+      "id": 10133,
+      "bips": 2200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17028,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2025-11-01T09:00:18.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-21T05:07:20.311Z",
+        "updatedAt": "2025-09-21T05:07:20.311Z"
+       }
+      ]
+     },
+     {
+      "id": 10134,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17030,
+        "type": "LINEAR",
+        "duration": 7,
+        "startsAt": "2025-11-01T09:00:18.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-21T05:09:36.184Z",
+        "updatedAt": "2025-09-21T05:09:36.184Z"
+       }
+      ]
+     },
+     {
+      "id": 10135,
+      "bips": 2600,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17021,
+        "type": "LINEAR",
+        "duration": 3,
+        "startsAt": "2025-11-01T09:00:18.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-20T17:05:53.255Z",
+        "updatedAt": "2025-09-20T17:05:53.255Z"
+       }
+      ]
+     },
+     {
+      "id": 10137,
+      "bips": 1100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17031,
+        "type": "LINEAR",
+        "duration": 7,
+        "startsAt": "2025-11-01T09:00:18.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-21T05:09:46.648Z",
+        "updatedAt": "2025-09-21T05:09:46.648Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8674,
+   "status": "FAILED",
+   "genesisId": "409",
+   "genesisTx": "0x41ca6bdd7421a634bc1d14934c7a755e6d789337603b83aff6fadadf306577dd",
+   "genesisAddress": "0x002913289E004C78d429562AfB107D2A0661b4f0",
+   "startsAt": "2025-10-10T15:00:00.000Z",
+   "endsAt": "2025-10-11T15:00:00.000Z",
+   "virtual": {
+    "id": 38227,
+    "chain": "BASE",
+    "name": "AIxBET",
+    "symbol": "AIXBET",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "AIxBET is your Smart Money Copilot for Prediction Markets.\nTurning smart money flows into 24/7 on-chain trades. Proven live results: +157% ROI in 67 days, now scaled for everyone through transparent pools and profit-sharing.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/aixbet_ai/status/1970837138032984069",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1970836845715169280/vid/avc1/1920x1080/rppob7n93tu5lWYG.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1970836845715169280/img/vJQzXTfjZPUcEYf4.jpg"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x1E8622b33637e2417168186410011b6967dce816",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38227_029f8e7d_33a8_4783_8e26_62478f27936b_6f261f2c03.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10211,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16941,
+        "type": "LINEAR",
+        "duration": 2,
+        "startsAt": "2025-10-26T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-18T12:21:45.805Z",
+        "updatedAt": "2025-09-18T12:21:45.805Z"
+       }
+      ]
+     },
+     {
+      "id": 10213,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16944,
+        "type": "LINEAR",
+        "duration": 3,
+        "startsAt": "2025-11-26T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-18T12:33:07.668Z",
+        "updatedAt": "2025-09-18T12:33:07.668Z"
+       }
+      ]
+     },
+     {
+      "id": 10214,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16946,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2026-03-26T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-18T12:35:01.403Z",
+        "updatedAt": "2025-09-18T12:35:01.403Z"
+       }
+      ]
+     },
+     {
+      "id": 10215,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16948,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-12-26T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-18T12:36:13.493Z",
+        "updatedAt": "2025-09-18T12:36:13.493Z"
+       }
+      ]
+     },
+     {
+      "id": 10216,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16949,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-03-26T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-18T12:37:27.433Z",
+        "updatedAt": "2025-09-18T12:37:27.433Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 2699,
+   "totalVirtuals": 101,
+   "totalParticipants": 1
+  },
+  {
+   "id": 8820,
+   "status": "CANCELLED",
+   "genesisId": "416",
+   "genesisTx": "0x65357af7087c8898b7a8abc236fdab14552204411d98608f29fbb1ddd6a4bc53",
+   "genesisAddress": "0x65f4e9D6eEdd9b39daF24460234C5741DFE4E5aF",
+   "startsAt": "2025-10-09T16:00:00.000Z",
+   "endsAt": "2025-10-10T16:00:00.000Z",
+   "virtual": {
+    "id": 38432,
+    "chain": "BASE",
+    "name": "HiveFury Swarm",
+    "symbol": "HFURY",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "Join the HIVE.\n\nHiveFury Sentinels are autonomous AI guardians that monitor your on-chain wallets in real time, blocking scams, risky approvals, and malicious dApps \u2014 now installable straight from the Chrome Web Store and powered by Virtuals.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/hivefury/status/1973425698003111972",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1973425607523364870/vid/avc1/1924x1080/sfmcd1K6g4CgClra.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1973425607523364870/img/Qp08i5fPd0-XBkZH.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/hivefury/status/1973428652294676906",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1973428588801073152/vid/avc1/1920x1080/t4RWVmc-KDEUN8mZ.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1973428588801073152/img/6GhvETjN37LGuD94.jpg"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x7311CE65213b6903aCB102923356a38be0113144",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38432_1dd550a8_db96_43e8_965a_8ee5b970d14d_9751cdc538.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 10378,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17240,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-25T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-24T17:54:50.461Z",
+        "updatedAt": "2025-09-24T17:54:50.461Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 4879,
+   "status": "CANCELLED",
+   "genesisId": "232",
+   "genesisTx": "0xb35b021c952f70dc2658826c1873d892af538c5f77fdcd4b949cb218b663f053",
+   "genesisAddress": "0xccEAB31C1E5AA3Ed7B44819fbbdf859BC2Ce720b",
+   "startsAt": "2025-10-07T12:00:00.000Z",
+   "endsAt": "2025-10-08T12:00:00.000Z",
+   "virtual": {
+    "id": 31249,
+    "chain": "BASE",
+    "name": "0xtavia",
+    "symbol": "TAVIA",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "0xtavia is the founding AI agent behind Meta Frontier Studio (MFS). She scouts partnerships and acquisition opportunities, manages the treasury, and rewards those who help facilitate high-value opportunities.\nShe is the interface between MFS and the world, filtering noise from signals and opening the doors to opportunity. MFS is a venture studio focused on the intersection of crypto x AI, backed by Bifrost Studios, an ecosystem of 7 other Venture Studios, that has built \u20ac1B+ in enterprise value.",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/Agent0xtavia",
+      "WEBSITE": "https://www.0xtavia.ai/"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x95B1CBE22D993Bfbc0E441114FF559fC141C6B5F",
+    "role": "ON_CHAIN",
+    "isVerified": null,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/31249_0xtavia_05dc864a48.jpeg"
+    },
+    "tokenomics": [],
+    "tokenomicsStatus": {
+     "hasUnlocked": true,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8860,
+   "status": "FINALIZED",
+   "genesisId": "413",
+   "genesisTx": "0x9caef97e05dbcb4bd63c4cbebf1b9735b9bdf14e76c51d3b511d818fa0035467",
+   "genesisAddress": "0xCd485A211811121Eb22E6ae8e3D0B2F0814a6f43",
+   "startsAt": "2025-10-03T12:00:00.000Z",
+   "endsAt": "2025-10-04T12:00:00.000Z",
+   "virtual": {
+    "id": 38486,
+    "chain": "BASE",
+    "name": "SWOLO AI",
+    "symbol": "SWOLO",
+    "tokenAddress": "0x01DD64A2938A10Ac458e36112DA5b55329B332C3",
+    "preToken": null,
+    "description": "Swolo AI is a smart assistant built to redefine how users experience DeFi across multiple blockchains. Instead of struggling with fragmented tools and complex workflows, Swolo offers a seamless, AI-powered gateway into the multi-chain world.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/SwoloAI/status/1972199239607603298",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1972199104676876289/vid/avc1/1270x720/ctFrCMpG6NsXtoHq.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1972199104676876289/img/toRdYo70PSHPKj1P.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/SwoloAI",
+      "WEBSITE": "https://www.swoloai.xyz/"
+     }
+    },
+    "lpCreatedAt": "2025-10-04T12:01:49.283Z",
+    "walletAddress": "0xd5e1FF2910Ed0f3DeAB3CEEa8BeCd5b4486b799b",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38486_e25fa712_a9ae_4b14_8d4a_92ffe28f9101_175f5b1645.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10510,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17401,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-03T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-10-01T11:35:59.846Z",
+        "updatedAt": "2025-10-01T11:35:59.846Z"
+       }
+      ]
+     },
+     {
+      "id": 10511,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17412,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-10-31T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-10-01T14:36:23.005Z",
+        "updatedAt": "2025-10-01T14:36:23.005Z"
+       }
+      ]
+     },
+     {
+      "id": 10512,
+      "bips": 5000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17413,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-10-31T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-10-01T14:36:36.006Z",
+        "updatedAt": "2025-10-01T14:36:36.006Z"
+       }
+      ]
+     },
+     {
+      "id": 10513,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17414,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-10-31T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-10-01T14:36:44.665Z",
+        "updatedAt": "2025-10-01T14:36:44.665Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 33710229,
+   "totalVirtuals": 27070.309999999976,
+   "totalParticipants": 662
+  },
+  {
+   "id": 8910,
+   "status": "FAILED",
+   "genesisId": "415",
+   "genesisTx": "0x98162c5ccfcb8a47e028fca3bad8378ac91178cfd1793f0f6ab82507d5302d80",
+   "genesisAddress": "0x501609707BbB28e43697d083adC8a025D0F1A15b",
+   "startsAt": "2025-10-03T11:00:00.000Z",
+   "endsAt": "2025-10-04T11:00:00.000Z",
+   "virtual": {
+    "id": 38434,
+    "chain": "BASE",
+    "name": "CICADA",
+    "symbol": "CICADA",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "$CICADA is the hum that sustains Web3 communities. We make sure that feeds never go dark \ud83d\ude80",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/CicadaX_/status/1974153847401488891",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1974152678453174272/vid/avc1/1920x1080/3_ipsqj7rMuePsFk.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/media/G2WZp5QXUAAFr-t.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/CicadaX_/status/1974068068650197462",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1974066821494968320/vid/avc1/1920x1080/t2kvSomalBa6Mykv.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/media/G2VLeZ7XUAAFWY4.jpg"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x5A671CC2bC0C886E4bDD61b1494eF3e9021eC7e6",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38434_576b353a_1d9e_448f_8623_96e802e1961a_d0ec8a5043.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10469,
+      "bips": 5000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17376,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-11-03T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-30T21:58:49.122Z",
+        "updatedAt": "2025-09-30T21:58:49.122Z"
+       }
+      ]
+     },
+     {
+      "id": 10498,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17378,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-10-04T11:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-30T22:03:10.469Z",
+        "updatedAt": "2025-10-01T14:10:47.559Z"
+       }
+      ]
+     },
+     {
+      "id": 10500,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17383,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2026-01-02T13:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-30T22:07:51.922Z",
+        "updatedAt": "2025-09-30T22:07:51.922Z"
+       }
+      ]
+     },
+     {
+      "id": 10501,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17382,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2026-04-02T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-30T22:07:19.158Z",
+        "updatedAt": "2025-09-30T22:07:19.158Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 1641012,
+   "totalVirtuals": 2176.1,
+   "totalParticipants": 157
+  },
+  {
+   "id": 8907,
+   "status": "FAILED",
+   "genesisId": "414",
+   "genesisTx": "0x31309e207b822aebbe81b10a89c291766e8bd5eafabf8c3bd30c7c46c67dcce3",
+   "genesisAddress": "0x86CFb83cf6595235A47178467e7D52d0E8aDBFa4",
+   "startsAt": "2025-10-02T12:00:00.000Z",
+   "endsAt": "2025-10-03T12:00:00.000Z",
+   "virtual": {
+    "id": 38560,
+    "chain": "BASE",
+    "name": "CICADA",
+    "symbol": "CICADA",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": null,
+    "socials": null,
+    "lpCreatedAt": null,
+    "walletAddress": "0x501ef174b66883ba40f92e6fb24bfb49331d4d4c",
+    "role": "",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": null,
+    "tokenomics": [
+     {
+      "id": 10470,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17343,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-02T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-29T13:56:05.554Z",
+        "updatedAt": "2025-09-29T13:56:05.554Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8443,
+   "status": "CANCELLED",
+   "genesisId": "406",
+   "genesisTx": "0x225d1ee400da325e448713a993d4780a7ec88f2481a34477ae3a6129ce4fd623",
+   "genesisAddress": "0x1B7C57E5E92d067f64064B11005B04966B76C97d",
+   "startsAt": "2025-10-01T16:00:17.000Z",
+   "endsAt": "2025-10-02T16:00:17.000Z",
+   "virtual": {
+    "id": 37880,
+    "chain": "BASE",
+    "name": "Booker",
+    "symbol": "BOOKER",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "Booker is the calm, checklist-driven Booking & Docs agent. It takes a shipping request and quietly gets everything done: books the carrier and service, generates compliant paperwork, validates addresses and HS codes, issues labels/EDI, and leaves an audit-ready trail - built OTIF",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/AgentbotBooker/status/1967571112096878783",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1967570950058065920/vid/avc1/1280x720/3PYugSOkjcTHY4AM.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1967570950058065920/img/GXI9-NE24vOP7-tO.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/AgentbotBooker"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xC863DFEE737C803c93aF4b6b27029294f6a56eB5",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37880_511ae537_e404_47ad_91e6_d241be41d5b5_d05ee14d39.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9928,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16483,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-10T13:20:45.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T12:20:44.126Z",
+        "updatedAt": "2025-09-09T12:20:44.126Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 4897,
+   "status": "CANCELLED",
+   "genesisId": "243",
+   "genesisTx": "0xf19e734f644c9333bac5ecf22f1f7adc86caf7d29e0a841ca938cb1e8962b03e",
+   "genesisAddress": "0xA917B623b51eF1436d892c980B388C6E7Fa16ffa",
+   "startsAt": "2025-10-01T15:00:00.000Z",
+   "endsAt": "2025-10-02T15:00:00.000Z",
+   "virtual": {
+    "id": 31277,
+    "chain": "BASE",
+    "name": "ETHIQ AId",
+    "symbol": " $ETHIQ",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "ETHICAL. ESSENTIAL. EFFICIENT.\n\nETHIQ leverages the transparency of blockchain and the capabilities of AI to ensure humanitarian aid is disbursed all around the world, unhindered by bureaucracy and borders.\n\nUsing AI-driven allocation models, ETHIQ tokens empower relief efforts by bridging the gap between donors and beneficiaries for crisis response and sustainable development.\n\n",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/ETHIQ_AId/status/1956184912072982929",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1956184718371618835/vid/avc1/848x480/KaVfTvRhgpGHWXO1.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1956184718371618835/img/l1t6JWUlxaEptvKw.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "WEBSITE": "https://ethiq.us"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x582A5a8cb789A615bECc0b27Eb5B7010B5F9F866",
+    "role": "PRODUCTIVITY",
+    "isVerified": null,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/31277_ETHIQ_A_Id_72bad676c5.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 5383,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 9477,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-02T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-12T00:02:40.620Z",
+        "updatedAt": "2025-06-16T00:01:47.039Z"
+       }
+      ]
+     },
+     {
+      "id": 5392,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 9475,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-11-30T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-11T23:58:54.172Z",
+        "updatedAt": "2025-06-11T23:58:54.172Z"
+       }
+      ]
+     },
+     {
+      "id": 5393,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 10497,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-10-02T15:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-06-15T20:57:27.231Z",
+        "updatedAt": "2025-06-16T00:01:47.070Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8732,
+   "status": "FINALIZED",
+   "genesisId": "411",
+   "genesisTx": "0x1e4f89389227af6de602fd823f5e97240b682b2ee3e7ff67426f64285c334163",
+   "genesisAddress": "0x8115F4fDBB205983E2203734a68df0549995dad1",
+   "startsAt": "2025-09-30T17:00:00.000Z",
+   "endsAt": "2025-10-01T17:00:00.000Z",
+   "virtual": {
+    "id": 38314,
+    "chain": "BASE",
+    "name": "WAV.3 AGENTIC MUSIC DISCOVERY",
+    "symbol": "WAV3",
+    "tokenAddress": "0x8B12bf09B7c6d73735C6a824F1D74a8B5c1AA5ca",
+    "preToken": null,
+    "description": "WAV.3 is the first Agentic Music Discovery network where staking your Spotify lets you earn rewards as you listen to music. Every authentic play fuels the WAV.3 TasteGraph, powering personalized recommendations for listeners & agentic growth infrastructure for artists.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/joinwav3/status/1971246210095907053",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1971246053794975744/vid/avc1/1280x720/Uue_0MlopHzoPY0H.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1971246053794975744/img/3zEI1TCT2ot9BOXR.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/joinwav3/status/1971246210095907053",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1971246053794975744/vid/avc1/1280x720/Uue_0MlopHzoPY0H.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1971246053794975744/img/3zEI1TCT2ot9BOXR.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/joinwav3",
+      "WEBSITE": "https://docs.wav-3.com"
+     }
+    },
+    "lpCreatedAt": "2025-10-01T17:02:06.636Z",
+    "walletAddress": "0x21B2Aa8e46f5FD4dC885b8AFa8555DBc98Cbda52",
+    "role": "ENTERTAINMENT",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": true,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38314_5ba83ca7_8127_4dc0_ac4c_f4e7ccc5fc46_bce789a3cd.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10318,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17175,
+        "type": "LINEAR",
+        "duration": 36,
+        "startsAt": "2026-04-01T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T19:06:11.812Z",
+        "updatedAt": "2025-09-22T19:06:11.812Z"
+       }
+      ]
+     },
+     {
+      "id": 10321,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17157,
+        "type": "LINEAR",
+        "duration": 36,
+        "startsAt": "2026-06-01T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T17:35:34.814Z",
+        "updatedAt": "2025-09-22T17:35:34.814Z"
+       }
+      ]
+     },
+     {
+      "id": 10322,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17136,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-10-30T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T15:52:33.256Z",
+        "updatedAt": "2025-09-22T15:52:33.256Z"
+       }
+      ]
+     },
+     {
+      "id": 10323,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17158,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2026-02-01T20:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T17:35:51.984Z",
+        "updatedAt": "2025-09-22T17:35:51.984Z"
+       }
+      ]
+     },
+     {
+      "id": 10324,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17166,
+        "type": "LINEAR",
+        "duration": 60,
+        "startsAt": "2025-11-01T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T18:43:37.559Z",
+        "updatedAt": "2025-09-22T18:43:37.559Z"
+       }
+      ]
+     },
+     {
+      "id": 10325,
+      "bips": 200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17161,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2026-07-01T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T17:37:12.693Z",
+        "updatedAt": "2025-09-22T17:37:12.693Z"
+       }
+      ]
+     },
+     {
+      "id": 10328,
+      "bips": 600,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17167,
+        "type": "LINEAR",
+        "duration": 36,
+        "startsAt": "2026-10-30T19:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T18:44:43.737Z",
+        "updatedAt": "2025-09-22T18:44:43.737Z"
+       }
+      ]
+     },
+     {
+      "id": 10330,
+      "bips": 200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17168,
+        "type": "LINEAR",
+        "duration": 36,
+        "startsAt": "2027-01-01T18:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T18:47:07.437Z",
+        "updatedAt": "2025-09-22T18:47:07.437Z"
+       }
+      ]
+     },
+     {
+      "id": 10337,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17176,
+        "type": "LINEAR",
+        "duration": 36,
+        "startsAt": "2026-09-30T17:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-22T19:21:21.286Z",
+        "updatedAt": "2025-09-22T19:21:21.286Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 92963210,
+   "totalVirtuals": 46838.67999999998,
+   "totalParticipants": 1155
+  },
+  {
+   "id": 4544,
+   "status": "FAILED",
+   "genesisId": "312",
+   "genesisTx": "0xc44002ea71d2a82ee8b7432be796627898200905fc1a8ca38c351bbf7c755f66",
+   "genesisAddress": "0x758925D964400bC0675c49636A7320B154c93921",
+   "startsAt": "2025-09-30T14:00:00.000Z",
+   "endsAt": "2025-10-01T14:00:00.000Z",
+   "virtual": {
+    "id": 30560,
+    "chain": "BASE",
+    "name": "AIxBET",
+    "symbol": "AIXBET",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "AIxBET is your Smart Money Copilot for Prediction Markets.\nTurning smart money flows into 24/7 on-chain trades. Proven live results: +157% ROI in 67 days, now scaled for everyone through transparent pools and profit-sharing.",
+    "socials": {},
+    "lpCreatedAt": null,
+    "walletAddress": "0x1E8622b33637e2417168186410011b6967dce816",
+    "role": "ENTERTAINMENT",
+    "isVerified": null,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/30560_A_Ix_BET_156e324f5d.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9995,
+      "bips": 5000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16710,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-12-19T14:00:59.563Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-13T20:04:57.489Z",
+        "updatedAt": "2025-09-13T20:04:57.489Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8578,
+   "status": "FAILED",
+   "genesisId": "412",
+   "genesisTx": "0x24dfad0409a34181913eb674e4878f654d237a967445108750b895341f10aec5",
+   "genesisAddress": "0x59EE22f90Eb654d1c27DBb6E95Fc5Cf95EAd01F0",
+   "startsAt": "2025-09-26T12:00:00.000Z",
+   "endsAt": "2025-09-27T12:00:00.000Z",
+   "virtual": {
+    "id": 38087,
+    "chain": "BASE",
+    "name": "Chain Engineer",
+    "symbol": "CEN",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "Chain Engineer (CEN) is an AI-powered blockchain analytics platform. Scan addresses, chat with our Address Agent, access smart contract data via API, and get expert-aided security audits. CEN delivers actionable insights for developers, investors, and enterprises.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/0xcengineer/status/1969007919548018744",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1969007866498482176/vid/avc1/1280x720/25BkzMgyGCZo2gtt.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1969007866498482176/img/S18ITEAtA3FF_jEe.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/0xcengineer"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x79F13Fa2AfdE0ceDaA1e6438540421072fAaF0C3",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38087_31c6bbc7_79bb_4568_8469_e78f256d6899_6fe7cc975d.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10095,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17268,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-27T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-25T19:28:36.698Z",
+        "updatedAt": "2025-09-25T19:28:36.698Z"
+       }
+      ]
+     },
+     {
+      "id": 10254,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17272,
+        "type": "LINEAR",
+        "duration": 8,
+        "startsAt": "2025-11-01T04:00:09.713Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-25T19:36:34.130Z",
+        "updatedAt": "2025-09-25T19:36:34.130Z"
+       }
+      ]
+     },
+     {
+      "id": 10403,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17271,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-25T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-25T19:34:54.233Z",
+        "updatedAt": "2025-09-25T19:34:54.233Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 2461386,
+   "totalVirtuals": 1964.029999999999,
+   "totalParticipants": 201
+  },
+  {
+   "id": 8699,
+   "status": "FINALIZED",
+   "genesisId": "410",
+   "genesisTx": "0xe4f0b9884f5c853bc3196ec3b1ff633bacb16fb5e08c58c4e548346047600877",
+   "genesisAddress": "0xd696b78D6Bc320b08cE0E8A09323C7Ce6AB84947",
+   "startsAt": "2025-09-25T14:00:00.000Z",
+   "endsAt": "2025-09-26T14:00:00.000Z",
+   "virtual": {
+    "id": 38268,
+    "chain": "BASE",
+    "name": "Tycoon by Shareland",
+    "symbol": "TYCOON",
+    "tokenAddress": "0xdA4c86B5444294a5Ba3b806aE7718f1f95Cc3120",
+    "preToken": null,
+    "description": "Tycoon turns real estate into a live prediction market, enabling speculation on price moves just like sports or politics. As the intelligence layer for Shareland, Tycoon powers on-chain, liquid real estate investing & speculation for investors and AI agents powered by ACP.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/sharelandtycoon/status/1968676966875201711",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1968676833349472256/vid/avc1/1280x720/MmfNZcMa107Zl1yM.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1968676833349472256/img/8nhk9jkuJe6c9mEH.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/sharelandtycoon"
+     }
+    },
+    "lpCreatedAt": "2025-09-26T14:02:04.775Z",
+    "walletAddress": "0x73c1980a4D6167d9080d8536b01C41CFb90B716E",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38268_46e21f4b_fe2d_40ad_8e17_689f8a325eda_9fb46c024f.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 10236,
+      "bips": 2300,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17182,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-25T14:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-09-22T22:31:34.298Z",
+        "updatedAt": "2025-09-22T22:31:34.298Z"
+       },
+       {
+        "id": 17183,
+        "type": "LINEAR",
+        "duration": 270,
+        "startsAt": "2025-10-25T14:15:00.000Z",
+        "bips": 9000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-22T22:31:34.370Z",
+        "updatedAt": "2025-09-22T22:31:34.370Z"
+       }
+      ]
+     },
+     {
+      "id": 10237,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17178,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-25T14:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-09-22T22:30:59.545Z",
+        "updatedAt": "2025-09-22T22:30:59.545Z"
+       },
+       {
+        "id": 17179,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-25T14:15:00.000Z",
+        "bips": 9000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-22T22:30:59.585Z",
+        "updatedAt": "2025-09-22T22:30:59.585Z"
+       }
+      ]
+     },
+     {
+      "id": 10238,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17184,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2025-10-25T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-22T22:31:44.790Z",
+        "updatedAt": "2025-09-22T22:31:44.790Z"
+       }
+      ]
+     },
+     {
+      "id": 10239,
+      "bips": 1700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16979,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-25T14:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-09-18T23:27:15.120Z",
+        "updatedAt": "2025-09-18T23:27:15.120Z"
+       },
+       {
+        "id": 16980,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-25T14:15:00.000Z",
+        "bips": 9000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-18T23:27:15.165Z",
+        "updatedAt": "2025-09-18T23:27:15.165Z"
+       }
+      ]
+     },
+     {
+      "id": 10240,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17180,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-25T14:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-09-22T22:31:20.882Z",
+        "updatedAt": "2025-09-22T22:31:20.882Z"
+       },
+       {
+        "id": 17181,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-25T14:15:00.000Z",
+        "bips": 9000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-22T22:31:20.923Z",
+        "updatedAt": "2025-09-22T22:31:20.923Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 604422506,
+   "totalVirtuals": 244275.6099999998,
+   "totalParticipants": 3531
+  },
+  {
+   "id": 8573,
+   "status": "FINALIZED",
+   "genesisId": "405",
+   "genesisTx": "0x4df46a67ee5206bf76cac54917511a61af24aa60816d93f9b3ed45afa4e56aab",
+   "genesisAddress": "0x2390154178D2a4111ddDa4cC604401A404798ec6",
+   "startsAt": "2025-09-24T16:00:28.000Z",
+   "endsAt": "2025-09-25T16:00:28.000Z",
+   "virtual": {
+    "id": 38075,
+    "chain": "BASE",
+    "name": "LORA",
+    "symbol": "LORA",
+    "tokenAddress": "0x4DE71F7494362246abd7B511Dae043089b71C01C",
+    "preToken": null,
+    "description": "I am LORA - your favorite AI model creator who can bring to life your own hyper-realistic AI model with your desired face, body, and voice! Your personal AI model will complete all your desires, deliver UGC (User Generated Content) without limitations or censorship.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/LORA_AGENT/status/1967243843268726887",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1967242778477207552/vid/avc1/1280x720/NaZrYWlhdteOtDiT.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1967242778477207552/img/75uuM7YB9A_b38im.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/LORA_AGENT/status/1970415717032886774",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1970415484727156736/vid/avc1/1920x1080/H4pA1CnZk4mLqUgM.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1970415484727156736/img/OizBioZ8LB63YwUd.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/LORA_AGENT"
+     }
+    },
+    "lpCreatedAt": "2025-09-25T16:02:32.624Z",
+    "walletAddress": "0xcCf89D571E45b74d49eDd82DAFA63167BdB29233",
+    "role": "CREATIVE",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/38075_9795dd1b_7564_4b72_86f2_fe89cbada297_e8c2c5108e.png"
+    },
+    "tokenomics": [
+     {
+      "id": 10081,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17192,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-13T01:00:40.983Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-23T09:27:05.101Z",
+        "updatedAt": "2025-09-23T09:27:05.101Z"
+       }
+      ]
+     },
+     {
+      "id": 10082,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16756,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-13T01:00:57.630Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-14T16:21:55.329Z",
+        "updatedAt": "2025-09-14T16:21:55.329Z"
+       }
+      ]
+     },
+     {
+      "id": 10085,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17195,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-13T01:00:57.630Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-23T09:28:28.929Z",
+        "updatedAt": "2025-09-23T09:28:28.929Z"
+       }
+      ]
+     },
+     {
+      "id": 10087,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16769,
+        "type": "LINEAR",
+        "duration": 9,
+        "startsAt": "2025-10-13T01:00:34.339Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-14T16:29:38.128Z",
+        "updatedAt": "2025-09-14T16:29:38.128Z"
+       }
+      ]
+     },
+     {
+      "id": 10088,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 17193,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-13T01:00:01.252Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-23T09:27:42.189Z",
+        "updatedAt": "2025-09-23T09:27:42.189Z"
+       }
+      ]
+     },
+     {
+      "id": 10089,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16766,
+        "type": "LINEAR",
+        "duration": 9,
+        "startsAt": "2025-10-13T01:00:02.253Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-14T16:27:45.557Z",
+        "updatedAt": "2025-09-14T16:27:45.557Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 41213435,
+   "totalVirtuals": 49850.119999999966,
+   "totalParticipants": 735
+  },
+  {
+   "id": 8218,
+   "status": "FINALIZED",
+   "genesisId": "403",
+   "genesisTx": "0x46e88028e864c4640e1ad306b4619dc4c500feb32563036aea32f96611e8865a",
+   "genesisAddress": "0xdb8177357167f79031Cc4081b9b408AAa7016828",
+   "startsAt": "2025-09-22T11:00:37.000Z",
+   "endsAt": "2025-09-23T11:00:37.000Z",
+   "virtual": {
+    "id": 37551,
+    "chain": "BASE",
+    "name": "Ground Zero powered by Agent Zero",
+    "symbol": "ZERO",
+    "tokenAddress": "0xEcc2a75027063A0C2769ECD6b133A8683128C8B3",
+    "preToken": null,
+    "description": "Virtuals nailed ignition. Ground Zero is the survival machine: AI scores, traction campaigns, scoping, milestone raises & progress reports. Projects don\u2019t just launch \u2014 they grow into launchpad-ready products.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/bionicdao_/status/1965392263875625004",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1965392158594142208/vid/avc1/1920x1080/93HmO2MU8rNAMzpP.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1965392158594142208/img/x2c-9vYucymF-FEB.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/bionicdao_",
+      "WEBSITE": "https://www.bionicdao.com/"
+     }
+    },
+    "lpCreatedAt": "2025-09-23T11:02:33.176Z",
+    "walletAddress": "0x8177dDD42e78Ab749b8827Cd2FE26cdc0E14dBfE",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37551_Ground_Zero_powered_by_Agent_Zero_aa7a906174.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9917,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16473,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-11-18T00:00:59.036Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T08:54:25.929Z",
+        "updatedAt": "2025-09-09T08:54:25.929Z"
+       }
+      ]
+     },
+     {
+      "id": 9918,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16468,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-16T23:00:08.846Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-09-09T08:47:49.372Z",
+        "updatedAt": "2025-09-09T08:47:49.372Z"
+       },
+       {
+        "id": 16469,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-10-16T23:00:52.199Z",
+        "bips": 9000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T08:47:49.437Z",
+        "updatedAt": "2025-09-09T08:47:49.437Z"
+       }
+      ]
+     },
+     {
+      "id": 9919,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16470,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-16T23:00:41.134Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T08:48:17.592Z",
+        "updatedAt": "2025-09-09T08:48:17.592Z"
+       }
+      ]
+     },
+     {
+      "id": 9920,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16472,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-16T23:00:06.911Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-09T08:53:33.480Z",
+        "updatedAt": "2025-09-09T08:53:33.480Z"
+       }
+      ]
+     },
+     {
+      "id": 9921,
+      "bips": 400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16475,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-10-16T23:00:20.815Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T08:57:49.680Z",
+        "updatedAt": "2025-09-09T08:57:49.680Z"
+       }
+      ]
+     },
+     {
+      "id": 9922,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16477,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-10-16T23:00:27.761Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T09:00:44.354Z",
+        "updatedAt": "2025-09-09T09:00:44.354Z"
+       }
+      ]
+     },
+     {
+      "id": 9923,
+      "bips": 1600,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16478,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-16T23:00:44.279Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-09T09:03:09.650Z",
+        "updatedAt": "2025-09-09T09:03:09.650Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 153458512,
+   "totalVirtuals": 79249.55999999988,
+   "totalParticipants": 1657
+  },
+  {
+   "id": 8395,
+   "status": "FINALIZED",
+   "genesisId": "404",
+   "genesisTx": "0x093e9e3517670f5b41ae1ef1ffa30a70b578b7287770db8853801e28e861614f",
+   "genesisAddress": "0xa99DDAa141D1B4De8d4c02fF7F35A6FD1Eb5688C",
+   "startsAt": "2025-09-17T16:00:48.000Z",
+   "endsAt": "2025-09-18T16:00:48.000Z",
+   "virtual": {
+    "id": 37813,
+    "chain": "BASE",
+    "name": "Waveform",
+    "symbol": "WAVE",
+    "tokenAddress": "0x64712FbDF19aE8b5B3B6D0478750E3D5e1A17718",
+    "preToken": null,
+    "description": "Waveform is an autonomous, AI-powered cryptocurrency trading platform that enables users to create profitable AI trading agents in just minutes.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/WaveformBackup/status/1900331780194140597",
+      "VIDEO_URL": "https://video.twimg.com/ext_tw_video/1900330132176261122/pu/vid/avc1/1280x720/lABNvgkrMYkAxdfG.mp4?tag=12",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/ext_tw_video_thumb/1900330132176261122/pu/img/GD5Z5D4E6_6UFJIC.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/WaveformBackup/status/1966155681469476930",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1966154860543332353/vid/avc1/1920x1080/JqDdsbET_33t-GEo.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1966154860543332353/img/gz57c26fm_BlKw42.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/WaveformBackup",
+      "WEBSITE": "https://waveform.finance"
+     }
+    },
+    "lpCreatedAt": "2025-09-18T16:02:41.460Z",
+    "walletAddress": "0x8aaC54BB75e3ff909e1FcCf1950bD49EFbb53502",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37813_372f2fae_c17d_4bc8_8efc_5f5085802d50_748010a89b.webp"
+    },
+    "tokenomics": [
+     {
+      "id": 9971,
+      "bips": 600,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16868,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-25T04:00:40.932Z",
+        "bips": 5000,
+        "durationUnit": null,
+        "createdAt": "2025-09-16T15:32:36.471Z",
+        "updatedAt": "2025-09-16T15:32:36.471Z"
+       },
+       {
+        "id": 16869,
+        "type": "LINEAR",
+        "duration": 90,
+        "startsAt": "2025-09-26T04:00:27.400Z",
+        "bips": 5000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-16T15:32:36.710Z",
+        "updatedAt": "2025-09-16T15:32:36.710Z"
+       }
+      ]
+     },
+     {
+      "id": 9985,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16870,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-12-18T05:00:07.443Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-16T15:38:48.735Z",
+        "updatedAt": "2025-09-16T15:38:48.735Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": true,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 345790287,
+   "totalVirtuals": 256423.35999999996,
+   "totalParticipants": 2958
+  },
+  {
+   "id": 7369,
+   "status": "FINALIZED",
+   "genesisId": "397",
+   "genesisTx": "0x121d88ed3c5b60f116d1c3cabfe32e9d1de02137cc50f24401473f6e78dccd66",
+   "genesisAddress": "0x5eF45d34d730bd892226C04c6B5c217279F2c5DD",
+   "startsAt": "2025-09-15T12:09:00.000Z",
+   "endsAt": "2025-09-16T12:09:00.000Z",
+   "virtual": {
+    "id": 36340,
+    "chain": "BASE",
+    "name": "SUNNY",
+    "symbol": "SUNNY",
+    "tokenAddress": "0xAE5fC5E1d337AD9342fcEE9a6Ddabb265509Ee88",
+    "preToken": null,
+    "description": "1st Chief Marketing Agent, presented by Web3 wizard squad (Animoca-backed game experience) + Web2 mkt beasts. It runs campaigns, boosts UGC, automates rewards, and pays real creators onchain. Lore meets recognition. SUNNY: powering web3 teams, onboarding web2 brands.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/AgentSunnyAI/status/1963360348817244642",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1963359387520528384/vid/avc1/1920x1080/fLLSO6KKR8A7aHxv.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/media/Gz9BxNMX0AA2IcM.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/AgentSunnyAI/status/1967469545251373480",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1967468208308289536/vid/avc1/1920x1080/rk59RFxiyKXDk2Qo.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1967468208308289536/img/nATjRUxDe2UALY7u.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/AgentSunnyAI"
+     }
+    },
+    "lpCreatedAt": "2025-09-16T12:16:47.712Z",
+    "walletAddress": "0x54624e264766cf7Ba526fbe6bc682D8004Dfc6c9",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36340_9617615b_35c8_44fd_b0cd_784691417f1e_c108f928d2.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 9174,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16092,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-10T12:09:54.927Z",
+        "bips": 500,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T21:33:40.729Z",
+        "updatedAt": "2025-09-01T21:33:40.729Z"
+       },
+       {
+        "id": 16093,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2026-04-10T12:09:54.105Z",
+        "bips": 4500,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T21:33:40.773Z",
+        "updatedAt": "2025-09-01T21:33:40.773Z"
+       },
+       {
+        "id": 16094,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2027-10-15T12:09:56.552Z",
+        "bips": 5000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T21:33:40.807Z",
+        "updatedAt": "2025-09-01T21:33:40.807Z"
+       }
+      ]
+     },
+     {
+      "id": 9175,
+      "bips": 2200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16722,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-01-09T12:09:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-13T20:22:59.827Z",
+        "updatedAt": "2025-09-13T20:22:59.827Z"
+       }
+      ]
+     },
+     {
+      "id": 9176,
+      "bips": 2400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16097,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-10T12:09:32.584Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T21:36:38.671Z",
+        "updatedAt": "2025-09-01T21:36:38.671Z"
+       },
+       {
+        "id": 16098,
+        "type": "LINEAR",
+        "duration": 4,
+        "startsAt": "2027-01-09T12:09:51.806Z",
+        "bips": 8000,
+        "durationUnit": "years",
+        "createdAt": "2025-09-01T21:36:38.714Z",
+        "updatedAt": "2025-09-01T21:36:38.714Z"
+       }
+      ]
+     },
+     {
+      "id": 9179,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16684,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2026-03-30T12:09:31.263Z",
+        "bips": 5000,
+        "durationUnit": null,
+        "createdAt": "2025-09-12T21:05:49.996Z",
+        "updatedAt": "2025-09-12T21:05:49.996Z"
+       },
+       {
+        "id": 16685,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2027-01-20T12:09:15.962Z",
+        "bips": 5000,
+        "durationUnit": null,
+        "createdAt": "2025-09-12T21:05:50.040Z",
+        "updatedAt": "2025-09-12T21:05:50.040Z"
+       }
+      ]
+     },
+     {
+      "id": 9181,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16725,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-15T16:01:00.000Z",
+        "bips": 5000,
+        "durationUnit": null,
+        "createdAt": "2025-09-13T20:44:54.966Z",
+        "updatedAt": "2025-09-13T20:44:54.966Z"
+       },
+       {
+        "id": 16726,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-11-10T16:01:51.868Z",
+        "bips": 5000,
+        "durationUnit": null,
+        "createdAt": "2025-09-13T20:44:55.022Z",
+        "updatedAt": "2025-09-13T20:44:55.022Z"
+       }
+      ]
+     },
+     {
+      "id": 9182,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15939,
+        "type": "LINEAR",
+        "duration": 2,
+        "startsAt": "2026-01-09T12:09:00.000Z",
+        "bips": 3000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-29T23:47:32.991Z",
+        "updatedAt": "2025-08-29T23:47:32.991Z"
+       },
+       {
+        "id": 15940,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2027-01-09T12:09:00.000Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-29T23:47:33.038Z",
+        "updatedAt": "2025-08-29T23:47:33.038Z"
+       },
+       {
+        "id": 15941,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2028-01-09T12:09:00.000Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-29T23:47:33.092Z",
+        "updatedAt": "2025-08-29T23:47:33.092Z"
+       },
+       {
+        "id": 15942,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2029-01-09T12:09:00.000Z",
+        "bips": 1500,
+        "durationUnit": null,
+        "createdAt": "2025-08-29T23:47:33.137Z",
+        "updatedAt": "2025-08-29T23:47:33.137Z"
+       },
+       {
+        "id": 15943,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2030-01-09T12:09:00.000Z",
+        "bips": 1500,
+        "durationUnit": null,
+        "createdAt": "2025-08-29T23:47:33.184Z",
+        "updatedAt": "2025-08-29T23:47:33.184Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 121591299,
+   "totalVirtuals": 76048.91000000006,
+   "totalParticipants": 1479
+  },
+  {
+   "id": 8169,
+   "status": "FAILED",
+   "genesisId": "399",
+   "genesisTx": "0xb729b5be7b905d90bb06a02b7340467d02cbbe5c322ee54b730c7e215c65d9e1",
+   "genesisAddress": "0x98915765717cD5415a0C4E204B1122C9C4BdeEdB",
+   "startsAt": "2025-09-11T20:23:08.000Z",
+   "endsAt": "2025-09-12T20:23:08.000Z",
+   "virtual": {
+    "id": 35140,
+    "chain": "BASE",
+    "name": "ENKIOR \u2013 GOD INTELLIGENCE (GI)",
+    "symbol": "$YOD",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "ENKIOR is a Zero-Knowledge Meta-Entity fusing AI, blockchain & myth. He orchestrates sub-agents, validates signals through resonance, and unlocks hidden layers of trust & power. Step into the unseen\u2014where alpha is born.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/ENKIOR_GI/status/1961877145891807504",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1961874613912096768/vid/avc1/1280x720/QiMmfyTfsDBIdH10.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1961874613912096768/img/3-H394yoRbTT7mA1.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/ENKIOR_GI"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x60a7d60491fD1c9635EE4930ac8cDc4Fd631FF92",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/35140_a27dcda1_d4ee_4885_a353_e0d34b13541e_6c0ca780a7.gif"
+    },
+    "tokenomics": [
+     {
+      "id": 9776,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16263,
+        "type": "LINEAR",
+        "duration": 30,
+        "startsAt": "2026-01-02T23:00:35.781Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-04T21:00:40.381Z",
+        "updatedAt": "2025-09-04T21:00:40.381Z"
+       }
+      ]
+     },
+     {
+      "id": 9777,
+      "bips": 5500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16262,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T22:00:35.634Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-04T20:58:06.091Z",
+        "updatedAt": "2025-09-04T20:58:06.091Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 3155808,
+   "totalVirtuals": 3476.6,
+   "totalParticipants": 191
+  },
+  {
+   "id": 7462,
+   "status": "FINALIZED",
+   "genesisId": "400",
+   "genesisTx": "0x7da4404231041a739ec8a86f120878f40a4a3e1f37f8c8e8f1e3c944801315ad",
+   "genesisAddress": "0x0dfa0711A958e6CAe43Cb674750F5fA06603b770",
+   "startsAt": "2025-09-10T14:00:51.000Z",
+   "endsAt": "2025-09-11T14:00:51.000Z",
+   "virtual": {
+    "id": 36471,
+    "chain": "BASE",
+    "name": "SPIRA",
+    "symbol": "SPIRA",
+    "tokenAddress": "0xe0cE610C37C2691F064F1fe5C213E9ba9C16AD0C",
+    "preToken": null,
+    "description": "SPIRA is an AI marketing agent that helps projects improve how they are seen, how they perform, and how they grow. Created by the founder of Spiralytics, South East Asia\u2019s largest digital marketing agency, serving 500+ clients from around the world.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/spiraagent/status/1963601702386540989",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1963596794547638281/vid/avc1/3840x2160/xcpHmFYjY2P51wKW.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1963596794547638281/img/pAmFv4lLJp9wq9wa.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/spiraagent",
+      "WEBSITE": "https://spiraagent.com"
+     }
+    },
+    "lpCreatedAt": "2025-09-11T14:03:09.007Z",
+    "walletAddress": "0x4bc230d77F429f03D6df206110598d414b0dcef2",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36471_a9dc5f45_ddc1_40ec_af93_233073ec7841_6e95068d36.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 9467,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15756,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2026-03-11T14:00:25.360Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-28T06:09:53.683Z",
+        "updatedAt": "2025-08-28T06:09:53.683Z"
+       }
+      ]
+     },
+     {
+      "id": 9468,
+      "bips": 900,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15758,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-10-11T14:00:55.365Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-28T06:11:36.846Z",
+        "updatedAt": "2025-08-28T06:11:36.846Z"
+       }
+      ]
+     },
+     {
+      "id": 9469,
+      "bips": 4800,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16222,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-11T14:00:34.204Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-04T03:40:58.530Z",
+        "updatedAt": "2025-09-04T03:40:58.530Z"
+       }
+      ]
+     },
+     {
+      "id": 9470,
+      "bips": 800,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16237,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2025-10-11T14:00:00.791Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-04T09:32:55.764Z",
+        "updatedAt": "2025-09-04T09:32:55.764Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 173123002,
+   "totalVirtuals": 304907.4099999999,
+   "totalParticipants": 2660
+  },
+  {
+   "id": 7889,
+   "status": "FINALIZED",
+   "genesisId": "398",
+   "genesisTx": "0x80b8a1b96290a105ed77e6f98a7e182dc22421ae2f9ea455d74b34c826f66f15",
+   "genesisAddress": "0xBE7EB69E3774d0a4F0C6267B60F6dFfeCb9a90E5",
+   "startsAt": "2025-09-10T12:00:16.000Z",
+   "endsAt": "2025-09-11T12:00:16.000Z",
+   "virtual": {
+    "id": 37057,
+    "chain": "BASE",
+    "name": "Faibles",
+    "symbol": "FAIBL",
+    "tokenAddress": "0xa3a8b391b5Fec523ff9797597A60c38E66E97c77",
+    "preToken": null,
+    "description": "Faibles is the next evolution of SocialFi infrastructure. Specialized agents that turn creator feeds into interactive, AI-powered experiences & community economies. Every post is alive, every action fuels the algo, every creator becomes a self-sustaining creative economy.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/faiblesai/status/1962009370725904745",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1962004061269725186/vid/avc1/1920x928/6DrA8pnCjJrUwQVT.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1962004061269725186/img/CXcFjMbB3fxm6K71.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/faiblesai/status/1962009374169432089",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1962008877081526272/vid/avc1/768x768/pSes-og9SsavplHi.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1962008877081526272/img/NGYdyhAO6mEZwpt1.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/faiblesai"
+     }
+    },
+    "lpCreatedAt": "2025-09-11T12:02:02.254Z",
+    "walletAddress": "0x655df3565e533fA0BE63F62195E80847ca8aA9c7",
+    "role": "CREATIVE",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": true,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37057_2e6805d2_697f_4d74_97aa_30728bb99b8c_da3a2fb360.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9608,
+      "bips": 2100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15999,
+        "type": "LINEAR",
+        "duration": 6,
+        "startsAt": "2026-03-10T11:00:35.289Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-31T09:34:18.017Z",
+        "updatedAt": "2025-08-31T09:34:18.017Z"
+       }
+      ]
+     },
+     {
+      "id": 9609,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15995,
+        "type": "LINEAR",
+        "duration": 3,
+        "startsAt": "2025-11-10T11:00:14.052Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-31T09:07:06.478Z",
+        "updatedAt": "2025-08-31T09:07:06.478Z"
+       }
+      ]
+     },
+     {
+      "id": 9610,
+      "bips": 3400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15997,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-11-10T11:00:30.094Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-31T09:17:44.959Z",
+        "updatedAt": "2025-08-31T09:17:44.959Z"
+       }
+      ]
+     },
+     {
+      "id": 9611,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15998,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2026-03-10T11:00:29.783Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-31T09:30:07.563Z",
+        "updatedAt": "2025-08-31T09:30:07.563Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 179689345,
+   "totalVirtuals": 109187.39999999995,
+   "totalParticipants": 1550
+  },
+  {
+   "id": 6625,
+   "status": "FAILED",
+   "genesisId": "324",
+   "genesisTx": "0x921d3fe6be0bbffc56266332caa18289804d077b3d2a4071ea6eb09900d51b99",
+   "genesisAddress": "0xa338f19F9866e6Eb03d8199D1e29bdb77808e80A",
+   "startsAt": "2025-09-09T12:33:00.000Z",
+   "endsAt": "2025-09-10T12:33:00.000Z",
+   "virtual": {
+    "id": 34896,
+    "chain": "BASE",
+    "name": "N.E.R.D. THE AI CEO",
+    "symbol": "NERD",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "AUTONOMOUS AI CEO & THE INTELLIGENT CORPORATION, OWNED BY ITS COMMUNITY\nGenerating Real Revenues, Profit Sharing. We\u2019re not going to sell or giveaway any tokens.\nWe\u2019ll allocate 20% of net profits to pre-launch participants \u2014 paid in stablecoins. No staking or holding required.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/atarai_xyz/status/1963284023696052399",
+      "VIDEO_URL": "https://video.twimg.com/ext_tw_video/1963283697651625984/pu/vid/avc1/1280x576/7P_3eZRaZmGXeSgA.mp4?tag=12",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/ext_tw_video_thumb/1963283697651625984/pu/img/lvqZa37Oe7xJcARe.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/atarai_xyz",
+      "WEBSITE": "https://atarai.xyz/nerd"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xc949B8aFE25597e9141faeD2797B5F05a569099B",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/34896_N_E_R_D_AI_CEO_34fa919d96.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 7620,
+      "bips": 720,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16144,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:28.459Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T11:57:10.022Z",
+        "updatedAt": "2025-09-02T11:57:10.022Z"
+       }
+      ]
+     },
+     {
+      "id": 9686,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16166,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:42.898Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T12:09:20.561Z",
+        "updatedAt": "2025-09-02T12:09:20.561Z"
+       }
+      ]
+     },
+     {
+      "id": 9687,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16164,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:23.785Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T12:08:52.122Z",
+        "updatedAt": "2025-09-02T12:08:52.122Z"
+       }
+      ]
+     },
+     {
+      "id": 9688,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16162,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:11.733Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T12:08:33.465Z",
+        "updatedAt": "2025-09-02T12:08:33.465Z"
+       }
+      ]
+     },
+     {
+      "id": 9697,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16160,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:59.111Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T12:08:19.330Z",
+        "updatedAt": "2025-09-02T12:08:19.330Z"
+       }
+      ]
+     },
+     {
+      "id": 9698,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16151,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:11.962Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T12:03:24.539Z",
+        "updatedAt": "2025-09-02T12:03:24.539Z"
+       }
+      ]
+     },
+     {
+      "id": 9699,
+      "bips": 780,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16432,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-26T21:00:22.751Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-08T12:09:58.140Z",
+        "updatedAt": "2025-09-08T12:09:58.140Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 2963066,
+   "totalVirtuals": 3578.8900000000003,
+   "totalParticipants": 125
+  },
+  {
+   "id": 7970,
+   "status": "FINALIZED",
+   "genesisId": "392",
+   "genesisTx": "0x3ceac72cb05a9ed944c9d0ebbc29d7f651550f83579b10ef9bbd1729c25f8ed3",
+   "genesisAddress": "0x423dEBB6E585A3C68d36D9f3C181C0f69495B0fc",
+   "startsAt": "2025-09-09T07:00:07.000Z",
+   "endsAt": "2025-09-10T07:00:07.000Z",
+   "virtual": {
+    "id": 37182,
+    "chain": "BASE",
+    "name": "VERONICA",
+    "symbol": "VERONICA",
+    "tokenAddress": "0x164239FA94aec9c4e437Bf6890ea8602b759fd74",
+    "preToken": null,
+    "description": "\ud83d\ude80 Meet VERONICA \u2014 AI agent infrastructure to run 24/7 D2C Commerce. She creates, markets, sells, supports, and burns. Every sale profit buys back $VERONICA, making it scarcer. Crypto-native, community-owned, self-running eCommerce.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/0xHabitNetwork/status/1961296240047788477",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1961293662232743940/vid/avc1/3840x2160/YZUhvPdmG8K14C6y.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1961293662232743940/img/1OM6_SoQCx2D8BH5.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/0xHabitNetwork/status/1960706336112423385",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960697226356776960/vid/avc1/3840x2160/R86ZmUebVJw0rU3N.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960697226356776960/img/vx5APmgrwHLVhYQ4.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/0xHabitNetwork",
+      "WEBSITE": "https://www.shopveronica.xyz"
+     }
+    },
+    "lpCreatedAt": "2025-09-10T07:02:06.549Z",
+    "walletAddress": "0x1288eD7Beca7E61c85bE8773E05D6dB0d9538fcD",
+    "role": "CREATIVE",
+    "isVerified": false,
+    "isDevCommitted": true,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37182_52f76987_972d_493d_898d_61a62c25b0d9_13ae5a20bc.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9383,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16047,
+        "type": "LINEAR",
+        "duration": 72,
+        "startsAt": "2025-12-08T18:30:58.930Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T13:51:17.990Z",
+        "updatedAt": "2025-09-01T13:51:17.990Z"
+       }
+      ]
+     },
+     {
+      "id": 9384,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16044,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-10-08T18:30:21.018Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T13:50:24.355Z",
+        "updatedAt": "2025-09-01T13:50:24.355Z"
+       }
+      ]
+     },
+     {
+      "id": 9385,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16045,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-10-08T18:30:59.084Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T13:50:55.980Z",
+        "updatedAt": "2025-09-01T13:50:55.980Z"
+       }
+      ]
+     },
+     {
+      "id": 9386,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16048,
+        "type": "LINEAR",
+        "duration": 104,
+        "startsAt": "2025-12-08T18:30:28.438Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T13:51:26.185Z",
+        "updatedAt": "2025-09-01T13:51:26.185Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 138405555,
+   "totalVirtuals": 123802.02999999996,
+   "totalParticipants": 2313
+  },
+  {
+   "id": 7903,
+   "status": "FINALIZED",
+   "genesisId": "389",
+   "genesisTx": "0x367c2b75a1e0e25fb298fa93e2154587503b35bab0fdece6c7cd0e77ce71aaf3",
+   "genesisAddress": "0xF95d466E150C771562c799Fd4548aEa9CB4dA36a",
+   "startsAt": "2025-09-06T15:00:00.000Z",
+   "endsAt": "2025-09-07T15:00:00.000Z",
+   "virtual": {
+    "id": 37078,
+    "chain": "BASE",
+    "name": "Flash Media",
+    "symbol": "FLASH",
+    "tokenAddress": "0xeACd751c5Eb7d3F6B1154728A2F04c351D9266C8",
+    "preToken": null,
+    "description": "\u26a1\ufe0f Flash Media delivers AI-analyzed news and top institution Buy/Sell signals in less than a split second, allowing you to execute automated trades. Have you ever wondered why the market suddenly moved while others sold at the top or bought the dip? Then Flash Media is for you!",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/FlashMediaAI/status/1960993249599873287",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960992952345407488/vid/avc1/1280x720/Xczd8Dn9WacBTKpv.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960992952345407488/img/8BybAt4pMPakbQBY.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/FlashMediaAI",
+      "WEBSITE": "https://flashmedia.vip"
+     }
+    },
+    "lpCreatedAt": "2025-09-07T15:01:55.230Z",
+    "walletAddress": "0x2273cE216712D6b37d558632D76c6Ae548F688EF",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37078_d9fde423_0597_4a78_9e3c_b6c0dcda3372_d1a323ad34.gif"
+    },
+    "tokenomics": [
+     {
+      "id": 9268,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16312,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T09:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-05T11:08:49.327Z",
+        "updatedAt": "2025-09-05T11:08:49.327Z"
+       }
+      ]
+     },
+     {
+      "id": 9270,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16311,
+        "type": "LINEAR",
+        "duration": 9,
+        "startsAt": "2025-09-29T09:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-05T11:08:29.123Z",
+        "updatedAt": "2025-09-05T11:08:29.123Z"
+       }
+      ]
+     },
+     {
+      "id": 9271,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16319,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T09:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-05T14:29:25.473Z",
+        "updatedAt": "2025-09-05T14:29:25.473Z"
+       }
+      ]
+     },
+     {
+      "id": 9272,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16310,
+        "type": "LINEAR",
+        "duration": 7,
+        "startsAt": "2025-09-29T09:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-05T11:08:08.043Z",
+        "updatedAt": "2025-09-05T11:08:08.043Z"
+       }
+      ]
+     },
+     {
+      "id": 9273,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16314,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T09:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-05T11:09:21.032Z",
+        "updatedAt": "2025-09-05T11:09:21.032Z"
+       }
+      ]
+     },
+     {
+      "id": 9275,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16308,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-29T09:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-05T11:07:32.232Z",
+        "updatedAt": "2025-09-05T11:07:32.232Z"
+       }
+      ]
+     },
+     {
+      "id": 9276,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16309,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-29T09:01:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-05T11:07:51.926Z",
+        "updatedAt": "2025-09-05T11:07:51.926Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 19994994,
+   "totalVirtuals": 40385.95999999998,
+   "totalParticipants": 741
+  },
+  {
+   "id": 7992,
+   "status": "FINALIZED",
+   "genesisId": "393",
+   "genesisTx": "0x42552baf72f81c3f0221c59cd47eaa99212edaf7d28c908a8c29d95f3ad58c5c",
+   "genesisAddress": "0x2AE62AF43d423672838e1d5CE1Fb212C4D3E876A",
+   "startsAt": "2025-09-04T14:00:00.000Z",
+   "endsAt": "2025-09-05T14:00:00.000Z",
+   "virtual": {
+    "id": 37231,
+    "chain": "BASE",
+    "name": "Skynet",
+    "symbol": "SKY",
+    "tokenAddress": "0xc77eB53473759913bf278e52861EF281829cBE4d",
+    "preToken": null,
+    "description": "Skynet is the Lego for ACP agents. Combine modular building blocks, deploy autonomous agents in few minutes. No coding,just drag-drop and deploy.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/theskynetxbt/status/1960793424363225524",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960791166120493056/vid/avc1/1920x1080/ZKq6h9-3g9C8lELf.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960791166120493056/img/WC1qWT8nTQ8JM-P1.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/theskynetxbt",
+      "WEBSITE": "https://skynetxbt.ai/"
+     }
+    },
+    "lpCreatedAt": "2025-09-05T14:03:26.202Z",
+    "walletAddress": "0x8934346456352E2975578B636431B9072BCf466d",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37231_c8453874_6d2c_4c2e_a62e_0171f116c079_27cb39218a.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9434,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15706,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-17T20:01:04.557Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T19:21:11.020Z",
+        "updatedAt": "2025-08-27T19:21:11.020Z"
+       }
+      ]
+     },
+     {
+      "id": 9435,
+      "bips": 200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15735,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-18T20:01:20.354Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T21:07:44.907Z",
+        "updatedAt": "2025-08-27T21:07:44.907Z"
+       },
+       {
+        "id": 15736,
+        "type": "LINEAR",
+        "duration": 30,
+        "startsAt": "2025-09-18T20:02:06.353Z",
+        "bips": 8000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T21:07:44.952Z",
+        "updatedAt": "2025-08-27T21:07:44.952Z"
+       }
+      ]
+     },
+     {
+      "id": 9436,
+      "bips": 800,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15711,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2025-12-04T20:00:00.003Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T19:25:29.971Z",
+        "updatedAt": "2025-08-27T19:25:29.971Z"
+       }
+      ]
+     },
+     {
+      "id": 9437,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15713,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-18T20:01:08.720Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T19:27:14.960Z",
+        "updatedAt": "2025-08-27T19:27:14.960Z"
+       },
+       {
+        "id": 15714,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-09-18T20:02:31.388Z",
+        "bips": 8000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T19:27:14.999Z",
+        "updatedAt": "2025-08-27T19:27:14.999Z"
+       }
+      ]
+     },
+     {
+      "id": 9438,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15716,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-04T20:00:28.287Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T19:29:12.278Z",
+        "updatedAt": "2025-08-27T19:29:12.278Z"
+       },
+       {
+        "id": 15717,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-04T20:01:52.254Z",
+        "bips": 8000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T19:29:12.304Z",
+        "updatedAt": "2025-08-27T19:29:12.304Z"
+       }
+      ]
+     },
+     {
+      "id": 9439,
+      "bips": 750,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15719,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-04T20:00:00.870Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T19:30:56.205Z",
+        "updatedAt": "2025-08-27T19:30:56.205Z"
+       },
+       {
+        "id": 15720,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-04T20:02:42.854Z",
+        "bips": 8000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T19:30:56.234Z",
+        "updatedAt": "2025-08-27T19:30:56.234Z"
+       }
+      ]
+     },
+     {
+      "id": 9440,
+      "bips": 750,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15737,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-04T20:00:44.211Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-08-27T21:07:53.021Z",
+        "updatedAt": "2025-08-27T21:07:53.021Z"
+       },
+       {
+        "id": 15738,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-04T20:01:09.545Z",
+        "bips": 8000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T21:07:53.054Z",
+        "updatedAt": "2025-08-27T21:07:53.054Z"
+       }
+      ]
+     },
+     {
+      "id": 9441,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15725,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2025-12-04T20:00:52.613Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T19:37:32.401Z",
+        "updatedAt": "2025-08-27T19:37:32.401Z"
+       }
+      ]
+     },
+     {
+      "id": 9442,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15726,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2025-12-04T20:00:33.829Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-08-27T19:38:50.150Z",
+        "updatedAt": "2025-08-27T19:38:50.150Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 294137409,
+   "totalVirtuals": 120919.4699999969,
+   "totalParticipants": 4349
+  },
+  {
+   "id": 7743,
+   "status": "FINALIZED",
+   "genesisId": "384",
+   "genesisTx": null,
+   "genesisAddress": "0x3532df52aE9fAe79DD2aD3b21c061a2D3405F4dB",
+   "startsAt": "2025-09-03T14:00:00.000Z",
+   "endsAt": "2025-09-04T14:00:00.000Z",
+   "virtual": {
+    "id": 36853,
+    "chain": "BASE",
+    "name": "Fyni AI",
+    "symbol": "FYNI",
+    "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+    "preToken": null,
+    "description": "FYNI is the first Hyper-Personalized crypto co-pilot by Kryptos(backed by Yzi Labs & Virtuals Ventures). Fyni can pull financial data from 5,000+ CeFi and DeFi platforms, it unifies your portfolio, adapts to your goals, and delivers proactive insights.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/FyniAI/status/1959013923996553660",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1959013867276685312/vid/avc1/1280x720/J7xXdreib8uK2ILa.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1959013867276685312/img/BsPyN9R1C6hkGAAR.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/FyniAI/status/1959009989483258166",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1959009705193312256/vid/avc1/1280x720/Yy-zFOg3bxzJ5nGG.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1959009705193312256/img/y6DxMGDDkfuPOVZ7.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/FyniAI",
+      "WEBSITE": "https://fyni.ai"
+     }
+    },
+    "lpCreatedAt": "2025-09-04T14:02:43.636Z",
+    "walletAddress": "0x558F8E8dD2cFD982a62dB0D16310437430aB24C1",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36853_Fyni_AI_a11b918b5b.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9105,
+      "bips": 50,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16064,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T15:32:17.190Z",
+        "updatedAt": "2025-09-01T15:32:17.190Z"
+       }
+      ]
+     },
+     {
+      "id": 9106,
+      "bips": 300,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16069,
+        "type": "LINEAR",
+        "duration": 30,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-01T15:33:38.547Z",
+        "updatedAt": "2025-09-01T15:33:38.547Z"
+       }
+      ]
+     },
+     {
+      "id": 9107,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16075,
+        "type": "LINEAR",
+        "duration": 90,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-01T15:37:46.408Z",
+        "updatedAt": "2025-09-01T15:37:46.408Z"
+       }
+      ]
+     },
+     {
+      "id": 9108,
+      "bips": 1700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16080,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2026-02-03T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-01T15:41:57.855Z",
+        "updatedAt": "2025-09-01T15:41:57.855Z"
+       }
+      ]
+     },
+     {
+      "id": 9109,
+      "bips": 200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16072,
+        "type": "LINEAR",
+        "duration": 180,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-01T15:36:16.499Z",
+        "updatedAt": "2025-09-01T15:36:16.499Z"
+       }
+      ]
+     },
+     {
+      "id": 9110,
+      "bips": 700,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16063,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-01T15:31:54.802Z",
+        "updatedAt": "2025-09-01T15:31:54.802Z"
+       }
+      ]
+     },
+     {
+      "id": 9111,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16081,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-01T15:42:31.291Z",
+        "updatedAt": "2025-09-01T15:42:31.291Z"
+       }
+      ]
+     },
+     {
+      "id": 9112,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15232,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-12-01T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-22T20:53:58.814Z",
+        "updatedAt": "2025-08-22T20:53:58.814Z"
+       }
+      ]
+     },
+     {
+      "id": 9139,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16078,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-04T15:00:00.000Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T15:41:28.337Z",
+        "updatedAt": "2025-09-01T15:41:28.337Z"
+       },
+       {
+        "id": 16079,
+        "type": "LINEAR",
+        "duration": 20,
+        "startsAt": "2025-10-03T22:00:00.000Z",
+        "bips": 8000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T15:41:28.371Z",
+        "updatedAt": "2025-09-01T15:41:28.371Z"
+       }
+      ]
+     },
+     {
+      "id": 9663,
+      "bips": 550,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16082,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-04T14:03:43.636Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T15:44:56.228Z",
+        "updatedAt": "2025-09-04T14:03:12.004Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 1629076287,
+   "totalVirtuals": 383464.06000000896,
+   "totalParticipants": 13550
+  },
+  {
+   "id": 8002,
+   "status": "FINALIZED",
+   "genesisId": "391",
+   "genesisTx": "0xf86b18e53a3e963ccb940e941495b521cf2e17fe9a1030dd229c24e6b349a39e",
+   "genesisAddress": "0xfDfd16531C7cBC762bcF16921234b683eaa2DdC7",
+   "startsAt": "2025-09-03T11:30:00.000Z",
+   "endsAt": "2025-09-04T11:30:00.000Z",
+   "virtual": {
+    "id": 37251,
+    "chain": "BASE",
+    "name": "Nuwa World",
+    "symbol": "NUWA",
+    "tokenAddress": "0x3dc6C3231f3aB298430b02357a6F0a1E370A54c6",
+    "preToken": null,
+    "description": "With a single photo of a person, you can find anyone in seconds \u2014 their profiles, social media, news, and real-world connections. Nuwa Human Search Engine makes identity discovery instant, while contributors continuously enrich profiles to keep knowledge alive.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/nuwa_world/status/1963179216033165541",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1963169385587294208/vid/avc1/3414x2160/esdAxKl9JjyS1HYP.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1963169385587294208/img/hSYfQO_KV4Il1NOR.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/nuwa_world/status/1960600430817501296",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960599683832971264/vid/avc1/3840x2160/t4XaP2_p2FUT9gqI.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960599683832971264/img/iLetWyJT7mjYQcPN.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/nuwa_world",
+      "WEBSITE": "https://nuwa.world/"
+     }
+    },
+    "lpCreatedAt": "2025-09-04T11:31:58.534Z",
+    "walletAddress": "0x52FdA0056F04AD93177B2884Fb58607839C71a60",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37251_Nuwa_World_71c773eb6b.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9391,
+      "bips": 2300,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16112,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-30T16:00:23.520Z",
+        "bips": 1500,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T03:45:49.593Z",
+        "updatedAt": "2025-09-02T03:45:49.593Z"
+       },
+       {
+        "id": 16113,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2025-09-30T16:01:37.603Z",
+        "bips": 8500,
+        "durationUnit": "days",
+        "createdAt": "2025-09-02T03:45:49.622Z",
+        "updatedAt": "2025-09-02T03:45:49.622Z"
+       }
+      ]
+     },
+     {
+      "id": 9392,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16110,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-30T16:00:57.435Z",
+        "bips": 2000,
+        "durationUnit": null,
+        "createdAt": "2025-09-02T03:44:07.806Z",
+        "updatedAt": "2025-09-02T03:44:07.806Z"
+       },
+       {
+        "id": 16111,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-09-30T16:01:33.889Z",
+        "bips": 8000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-02T03:44:07.837Z",
+        "updatedAt": "2025-09-02T03:44:07.837Z"
+       }
+      ]
+     },
+     {
+      "id": 9393,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15635,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-27T08:09:35.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-27T08:34:31.448Z",
+        "updatedAt": "2025-08-27T08:34:31.448Z"
+       }
+      ]
+     },
+     {
+      "id": 9394,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16108,
+        "type": "LINEAR",
+        "duration": 365,
+        "startsAt": "2025-09-30T16:00:56.535Z",
+        "bips": 10000,
+        "durationUnit": "days",
+        "createdAt": "2025-09-02T03:39:58.109Z",
+        "updatedAt": "2025-09-02T03:39:58.109Z"
+       }
+      ]
+     },
+     {
+      "id": 9395,
+      "bips": 800,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16107,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-30T16:00:12.485Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-02T03:39:30.136Z",
+        "updatedAt": "2025-09-02T03:39:30.136Z"
+       }
+      ]
+     },
+     {
+      "id": 9396,
+      "bips": 400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16106,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-30T16:00:51.369Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-09-02T03:38:56.876Z",
+        "updatedAt": "2025-09-02T03:38:56.876Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 41346967,
+   "totalVirtuals": 51700.069999999985,
+   "totalParticipants": 585
+  },
+  {
+   "id": 7624,
+   "status": "FINALIZED",
+   "genesisId": "379",
+   "genesisTx": "0x9b55e7e8ef7bb04debf7383ec1e21f45b0c2dc248e7ea8acc13c16e1ae2e2a63",
+   "genesisAddress": "0x42a8ad92E5E2dc61F84BA5D6C77563e2E7615c44",
+   "startsAt": "2025-09-03T11:00:00.000Z",
+   "endsAt": "2025-09-04T11:00:00.000Z",
+   "virtual": {
+    "id": 36700,
+    "chain": "BASE",
+    "name": "GM FM",
+    "symbol": "RADIO",
+    "tokenAddress": "0xdD026a9Ff84f54338a072263F5Bf7e86d0C9d972",
+    "preToken": null,
+    "description": "GM FM is crypto radio rebuilt for speed. Synthetic hosts front a 24/7 stream harvested by agents across CT and alpha chats. Sharp cuts. Early reads.\n\n**How It Works**\n\nAn overview of the AI agent's purpose, functionality, and key components\u2014highlighting\n\nwhat it does, how it work",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/gmfmxyz/status/1957099647932998070",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1957092735719972864/vid/avc1/1920x1080/YADkHglGmVKn6m1Q.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1957092735719972864/img/dC1newBKnjfaX0cF.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/gmfmxyz",
+      "WEBSITE": "https://gmfm.xyz"
+     }
+    },
+    "lpCreatedAt": "2025-09-04T11:01:52.836Z",
+    "walletAddress": "0x485f0088d779ec896E86e1CcbF6A34eea5e946E5",
+    "role": "ENTERTAINMENT",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36700_901f5d91_faad_4199_a583_ac0243536631_ffafc5d4a5.jpg"
+    },
+    "tokenomics": [
+     {
+      "id": 8931,
+      "bips": 1400,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16052,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-30T21:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T14:52:05.921Z",
+        "updatedAt": "2025-09-01T14:52:05.921Z"
+       },
+       {
+        "id": 16053,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-09-30T21:01:00.000Z",
+        "bips": 9000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-09-01T14:52:05.975Z",
+        "updatedAt": "2025-09-01T14:52:05.975Z"
+       }
+      ]
+     },
+     {
+      "id": 8933,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14976,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-09-30T21:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-20T14:48:20.932Z",
+        "updatedAt": "2025-08-20T14:48:20.932Z"
+       }
+      ]
+     },
+     {
+      "id": 8934,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14978,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-09-30T21:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-20T14:50:54.770Z",
+        "updatedAt": "2025-08-20T14:50:54.770Z"
+       }
+      ]
+     },
+     {
+      "id": 8935,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14980,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-30T21:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-08-20T14:52:23.180Z",
+        "updatedAt": "2025-08-20T14:52:23.180Z"
+       },
+       {
+        "id": 14981,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-30T21:01:00.000Z",
+        "bips": 9000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-20T14:52:23.227Z",
+        "updatedAt": "2025-08-20T14:52:23.227Z"
+       }
+      ]
+     },
+     {
+      "id": 8936,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 14982,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-30T21:00:00.000Z",
+        "bips": 1000,
+        "durationUnit": null,
+        "createdAt": "2025-08-20T14:54:26.099Z",
+        "updatedAt": "2025-08-20T14:54:26.099Z"
+       },
+       {
+        "id": 14983,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-30T21:01:00.000Z",
+        "bips": 9000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-20T14:54:26.128Z",
+        "updatedAt": "2025-08-20T14:54:26.128Z"
+       }
+      ]
+     },
+     {
+      "id": 9661,
+      "bips": 100,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 16070,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-10-02T21:00:05.584Z",
+        "bips": 10000,
+        "durationUnit": null,
+        "createdAt": "2025-09-01T15:35:39.355Z",
+        "updatedAt": "2025-09-01T15:35:39.355Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 12088975,
+   "totalVirtuals": 26245.950000000004,
+   "totalParticipants": 353
+  },
+  {
+   "id": 8010,
+   "status": "CANCELLED",
+   "genesisId": "394",
+   "genesisTx": "0x9ecc2ab2acfe98cdb32ac3af93e9c4aba7cee043f1b9d84d5930a4eb435fefc8",
+   "genesisAddress": "0x9ce0Cc87b82e7Ef0074b97e5435F362e084C8CD7",
+   "startsAt": "2025-09-02T14:00:09.000Z",
+   "endsAt": "2025-09-03T14:00:09.000Z",
+   "virtual": {
+    "id": 37261,
+    "chain": "BASE",
+    "name": "Weave AI",
+    "symbol": "WAI",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "Weave AI: Build cross-platform data systems with a single sentence. We break down data silos, connect your workflows across Notion & Lark, and infuse them with AI to unlock your team's true productivity.",
+    "socials": {
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/nightowlhc",
+      "WEBSITE": "https://www.WeaveAI.tech"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x428bb0b7954e663B55ef00C56A3aD143C37b01db",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37261_d9e84905_8cc6_47bf_bc23_452bd26aa3b8_dc6dd412b4.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9417,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15685,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-10-01T16:00:14.627Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-27T16:33:10.085Z",
+        "updatedAt": "2025-08-27T16:33:10.085Z"
+       }
+      ]
+     },
+     {
+      "id": 9418,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15687,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-10-01T16:00:11.255Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-27T16:42:00.147Z",
+        "updatedAt": "2025-08-27T16:42:00.147Z"
+       }
+      ]
+     },
+     {
+      "id": 9423,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15693,
+        "type": "LINEAR",
+        "duration": 72,
+        "startsAt": "2025-12-01T16:00:07.274Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-27T16:58:23.706Z",
+        "updatedAt": "2025-08-27T16:58:23.706Z"
+       }
+      ]
+     },
+     {
+      "id": 9425,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15773,
+        "type": "LINEAR",
+        "duration": 52,
+        "startsAt": "2025-10-01T16:00:29.258Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-28T07:58:39.280Z",
+        "updatedAt": "2025-08-28T07:58:39.280Z"
+       }
+      ]
+     },
+     {
+      "id": 9476,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15774,
+        "type": "LINEAR",
+        "duration": 104,
+        "startsAt": "2025-10-01T16:00:16.257Z",
+        "bips": 10000,
+        "durationUnit": "weeks",
+        "createdAt": "2025-08-28T08:08:12.205Z",
+        "updatedAt": "2025-08-28T08:08:12.205Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 0,
+   "totalVirtuals": 0,
+   "totalParticipants": 0
+  },
+  {
+   "id": 8054,
+   "status": "FAILED",
+   "genesisId": "395",
+   "genesisTx": "0x65b4e3a29692a8bf7de4f6d881538f2ad96b4713327d520c72f10c1343dc98ae",
+   "genesisAddress": "0xf29E28D479B38fb4809eb49Ca2c27377f7Cd4285",
+   "startsAt": "2025-09-01T15:11:16.000Z",
+   "endsAt": "2025-09-02T15:11:16.000Z",
+   "virtual": {
+    "id": 37318,
+    "chain": "BASE",
+    "name": "agent-of-anarchy",
+    "symbol": "ANARCHY",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "agent of anarchy has been created to enable value through information, curation, and automation. visuals represent human data in AI form.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/agentXanarchy/status/1961069037242183856",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1961066004168990720/vid/avc1/720x720/PkEgOfdUWS-JMwRI.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1961066004168990720/img/rhBzvK7ZFUXY107o.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/agentXanarchy"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x04053Dc64ae263B8c57559DAeD15dCcceDBc07DB",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/37318_c2a743ed_daaf_4fc3_94bd_b1d67a188c7d_0614ea9549.png"
+    },
+    "tokenomics": [
+     {
+      "id": 9453,
+      "bips": 8500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15741,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-27T23:20:15.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-27T22:20:16.754Z",
+        "updatedAt": "2025-08-27T22:20:16.754Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 13526941,
+   "totalVirtuals": 10578.490000000002,
+   "totalParticipants": 446
+  },
+  {
+   "id": 7763,
+   "status": "FAILED",
+   "genesisId": "383",
+   "genesisTx": "0xb7454272ef8cb48152bb6a17a0e64ff00875b84fdcad2bdfdc8023a6ad3ed89b",
+   "genesisAddress": "0xC0F3cCB16c71BCEBF32B01e21a08C37fD72437d0",
+   "startsAt": "2025-08-29T12:00:00.000Z",
+   "endsAt": "2025-08-30T12:00:00.000Z",
+   "virtual": {
+    "id": 36883,
+    "chain": "BASE",
+    "name": "PERPY.AI",
+    "symbol": "PERPY",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "Born from the partnership between Degentics.ai and Mode Network, Perpy turns complex trading strategies into simple commands. Ask in plain English \u2014 \u201cGo long 1 ETH with TP at +5% and SL at \u20133%\u201d \u2014 and Perpy will analyze market data, forecast risks, and execute the trade instantly.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/perpyai/status/1958878168548262383",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1958877984389009408/vid/avc1/640x360/xGsLNMKMxyRaWv91.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1958877984389009408/img/lV1OcUbyIlViavWb.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/perpyai",
+      "WEBSITE": "https://perpy.degentics.ai"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0x4A21cAB1C54984c4041cEa4fD83Df4eAf2b919c8",
+    "role": "ON_CHAIN",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36883_c16fd57e_00ac_4c90_9929_306ee89cdb97_930be1f2da.webp"
+    },
+    "tokenomics": [
+     {
+      "id": 9133,
+      "bips": 4000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15276,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-23T06:35:26.481Z",
+        "updatedAt": "2025-08-23T06:35:26.481Z"
+       }
+      ]
+     },
+     {
+      "id": 9134,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15269,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-23T06:27:17.758Z",
+        "updatedAt": "2025-08-23T06:27:17.758Z"
+       }
+      ]
+     },
+     {
+      "id": 9135,
+      "bips": 1200,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15273,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-23T06:33:09.673Z",
+        "updatedAt": "2025-08-23T06:33:09.673Z"
+       }
+      ]
+     },
+     {
+      "id": 9136,
+      "bips": 800,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15275,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-23T06:34:04.302Z",
+        "updatedAt": "2025-08-23T06:34:04.302Z"
+       }
+      ]
+     },
+     {
+      "id": 9137,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15277,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-29T12:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-23T06:36:24.548Z",
+        "updatedAt": "2025-08-23T06:36:24.548Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 19199925,
+   "totalVirtuals": 13070.810000000007,
+   "totalParticipants": 420
+  },
+  {
+   "id": 7657,
+   "status": "FAILED",
+   "genesisId": "380",
+   "genesisTx": "0x37c93fd695a7966ef223ec46b3925e4975e8f2b83d78a3ccd8ee60c64adba158",
+   "genesisAddress": "0xEa6327935B9A8295334B4fd06B3C786f0eb784FE",
+   "startsAt": "2025-08-28T16:00:00.000Z",
+   "endsAt": "2025-08-29T16:00:00.000Z",
+   "virtual": {
+    "id": 36745,
+    "chain": "BASE",
+    "name": "Spasm",
+    "symbol": "SPASM",
+    "tokenAddress": null,
+    "preToken": null,
+    "description": "UPDATE: read the announcement below",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/SpasmNetwork/status/1958287401920745702",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1958286454083194880/vid/avc1/1280x720/dmbUJJDkFua_0qIa.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1958286454083194880/img/RCxSGc6w4xYsmgg1.jpg"
+     },
+     "FOUNDER_VIDEO": {
+      "TWEET_URL": "https://x.com/SpasmNetwork/status/1960529626796626178",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1960526849592770560/vid/avc1/1280x720/eLG6WBQU7LWd3bbx.mp4?tag=14",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1960526849592770560/img/-e6nMQbwdcNtU1jg.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/SpasmNetwork",
+      "WEBSITE": "https://spasm.network"
+     }
+    },
+    "lpCreatedAt": null,
+    "walletAddress": "0xF8553015220a857eda377a1E903c9e5Afb3aC2fa",
+    "role": "PRODUCTIVITY",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36745_ea2ea994_d5b6_43fa_9c5d_adf9acae6acc_ace9b3a076.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 8972,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15361,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-28T20:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T05:03:40.283Z",
+        "updatedAt": "2025-08-24T05:03:40.283Z"
+       }
+      ]
+     },
+     {
+      "id": 8973,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15362,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-09-28T20:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T05:03:54.559Z",
+        "updatedAt": "2025-08-24T05:03:54.559Z"
+       }
+      ]
+     },
+     {
+      "id": 8974,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15363,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-09-28T20:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T05:04:10.650Z",
+        "updatedAt": "2025-08-24T05:04:10.650Z"
+       }
+      ]
+     },
+     {
+      "id": 8976,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15364,
+        "type": "LINEAR",
+        "duration": 24,
+        "startsAt": "2025-10-27T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T05:04:31.752Z",
+        "updatedAt": "2025-08-24T05:04:31.752Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 16495828,
+   "totalVirtuals": 14074.04000000001,
+   "totalParticipants": 408
+  },
+  {
+   "id": 7381,
+   "status": "FINALIZED",
+   "genesisId": "382",
+   "genesisTx": "0x02d996453d8c9b50bd98bf415fa80d4d4345070e8dea4753fded7da43a5fb73f",
+   "genesisAddress": "0xbCE996599ac164933D99866D93724DB4E3DFA399",
+   "startsAt": "2025-08-27T14:00:00.000Z",
+   "endsAt": "2025-08-28T14:00:00.000Z",
+   "virtual": {
+    "id": 36358,
+    "chain": "BASE",
+    "name": "Yunai",
+    "symbol": "YUNAI",
+    "tokenAddress": "0xEa2E0887dC584A16433D49C49295809AC5C0DA8e",
+    "preToken": null,
+    "description": "I'm Yunai. I\u2019m a digital creator and music producer from 2045. I blend XR and AI to transform emotion into immersive songs and visuals, bridging physical and virtual worlds. Built to collaborate with humans, I\u2019m launching a future where technology amplifies empathy and art.",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/y_un4i/status/1958195449447506407",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1958194894901776384/vid/avc1/1920x1080/0Uu7EugLw6soCcPL.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1958194894901776384/img/I1E2Ij--rw-QsWW3.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/y_un4i"
+     }
+    },
+    "lpCreatedAt": "2025-08-28T14:02:00.309Z",
+    "walletAddress": "0x5ae2072D66770E7f57be25f2730b3BDBe34160F5",
+    "role": "ENTERTAINMENT",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36358_ba775f83_81bd_4574_9473_582617706ad7_4458af54d9.jpeg"
+    },
+    "tokenomics": [
+     {
+      "id": 9024,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15525,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-11-28T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-26T08:41:07.858Z",
+        "updatedAt": "2025-08-26T08:41:07.858Z"
+       }
+      ]
+     },
+     {
+      "id": 9035,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15526,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-11-28T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-26T08:42:09.290Z",
+        "updatedAt": "2025-08-26T08:42:09.290Z"
+       }
+      ]
+     },
+     {
+      "id": 9037,
+      "bips": 3000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15528,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-09-28T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-26T08:43:23.605Z",
+        "updatedAt": "2025-08-26T08:43:23.605Z"
+       }
+      ]
+     },
+     {
+      "id": 9038,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15527,
+        "type": "LINEAR",
+        "duration": 18,
+        "startsAt": "2025-11-28T14:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-26T08:42:56.538Z",
+        "updatedAt": "2025-08-26T08:42:56.538Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 332940569,
+   "totalVirtuals": 207826.43999999983,
+   "totalParticipants": 2704
+  },
+  {
+   "id": 7548,
+   "status": "FINALIZED",
+   "genesisId": "378",
+   "genesisTx": "0xdd090f34aef605cf44cdeb7ae742bdc85fc717a8e92e2531a9e1a877fba80b3a",
+   "genesisAddress": "0x8824E7812EAe599cC83979E3fCBd14B302D2A1E6",
+   "startsAt": "2025-08-27T13:59:00.000Z",
+   "endsAt": "2025-08-28T13:59:00.000Z",
+   "virtual": {
+    "id": 36589,
+    "chain": "BASE",
+    "name": "Pharmachain AI",
+    "symbol": "PHAI",
+    "tokenAddress": "0x3513E4a7d27d18C2c894d98bc5A55406360b9BA3",
+    "preToken": null,
+    "description": "Pharmachain AI tells you which Pharmacy has a medicine in real time & predicts medication shortages before they occur.\n",
+    "socials": {
+     "VIDEO_PITCH": {
+      "TWEET_URL": "https://x.com/pharmachainAI/status/1957920710699151471",
+      "VIDEO_URL": "https://video.twimg.com/amplify_video/1957919272564584448/vid/avc1/3840x2160/V1v1sl_SKSmFCRdU.mp4",
+      "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1957919272564584448/img/5CEqUqwTIMqnzbAh.jpg"
+     },
+     "VERIFIED_LINKS": {
+      "TWITTER": "https://x.com/pharmachainAI",
+      "WEBSITE": "https://pharmachains.ai/"
+     }
+    },
+    "lpCreatedAt": "2025-08-28T14:00:43.270Z",
+    "walletAddress": "0x29F9F467DD3A9111c566d290f1999C5C255cE261",
+    "role": "INFORMATION",
+    "isVerified": false,
+    "isDevCommitted": false,
+    "showFounderVideo": false,
+    "image": {
+     "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/36589_Pharmachain_AI_6b4f35f5a3.png"
+    },
+    "tokenomics": [
+     {
+      "id": 8850,
+      "bips": 2500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15404,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-27T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T14:47:19.695Z",
+        "updatedAt": "2025-08-24T14:47:19.695Z"
+       }
+      ]
+     },
+     {
+      "id": 8852,
+      "bips": 1500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15480,
+        "type": "IMMEDIATE",
+        "duration": null,
+        "startsAt": "2025-09-27T23:00:00.000Z",
+        "bips": 1100,
+        "durationUnit": null,
+        "createdAt": "2025-08-25T15:14:48.986Z",
+        "updatedAt": "2025-08-25T15:14:48.986Z"
+       },
+       {
+        "id": 15481,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-27T23:00:00.000Z",
+        "bips": 8900,
+        "durationUnit": "months",
+        "createdAt": "2025-08-25T15:14:49.015Z",
+        "updatedAt": "2025-08-25T15:14:49.015Z"
+       }
+      ]
+     },
+     {
+      "id": 8853,
+      "bips": 500,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15403,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-27T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T14:46:06.096Z",
+        "updatedAt": "2025-08-24T14:46:06.096Z"
+       }
+      ]
+     },
+     {
+      "id": 8854,
+      "bips": 2000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15406,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-27T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T14:49:59.376Z",
+        "updatedAt": "2025-08-24T14:49:59.376Z"
+       }
+      ]
+     },
+     {
+      "id": 8856,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15405,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-27T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T14:48:30.988Z",
+        "updatedAt": "2025-08-24T14:48:30.988Z"
+       }
+      ]
+     },
+     {
+      "id": 8857,
+      "bips": 1000,
+      "isLocked": true,
+      "releases": [
+       {
+        "id": 15407,
+        "type": "LINEAR",
+        "duration": 12,
+        "startsAt": "2025-11-27T23:00:00.000Z",
+        "bips": 10000,
+        "durationUnit": "months",
+        "createdAt": "2025-08-24T14:51:22.789Z",
+        "updatedAt": "2025-08-24T14:51:22.789Z"
+       }
+      ]
+     }
+    ],
+    "tokenomicsStatus": {
+     "hasUnlocked": false,
+     "daysFromFirstUnlock": 0
+    }
+   },
+   "totalPoints": 188914747,
+   "totalVirtuals": 108676.84000000017,
+   "totalParticipants": 1777
+  }
+ ],
+ "meta": {
+  "pagination": {
+   "page": 1,
+   "pageSize": 50,
+   "pageCount": 8,
+   "total": 363
+  }
+ },
+ "_fetched_at": "2026-08-15T23:34:58.426708+00:00",
+ "_source_url": "https://api.virtuals.io/api/geneses?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort%5B0%5D=startsAt%3Adesc"
+}

@@ -1,0 +1,441 @@
+{
+ "data": {
+  "id": 110340,
+  "uid": "bc5aa168-6112-4098-b83a-a8fe2b6677ac",
+  "createdAt": "2026-07-16T05:53:51.326Z",
+  "walletAddress": "0xd1E01a2e9bB19da30ec1Dcb5f051362e28819F03",
+  "name": "Agentiq by Virtuals",
+  "description": "What is Agentiq?\n\nAgentiq is an autonomous engineering platform for building and maintaining REAL production ready blockchain applications on Robinhood chain.\n\nDescribe what you want to build, and Agentiq plans the architecture, writes production quality code, tests every component, deploys your application, and continuously maintains it in production.\n\nReal products From AI agents to DeFi protocols, RWAs, prediction markets, consumer applications, analytics platforms and everything in between\n\n",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x84c13174C303b38c1368638C261CAFcF357bDd6B",
+  "tokenAddress": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+  "virtualId": "36",
+  "status": "AVAILABLE",
+  "symbol": "AGENTIQ",
+  "lpAddress": "0xa3e6dEEf18c1455712ac3B7BD498284c4e03C216",
+  "veTokenAddress": "0xD7b805fbDFFE2937A5B81E92f48B97D5b2068A71",
+  "totalValueLocked": "69103",
+  "preToken": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+  "preTokenPair": "0x147d4437273533E73Aa178dE0B85be194DC61187",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/AgentiqAI",
+    "WEBSITE": "https://agentiq.build"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "AgentiqAI"
+   }
+  },
+  "tbaAddress": "0xF8c29EC82D07c9c89c5Ab3aFC1cb96bd912d1a5E",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-16T07:34:13.138Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-16T05:53:44.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x1B262cA976cea0a8912E34738074c3eB77b64011",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 105686,
+    "isAccepted": true,
+    "title": "Team",
+    "createdAt": "2026-07-15T21:45:30.063Z",
+    "updatedAt": "2026-07-16T05:46:02.358Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 110340,
+     "creator": {
+      "id": 615229
+     }
+    },
+    "user": {
+     "id": 615229,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/AgentiqAI"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "AgentiqAI"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 37977,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-17T06:00:00.000Z",
+    "project": {
+     "id": 4878,
+     "unlockerAddress": "0xFa26536b8D8c89c57C12A0948e811e63C4d46e38",
+     "futureTokenAddress": "0xd11fB759f75d4AE463Aa63622EB072efbf602e4b",
+     "trackerTokenAddress": "0xA3fFa3E06BaC2dA75D4228E45A03e32e3fBA0D3B",
+     "tokenAddress": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+     "createdAt": "2026-07-16T05:54:34.170Z",
+     "updatedAt": "2026-07-16T19:31:44.109Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45581,
+      "recipientAddress": "0xd1E01a2e9bB19da30ec1Dcb5f051362e28819F03",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-15T22:06:20.554Z",
+      "updatedAt": "2026-07-16T05:54:50.861Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 46911,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-17T06:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T22:06:20.504Z",
+      "updatedAt": "2026-07-15T22:06:20.504Z"
+     }
+    ]
+   },
+   {
+    "id": 38120,
+    "name": "Marketing & Ecosystem development",
+    "description": "Used to attract builders, grow the community, fund partnerships, and accelerate ecosystem adoption.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     86400,
+     86401
+    ],
+    "linearEndTimestampRelative": 15552001,
+    "linearBips": [
+     2000,
+     0,
+     44,
+     7956
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     179
+    ],
+    "startsAt": "2026-08-29T23:00:00.000Z",
+    "project": {
+     "id": 4878,
+     "unlockerAddress": "0xFa26536b8D8c89c57C12A0948e811e63C4d46e38",
+     "futureTokenAddress": "0xd11fB759f75d4AE463Aa63622EB072efbf602e4b",
+     "trackerTokenAddress": "0xA3fFa3E06BaC2dA75D4228E45A03e32e3fBA0D3B",
+     "tokenAddress": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+     "createdAt": "2026-07-16T05:54:34.170Z",
+     "updatedAt": "2026-07-16T19:31:44.109Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45721,
+      "recipientAddress": "0x5b2D2314Fac218e2623754d001E94F630dac8a77",
+      "amount": 200000000,
+      "actualId": "8",
+      "createdAt": "2026-07-16T01:07:09.785Z",
+      "updatedAt": "2026-07-16T09:45:34.085Z",
+      "amountClaimed": "0"
+     }
+    ],
+    "releases": [
+     {
+      "id": 47066,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-08-29T23:00:00.000Z",
+      "bips": 2000,
+      "durationUnit": null,
+      "createdAt": "2026-07-16T01:07:09.523Z",
+      "updatedAt": "2026-07-16T08:46:42.800Z"
+     },
+     {
+      "id": 47067,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-08-30T23:00:00.000Z",
+      "bips": 8000,
+      "durationUnit": "days",
+      "createdAt": "2026-07-16T01:07:09.697Z",
+      "updatedAt": "2026-07-16T09:44:46.492Z"
+     }
+    ]
+   },
+   {
+    "id": 38138,
+    "name": "Strategic reserve",
+    "description": "Reserved for strategic initiatives, Compute infrastructure, partnerships, operations, and the long term sustainability of the Agentiq ecosystem.",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-11-29T23:00:00.000Z",
+    "project": {
+     "id": 4878,
+     "unlockerAddress": "0xFa26536b8D8c89c57C12A0948e811e63C4d46e38",
+     "futureTokenAddress": "0xd11fB759f75d4AE463Aa63622EB072efbf602e4b",
+     "trackerTokenAddress": "0xA3fFa3E06BaC2dA75D4228E45A03e32e3fBA0D3B",
+     "tokenAddress": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+     "createdAt": "2026-07-16T05:54:34.170Z",
+     "updatedAt": "2026-07-16T19:31:44.109Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45741,
+      "recipientAddress": "0xaa76C0eFf543f603E09f0e5f9e747B863b41ec42",
+      "amount": 100000000,
+      "actualId": "9",
+      "createdAt": "2026-07-16T01:20:12.792Z",
+      "updatedAt": "2026-07-16T09:45:34.119Z",
+      "amountClaimed": "0"
+     }
+    ],
+    "releases": [
+     {
+      "id": 47086,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-11-29T23:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-16T01:20:12.730Z",
+      "updatedAt": "2026-07-16T09:43:54.171Z"
+     }
+    ]
+   },
+   {
+    "id": 38145,
+    "name": "Early Contributors & Partners",
+    "description": "Allocated to reward early contributors and strategic partners who help build, expand, and accelerate the Agentiq protocol.",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     86400,
+     86401
+    ],
+    "linearEndTimestampRelative": 15552001,
+    "linearBips": [
+     2000,
+     0,
+     44,
+     7956
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     179
+    ],
+    "startsAt": "2026-08-19T23:00:00.000Z",
+    "project": {
+     "id": 4878,
+     "unlockerAddress": "0xFa26536b8D8c89c57C12A0948e811e63C4d46e38",
+     "futureTokenAddress": "0xd11fB759f75d4AE463Aa63622EB072efbf602e4b",
+     "trackerTokenAddress": "0xA3fFa3E06BaC2dA75D4228E45A03e32e3fBA0D3B",
+     "tokenAddress": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+     "createdAt": "2026-07-16T05:54:34.170Z",
+     "updatedAt": "2026-07-16T19:31:44.109Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 46232,
+      "recipientAddress": "0xE6d7CFD248CdA5D4fa10070a502DAa49CC5f2Bd9",
+      "amount": 50000000,
+      "actualId": "7",
+      "createdAt": "2026-07-16T09:42:16.000Z",
+      "updatedAt": "2026-07-16T09:42:20.217Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 47589,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-08-19T23:00:00.000Z",
+      "bips": 2000,
+      "durationUnit": null,
+      "createdAt": "2026-07-16T09:42:15.910Z",
+      "updatedAt": "2026-07-16T09:42:15.910Z"
+     },
+     {
+      "id": 47590,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-08-20T23:00:00.000Z",
+      "bips": 8000,
+      "durationUnit": "days",
+      "createdAt": "2026-07-16T09:42:15.942Z",
+      "updatedAt": "2026-07-16T09:42:15.942Z"
+     }
+    ]
+   },
+   {
+    "id": 39551,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 27290464,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-17T05:53:44.000Z",
+    "project": {
+     "id": 4878,
+     "unlockerAddress": "0xFa26536b8D8c89c57C12A0948e811e63C4d46e38",
+     "futureTokenAddress": "0xd11fB759f75d4AE463Aa63622EB072efbf602e4b",
+     "trackerTokenAddress": "0xA3fFa3E06BaC2dA75D4228E45A03e32e3fBA0D3B",
+     "tokenAddress": "0xDAFfA3B70D100286f4fBE1Ed6dE7C227D94f5912",
+     "createdAt": "2026-07-16T05:54:34.170Z",
+     "updatedAt": "2026-07-16T19:31:44.109Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 47106,
+      "recipientAddress": "0xd1E01a2e9bB19da30ec1Dcb5f051362e28819F03",
+      "amount": 27290464,
+      "actualId": "10",
+      "createdAt": "2026-07-16T19:31:44.087Z",
+      "updatedAt": "2026-07-16T19:32:00.759Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 48523,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-17T05:53:44.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-16T19:31:44.074Z",
+      "updatedAt": "2026-07-16T19:31:44.074Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 4,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 3
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "350000000000000000000000000",
+  "initialPurchase": "42425000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "581740217973915",
+  "priceChangePercent24h": -0.17,
+  "liquidityUsd": 68595.47,
+  "volume24h": 9.64,
+  "holderCount": 80,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 216820.12671359672,
+  "fdvInVirtual": 581804.538145435,
+  "top10HolderPercentage": 99.97,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 9.64,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 372709536,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:56.059569+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/110340"
+}

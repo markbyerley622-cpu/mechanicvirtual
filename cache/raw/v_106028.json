@@ -1,0 +1,144 @@
+{
+ "data": {
+  "id": 106028,
+  "uid": "a7b99887-f2ae-4dfe-9d53-637c0506ee1f",
+  "createdAt": "2026-07-13T18:32:20.454Z",
+  "walletAddress": "0xC8558A42110f020bce0d39f9644A95F4bA5dBBBd",
+  "name": "Bowline",
+  "description": "Bowline is a lending protocol on Robinhood Chain. Borrow USDG against your memecoins and tokenized stocks without ever getting liquidated by a price crash. The only thing that can take your collateral is missing your repayment deadline.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x2B344EcE568fb0B704b62A6af3bBfF0696C3e90e",
+  "tokenAddress": "0xc23d7218512c672BA6e87b7F8bccE53355f55931",
+  "virtualId": "24",
+  "status": "AVAILABLE",
+  "symbol": "BOWLINE",
+  "lpAddress": "0xa2D0565b3BE4802c9054fA46E2A53747b2ddB442",
+  "veTokenAddress": "0xAc9eE9e905EaF2C902A1b3D92d36B5489752Fa62",
+  "totalValueLocked": "12590",
+  "preToken": "0xc23d7218512c672BA6e87b7F8bccE53355f55931",
+  "preTokenPair": "0xD56F44dB3a14f95480392a4a8EEE3Ff3648C9787",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Bowline_fi",
+    "WEBSITE": "https://bowline.cc/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Bowline_fi"
+   }
+  },
+  "tbaAddress": "0x571d50d3c6F5265C3076c2b51B40e916eCA48672",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-13T19:46:36.794Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$BOWLINE is the protocol's revenue token. Stake it to earn 40% of every borrower fee, paid in real USDG, not emissions. The more people borrow, the more stakers earn. No inflation, no fake yield.\n\nFor the first 7 days lenders take a boosted share to seed the pool, then it settles to an even 40/40 split between stakers and lenders.",
+  "showFounderVideo": false,
+  "roadmap": "Live now: the protocol is deployed on Robinhood Chain mainnet, accepting memecoin and stock-token collateral.\nNext: grow the list of borrowable coins and turn on $BOWLINE staking rewards, paid in real USDG.\nLater: broader liquidity support and on-chain credit scoring for better borrow terms.",
+  "additionalDetails": "No price liquidations is the whole idea. Every other lending protocol watches the chart and sells your bag the moment it dips. Bowline does not watch the price at all. Everything settles in USDG, and the fee split runs on-chain today.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-13T18:32:13.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "Pledge your memecoins or tokenized stocks, take USDG at one flat fee, and repay by a deadline you choose. Your collateral comes back in full.\n\nNo margin calls, no health factor, no liquidation bots. Miss the deadline and you still get a 48 hour grace window with a small late fee before anything is settled. Lenders supply USDG to the pool and earn a share of every fee.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 101350,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-13T17:21:51.584Z",
+    "updatedAt": "2026-07-13T17:21:51.584Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 106028,
+     "creator": {
+      "id": 613309
+     }
+    },
+    "user": {
+     "id": 613309,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Bowline_fi"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Bowline_fi"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 116159,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/favicon_512_2f8828b132.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "12313482702315",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 11276.58,
+  "volume24h": 0,
+  "holderCount": 513,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 12313.482702315001,
+  "fdvInVirtual": 12313.482702315001,
+  "top10HolderPercentage": 92.52,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 1000000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:39.052243+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/106028"
+}

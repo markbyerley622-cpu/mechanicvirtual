@@ -1,0 +1,44 @@
+{
+  "collected_at": "2026-08-16T00:03:14.755584+00:00",
+  "launches": 250,
+  "vesting_rows": 431,
+  "genesis_rows": 300,
+  "sampling_plan": [
+    {
+      "label": "A_top_mcap",
+      "status": "AVAILABLE",
+      "sort": "mcapInVirtual:desc",
+      "pages": 3,
+      "page_size": 25
+    },
+    {
+      "label": "B_mid_liquidity",
+      "status": "AVAILABLE",
+      "sort": "liquidityUsd:desc",
+      "pages": 3,
+      "page_size": 25
+    },
+    {
+      "label": "C_recent_grads",
+      "status": "AVAILABLE",
+      "sort": "lpCreatedAt:desc",
+      "pages": 3,
+      "page_size": 25
+    },
+    {
+      "label": "D_low_volume",
+      "status": "AVAILABLE",
+      "sort": "volume24h:asc",
+      "pages": 2,
+      "page_size": 25
+    },
+    {
+      "label": "E_bonding_now",
+      "status": "UNDERGRAD",
+      "sort": "createdAt:desc",
+      "pages": 2,
+      "page_size": 25
+    }
+  ],
+  "api_base": "https://api.virtuals.io/api"
+}

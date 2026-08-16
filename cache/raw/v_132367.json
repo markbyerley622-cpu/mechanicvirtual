@@ -1,0 +1,199 @@
+{
+ "data": {
+  "id": 132367,
+  "uid": "136d50f6-a312-4741-9491-6024a69b3021",
+  "createdAt": "2026-08-10T17:09:21.726Z",
+  "walletAddress": "0x53BC6ba40eB303a77F0c229D08a9870b9d83E6B0",
+  "name": "SealedFi by Virtuals",
+  "description": "Private markets for collectibles. Real graded cards on Robinhood without the public trail. Powered by Collector Crypt.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x039D9D40eeb20B72D87732074a3647B22600830b",
+  "tokenAddress": "0x93654DDe59CB06187222d50Ce7224cca83a87B5D",
+  "virtualId": "81",
+  "status": "AVAILABLE",
+  "symbol": "SEALED",
+  "lpAddress": "0x0812692178FBEe9fA07764166303c4E2C393c291",
+  "veTokenAddress": "0x215B5c7E409A7585Fd5E213fAAB178343e43e376",
+  "totalValueLocked": null,
+  "preToken": "0x93654DDe59CB06187222d50Ce7224cca83a87B5D",
+  "preTokenPair": "0x605A60a1F49421DF6E78A5A40e99b0e345e2eFdc",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/SealedFi",
+    "WEBSITE": "https://www.sealedfi.com/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "SealedFi"
+   }
+  },
+  "tbaAddress": "0x876DCE311B5bE55716bA4C221B6a5c23d1c5233C",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-08-10T17:21:58.539Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-10T17:09:16.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 127763,
+    "isAccepted": true,
+    "title": "SealedFi",
+    "createdAt": "2026-08-10T16:51:51.855Z",
+    "updatedAt": "2026-08-10T16:53:34.113Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 132367,
+     "creator": {
+      "id": 626650
+     }
+    },
+    "user": {
+     "id": 626650,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/SealedFi"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "SealedFi"
+      }
+     },
+     "bio": "Private markets for collectibles. Real graded cards on Robinhood without the public trail. Powered by Collector Crypt.",
+     "avatar": {
+      "id": 145627,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/xpfp_09dc07ee30.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 52731,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 354669,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-11-11T17:09:16.000Z",
+    "project": {
+     "id": 10090,
+     "unlockerAddress": "0x45Fd8C7B70cC91107c5eDC6419bF40094d0fbCca",
+     "futureTokenAddress": "0x7a1865DBb9f2f884D311A4d9bbDeD62f345FE8a7",
+     "trackerTokenAddress": "0x13c1A2D1978414fe6E9601328F37cAe6dD0F98da",
+     "tokenAddress": "0x93654DDe59CB06187222d50Ce7224cca83a87B5D",
+     "createdAt": "2026-08-10T17:15:29.523Z",
+     "updatedAt": "2026-08-10T17:15:29.523Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 60490,
+      "recipientAddress": "0x53BC6ba40eB303a77F0c229D08a9870b9d83E6B0",
+      "amount": 354669,
+      "actualId": "0",
+      "createdAt": "2026-08-10T17:15:16.134Z",
+      "updatedAt": "2026-08-10T17:15:35.194Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 62110,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-11-11T17:09:16.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-08-10T17:15:16.119Z",
+      "updatedAt": "2026-08-10T17:15:16.119Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 87
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "48779618742206",
+  "priceChangePercent24h": 4.15,
+  "liquidityUsd": 20153.07,
+  "volume24h": 7838.79,
+  "holderCount": 347,
+  "devHoldingPercentage": 2.07,
+  "holderCountPercent24h": -0.86,
+  "mcapInVirtual": 48762.31812360632,
+  "fdvInVirtual": 48779.618742205996,
+  "top10HolderPercentage": 63.81,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.61,
+  "priceChangePercent6h": -5.09,
+  "volume5m": 0,
+  "volume1h": 234.52,
+  "volume6h": 1459.61,
+  "virtualsPoolVol24h": 7838.79,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 234.52,
+  "virtualsPoolVol6h": 1459.61,
+  "circulatingSupply": 999645331,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:51.507231+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/132367"
+}

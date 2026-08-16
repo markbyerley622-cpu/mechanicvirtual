@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 134313,
+  "uid": "784a7500-bc28-4584-b795-6eadd46fd3b8",
+  "createdAt": "2026-08-15T19:35:08.176Z",
+  "walletAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+  "name": "LUMBRIDGE by Virtuals",
+  "description": "LUMBRIDGE token",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": null,
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "LUMBRIDGE",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x9CEA71FBebDCDfa3C751cf743aA8A76b58639561",
+  "preTokenPair": "0xB201C59287E4B90267D891560929CEcb77b8365d",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T19:35:01.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x9c7ECF798036c703D0eb6407d1Ff4c2885df1966",
+  "usdcV3PoolAddress": "0x69D25EBE09d1b4A07016cbE926eA9Ab7fCf8E867",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129710,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T19:34:57.895Z",
+    "updatedAt": "2026-08-15T19:34:57.895Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134313,
+     "creator": {
+      "id": 588579
+     }
+    },
+    "user": {
+     "id": 588579,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/OxTrenchor"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "OxTrenchor"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 53527,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-08-15T19:35:00.161Z",
+    "project": {
+     "id": 10464,
+     "unlockerAddress": "0x85F7d107491B04048467C103Ed91CA9Ee57a4A32",
+     "futureTokenAddress": "0x94037d532Be1074C47d42D00b0DaD19A3ddA13E4",
+     "trackerTokenAddress": "0x0A02D0C1C9411247A83F36e381440801f258C5B8",
+     "tokenAddress": "0x9CEA71FBebDCDfa3C751cf743aA8A76b58639561",
+     "createdAt": "2026-08-15T19:36:33.387Z",
+     "updatedAt": "2026-08-15T19:36:33.387Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 61293,
+      "recipientAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-08-15T19:35:00.248Z",
+      "updatedAt": "2026-08-15T19:36:39.542Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 62909,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-08-15T19:35:00.161Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-08-15T19:35:00.206Z",
+      "updatedAt": "2026-08-15T19:35:00.206Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "twitter",
+   "feeDelegatedRecipient": "Taks_masker",
+   "feeDelegationVaultAddress": "0x9c7ECF798036c703D0eb6407d1Ff4c2885df1966",
+   "feeDelegationClaimed": false,
+   "feeDelegatedRecipientId": "1981413258956591106"
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 364
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "36000000000000",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 20149.2,
+  "volume24h": 0,
+  "holderCount": 0,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 36000,
+  "fdvInVirtual": 36000,
+  "top10HolderPercentage": 0,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:30.619202+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134313"
+}

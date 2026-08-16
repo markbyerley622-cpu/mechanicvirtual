@@ -1,0 +1,184 @@
+{
+ "data": {
+  "id": 134276,
+  "uid": "408e9d18-f059-41ad-8cb3-d1fb898e88ce",
+  "createdAt": "2026-08-15T17:18:06.503Z",
+  "walletAddress": "0x1744E06c048EFf29dCC8739dd1CFBa8CC230E543",
+  "name": "axol by Virtuals",
+  "description": "axol: Onchain commerce, agent runtime. Axolotls recursing until privacy is simple.\n\nhttps://axol.io/",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "AXOL",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x5f46814041b805ac2AcBaEe0BC3610cA46052910",
+  "preTokenPair": "0xBe26190F993085c5B8035f24e5cf761cc602E75D",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {},
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T17:18:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129673,
+    "isAccepted": true,
+    "title": "@axol_io",
+    "createdAt": "2026-08-15T17:17:04.370Z",
+    "updatedAt": "2026-08-15T17:17:43.639Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134276,
+     "creator": {
+      "id": 627402
+     }
+    },
+    "user": {
+     "id": 627402,
+     "socials": null,
+     "bio": null,
+     "avatar": {
+      "id": 147325,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/7i1xd71_A_400x400_416d063d0f.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 53524,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 100000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-09-14T17:17:34.534Z",
+    "project": {
+     "id": 10463,
+     "unlockerAddress": "0x8b53875C992568eD3E38eA394B293f7c54A607bC",
+     "futureTokenAddress": "0x3711624B6747329C51674f1c4BA910678Da43f98",
+     "trackerTokenAddress": "0xC08d7E5240932a54Cb32f0ab44e4dC9D8Dc0dB9E",
+     "tokenAddress": "0x5f46814041b805ac2AcBaEe0BC3610cA46052910",
+     "createdAt": "2026-08-15T17:19:24.566Z",
+     "updatedAt": "2026-08-15T17:19:24.566Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 61290,
+      "recipientAddress": "0x1744E06c048EFf29dCC8739dd1CFBa8CC230E543",
+      "amount": 100000,
+      "actualId": "0",
+      "createdAt": "2026-08-15T17:17:49.711Z",
+      "updatedAt": "2026-08-15T17:19:30.073Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 62906,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-09-14T17:17:34.534Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-08-15T17:17:49.696Z",
+      "updatedAt": "2026-08-15T17:17:49.696Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 29
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "100000000000000000000000",
+  "initialPurchase": "1000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8501980115306",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9510.91,
+  "volume24h": 0.55,
+  "holderCount": 1,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8501.980115306,
+  "fdvInVirtual": 8501.980115306,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0.55,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:53.377999+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134276"
+}

@@ -1,0 +1,385 @@
+{
+ "data": {
+  "id": 121649,
+  "uid": "eb4a2ef0-ef08-488d-b0d6-e1ec7b9085ce",
+  "createdAt": "2026-07-24T15:34:52.432Z",
+  "walletAddress": "0x3A1235e12E3a5d029bB810d91A7562d08F58C768",
+  "name": "gtr.trade",
+  "description": "GTR is the ecosystem token behind GTR.Trade, a trading terminal built for active crypto traders. GTR is live across desktop and mobile providing unfiltered access to perps, spot, onchain and token markets.\n\nA single super application to serve all the market trading needs.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x2d9BF2DfCb290A09F1127C54FEbfaBe8FC021311",
+  "tokenAddress": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+  "virtualId": "66",
+  "status": "AVAILABLE",
+  "symbol": "GTR",
+  "lpAddress": "0x95f23e17DB82273bE6D8446562183663ED86E8F9",
+  "veTokenAddress": "0xC324bD9D1C2fb23D7ce299Bf8183D9fa2b173BE8",
+  "totalValueLocked": null,
+  "preToken": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+  "preTokenPair": "0x6ea28fCd2165a8005870d10842c771051ad87079",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/tradeongtr",
+    "WEBSITE": "https://gtr.trade/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "tradeongtr"
+   }
+  },
+  "tbaAddress": "0x881080d1eE3B5a789f80E98676AbdAa039C6470b",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-24T15:39:05.793Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "GTR is planned to provide:\n\nTrading-fee rebates\nAccess to selected product features\nToken-gated campaigns and experiences\nAdditional utility as the GTR ecosystem grows\n\nMain goal remains growing the user base, and all benefits accrued back to growing the ecosystem.",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-24T15:34:47.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x31088031b576B02b34FA95b01e0f2595Edc989cF",
+  "overview": "Users can buy, hold, and use GTR across the GTR ecosystem. Planned utility includes product access, trading-fee benefits, community rewards, competitions, campaigns, and participation in adjoining products & features.\n\nProduct is live across all ecosystems and covers perps, spot, onchain and token markets.\n\nAny future utility, allocation changes, or token unlocks will be communicated publicly before implementation.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 117014,
+    "isAccepted": true,
+    "title": "RC - CEO/Founder",
+    "createdAt": "2026-07-24T12:14:39.958Z",
+    "updatedAt": "2026-07-24T15:20:03.424Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 121649,
+     "creator": {
+      "id": 622228
+     }
+    },
+    "user": {
+     "id": 622228,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/rlclbu"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "rlclbu"
+      }
+     },
+     "bio": "Trade better, faster and smarter. Building gtr.trade ",
+     "avatar": {
+      "id": 133086,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/gtr_200f6fef88.webp"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 117141,
+    "isAccepted": true,
+    "title": "CTO",
+    "createdAt": "2026-07-24T15:20:03.446Z",
+    "updatedAt": "2026-07-24T19:32:45.283Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 121649,
+     "creator": {
+      "id": 622228
+     }
+    },
+    "user": {
+     "id": 622302,
+     "socials": null,
+     "bio": null,
+     "avatar": {
+      "id": 133181,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Screenshot_2026_07_24_at_7_55_04_PM_506a86e1d2.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 46810,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-24T13:03:04.538Z",
+    "project": {
+     "id": 7638,
+     "unlockerAddress": "0xA75EC87BaA2c52f1516Dbdd993de950CF0A14d1E",
+     "futureTokenAddress": "0xA95251bf704C6516916595B7fC320c27d0582696",
+     "trackerTokenAddress": "0x5e7c55A12FDCF88d9CdE1255029bd7e51132726b",
+     "tokenAddress": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+     "createdAt": "2026-07-24T15:35:24.403Z",
+     "updatedAt": "2026-07-25T03:35:52.152Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54538,
+      "recipientAddress": "0x3A1235e12E3a5d029bB810d91A7562d08F58C768",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-24T13:03:05.056Z",
+      "updatedAt": "2026-07-24T15:35:40.454Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56087,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-24T13:03:04.538Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-24T13:03:04.915Z",
+      "updatedAt": "2026-07-24T13:03:04.915Z"
+     }
+    ]
+   },
+   {
+    "id": 46836,
+    "name": "Investors & Angels",
+    "description": "Early strategic backers providing initial capital and support during the project\u2019s formation stage. Tokens are distributed directly to pre-seed investors as part of their investment allocation with further vesting periods",
+    "isLocked": true,
+    "amount": 108000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2027-01-23T20:00:00.000Z",
+    "project": {
+     "id": 7638,
+     "unlockerAddress": "0xA75EC87BaA2c52f1516Dbdd993de950CF0A14d1E",
+     "futureTokenAddress": "0xA95251bf704C6516916595B7fC320c27d0582696",
+     "trackerTokenAddress": "0x5e7c55A12FDCF88d9CdE1255029bd7e51132726b",
+     "tokenAddress": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+     "createdAt": "2026-07-24T15:35:24.403Z",
+     "updatedAt": "2026-07-25T03:35:52.152Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54610,
+      "recipientAddress": "0xcb6F9Ae781B88e905c7bA9d5f9a9A6EaCAcfb9CA",
+      "amount": 108000000,
+      "actualId": "1",
+      "createdAt": "2026-07-24T15:00:51.195Z",
+      "updatedAt": "2026-07-24T15:35:40.463Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56144,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2027-01-23T20:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-24T15:00:51.149Z",
+      "updatedAt": "2026-07-24T15:00:51.149Z"
+     }
+    ]
+   },
+   {
+    "id": 46837,
+    "name": "Ecosystem Growth",
+    "description": "Funds ecosystem expansion including partnerships, integrations, developer incentives, and community rewards. Tokens are allocated to grants, user incentives,influencers, partnerships, and awareness campaigns on media..",
+    "isLocked": true,
+    "amount": 47000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-13T20:00:00.000Z",
+    "project": {
+     "id": 7638,
+     "unlockerAddress": "0xA75EC87BaA2c52f1516Dbdd993de950CF0A14d1E",
+     "futureTokenAddress": "0xA95251bf704C6516916595B7fC320c27d0582696",
+     "trackerTokenAddress": "0x5e7c55A12FDCF88d9CdE1255029bd7e51132726b",
+     "tokenAddress": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+     "createdAt": "2026-07-24T15:35:24.403Z",
+     "updatedAt": "2026-07-25T03:35:52.152Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54586,
+      "recipientAddress": "0x5fa36034f59317C4A16c7d1FfC5Ed1CE7BC71683",
+      "amount": 47000000,
+      "actualId": "2",
+      "createdAt": "2026-07-24T13:44:43.833Z",
+      "updatedAt": "2026-07-24T15:35:40.472Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56117,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-13T20:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-24T13:44:43.794Z",
+      "updatedAt": "2026-07-24T13:44:43.794Z"
+     }
+    ]
+   },
+   {
+    "id": 47185,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 18633857,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-25T15:34:47.000Z",
+    "project": {
+     "id": 7638,
+     "unlockerAddress": "0xA75EC87BaA2c52f1516Dbdd993de950CF0A14d1E",
+     "futureTokenAddress": "0xA95251bf704C6516916595B7fC320c27d0582696",
+     "trackerTokenAddress": "0x5e7c55A12FDCF88d9CdE1255029bd7e51132726b",
+     "tokenAddress": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+     "createdAt": "2026-07-24T15:35:24.403Z",
+     "updatedAt": "2026-07-25T03:35:52.152Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54943,
+      "recipientAddress": "0x3A1235e12E3a5d029bB810d91A7562d08F58C768",
+      "amount": 18633857,
+      "actualId": "3",
+      "createdAt": "2026-07-25T03:35:52.117Z",
+      "updatedAt": "2026-07-25T03:36:08.544Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56485,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-25T15:34:47.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-25T03:35:52.096Z",
+      "updatedAt": "2026-07-25T03:35:52.096Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "155000000000000000000000000",
+  "initialPurchase": "8169000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1293762217878088",
+  "priceChangePercent24h": 8.04,
+  "liquidityUsd": 114721.29,
+  "volume24h": 28067.28,
+  "holderCount": 1838,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.05,
+  "mcapInVirtual": 756247.5678532788,
+  "fdvInVirtual": 1293813.7551092946,
+  "top10HolderPercentage": 86.89,
+  "priceChangePercent5m": 27.78,
+  "priceChangePercent1h": 33.06,
+  "priceChangePercent6h": 29.22,
+  "volume5m": 7438.99,
+  "volume1h": 8458.37,
+  "volume6h": 9150,
+  "virtualsPoolVol24h": 28067.28,
+  "virtualsPoolVol5m": 7438.99,
+  "virtualsPoolVol1h": 8458.37,
+  "virtualsPoolVol6h": 9150,
+  "circulatingSupply": 584533662.68,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:30.151886+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/121649"
+}

@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 107383,
+  "uid": "3a4094a4-651c-4063-abae-6ee36ece9370",
+  "createdAt": "2026-07-14T13:21:32.452Z",
+  "walletAddress": "0x02Ee13C7BAD9A74d038848289B726f388275a48b",
+  "name": "LOXLEY",
+  "description": "Loxley is The Forest for Tokenizing Open-Source Repositories as Real World Assets on [Robinhood](https://x.com/RobinhoodApp) Chain. Register a Repo, Mint its Arrow and earn Tribute.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xA87CA86aCa32084D34790c91590196bF2D092Aaa",
+  "tokenAddress": "0x7Bf03b84A1Bd2FA5E136326426dFfA8df6cec618",
+  "virtualId": "30",
+  "status": "AVAILABLE",
+  "symbol": "LOX",
+  "lpAddress": "0xaa617B97EE74dD96E197932B9E15c9BC81286bb8",
+  "veTokenAddress": "0x2CD20acc7dA8A86632F495350740c773E539D408",
+  "totalValueLocked": "11291",
+  "preToken": "0x7Bf03b84A1Bd2FA5E136326426dFfA8df6cec618",
+  "preTokenPair": "0x3c335e6E24D933D1cb15F9375C4Caf9D8d462444",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Loxleyrobinhood",
+    "WEBSITE": "https://www.loxleyhood.xyz/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Loxleyrobinhood"
+   }
+  },
+  "tbaAddress": "0x5e412f15AEB0Bad2E72A63d0120A064F54449917",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-15T06:36:42.162Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-14T13:21:25.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 102724,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-14T12:57:58.560Z",
+    "updatedAt": "2026-07-14T12:57:58.560Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 107383,
+     "creator": {
+      "id": 613837
+     }
+    },
+    "user": {
+     "id": 613837,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 36033,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 5000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-13T13:01:44.352Z",
+    "project": {
+     "id": 4397,
+     "unlockerAddress": "0xAE99d9A2439b47F1eB5cf05316663e35B703F761",
+     "futureTokenAddress": "0xA577b5274450677Ccba99133b178E5Eaf17B0476",
+     "trackerTokenAddress": "0x5A7259f6b53E1aa870c2bD3F0f4036b197a1a1C4",
+     "tokenAddress": "0x7Bf03b84A1Bd2FA5E136326426dFfA8df6cec618",
+     "createdAt": "2026-07-14T13:22:20.171Z",
+     "updatedAt": "2026-07-14T13:22:20.171Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43477,
+      "recipientAddress": "0x02Ee13C7BAD9A74d038848289B726f388275a48b",
+      "amount": 5000000,
+      "actualId": "0",
+      "createdAt": "2026-07-14T13:02:07.179Z",
+      "updatedAt": "2026-07-14T13:22:35.395Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44818,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-13T13:01:44.352Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T13:02:07.135Z",
+      "updatedAt": "2026-07-14T13:02:07.135Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "5000000000000000000000000",
+  "initialPurchase": "44000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "9626385412942",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9262.88,
+  "volume24h": 22.21,
+  "holderCount": 277,
+  "devHoldingPercentage": 0.01,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 9586.695381241698,
+  "fdvInVirtual": 9626.385412942438,
+  "top10HolderPercentage": 96.95,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 22.21,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 995876953.81,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:46.774060+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/107383"
+}

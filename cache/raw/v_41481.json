@@ -1,0 +1,406 @@
+{
+ "data": {
+  "id": 41481,
+  "uid": "1e138618-5d21-4af2-8bee-fb381e2542b3",
+  "createdAt": "2025-11-21T23:03:20.355Z",
+  "walletAddress": "0xa7c87D700D145E5E16a87beD9d6e51e08D6efE96",
+  "name": "Bitcoin On Virtuals",
+  "description": "Where Proof-of-Work becomes Proof-of-Yield.\n\nBitcoin On Virtuals is where real Bitcoin mining meets decentralized finance. $BTCV transforms Bitcoin\u2019s hashpower into an on-chain income engine, so holders participate in the mining economy itself.\n",
+  "sentientWalletAddress": "0xb2596F44e9E10aa9176513C59102f85b4B7b6c73",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x5AeeC595245cC0fDec9C4ce0B1cAe2CEDFc80F27",
+  "tokenAddress": "0x89C202e98F41CDEB7b397E35a0882315D2fFC8De",
+  "virtualId": "1147",
+  "status": "AVAILABLE",
+  "symbol": "BTCV",
+  "lpAddress": "0x8086595464a632Db2f025a242c2a9922360059dB",
+  "veTokenAddress": "0x66f8834a3534E752E4449a9826709D4D60188B0A",
+  "totalValueLocked": "49586",
+  "preToken": "0x89C202e98F41CDEB7b397E35a0882315D2fFC8De",
+  "preTokenPair": "0x77d0D6A10EB4D6add5BDCE3A7A657e395E685Ee2",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/BTC_On_Virtuals/status/2036156796121821486",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2036156173397737473/vid/avc1/1280x720/gZ5wAv_xNGMU7TLz.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2036156173397737473/img/ZxBVIm4YRwAYHfAI.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/BTC_On_Virtuals/status/2036156796121821486",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2036156173397737473/vid/avc1/1280x720/gZ5wAv_xNGMU7TLz.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2036156173397737473/img/ZxBVIm4YRwAYHfAI.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/BTC_On_Virtuals",
+    "WEBSITE": "https://bitcoinonvirtuals.io/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "BTC_On_Virtuals"
+   }
+  },
+  "tbaAddress": "0x04C412a1e8cC6fF2D0D3CC091145F0ca6aad2a34",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-11-28T01:38:08.402Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xe85889CcAA7E6552Ba581f65BB5911A0c61f70aE",
+  "isDevCommitted": true,
+  "tokenUtility": "\u2022\tHold to Earn: Holding \u2265 100,000 $BTCV automatically unlocks Bitcoin mining rewards (paid in $cbBTC + $BTCB).\n\u2022\tDeflationary: Mining revenue buys and burns $BTCV - supply decreases as rewards increase.\n\u2022\tBitcoin Mining Pool: Trading fees expand the Bitcoin Mining Pool indefinitely - more trading, more hashpower = more yield for holders.\n",
+  "showFounderVideo": false,
+  "roadmap": "## Goal 1 - Q4 2025 - Launch and Mining Expansion\n\nExpand our mining pool and increase real Bitcoin revenue.\n\n\u2022\u00a0Deploy new miners\n\n\u2022\u00a0Add additional hashpower from revenue and performance unlocks\n\n\u2022\u00a0Increase the size and frequency of buybacks and burns\n\nMore mining power \u2192 more revenue \u2192 more buybacks \u2192 more burns.\n\n\u00a0\n\n## Goal 2 - Q1 2026 - Transparency Dashboard\n\nLaunch a public dashboard where anyone can verify $BTCV performance.\n\n* Launch a public dashboard where anyone can verify $BTCV performance\n* Real-time mining revenue, buybacks & burns, holder rewards, and supply reduction\n* Every meaningful data points on-chain shared and visible to all for radical transparency\n\n\u00a0\n\n## Goal 3 - Q1-Q2 2026 - Institutional - Grade Analytics\n\nProfessional-level reporting and analytics for mining yield + token performance.\n\n* Professional reporting for mining yield and token performance\n* Daily + weekly yield metrics, efficiency tracking, burn history, supply trends\n* Holder growth stats, top-holder leaderboard, and reward tier breakdowns\n\n\u00a0\n\n## **Goal 4 - Q2-Q3 ACP Integration (Autonomous Yield Onboarding) and x402 integration exploration**\n\n1\\) Identify valuable x402 use cases and roadmap for integration.\n\n2\\) $BTCV connects to the Agent Commerce Protocol (ACP) to make mining yield completely autonomous.\n\nHolding 100,000 $BTCV in any Ethereum wallet automatically activates mining rewards.\n\nAgents will be able to:\n\n\u2022\u00a0Guide new users into purchasing $BTCV\n\n\u2022\u00a0Detect when a wallet crosses the 100k threshold\n\n\u2022\u00a0Trigger yield eligibility automatically",
+  "additionalDetails": "Holding\u00a0**100,000 $BTCV**\u00a0and\u00a0**2,400 $BTCB**\u00a0activates our\u00a0**Dual-Asset Yield Engine**\n\nThe only way to yield\u00a0**$BTCB**\u00a0is to hold\u00a0**100,000 $BTCV**.\n\nThe only way to yield\u00a0**$BTCV**\u00a0is to hold\u00a0**2,400 $BTCB**.\n\nHold both to unlock max\u00a0**$cbBTC**\u00a0yield and let the protocol compound your position automatically.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019d8498-2d1a-7f26-929c-8cb0d40fe591",
+  "netVolume24h": 137.47,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-11-28T00:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xA8DCc8425e19A2Ab9eB08840e0b7dB1922095Dea",
+  "overview": "Every $BTCV trade, tax, and automated capital formation unlock channels funds directly into live $BTC miners. Every block mined produces real $BTC revenue that returns on-chain as buybacks, burns, and airdrops, paid to $BTCV. It isn\u2019t synthetic yield or clever accounting. It\u2019s Bitcoin, mined and paid to you.\n\nThe flywheel you can feel:\n\n* Trading fuels mining\n* Mining fuels yield\n* Yield fuels demand\n* Demand strengthens the floor via buyback & burn\n\nAs $BTCV expands, our $BTC Mining Collective scales with it, compounding real hashpower behind every token in circulation. Every epoch, Coinbase Wrapped Bitcoin ($cbBTC) and Bitcoin on Base ($BTCB) is airdropped to reward holders, while we buy $BTCV and burn it, reducing supply and hardening the price floor. All flows are transparent: public wallets, dashboards, reports, and verifiable on-chain proofs.\n\nThis is the Virtuals standard for Bitcoin yield. Transparent, deflationary, and community owned.\n\nEvery block mined deepens the floor, rewards the holders, and tightens the supply.\n\n$BTCV where Virtuals finally touches real hashpower.\n\n## **Partnership with Bitcoin on Base ($BTCB)**\n\n*Two ecosystems. One mining engine. Shared upside.*\n\n$BTCB pioneered real on-chain Bitcoin mining. $BTCV takes that foundation further by bringing the model to Virtuals. In partnership with the $BTCB team, we launched a dedicated mining pool exclusively for $BTCV holders. This integration unlocks what we call a Dual-Asset Yield Engine: a system where mining output generates value across two assets instead of one.\n\n## **Shared Mining Engine - Our Hashpower**\n\n$BTCV and $BTCB operate under the **same mining partnership** through the company Hashpower. Each token controls its own dedicated mining pool, independent from the other. Capital inflows, such as trading fees and ACF unlocks, expand the mining pool, generating real Bitcoin that is routed on-chain.\n\n**Not synthetic rewards - real Bitcoin from real miners.**\n\n## **Bitcoin Mining Yield Allocation**\n\n\\- 50% to the $BTCV ecosystem\n\n-\u00a025% to the $BTCB ecosystem\n\n-\u00a025% to the Operations Reserve - for reinvesting into additional mining power, capitalizing on strategic opportunities, and covering ongoing expenses.\n\n## **$BTCV Airdrop Reward Eligibility**\n\n**40% of mining revenue is allocated to $BTCV holders**\n\n**10% of mining revenue is used to buy back and burn $BTCV**\n\n### **Holding \u2265 100,000 $BTCV unlocks:**\n\n-\u00a030% of mining revenue in $cbBTC airdrops\n\n-\u00a010% of mining revenue in $BTCB airdrops\n\n### **Reward scaling:**\n\n\\- Rewards scale proportionally based on how much $BTCV you hold, up to 5,000,000 tokens (0.5% of total supply)\n\n-\u00a0Holding 5,000,000 $BTCV unlocks the full allocation and maximum exposure\n\n### **Airdrop dynamics:**\n\n-\u00a0Airdrops grow as the mining pool grows.\n\n-\u00a0No cap on total airdrop size - distribution ratios stay the same indefinitely.\n\n-\u00a0Airdrop size is directly tied to mining pool profitability.\n\n**Why 10% for $BTCB airdrops?** This allocation gives holders direct exposure to our partner token, Bitcoin on Base, and its long-term growth. After yielding or accumulating 2400 $BTCB, you will begin to also earn additional rewards!\n\n## $BTCB Airdrop Reward Eligibility\n\n**23.5% of mining revenue is allocated to $BTCB holders**\n\n**1.5% of mining revenue buys back and burns $BTCB**\n\n### **Holding \u2265 2,400 $BTCB unlocks:**\n\n-\u00a013.5% of mining revenue in $cbBTC airdrops\n\n-\u00a010% of mining revenue in $BTCV airdrops\n\n### **Reward scaling:**\n\n-\u00a0Rewards scale proportionally based on your $BTCB balance, from 2,400 up to 100,000 tokens (\\~0.6% of circulating supply).\n\n-\u00a0Holding 100,000 $BTCB unlocks the full allocation.\n\n**High conviction unlocks dual mining yield.**\n\nHolding 100,000 $BTCV and 2,400 $BTCB activates our Dual Asset Yield Engine. Airdrops increase your position in both $BTCV and $BTCB, buybacks and burns reduce supply for both tokens, and $cbBTC flows into your wallet from both mining pools.\n\n$BTCB \\= 2,400 - 100,000 tokens\u2003\n\n$BTCV \\= 100,000 - 5,000,000 tokens.\n\n## **Scarcity Mechanics**\n\n### **$BTCV**\n\n-\u00a0Fixed supply: 1,000,000,000\n\n-\u00a010% of the $BTCV mining pool is used to buy back and burn $BTCV\n\n### **$BTCB**\n\n-\u00a0Fixed supply: 21,000,000\n\n-\u00a0Approximately 5,000,000 burned, leaving \\~15.62M circulating\n\n\\- 10% of the $BTCB mining pool is used to buy back and burn $BTCB\n\n-\u00a01.5% of the $BTCV mining pool is used to buy back and burn $BTCB as part of our cross-ecosystem partnership\n\n## **Long-term treasury strategy**\n\n-\u00a0Our team operates with deep conviction in $BTCV\n\n-\u00a0Team tokens function as a treasury reserve, not short-term **compensation**\n\n-\u00a0Tokens are considered yield-bearing assets, backed by real mining hashpower\n\n-\u00a0We are building on a 5-10+ year horizon, with the goal of scaling a large Bitcoin mining operation designed to sustain $BTCV long into the future\n\n## $BTCV Flywheel\n\n1\\. **Buy/Sell volume generates a 1% trading fee**\n\n2.\u00a0**0.7% of that fee is routed into the mining pool**\n\n3.\u00a0Mining pool expands \u2192 increases hashpower \u2192 increases yield\n\n4.\u00a0Yield is produced in real Bitcoin mining revenue (converted to $USDT)\n\n5.\u00a0Revenue is used to **purchase $BTCV, $BTCB, and $cbBTC**\n\n6.\u00a0**$BTCV is burned** \u2192 supply decreases \u2192 scarcity increases\n\n7.\u00a0Airdrops in $BTCB and $cbBTC create more activity \u2192 **more trading volume \u2192 restart cycle**\n\nThe $BTCV flywheel works because mining revenue enters from outside the token economy and is used to buy back and burn $BTCV, making each token scarcer as activity increases. This creates a positive-sum loop, not a zero-sum transfer.\n\n## **Capital Inflows \u2192 Mining Power**\n\n-\u00a0Anti-sniper taxes, 0.7% trading fees, and ACF unlocks supply the engine.\n\n-\u00a090% goes directly to the BTC Mining Pool.\n\n-\u00a010% supports the operations wallet for audits, compliance, scaling, and more.\n\nExample: ACF unlock $300k raised \u2192 $270k miners / $30k operations.\n\n\u00a0\n\n## **Mining Power \u2192 Real Bitcoin Yield**\n\n-\u00a0\u00a0The collective produces BTC 24 hours a day.\n\n-\u00a0\u00a0Modeled yield \u2248 20% / year \u2192 $60k on a $300k pool.\n\nYield distributions may start as quarterly or monthly based on initial pool size. As the mining pool expands, distributions become more frequent - with a target cadence of weekly payouts.\n\n\u00a0\n\n#### The only way to yield $BTCB is to have 100,000 $BTCV.\n\n#### The only way to yield $BTCV is to have 2400 $BTCB.\n\n#### Hold both to yield $cbBTC.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 36568,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-11-21T20:42:12.029Z",
+    "updatedAt": "2025-11-21T21:41:03.445Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41481,
+     "creator": {
+      "id": 532947
+     }
+    },
+    "user": {
+     "id": 532947,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Official $BTCV Developer Wallet",
+     "avatar": {
+      "id": 55731,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_Cj0q_Hc0e_7ca8866d65.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36570,
+    "isAccepted": true,
+    "title": "Cofounder",
+    "createdAt": "2025-11-21T21:41:03.409Z",
+    "updatedAt": "2025-11-21T23:06:04.944Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41481,
+     "creator": {
+      "id": 532947
+     }
+    },
+    "user": {
+     "id": 524667,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/GarrettBabij"
+      }
+     },
+     "bio": "Bunkport Capital | Founder & CIO\r\nEquity Trader | Crypto Contributor | Venture Investor",
+     "avatar": {
+      "id": 55704,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2025_04_30_08_24_31_7a4ed16046.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36571,
+    "isAccepted": true,
+    "title": "Cofounder",
+    "createdAt": "2025-11-21T21:41:03.466Z",
+    "updatedAt": "2025-11-21T23:05:30.688Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41481,
+     "creator": {
+      "id": 532947
+     }
+    },
+    "user": {
+     "id": 532952,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/JoeDandan"
+      }
+     },
+     "bio": "Senior Software Engineer w/ 10 YOE ranging from Capital One, Accenture, Milwaukee Tool, and more. Love trading, Bitcoin, and Crypto. $BTCB $BTCV\r\n",
+     "avatar": {
+      "id": 55732,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/IMG_2429_e82159e7df.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 12847,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-11-28T00:00:00.000Z",
+    "project": {
+     "id": 198,
+     "unlockerAddress": "0xC57609c9B8f0e4702dCfd1a8803E0D3ccd8a506B",
+     "futureTokenAddress": "0xa8871fbE731D6eA74ff4EbC8e6fE660c99d99b98",
+     "trackerTokenAddress": "0xD568796A9788D0a46f9e8F2e83055804Ab6a9e93",
+     "tokenAddress": "0x89C202e98F41CDEB7b397E35a0882315D2fFC8De",
+     "createdAt": "2025-11-28T00:01:34.897Z",
+     "updatedAt": "2025-11-28T13:38:02.995Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20672,
+      "recipientAddress": "0xa7c87D700D145E5E16a87beD9d6e51e08D6efE96",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-11-21T20:42:12.369Z",
+      "updatedAt": "2025-11-28T00:01:54.409Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20587,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-11-28T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-21T20:42:12.346Z",
+      "updatedAt": "2025-11-21T23:03:20.531Z"
+     }
+    ]
+   },
+   {
+    "id": 12850,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 60000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-12-28T00:00:00.000Z",
+    "project": {
+     "id": 198,
+     "unlockerAddress": "0xC57609c9B8f0e4702dCfd1a8803E0D3ccd8a506B",
+     "futureTokenAddress": "0xa8871fbE731D6eA74ff4EbC8e6fE660c99d99b98",
+     "trackerTokenAddress": "0xD568796A9788D0a46f9e8F2e83055804Ab6a9e93",
+     "tokenAddress": "0x89C202e98F41CDEB7b397E35a0882315D2fFC8De",
+     "createdAt": "2025-11-28T00:01:34.897Z",
+     "updatedAt": "2025-11-28T13:38:02.995Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20676,
+      "recipientAddress": "0xa7c87D700D145E5E16a87beD9d6e51e08D6efE96",
+      "amount": 60000000,
+      "actualId": "1",
+      "createdAt": "2025-11-21T22:44:53.575Z",
+      "updatedAt": "2025-11-28T00:01:54.420Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20591,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-12-28T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-21T22:44:53.307Z",
+      "updatedAt": "2025-11-21T22:44:53.307Z"
+     }
+    ]
+   },
+   {
+    "id": 12851,
+    "name": "$BTCB Community Airdrop",
+    "description": "Airdrop to the Bitcoin On Base Community as a testament to our Bitcoin Mining partnership.",
+    "isLocked": true,
+    "amount": 140000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-28T12:00:00.000Z",
+    "project": {
+     "id": 198,
+     "unlockerAddress": "0xC57609c9B8f0e4702dCfd1a8803E0D3ccd8a506B",
+     "futureTokenAddress": "0xa8871fbE731D6eA74ff4EbC8e6fE660c99d99b98",
+     "trackerTokenAddress": "0xD568796A9788D0a46f9e8F2e83055804Ab6a9e93",
+     "tokenAddress": "0x89C202e98F41CDEB7b397E35a0882315D2fFC8De",
+     "createdAt": "2025-11-28T00:01:34.897Z",
+     "updatedAt": "2025-11-28T13:38:02.995Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20677,
+      "recipientAddress": "0xa7c87D700D145E5E16a87beD9d6e51e08D6efE96",
+      "amount": 140000000,
+      "actualId": "2",
+      "createdAt": "2025-11-21T22:44:53.666Z",
+      "updatedAt": "2025-11-28T00:01:54.441Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20592,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-28T12:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-21T22:44:53.615Z",
+      "updatedAt": "2025-11-21T22:44:53.615Z"
+     }
+    ]
+   },
+   {
+    "id": 12958,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 33540965,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-02-28T00:00:00.000Z",
+    "project": {
+     "id": 198,
+     "unlockerAddress": "0xC57609c9B8f0e4702dCfd1a8803E0D3ccd8a506B",
+     "futureTokenAddress": "0xa8871fbE731D6eA74ff4EbC8e6fE660c99d99b98",
+     "trackerTokenAddress": "0xD568796A9788D0a46f9e8F2e83055804Ab6a9e93",
+     "tokenAddress": "0x89C202e98F41CDEB7b397E35a0882315D2fFC8De",
+     "createdAt": "2025-11-28T00:01:34.897Z",
+     "updatedAt": "2025-11-28T13:38:02.995Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20894,
+      "recipientAddress": "0xa7c87D700D145E5E16a87beD9d6e51e08D6efE96",
+      "amount": 33540965,
+      "actualId": "3",
+      "createdAt": "2025-11-28T13:38:02.966Z",
+      "updatedAt": "2025-11-28T13:38:23.651Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20817,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-02-28T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-28T13:38:02.942Z",
+      "updatedAt": "2025-11-28T13:38:02.942Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "200000000000000000000000000",
+  "initialPurchase": "11313131313131313131314",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "532881533488823",
+  "priceChangePercent24h": 2.78,
+  "liquidityUsd": 60535.95,
+  "volume24h": 16.9,
+  "holderCount": 5717,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 394903.14190960384,
+  "fdvInVirtual": 544532.8529166839,
+  "top10HolderPercentage": 73.59,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.28,
+  "volume5m": 0,
+  "volume1h": 0.1,
+  "volume6h": 11.41,
+  "virtualsPoolVol24h": 16.9,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0.1,
+  "virtualsPoolVol6h": 11.41,
+  "circulatingSupply": 741071170.78,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:23.210414+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/41481"
+}

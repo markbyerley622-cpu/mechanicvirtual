@@ -1,0 +1,623 @@
+{
+ "data": {
+  "id": 71389,
+  "uid": "2f6d8c39-d375-4481-bd57-d97cc8382529",
+  "createdAt": "2026-04-08T11:52:31.564Z",
+  "walletAddress": "0xCdBD17a1220fa91bE15327a42011a06ffAca6440",
+  "name": "Shadow Combat League",
+  "description": "SCL is a professional sports entertainment league featuring humanoid robotics combat.\n\nThe league is designed as a flexible competitive platform, allowing formats, environments, and participation models to evolve over time while preserving a consistent core experience: structured competition, clear outcomes, and compelling spectacle.\n\nEach match features:\n\n* Two humanoid robots competing in a purpose-built arena designed specifically for robotic combat and unconstrained by human safety limitations\n* Two human fighters controlling the robots remotely in real time, translating timing, strategy, and intent into physical engagement\n* A standardized ruleset designed for excitement, fairness, and entertainment\n\nSCL is designed to be:\n\n* Easy to follow for spectators\n* Cinematic to watch\n* Scalable across regions and formats\n* Adaptable as technology and presentation evolve\n*\n\n> It is not a one-off spectacle.\n\n> It is a league built to grow.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x59fE19bbedcf4e678bC52E3c35cC5bAECC1377d8",
+  "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+  "virtualId": "1205",
+  "status": "AVAILABLE",
+  "symbol": "SCL",
+  "lpAddress": "0x91aF839CE3F8DE82d9379cD4EA5f6955D5A86751",
+  "veTokenAddress": "0x6214a1C4a996530bd54DA2D833BDFf4bf14124FA",
+  "totalValueLocked": "99169",
+  "preToken": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+  "preTokenPair": "0x1C40Abd72d7c5244E5de4EEaC06c0a557CA0bbE5",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/shadowcleague/status/2027404975660490827",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2027400180568621056/vid/avc1/1920x1080/gdLOhvcqdn-gK7xT.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2027400180568621056/img/7j9ycNipYn17JLGV.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/shadowcleague",
+    "WEBSITE": "https://www.shadowcombatleague.com"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "shadowcleague"
+   }
+  },
+  "tbaAddress": "0x35F57A8279E3c08e9F93D77C2606a9E80FE84Cdb",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-04-09T14:51:31.702Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "1. Governance voting for next league destination, fight modalities etc\n2. Accessing remote competition formats\n3. Accessing league-owned robots, including reservation and rental\n4. Paying for official data, telemetry, and oracle services\n5. Settlement and collateral within prediction, betting, and participation ecosystems\n6. Fractionalized ownership of league/regional franchise\n7. Minigame\n8. Exclusive content for token holders\n9. Exclusive merch\n10. Fight cards, robot profiles, fighter profiles, fight stats\n11. OnlyFans fighters we can have exclusive to",
+  "showFounderVideo": false,
+  "roadmap": "## **Roadmap**\n\n**Phase I \u2014 Foundation**\n\nRulesets, robot standards, arena concepts, pilot competitions\n\n**Phase II \u2014 Launch**\n\nCore series live, initial public events, initial token utility\n\n**Phase III \u2014 Expansion**\n\nBroadcast distribution, regional leagues, remote competition scaled\n\n**Phase IV \u2014 Maturity**\n\nGlobal championships and full ecosystem integration",
+  "additionalDetails": "## **Fan Experience & Broadcast**\n\nSCL is designed so clarity comes before complexity.\n\nSpectators should immediately understand what is happening, who has the advantage, and why outcomes occur. The sport is built to be intuitive, even for first-time viewers.\n\nKey elements include:\n\n* Clear robot movement and visible damage indicators\n* Arena and spatial awareness\n* Data-driven replays and analysis\n* Fighter backstories and rivalries built over time through performance and results\n\nUnderstanding leads to enjoyment.\n\nEnjoyment leads to fandom.\n\n**Evolving Fan Participation**\n\nOver time, fans may choose to engage more deeply by:\n\n* Supporting Shadow Operators directly\n* Participating in prediction or fantasy-style experiences\n* Engaging with digital collectibles and rewards\n* Voting on non-critical aspects such as exhibitions, arena selections, or special challenges\n\nParticipation is optional.\n\nUnderstanding comes first.\n\n***\n\n## **Revenue Model**\n\nSCL operates as a scalable sports entertainment business.\n\nRevenue streams include:\n\n* Media and broadcast rights\n* Sponsorships and brand integrations\n* Live events and ticketing\n* Merchandise and licensing\n* Robot leasing and participation fees\n* Arena design and customization\n* Data, oracle, and infrastructure services\n* Digital participation and premium experiences\n\nRevenue is reinvested into competition, infrastructure, and expansion.\n\n***\n\n## **Vision**\n\nSCL aims to become the world\u2019s leading humanoid robot combat league and a new pillar of global sports entertainment.\n\nSCL is a platform where human skill meets machine power, expressed through structured competition, evolving arenas, and repeatable formats.\n\nBeyond entertainment, the league creates a continuous training and validation loop. Real-world competition generates verified outcomes, telemetry, and performance data that feed back into robotics development, control systems, and competitive standards.\n\nThrough its official data and oracle layer, SCL becomes the source of truth for robotic combat outcomes, enabling prediction ecosystems, remote participation, and the advancement of humanoid robotics under real conditions.\n\n> SCL is built to define a category.\n\n> Not follow one.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -497.45,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-04-09T13:13:14.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x4c2e2Bea22c61e2ed4F0FD839F9acafBA8E1bD07",
+  "overview": "SCL competitions are built around real-time teleoperation.\n\nHumanoid robots are controlled directly by human fighters during matches. Movements, strikes, positioning, and defensive actions are executed in real time, with no pre-programmed sequences or autonomous decision-making.\n\nFighters are the operational core of the league.\n\nThey are not programmers pressing buttons.\n\nThey are athletes trained to:\n\n* Control complex machines under pressure\n* Manage timing, positioning, and aggression\n* Adapt as systems degrade or fail\n* Make split-second decisions that determine victory or defeat\n\nTeleoperation ensures competition remains intentional, reactive, and skill-driven. Timing matters. Positioning matters. Mistakes are visible and immediate.\n\nThe robot is the body in the arena.\n\nTeleoperation is the link that makes competition real.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 66629,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-04-08T11:19:48.903Z",
+    "updatedAt": "2026-04-08T11:19:48.903Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 71389,
+     "creator": {
+      "id": 569049
+     }
+    },
+    "user": {
+     "id": 569049,
+     "socials": {
+      "VERIFIED_LINKS": {},
+      "VERIFIED_USERNAMES": {}
+     },
+     "bio": "",
+     "avatar": {
+      "id": 60655,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Dana_Yellow_05e2443f34.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 20009,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-04-08T11:20:09.011Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28366,
+      "recipientAddress": "0xCdBD17a1220fa91bE15327a42011a06ffAca6440",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-04-08T11:20:09.129Z",
+      "updatedAt": "2026-04-09T13:14:55.690Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28333,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-04-08T11:20:09.011Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-08T11:20:09.105Z",
+      "updatedAt": "2026-04-08T11:20:09.105Z"
+     }
+    ]
+   },
+   {
+    "id": 20028,
+    "name": "Pre-seed Investors",
+    "description": "Early strategic backers providing initial capital and support during the project\u2019s formation stage. Tokens are distributed directly to pre-seed investors as part of their investment allocation with further vesting periods",
+    "isLocked": true,
+    "amount": 10000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-07-09T13:13:00.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28392,
+      "recipientAddress": "0x489e8b527ba054314d23dd8191fedf5beff56cc5",
+      "amount": 10000000,
+      "actualId": "1",
+      "createdAt": "2026-04-08T11:44:40.855Z",
+      "updatedAt": "2026-04-09T13:14:55.702Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28362,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-07-09T13:13:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-08T11:44:40.820Z",
+      "updatedAt": "2026-04-08T11:44:40.820Z"
+     }
+    ]
+   },
+   {
+    "id": 20029,
+    "name": "Advisors",
+    "description": "Reserved for strategic partners and advisors contributing industry expertise, network access, and guidance. Tokens are distributed to advisors as compensation for their ongoing advisory roles and contributions with further vesting periods.",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-07-09T13:13:00.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28394,
+      "recipientAddress": "0xefff054f007ef26175725204a826b221c3b62642",
+      "amount": 30000000,
+      "actualId": "2",
+      "createdAt": "2026-04-08T11:45:28.136Z",
+      "updatedAt": "2026-04-09T13:14:55.712Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28364,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-07-09T13:13:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-08T11:45:28.097Z",
+      "updatedAt": "2026-04-08T11:45:28.097Z"
+     }
+    ]
+   },
+   {
+    "id": 20030,
+    "name": "Ecosystem Growth",
+    "description": "Funds ecosystem expansion including partnerships, integrations, developer incentives, and community rewards. Tokens are allocated to grants, user incentives, liquidity mining programs, partnerships, and developer funding.",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     7858800,
+     7858801
+    ],
+    "linearEndTimestampRelative": 98578801,
+    "linearBips": [
+     1000,
+     0,
+     250,
+     8750
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     35
+    ],
+    "startsAt": "2026-04-09T14:13:00.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28397,
+      "recipientAddress": "0x024c24e02a850b1cfc95a1fd46a4572bc9247e3b",
+      "amount": 250000000,
+      "actualId": "3",
+      "createdAt": "2026-04-08T11:47:36.338Z",
+      "updatedAt": "2026-04-09T13:14:55.720Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28368,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-04-09T14:13:00.000Z",
+      "bips": 1000,
+      "durationUnit": null,
+      "createdAt": "2026-04-08T11:47:36.257Z",
+      "updatedAt": "2026-04-08T11:47:36.257Z"
+     },
+     {
+      "id": 28369,
+      "type": "LINEAR",
+      "duration": 36,
+      "startsAt": "2026-07-09T13:13:00.000Z",
+      "bips": 9000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-08T11:47:36.305Z",
+      "updatedAt": "2026-04-08T11:47:36.305Z"
+     }
+    ]
+   },
+   {
+    "id": 20031,
+    "name": "Marketing",
+    "description": "Supports user acquisition, brand building, campaigns, and strategic growth initiatives. Tokens are allocated to campaign rewards, KOLs, community incentives, airdrops, and promotional partnerships.",
+    "isLocked": true,
+    "amount": 70000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     7858800,
+     7858801
+    ],
+    "linearEndTimestampRelative": 98578801,
+    "linearBips": [
+     1000,
+     0,
+     250,
+     8750
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     35
+    ],
+    "startsAt": "2026-04-09T14:13:00.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28399,
+      "recipientAddress": "0x24bbd1959ab04f8035195f48e70d13184a4eeba1",
+      "amount": 70000000,
+      "actualId": "4",
+      "createdAt": "2026-04-08T11:49:11.764Z",
+      "updatedAt": "2026-04-09T13:14:55.727Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28371,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-04-09T14:13:00.000Z",
+      "bips": 1000,
+      "durationUnit": null,
+      "createdAt": "2026-04-08T11:49:11.698Z",
+      "updatedAt": "2026-04-08T11:49:11.698Z"
+     },
+     {
+      "id": 28372,
+      "type": "LINEAR",
+      "duration": 36,
+      "startsAt": "2026-07-09T13:13:00.000Z",
+      "bips": 9000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-08T11:49:11.728Z",
+      "updatedAt": "2026-04-08T11:49:11.728Z"
+     }
+    ]
+   },
+   {
+    "id": 20032,
+    "name": "Market-Making Liquidity",
+    "description": "Allocated for centralized exchange listings and professional market-making to maintain tight spreads and healthy order books. Tokens are provided to market makers to place bid and ask orders and supply liquidity across trading venues.",
+    "isLocked": true,
+    "amount": 45000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-04-09T14:13:00.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28401,
+      "recipientAddress": "0xd1d94e8065c2325a20a1e28222650d2743d2509e",
+      "amount": 45000000,
+      "actualId": "5",
+      "createdAt": "2026-04-08T11:50:12.889Z",
+      "updatedAt": "2026-04-09T13:14:55.735Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28374,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-04-09T14:13:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-04-08T11:50:12.825Z",
+      "updatedAt": "2026-04-08T11:50:12.825Z"
+     }
+    ]
+   },
+   {
+    "id": 20033,
+    "name": "Ecosystem Operation",
+    "description": "Supports ecosystem expansion through onboarding fighters, strategic partners, expand robotic infrastructure, and fund operational components required to grow network activity.",
+    "isLocked": true,
+    "amount": 71700000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     7858800,
+     7858801
+    ],
+    "linearEndTimestampRelative": 98578801,
+    "linearBips": [
+     1000,
+     0,
+     250,
+     8750
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     35
+    ],
+    "startsAt": "2026-04-09T14:13:00.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28402,
+      "recipientAddress": "0x86aafb51e0d5def85df496b943b927dfc9b7f2b3",
+      "amount": 71700000,
+      "actualId": "6",
+      "createdAt": "2026-04-08T11:51:24.277Z",
+      "updatedAt": "2026-04-09T13:14:55.743Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28375,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-04-09T14:13:00.000Z",
+      "bips": 1000,
+      "durationUnit": null,
+      "createdAt": "2026-04-08T11:51:24.209Z",
+      "updatedAt": "2026-04-08T11:51:24.209Z"
+     },
+     {
+      "id": 28376,
+      "type": "LINEAR",
+      "duration": 36,
+      "startsAt": "2026-07-09T13:13:00.000Z",
+      "bips": 9000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-08T11:51:24.248Z",
+      "updatedAt": "2026-04-08T11:51:24.248Z"
+     }
+    ]
+   },
+   {
+    "id": 20208,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 1708827,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-07-10T13:13:14.000Z",
+    "project": {
+     "id": 1283,
+     "unlockerAddress": "0xe3823D106b43368D43ad448506311Cc0c569D69a",
+     "futureTokenAddress": "0xBA24bEcaf7dDE93d518c3db2Ad74A446Eb49998A",
+     "trackerTokenAddress": "0x9575A7AD36978eFcE3f959526CBC4de83a04Ae43",
+     "tokenAddress": "0xeFC6fd02b39142FFc4A42D1078157f609bE0A5B8",
+     "createdAt": "2026-04-09T13:14:43.909Z",
+     "updatedAt": "2026-04-10T02:51:17.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28586,
+      "recipientAddress": "0xCdBD17a1220fa91bE15327a42011a06ffAca6440",
+      "amount": 1708827,
+      "actualId": "7",
+      "createdAt": "2026-04-10T02:51:17.042Z",
+      "updatedAt": "2026-04-10T02:51:29.434Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28563,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-07-10T13:13:14.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-10T02:51:17.009Z",
+      "updatedAt": "2026-04-10T02:51:17.009Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 2,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": null
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "476700000000000000000000000",
+  "initialPurchase": "130196000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "2225310564402143",
+  "priceChangePercent24h": 2.46,
+  "liquidityUsd": 94368.42,
+  "volume24h": 60.85,
+  "holderCount": 733,
+  "devHoldingPercentage": 0.62,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 849185.678945414,
+  "fdvInVirtual": 2255406.844642857,
+  "top10HolderPercentage": 99.09,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 60.85,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 381603220.93,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:54.795106+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/71389"
+}

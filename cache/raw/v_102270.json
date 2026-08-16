@@ -1,0 +1,198 @@
+{
+ "data": {
+  "id": 102270,
+  "uid": "11c0ae91-63a7-4294-85ee-e2cba0bb604b",
+  "createdAt": "2026-07-11T16:33:25.383Z",
+  "walletAddress": "0x903F9c874dB33E04D40eD9664AeABEe44AA8dd65",
+  "name": "Capyhood",
+  "description": "## Welcome to Capyhood\n\nCapyhood is a next-generation **Perpetual Decentralized Exchange (Perp DEX)** built for the Robinhood Chain ecosystem.\n\nDesigned to provide fast, simple, and efficient perpetual trading experience, Capyhood enables users to trade crypto derivatives with deep liquidity, competitive execution, and a seamless decentralized experience.\n\nCapyhood combines the power of decentralized finance with a user-friendly trading interface, making perpetual markets more accessible for everyone.\n\n**Trade smarter. Move faster. Welcome to the hood.**",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "CAPY",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": "16",
+  "preToken": "0x8819Ad255ADd7CD07d0898A90e34D7Dd2B2962eE",
+  "preTokenPair": "0x8bc8Dcd9EA277793F7B75c88749eaC13d4feCB1A",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "WEBSITE": "https://capyhood.xyz/"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-11T16:33:18.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x903F9c874dB33E04D40eD9664AeABEe44AA8dd65",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 97581,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-11T13:42:19.288Z",
+    "updatedAt": "2026-07-11T13:42:19.288Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 102270,
+     "creator": {
+      "id": 610615
+     }
+    },
+    "user": {
+     "id": 610615,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/Capyhood",
+       "TWITTER": "https://x.com/capy_hood"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "Capyhood",
+       "TWITTER": "capy_hood"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 112315,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/V_Vu3_x_KF_400x400_b7e592a08c.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 33994,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 1683982,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-12T16:33:18.000Z",
+    "project": {
+     "id": 3928,
+     "unlockerAddress": "0x40B7736e35A7423CEFCF6E28A7AD7A838DAA3c6b",
+     "futureTokenAddress": "0x52307fE8712CCF635Dc2149E7b8F6aB51996Bba9",
+     "trackerTokenAddress": "0x1b531359B02cba48a6947d0AF607deDCEe164eac",
+     "tokenAddress": "0x8819Ad255ADd7CD07d0898A90e34D7Dd2B2962eE",
+     "createdAt": "2026-07-12T04:34:32.897Z",
+     "updatedAt": "2026-07-12T04:34:32.897Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41476,
+      "recipientAddress": "0x903F9c874dB33E04D40eD9664AeABEe44AA8dd65",
+      "amount": 1683982,
+      "actualId": "0",
+      "createdAt": "2026-07-12T04:34:18.639Z",
+      "updatedAt": "2026-07-12T04:34:48.841Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42731,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-12T16:33:18.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-12T04:34:18.603Z",
+      "updatedAt": "2026-07-12T04:34:18.603Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "twitter",
+   "feeDelegatedRecipient": "capy_hood",
+   "feeDelegationVaultAddress": "0xFF0D8cfC8ca11e529F39c4ee7Ae22CB780239762",
+   "feeDelegationClaimed": true,
+   "feeDelegatedRecipientId": "2075658233037914112"
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 57
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8528700181290",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9592.25,
+  "volume24h": 0,
+  "holderCount": 4,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8514.33800370131,
+  "fdvInVirtual": 8528.70018129,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 998316018,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:23.141401+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/102270"
+}

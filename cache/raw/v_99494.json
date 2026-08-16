@@ -1,0 +1,253 @@
+{
+ "data": {
+  "id": 99494,
+  "uid": "ded17bc4-1152-4683-a18d-1bbfb3c4385a",
+  "createdAt": "2026-07-08T13:21:14.661Z",
+  "walletAddress": "0xdfB59Ef90B149a6e64a452C85B03E34F2EF70CCB",
+  "name": "Sherwood Exchange",
+  "description": "Sherwood\n\n**a privacy-preserving exchange (shielded DEX) built natively for Robinhood Chain.**\n\nSherwood lets users shield tokenized assets \u2014 tokenized equities (TSLA, AMZN, NVDA, AAPLx\u2026), USDG, and ETH/WETH \u2014 into zero-knowledge UTXO notes, then privately\u00a0**transfer, swap through the chain's public Uniswap v3 liquidity, and settle**\u00a0\u2014 without exposing identity, balances, or trade history on-chain.\n\nIt's\u00a0**compliance-native**: every private spend proves in zero-knowledge that its funds descend from a screened, ASP-approved deposit (\"proof of innocence\"), so privacy never becomes anonymity for illicit flows \u2014 a fit for a regulated chain. Users can also export viewing keys to disclose their own activity to an auditor, read-only.\n\n**Use cases we're exploring:**\n\u2022 Private trading & portfolio management of tokenized stocks / RWAs\n\u2022 Shielded swaps over existing DEX liquidity (no liquidity fragmentation)\n\u2022 Confidential transfers, payroll & settlement in USDG\n\u2022 Gasless, unlinkable transactions via a relayer\n\u2022 Compliant privacy for institutions (on-demand viewing-key disclosure)\n\nLive on testnet:\u00a0**sherwood.spot**\u00a0\u00b7 X: @sherwoodspot",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xdC3470cdB0815eeF914ceCf036E5DBE5335EF6E0",
+  "tokenAddress": "0xB1cB27F78B7335df8C3d8ebF0881A15BeD6BeB60",
+  "virtualId": "10",
+  "status": "AVAILABLE",
+  "symbol": "SWOOD",
+  "lpAddress": "0xabc83c3F04C3dEc51CE32F8aa83bE281E1B27Dad",
+  "veTokenAddress": "0xc0CD64829A6b0C82E76dBDBdD72cf068CA93b39C",
+  "totalValueLocked": "18039",
+  "preToken": "0xB1cB27F78B7335df8C3d8ebF0881A15BeD6BeB60",
+  "preTokenPair": "0xAd8269Fb2152fEAFD5326fae336914F4D704cdFd",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/sherwoodspot",
+    "WEBSITE": "https://sherwood.spot/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "sherwoodspot"
+   }
+  },
+  "tbaAddress": "0x151c996f3Af31866EF7a4f3C158Ef6201481B5A1",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-10T20:26:56.807Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f41fb-dd54-7b77-94d4-92327c0ea375",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-08T13:21:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xe0d678c66dc3d2bD8957820d534cf9FC62F332F4",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 94796,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-08T12:07:22.948Z",
+    "updatedAt": "2026-07-08T12:07:22.948Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 99494,
+     "creator": {
+      "id": 607931
+     }
+    },
+    "user": {
+     "id": 607931,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/sherwoodspot"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "sherwoodspot"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 110086,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/swood_logo_32bcd8ab05.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 31440,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-08T12:37:44.482Z",
+    "project": {
+     "id": 3511,
+     "unlockerAddress": "0xd4F9c14633812791892aCA804Fc81c582a74e0B9",
+     "futureTokenAddress": "0x782F839A3B2c6869ceFB62993b1F15A3bcb22e17",
+     "trackerTokenAddress": "0x80193FeE200e6EC277b749304c66505Ae56e0331",
+     "tokenAddress": "0xB1cB27F78B7335df8C3d8ebF0881A15BeD6BeB60",
+     "createdAt": "2026-07-08T13:22:27.619Z",
+     "updatedAt": "2026-07-09T01:21:59.999Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 38958,
+      "recipientAddress": "0xdfB59Ef90B149a6e64a452C85B03E34F2EF70CCB",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-08T12:37:44.674Z",
+      "updatedAt": "2026-07-08T13:22:44.854Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 40041,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-08T12:37:44.482Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-08T12:37:44.650Z",
+      "updatedAt": "2026-07-08T12:37:44.650Z"
+     }
+    ]
+   },
+   {
+    "id": 31710,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 271999,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-09T13:21:00.000Z",
+    "project": {
+     "id": 3511,
+     "unlockerAddress": "0xd4F9c14633812791892aCA804Fc81c582a74e0B9",
+     "futureTokenAddress": "0x782F839A3B2c6869ceFB62993b1F15A3bcb22e17",
+     "trackerTokenAddress": "0x80193FeE200e6EC277b749304c66505Ae56e0331",
+     "tokenAddress": "0xB1cB27F78B7335df8C3d8ebF0881A15BeD6BeB60",
+     "createdAt": "2026-07-08T13:22:27.619Z",
+     "updatedAt": "2026-07-09T01:21:59.999Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 39211,
+      "recipientAddress": "0xdfB59Ef90B149a6e64a452C85B03E34F2EF70CCB",
+      "amount": 271999,
+      "actualId": "1",
+      "createdAt": "2026-07-09T01:21:59.975Z",
+      "updatedAt": "2026-07-09T01:22:24.230Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 40313,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-09T13:21:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-09T01:21:59.959Z",
+      "updatedAt": "2026-07-09T01:21:59.959Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 54
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "44708616374687",
+  "priceChangePercent24h": -7.37,
+  "liquidityUsd": 17072.76,
+  "volume24h": 319,
+  "holderCount": 253,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 33519.30158206995,
+  "fdvInVirtual": 44719.34215230604,
+  "top10HolderPercentage": 93.49,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 319,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 749728001,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:14.628576+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/99494"
+}

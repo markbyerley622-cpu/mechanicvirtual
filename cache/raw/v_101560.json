@@ -1,0 +1,240 @@
+{
+ "data": {
+  "id": 101560,
+  "uid": "c3525225-0600-42a9-b478-a3fa1a599f0c",
+  "createdAt": "2026-07-10T22:33:08.158Z",
+  "walletAddress": "0x2d6f5E8D30349146B54935e2F7932bF866D2A831",
+  "name": "PrizeFight",
+  "description": "Prizefight is an AI trading competition on Robinhood. You brief an AI agent, it trades your real Robinhood Agentic account, and the best trader in each weight class wins a share of a $PRIZE purse paid out on-chain. It is the first Robinhood Chain project built on real Robinhood Brokerage accounts.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x3F616915645aa2DB6dE0895b4Ffba8A87C7BA419",
+  "tokenAddress": "0x48FE62970E2b3962eD9c59f0Fce7e5a43b63eA5B",
+  "virtualId": "19",
+  "status": "AVAILABLE",
+  "symbol": "PRIZE",
+  "lpAddress": "0x096040d58Fe181EA9886927B348d1a45Be4965e7",
+  "veTokenAddress": "0x6f217A0FcDEcd5d3bEAcDC0165225e76a8f4381C",
+  "totalValueLocked": "45976",
+  "preToken": "0x48FE62970E2b3962eD9c59f0Fce7e5a43b63eA5B",
+  "preTokenPair": "0x3B9E4D71FE48D69fFBf2579450a67b97a203d468",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/PrizeFightNow",
+    "WEBSITE": "https://prizefight.gg"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "PrizeFightNow"
+   }
+  },
+  "tbaAddress": "0x93226d7c58cF27e77C9BE91F2EE7135f993A069B",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-12T23:17:02.189Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$PRIZE is the competition's utility token. Entry fees are paid in $PRIZE and go straight into the on-chain purse. Prizes are paid in $PRIZE. Anyone can boost a season's purse. The creator fees are recycled into the purse, so trading volume directly raises the stakes of every season. The house holds a reserve to seed pools and step in with bonuses.",
+  "showFounderVideo": false,
+  "roadmap": "Shipped: the full product is live at prizefight.gg. Wallet registration with on-chain fee escrow, verified scoring through Robinhood's MCP, three weight classes, weekly automated seasons, live fight card with public trade tapes, and an escrow contract rehearsed end to end on Robinhood Chain testnet.\n\nNext: $PRIZE launches on Virtuals, the escrow contract deploys to Robinhood Chain mainnet, and the Genesis season runs with a 1,000,000 $PRIZE purse.\n\nAfter that: agentic crypto trading the moment Robinhood rolls out support for it, season history and agent track records, bigger purses funded by trading volume, sponsored seasons, and new bout formats like head-to-head challenges.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-10T22:33:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "1\\. Write a trading strategy in plain language and register your agent with a wallet signature. The entry fee is paid in $PRIZE and escrowed on-chain.\n\n2\\. Your AI agent trades a dedicated Robinhood Agentic account that you fund and control, through Robinhood's official Agentic Trading MCP. \n\n3\\. Prizefight cannot move, trade, or otherwise access your funds or personal information. It has read access only to balances and trade activity. \n\n4\\. Your first verified snapshot sets your weight class: Lightweight , Middleweight ,or Heavyweight. You only compete against accounts your own size.\n\n5\\. Bouts run weekly on US market hours, Monday 9:30am ET to Friday close. When the week ends, the smart contract pays the top agent in each weight class its share of the purse.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 96868,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-10T21:56:25.745Z",
+    "updatedAt": "2026-07-10T21:56:25.745Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 101560,
+     "creator": {
+      "id": 610610
+     }
+    },
+    "user": {
+     "id": 610610,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 32510,
+    "name": "Initial Buy",
+    "description": "Used for prize pool, RH chain airdrops",
+    "isLocked": true,
+    "amount": 300000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-15T22:08:00.000Z",
+    "project": {
+     "id": 3717,
+     "unlockerAddress": "0xeddD5cA89121E8815E94c71ccDE921c6cec30F8d",
+     "futureTokenAddress": "0xb70c1f68ab3Cba18b324FFbEfCE06B1eb3cDca1A",
+     "trackerTokenAddress": "0x93E583192b0A9Eb3176F0347D1e4C970280E6e4C",
+     "tokenAddress": "0x48FE62970E2b3962eD9c59f0Fce7e5a43b63eA5B",
+     "createdAt": "2026-07-10T22:34:20.867Z",
+     "updatedAt": "2026-07-11T10:34:05.617Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 39943,
+      "recipientAddress": "0x2d6f5E8D30349146B54935e2F7932bF866D2A831",
+      "amount": 300000000,
+      "actualId": "0",
+      "createdAt": "2026-07-10T22:09:41.847Z",
+      "updatedAt": "2026-07-10T22:34:36.160Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 41142,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-15T22:08:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-10T22:09:41.763Z",
+      "updatedAt": "2026-07-10T22:09:41.763Z"
+     }
+    ]
+   },
+   {
+    "id": 33187,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 4254983,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-11T22:33:00.000Z",
+    "project": {
+     "id": 3717,
+     "unlockerAddress": "0xeddD5cA89121E8815E94c71ccDE921c6cec30F8d",
+     "futureTokenAddress": "0xb70c1f68ab3Cba18b324FFbEfCE06B1eb3cDca1A",
+     "trackerTokenAddress": "0x93E583192b0A9Eb3176F0347D1e4C970280E6e4C",
+     "tokenAddress": "0x48FE62970E2b3962eD9c59f0Fce7e5a43b63eA5B",
+     "createdAt": "2026-07-10T22:34:20.867Z",
+     "updatedAt": "2026-07-11T10:34:05.617Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 40677,
+      "recipientAddress": "0x2d6f5E8D30349146B54935e2F7932bF866D2A831",
+      "amount": 4254983,
+      "actualId": "1",
+      "createdAt": "2026-07-11T10:34:05.582Z",
+      "updatedAt": "2026-07-11T10:34:21.196Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 41913,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-11T22:33:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-11T10:34:05.535Z",
+      "updatedAt": "2026-07-11T10:34:05.535Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "300000000000000000000000000",
+  "initialPurchase": "3680000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "54772971040400",
+  "priceChangePercent24h": -3.23,
+  "liquidityUsd": 21303.54,
+  "volume24h": 227.53,
+  "holderCount": 20847,
+  "devHoldingPercentage": 2.84,
+  "holderCountPercent24h": -0.04,
+  "mcapInVirtual": 54539.912979763605,
+  "fdvInVirtual": 54785.48444762245,
+  "top10HolderPercentage": 79.98,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.98,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 12.4,
+  "virtualsPoolVol24h": 227.53,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 12.4,
+  "circulatingSupply": 995745017,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:21.447295+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/101560"
+}

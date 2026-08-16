@@ -1,0 +1,560 @@
+{
+ "data": {
+  "id": 80824,
+  "uid": "5a8c2fa4-e767-4369-b535-edcecaaaf62d",
+  "createdAt": "2026-05-28T20:41:22.201Z",
+  "walletAddress": "0x98F5F7aFc439f8133c73e21D2023c03F1aA0ee42",
+  "name": "EXYLOS",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/introduction_v2_f7f38cabfe.png)\n\n### **A Skill Pack is the core EXYLOS product:** a structured training and evaluation package for one manipulation skill family.\n\n### It includes successful runs, failed attempts, recovery behavior, action trajectories, object states, video, depth, masks, metadata, quality labels, and evaluation scenarios.\n\n#### This is the data robots are trained on. EXYLOS lets everyone to teach robots by playing structured tasks in simulation software and review outcomes.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x953BB7d57C7106eCccFCF10aA6acf2453b0d633E",
+  "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+  "virtualId": "1224",
+  "status": "AVAILABLE",
+  "symbol": "EXY",
+  "lpAddress": "0x41893fF67B91cf74830B53f31a9B0cE1eE3f9fd8",
+  "veTokenAddress": "0x2accF9bBe99fE4a9c9D3AB12FDEbD1AD95328FdC",
+  "totalValueLocked": "76192",
+  "preToken": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+  "preTokenPair": "0x0d48F35A25d593D7Fa5795643E546Ee014005a42",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/exylos_ai/status/2060346038834131367",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2060345303312551936/vid/avc1/1930x1080/bJLkkKxHF00xa8-L.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2060345303312551936/img/BTdjcqst7P5WjIT9.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/exylos_ai",
+    "WEBSITE": "https://exylos.ai"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "exylos_ai"
+   }
+  },
+  "tbaAddress": "0xD3b0dc57565FA1c1EF2440c4Fc63E6b754884608",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-06-11T14:38:16.791Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$EXY is the utility asset of EXYLOS, the Skill Factory for Physical AI.\n\nUtility:\n\u2022 Access to Trainer tasks, Curator review rights, and higher-value markets\n\u2022 Token locks enable access, accountability, review capacity, and premium paid work \n\u2022 Rewards for accepted signal and consensus Curator judgment\n\u2022 Reputation improves market access, review weight and future earning opportunities\n\nValue accrual:\n\u2022 Customer budgets open Skill and Evaluation Markets and fund $EXY reward pools\n\u2022 Market creation, premium task and review lanes, and gated outputs generate fees\n\u2022 Token locks reduce circulating supply\n\u2022 10% of market fees are burned; the rest routes to rewards, treasury and operations",
+  "showFounderVideo": false,
+  "roadmap": "EXYLOS builds around the core business: producing high-quality robot-ready training and evaluation signal. $EXY coordinates the market layer around that demand: access, locks, rewards, fees, settlement, and validation.\n\n### Q3 2026: Launch the First Skill Pack Markets\n\nEXYLOS will open first Skill Markets that transform customer demand into verified Physical AI training signal.\n\n**Key milestones:**\n\n* Convert customer workflows into structured robot task worlds and simulation environments.\n* Release the first Trainer app, enabling contributors to complete robot tasks and generate training signal.\n* Launch Curator review flows to validate, route, and improve submitted signal.\n* Begin distributing $EXY rewards for accepted contributions that meet network quality standards.\n* Ship the first customer-facing Skill Packs produced through coordinated network participation.\n\n**Goal: prove that a distributed contributor network can continuously produce the training signal required to create robot-ready Skill Packs.**\n\n***\n\n### Q4 2026: Quality and Evaluation Layer\n\nMake signal quality measurable, repeatable, and useful for robotics teams, before scaling production markets.\n\n**Key milestones:**\n\n* Create scoring rubrics, evaluation criteria, and acceptance thresholds.\n* Expand failure taxonomies, recovery labels, and edge-case libraries.\n* Launch Evaluation Markets focused on validation, benchmarking, and quality assurance.\n* Publish benchmark reports and validation results for customer programs.\n* Reputation tracking for Trainers and Curators.\n\n**Goal: create a trusted evaluation layer that defines what high-quality robot training data looks like.**\n\n***\n\n### 2027: Scale Recurring Market Operations\n\n* Expand recurring Skill and Evaluation Markets that require $EXY for access, participation, validation, and market coordination.\n* Increase $EXY utilization across Skill Pack creation, evaluation workflows, reputation systems, premium market lanes, and customer-driven demand.\n* Grow recurring Skill Pack releases, validation reports, and evaluation outputs as more network activity is routed through $EXY-powered markets.\n\nGoal: establish EXYLOS as a growing production network where increasing market activity drives expanding $EXY usage across training and evaluation operations.",
+  "additionalDetails": "### Market timing is already visible.\n\nLightwheel reported $100M in Q1 2026 orders across Physical AI infrastructure. This confirms that robot data, simulation, and evaluation infrastructure are becoming a real enterprise spending category.\n\nEXYLOS is already shipping: 27,000+ downloads across EXYLOS public sample datasets on Hugging Face in under a month, placing them in the top 1% of robotics datasets on Hugging Face by monthly downloads in May.\n\nEXYLOS is building one of the first structured markets for verified robot-ready skill data.\n\n**Contributor-powered. Lock-weighted. Simulation-scaled. Robot-ready training signal.**\n\n***\n\n### Live and inspectable samples\n\n\\- \\[[Bimanual cleanup sample dataset \u2192](https://huggingface.co/datasets/ExylosAi/table_spill_cleanup_bimanual)]\n\n\\- \\[[Pick-and-place sample dataset \u2192](https://huggingface.co/datasets/ExylosAi/pick_and_place_sample)]\n\n\\- \\[[In-browser dataset inspector \u2192](https://exylos.ai/sample)]\n\n***\n\n### Robot-ready by default\n\nHugging Face \u00b7 LeRobot \u00b7 Standard MP4 + Parquet delivery \u2014 what real robotics teams already pipe into their training stacks today.\n\n***\n\n### Built by simulation professionals\n\nFor 10+ years, the team has been shipping professional VR training environments \u2014 synthetic worlds where humans learn faster than they do in reality. EXYLOS applies the same engineering core to training robots: high-fidelity simulation, custom rendering, scene diversity \u2014 built for robot learning.\n\n***\n\n### Find us\n\n[https://exylos.ai](https://exylos.ai) \u00b7 [https://huggingface.co/ExylosAi](https://huggingface.co/ExylosAi) \u00b7 [contact@exylos.ai](mailto:contact@exylos.ai)",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019efff6-d394-79d3-9f9f-337691b5fdfe",
+  "netVolume24h": 8.82,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-06-11T13:00:09.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x5F90B12C8e650d72626cF322486BfBEd378721b7",
+  "overview": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/How_It_Works_v2_efc598beb4.png)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 76109,
+    "isAccepted": true,
+    "title": "Exylos Foundation",
+    "createdAt": "2026-05-28T13:57:02.131Z",
+    "updatedAt": "2026-05-29T11:05:34.443Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 80824,
+     "creator": {
+      "id": 590022
+     }
+    },
+    "user": {
+     "id": 590022,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/exylos_ai"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "exylos_ai"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 93445,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Exylos_Logo_d591b707da.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 24247,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-06-11T13:00:09.000Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32611,
+      "recipientAddress": "0x98F5F7aFc439f8133c73e21D2023c03F1aA0ee42",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-05-28T13:57:07.831Z",
+      "updatedAt": "2026-06-11T13:01:32.680Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32732,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-06-11T13:00:09.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T13:57:07.815Z",
+      "updatedAt": "2026-06-02T15:29:59.601Z"
+     }
+    ]
+   },
+   {
+    "id": 24263,
+    "name": "Contributor Network",
+    "description": "Rewards and incentives for contributors who complete tasks, check quality, surface edge cases and create useful work for the ecosystem.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 90633601,
+    "linearBips": [
+     9,
+     9991
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1049
+    ],
+    "startsAt": "2026-07-04T13:00:00.000Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32651,
+      "recipientAddress": "0x1703C69d554D036e88db182861561C082E929066",
+      "amount": 200000000,
+      "actualId": "1",
+      "createdAt": "2026-05-28T17:27:17.349Z",
+      "updatedAt": "2026-06-11T13:01:32.690Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32776,
+      "type": "LINEAR",
+      "duration": 1050,
+      "startsAt": "2026-07-04T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-05-28T17:27:17.315Z",
+      "updatedAt": "2026-05-28T17:27:17.315Z"
+     }
+    ]
+   },
+   {
+    "id": 24264,
+    "name": "Operations & Deployment",
+    "description": "Core product development, robot deployment, compute, infrastructure, and operations.",
+    "isLocked": true,
+    "amount": 90000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2026-07-04T13:00:00.000Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32657,
+      "recipientAddress": "0x2a171033b02aF064d13A008a67D445E933f79D0E",
+      "amount": 90000000,
+      "actualId": "2",
+      "createdAt": "2026-05-28T17:33:36.922Z",
+      "updatedAt": "2026-06-11T13:01:32.701Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32782,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2026-07-04T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T17:33:36.891Z",
+      "updatedAt": "2026-05-28T17:33:36.891Z"
+     }
+    ]
+   },
+   {
+    "id": 24265,
+    "name": "Product & Network Treasury",
+    "description": "Long-term reserve for product growth, research, ecosystem support.",
+    "isLocked": true,
+    "amount": 60000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-09-04T13:00:00.000Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32658,
+      "recipientAddress": "0xDE80112Dab0da1100C4Ac0ebB74936893fdb7E3c",
+      "amount": 60000000,
+      "actualId": "3",
+      "createdAt": "2026-05-28T17:33:46.398Z",
+      "updatedAt": "2026-06-11T13:01:32.710Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32783,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-09-04T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T17:33:46.350Z",
+      "updatedAt": "2026-05-28T17:33:46.350Z"
+     }
+    ]
+   },
+   {
+    "id": 24266,
+    "name": "Developer & Integration Grants",
+    "description": "Grants for builders who create tools, integrations and workflows that expand the product.",
+    "isLocked": true,
+    "amount": 25000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-09-04T13:00:00.000Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32644,
+      "recipientAddress": "0x481c534227c293E067d58cB11dE4809f91f15F5D",
+      "amount": 25000000,
+      "actualId": "4",
+      "createdAt": "2026-05-28T16:51:10.475Z",
+      "updatedAt": "2026-06-11T13:01:32.719Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32766,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-09-04T13:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T16:51:10.414Z",
+      "updatedAt": "2026-05-28T16:51:10.414Z"
+     }
+    ]
+   },
+   {
+    "id": 24267,
+    "name": "Marketing & Business Development",
+    "description": "Supports growth, partnerships, community and customer acquisition.",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2592000,
+     2592001
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     500,
+     0,
+     413,
+     9087
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     22
+    ],
+    "startsAt": "2026-06-11T13:02:20.042Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32660,
+      "recipientAddress": "0x7042DfA148Da93A49BDbc23A57F2E71F8BDDC769",
+      "amount": 50000000,
+      "actualId": "5",
+      "createdAt": "2026-05-28T17:36:12.932Z",
+      "updatedAt": "2026-06-11T13:01:32.728Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32786,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-06-11T13:02:20.042Z",
+      "bips": 500,
+      "durationUnit": null,
+      "createdAt": "2026-05-28T17:36:12.822Z",
+      "updatedAt": "2026-06-11T13:01:20.107Z"
+     },
+     {
+      "id": 32787,
+      "type": "LINEAR",
+      "duration": 23,
+      "startsAt": "2026-07-11T13:02:20.042Z",
+      "bips": 9500,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T17:36:12.878Z",
+      "updatedAt": "2026-06-11T13:01:20.122Z"
+     }
+    ]
+   },
+   {
+    "id": 24269,
+    "name": "Early Adopters",
+    "description": "Reserved for the early supporters who helped EXYLOS get started and grow.",
+    "isLocked": true,
+    "amount": 15000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2591940,
+     2591941
+    ],
+    "linearEndTimestampRelative": 15551941,
+    "linearBips": [
+     2500,
+     0,
+     1250,
+     6250
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     5
+    ],
+    "startsAt": "2026-06-11T13:02:20.042Z",
+    "project": {
+     "id": 2572,
+     "unlockerAddress": "0xd27Ce76C60d140538383f0113C128bbacc56CE43",
+     "futureTokenAddress": "0x6c94f5F9b0D0e87E34c12580f3B4Db2836Cd9C7d",
+     "trackerTokenAddress": "0xAC638c036C7C2925C3c4CA21cE19F2fAaf2E3FC0",
+     "tokenAddress": "0xA35Cd1e7e0411986FDfb1E4E0f76741DaF66b075",
+     "createdAt": "2026-06-11T13:01:20.028Z",
+     "updatedAt": "2026-06-12T02:38:14.525Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 32649,
+      "recipientAddress": "0xc988Cd840C8950801b5e2FCD5fF0cA688e70685A",
+      "amount": 15000000,
+      "actualId": "6",
+      "createdAt": "2026-05-28T17:18:35.556Z",
+      "updatedAt": "2026-06-11T13:01:32.742Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 32773,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-06-11T13:02:20.042Z",
+      "bips": 2500,
+      "durationUnit": null,
+      "createdAt": "2026-05-28T17:18:35.475Z",
+      "updatedAt": "2026-06-11T13:01:20.169Z"
+     },
+     {
+      "id": 32774,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-07-11T13:01:20.042Z",
+      "bips": 7500,
+      "durationUnit": "months",
+      "createdAt": "2026-05-28T17:18:35.519Z",
+      "updatedAt": "2026-06-11T13:01:20.178Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 2,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "440000000000000000000000000",
+  "initialPurchase": "46667000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": false,
+  "virtualTokenValue": "1661446169880550",
+  "priceChangePercent24h": 0.37,
+  "liquidityUsd": 81854.06,
+  "volume24h": 43.5,
+  "holderCount": 261,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 582712.9534423123,
+  "fdvInVirtual": 1679514.6353296605,
+  "top10HolderPercentage": 99.48,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.39,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 24.79,
+  "virtualsPoolVol24h": 43.5,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 24.79,
+  "circulatingSupply": 350726351.54,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:02.774752+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/80824"
+}

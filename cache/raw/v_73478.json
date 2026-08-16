@@ -1,0 +1,240 @@
+{
+ "data": {
+  "id": 73478,
+  "uid": "5bcc3153-735d-47a9-aa24-4005d5e2f38a",
+  "createdAt": "2026-04-28T08:03:52.420Z",
+  "walletAddress": "0xd73845651dc2BDB4b069d95865b2CD7057240080",
+  "name": "Caspius",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/caspius_intro_99c082bc7b.png)",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xc8041cb75A0585989aEDc81Cca73027fE8C57fED",
+  "tokenAddress": "0xF1070Fd43cd11Af8dA18fF4EDFb1A18279CD6F67",
+  "virtualId": "1208",
+  "status": "AVAILABLE",
+  "symbol": "CAS",
+  "lpAddress": "0x5fF9912F6b7ee031d6e25A03C874a9102814C60C",
+  "veTokenAddress": "0x01311685Bcb12a703E8330041e90321BF5E7e10A",
+  "totalValueLocked": "359221",
+  "preToken": "0xF1070Fd43cd11Af8dA18fF4EDFb1A18279CD6F67",
+  "preTokenPair": "0x7E567C1bF0480B7B354D80394a44dCDC10151f04",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/caspius_ai",
+    "WEBSITE": "https://caspius.ai"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "caspius_ai"
+   }
+  },
+  "tbaAddress": "0x8c15375AD6D5a2815f2c20C4f47AFc540947153A",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-04-28T09:41:35.758Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -19465.25,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-04-28T08:03:47.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/caspius_how_ffdf727409.png)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 68728,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-04-22T08:51:39.255Z",
+    "updatedAt": "2026-04-22T08:51:39.255Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 73478,
+     "creator": {
+      "id": 585314
+     }
+    },
+    "user": {
+     "id": 585314,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 21172,
+    "name": "Ecosystem Distribution",
+    "description": "Used to reward data contributors and validators",
+    "isLocked": true,
+    "amount": 900000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-04-28T08:04:47.000Z",
+    "project": {
+     "id": 1478,
+     "unlockerAddress": "0x55DE7b67FABe8B2a77932cC397382d548A498EB2",
+     "futureTokenAddress": "0x575Bee46aE6bF010F7348F40d68360354925BC54",
+     "trackerTokenAddress": "0x637d99aA02e2eD903AD705015D05720362634f4D",
+     "tokenAddress": "0xF1070Fd43cd11Af8dA18fF4EDFb1A18279CD6F67",
+     "createdAt": "2026-04-28T08:04:21.337Z",
+     "updatedAt": "2026-04-28T21:41:47.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 29580,
+      "recipientAddress": "0xd73845651dc2BDB4b069d95865b2CD7057240080",
+      "amount": 900000000,
+      "actualId": "0",
+      "createdAt": "2026-04-22T08:55:33.684Z",
+      "updatedAt": "2026-04-28T08:04:33.725Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 29583,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-04-28T08:04:47.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-04-22T08:55:33.643Z",
+      "updatedAt": "2026-04-28T08:03:52.448Z"
+     }
+    ]
+   },
+   {
+    "id": 21442,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 2120831,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-07-29T08:03:47.000Z",
+    "project": {
+     "id": 1478,
+     "unlockerAddress": "0x55DE7b67FABe8B2a77932cC397382d548A498EB2",
+     "futureTokenAddress": "0x575Bee46aE6bF010F7348F40d68360354925BC54",
+     "trackerTokenAddress": "0x637d99aA02e2eD903AD705015D05720362634f4D",
+     "tokenAddress": "0xF1070Fd43cd11Af8dA18fF4EDFb1A18279CD6F67",
+     "createdAt": "2026-04-28T08:04:21.337Z",
+     "updatedAt": "2026-04-28T21:41:47.078Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 29854,
+      "recipientAddress": "0xd73845651dc2BDB4b069d95865b2CD7057240080",
+      "amount": 2120831,
+      "actualId": "1",
+      "createdAt": "2026-04-28T21:41:47.041Z",
+      "updatedAt": "2026-04-28T21:41:59.894Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 29868,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-07-29T08:03:47.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-28T21:41:47.008Z",
+      "updatedAt": "2026-04-28T21:41:47.008Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 2,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": null
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "900000000000000000000000000",
+  "initialPurchase": "57273000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "14288698950566976",
+  "priceChangePercent24h": 1.03,
+  "liquidityUsd": 473420.85,
+  "volume24h": 2428.28,
+  "holderCount": 3324,
+  "devHoldingPercentage": 2.9,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 14263646.18061463,
+  "fdvInVirtual": 14560262.452627815,
+  "top10HolderPercentage": 96.16,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.03,
+  "volume5m": 0,
+  "volume1h": 160.72,
+  "volume6h": 179.65,
+  "virtualsPoolVol24h": 2424.89,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 157.33,
+  "virtualsPoolVol6h": 176.26,
+  "circulatingSupply": 998246672.42,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:57.276810+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/73478"
+}

@@ -1,0 +1,254 @@
+{
+ "data": {
+  "id": 45520,
+  "uid": "9b6b152c-875a-4578-8a78-8afd61e6b9e9",
+  "createdAt": "2026-02-20T08:46:05.368Z",
+  "walletAddress": "0x347CAe02e4E1F50142Acfbb0CE6F6F4F14D892d7",
+  "name": "Fabric Protocol",
+  "description": "Fabric Foundation is dedicated to advancing open-robotics + AGI for the benefit of all humanity.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x7B54744264ab8519BfDb0384Beab489A37Ab870D",
+  "tokenAddress": "0x407A5fb66CB1b3d50004f7091c08A27B42ba6d6F",
+  "virtualId": "1197",
+  "status": "AVAILABLE",
+  "symbol": "ROBO",
+  "lpAddress": "0x0BdF1509320b344131b257C66871F34DE26F953D",
+  "veTokenAddress": "0xcE32f809Ba28a87E571B1b74ddDCFDB61370c602",
+  "totalValueLocked": "310766",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/openmind_agi/status/2010192684733083695?s=20",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2010189717476913156/vid/avc1/1920x1080/VR9xlfpFls0uQV5F.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2010189717476913156/img/tD7SVM5nIHfaN-WT.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/FabricFND"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "FabricFND"
+   }
+  },
+  "tbaAddress": "0xf053D9405fF3b0dA0bc141D9BBc9f6400031e882",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": "0x407A5fb66CB1b3d50004f7091c08A27B42ba6d6F",
+  "lpCreatedAt": "2026-02-26T22:13:00.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x0f161BC518DC4AB59805B5dCBa88C7f2a9afd483",
+  "isDevCommitted": false,
+  "tokenUtility": "$ROBO is the core utility and governance asset of the Fabric Foundation, powering the \"Robot Economy\" through an onchain infrastructure for machine alignment.\n\n\nKey Functions:\n\n- Network Fees: Used for robot payments, identity, compute, and data exchange.\n- Coordination: Users stake $ROBO to coordinate hardware activation and manage network initialization.\n- Governance: Holders lock tokens (veROBO) to vote on protocol parameters and fees.\n- Ecosystem Entry: Builders must stake $ROBO to access the robot fleet and services.\n\nFor additional details, refer to: https://fabric.foundation/blog/introducing-robo",
+  "showFounderVideo": false,
+  "roadmap": "2026 Q1\n\n* Deploy initial Fabric components to support robot identity, task settlement, and structured data collection in early deployments.\n* Begin collecting real-world operational data from active robot usage.\n\n2026 Q2\n\n* Introduce contribution-based incentives tied to verified task execution and data submission.\n* Expand data collection across additional robot platforms, environments, and use cases.\n* Broaden App Store participation among developers and ecosystem partners.\n\n2026 Q3\n\n* Extend incentives to support more complex tasks and sustained, repeated usage.\n* Scale data pipelines to improve coverage, quality, and validation across deployments.\n* Support multi-robot workflows in selected real-world scenarios.\n\n2026 Q4\n\n* Refine incentive mechanisms and data systems based on observed performance and feedback.\n* Improve reliability, throughput, and operational stability of the Fabric network.\n* Prepare the protocol for larger-scale deployments.\n\nBeyond 2026\n\n* Progress toward a machine-native Fabric Layer 1 informed by accumulated data and real-world usage.\n* Support continued expansion of autonomous coordination across robots, data, and Skills.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -730.31,
+  "factory": "ERC20_PRO",
+  "launchedAt": "2026-02-27T09:30:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "*Note: The project video was produced by OpenMind, a Core Contributor to the Fabric ecosystem.*\n\nWhy Robots Need a Financial Network\n-----------------------------------\n\nThe robotics industry is at an inflection point, thanks to the convergence of three forces: 1) AI systems that are beginning to be capable of understanding, predicting, and navigating highly dynamic physical environments, 2) hardware that\u2019s sufficiently cheap and reliable to deploy at scale, and 3) and chronic shortages of human labor in professions such as nursing, education, manufacturing, and environmental cleanup. The next major inflection point is to build global systems to navigate this future, where machines that think, remember, and learn, work alongside us to solve our biggest challenges.\u00a0\n\nInfrastructure built for humans, from door handles to passports to ink signatures, currently excludes non-biological thinking machines. Robots are bottlenecked from becoming an economically-active, global workforce. Robots lack a financial identity. Humans can open bank accounts. Humans can have passports. Humans can sign contracts. Humans can be insured. Humans can be paid. Until robots are able to engage with the world around them as first-class economic participants, they will remain as siloed slaves owned by a few powerful companies.\u00a0\u00a0\n\nTo address these gaps, Fabric is building the payment, identity, and capital allocation network that will allow robots to operate as autonomous economic participants . This is the foundation - for what we call: The Robot Economy.\n\n***\n\n## Where We Are Today\n\nRobots are already deployed in warehouses, retail, hospitals, and delivery, to name a few, but scale is limited by lack of systems to connect and coordinate.\u00a0\n\nThe current fleet model (in a closed loop), is typically structured as:\u00a0\n\n* A single operator raises private capital\n* Purchases robots (CAPEX) + runs ops (charging, maintenance, safety, uptime) internally\n* Signs bilateral contracts with customers\n* Settles payments, with cashflows maintained internally as well\n\nThis is inefficient because every fleet becomes its own silo with fragmented software. At the same time, it produces a structural mismatch, where the demand for automation is global, but access to robot networks and participation in the robot economy is limited to institutions and well-capitalized operators.\n\nMeanwhile, crypto has unlocked an alternative model for global coordination, with permissionless markets, transparent participation, programmable incentives,verifiable contribution tracking, and onchain identity. Fabric is applying these primitives to robotics. To make this work at scale, robots will need the same thing as humans: a unified open network.\u00a0\n\n***\n\n## Why We\u2019re Building Fabric\n\nFabric\u2019s objective is simple: Own the Robot Economy. Fabric, at its core, is about an open system where anyone can help coordinate, supply and operate robots to be deployed in real-world settings. and share in the returns from automation. Infrastructure built by Fabric is a coordination and allocation layer for robotic labor, enabling participants to access network services and contribute to robot deployment.\n\nFabric functions like a marketplace infrastructure layer, where it coordinates participation to available work, and settles fees in $ROBO does not represent equity , debt, profit share , or ownership of any legal entity or physical asset.\n\nThese coordination pools enable the purchase and deployment of robot fleets through decentralized community participation. User-deposited stablecoins support robot deployment and give the decentralized community the foundation to operate and maintain the fleet, from charging logistics, routing/scheduling demands, maintenance, compliance monitoring, to uptime guarantees. Employers then pay for robot labor in $ROBO. A portion of protocol revenue may be used to acquire $ROBO on the open market. Participants who coordinated robot genesis receive priority access weighting for task allocation during the initial operational phase, this access is contingent on active participation and does not represent ownership of robot hardware, revenue rights, or any fractional interest in fleet economics. Participation units are not transferable and do not confer investment returns\n\nOver time, the network becomes a coordination layer for robotic labor, optimizing deployment across industries, geographies, and tasks.\u00a0 $ROBO functions as the native settlement token required for payment of robot services and execution of protocol-level transactions.\n\n***\n\n## Why Blockchain\n\nRobots need three things to function as economic actors.\u00a0\n\nFirstly, robots need a persistent identity system that can be verified globally. If a robot is deployed into a warehouse, a city, or a delivery fleet, the world needs to know 1) what robot it is, 2) who controls it, 3) what permissions it has, and 4) what its historical performance has been. This identity layer is easiest to implement as an onchain registry, where provenance is auditable and interoperable across operators and jurisdictions.\n\nSecondly, robots need wallets. They must be able to receive payments, pay for services (compute, maintenance, insurance), and settle contracts autonomously. Unlike humans, robots can\u2019t open bank accounts, but they can hold cryptographic keys and operate onchain accounts. This then enables programmable settlement at any point in time.\u00a0\n\nFinally, robotic fleets will only scale if coordination is transparent and participation rights are standardized and accessible. Blockchain is the only system that enables global access, transparent operation, programmable settlement, and verifiable contribution tracking.\n\n***\n\n## Next Steps\n\nFabric is still early. Robotic fleets at scale will require real-world deployment partnerships, operational maturity, insurance frameworks, and reliable service contracts. But with the advent of robots transitioning into workers with onchain identities who interact in programmable labor markets, the robot economy becomes increasingly tangible. The network that makes robot labor coordinated, deployable, and globally accessible starts with Fabric.",
+  "metadata": null,
+  "characterDescription": "",
+  "launchParams": {
+   "submittedAt": "2026-02-26T15:28:02.964Z",
+   "launchTxHash": "0x3566832671c4ccaabb717093b5621ac0b688ae2be94df48f25ab270a18229dfa",
+   "targetFdvUsd": 250000000,
+   "pairedUsdcAmt": 957631,
+   "pairedTokenAmt": 38305195,
+   "tokenPriceInUSD": 0.025,
+   "launchedOnChainAt": "2026-02-27T09:43:32.076Z",
+   "pairedVirtualsAmt": 1409731,
+   "bizNotificationSent": true,
+   "bizNotificationSentAt": "2026-02-27T08:30:14.969Z"
+  },
+  "projectMembers": [
+   {
+    "id": 40712,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2026-02-20T08:46:05.491Z",
+    "updatedAt": "2026-03-02T07:05:41.115Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 45520,
+     "creator": {
+      "id": 574616
+     }
+    },
+    "user": {
+     "id": 574616,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/ClaraChengGo"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "ClaraChengGo"
+      }
+     },
+     "bio": "Building open-source robotics at Fabric Foundation",
+     "avatar": {
+      "id": 64568,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/_81e2da5b73.JPG"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 17080,
+    "name": "Investors",
+    "description": "12-month cliff, 36-month linear",
+    "isLocked": false,
+    "amount": 2430000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 17081,
+    "name": "Team and Advisors",
+    "description": "12-month cliff, 36-month linear",
+    "isLocked": false,
+    "amount": 2000000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 17082,
+    "name": "Foundation Reserve",
+    "description": "30% at TGE, 40-month linear for remainder",
+    "isLocked": false,
+    "amount": 1800000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 17085,
+    "name": "Ecosystem and Community",
+    "description": "30% at TGE, 40-month linear; Proof of Robotic Work",
+    "isLocked": false,
+    "amount": 2970000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 17145,
+    "name": "Community Airdrops",
+    "description": "100% at TGE",
+    "isLocked": false,
+    "amount": 500000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 17146,
+    "name": "Liquidity Provisioning and Launch",
+    "description": "100% at TGE",
+    "isLocked": false,
+    "amount": 250000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 17184,
+    "name": "Public Sale",
+    "description": "100% at TGE",
+    "isLocked": false,
+    "amount": 50000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 10000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "25025240873697970",
+  "priceChangePercent24h": -13.51,
+  "liquidityUsd": 393640.18,
+  "volume24h": 246774.79,
+  "holderCount": 2344,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 1.52,
+  "mcapInVirtual": 56563784.76646407,
+  "fdvInVirtual": 250252408.7369797,
+  "top10HolderPercentage": 89.09,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -1.41,
+  "priceChangePercent6h": -0.2,
+  "volume5m": 0,
+  "volume1h": 1170.4,
+  "volume6h": 15143.79,
+  "virtualsPoolVol24h": 246746.83,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 1170.4,
+  "virtualsPoolVol6h": 15143.77,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:30.057769+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/45520"
+}

@@ -1,0 +1,135 @@
+{
+ "data": {
+  "id": 21279,
+  "uid": "353c02a2-06c9-432a-a099-d7e7ed6b1114",
+  "createdAt": "2025-03-21T13:00:46.906Z",
+  "walletAddress": "0xAD4c6fe113160BF2a1D903Ff66B2F256d441E67E",
+  "name": "PotNoodleDev",
+  "description": "PotNoodleDev is the first vibe coding game agent building games, tools, and an AI game engine for AI x human game co-creation",
+  "sentientWalletAddress": "0x1242D21f66a0CBa1b168d503226F268E9A4A6eCc",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x3F29191889e67E2428D3da92dEB39f5069d0eB42",
+  "tokenAddress": "0x43e837F554Bf72177538D1bFB770cDE911d0b9Ee",
+  "virtualId": "935",
+  "status": "AVAILABLE",
+  "symbol": "NOODS",
+  "lpAddress": "0xc2C6b04287D0969a7C0721800EcA7Fccc83602D5",
+  "veTokenAddress": "0x8E4E33b76A5271864CC642ee61Fb1734816A362d",
+  "totalValueLocked": "50798",
+  "preToken": "0xC4Bce119AC1218f5467146108d81D85F2ee40979",
+  "preTokenPair": "0xEe5C4cE393EcE86665733036E4c5f9fAD8652E39",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "USER_LINKS": {
+    "DISCORD": "",
+    "TWITTER": "",
+    "WEBSITE": "",
+    "YOUTUBE": "",
+    "TELEGRAM": ""
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/potnoodledev",
+    "WEBSITE": "https://potnoodle.dev"
+   }
+  },
+  "tbaAddress": "0xe6cDb98B1C0313037E39BE2E341f159323Cd7b8A",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-03-21T13:04:22.871Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x97cda38d338dec53000bec9Be6Ffe543FdF55a18",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING",
+  "launchedAt": "2025-03-21T13:04:22.871Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "Vibe coded games \u2192 Living Games. Living Games are built in dynamic and modular ways, with AI workflows and specialized agents at the core allowing them to evolve generatively through developer, player, and even NPC prompting.\n\n\n\nThesis\n\n\n\n\ud83c\udf5c Strong social activations and drops \u2013 over a series of social activations, PotNoodleDev will be tested, trained, challenged, and collaboratively powered to build better games.\n\n\ud83c\udf5c Doxxed, Experienced Team - Built by OP Games, creators of Arcadia and OP Guild (been building since 2017), running NPC days across the world.\n\n\ud83c\udf5c Expanding AI Game Dev Market - Vibe Coding is only scratching the surface of what AI augmented development can do\n\n\ud83c\udf5c Multi-Agent coordination and ACP alignment; agents and tools inside the game engine share economic value\n\n\ud83c\udf5c Real infrastructure and tech; PotNoodleDev is building a consumer-facing game engine and real games.\n\n\ud83c\udf5c Real community of game developers; PotNoodleDev has deep connections with gaming communities like Game7, LittleJS, Phaser and more.\n\n\n\nWhat Does $NOODS Do?\n\n\n\n\ud83c\udf5c Powers community building; $NOODS is used to reward contributors to the Cosmic Engine and game developer framework\n\n\ud83c\udf5c In-Game Economies - $NOODS is used to connect game economies built by PotNoodleDev and contributors\n\n\ud83c\udf5c Agent to Agent commerce - $NOODS will be used to reward specialized agents and tools built by contributors within the engine",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 15788,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-04-23T17:55:50.970Z",
+    "updatedAt": "2025-04-23T18:01:03.413Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 21279,
+     "creator": {
+      "id": 260078
+     }
+    },
+    "user": {
+     "id": 33289,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/polats",
+       "TWITTER": "https://x.com/polats",
+       "TELEGRAM": "https://t.me/polats"
+      }
+     },
+     "bio": "\ud83d\udc4b I'm Co-Founder and Chief Technology Officer at OP Games, where we're working on enabling game developers to create new kinds of gameplay using blockchain, AI, and other decentralized tech. OPGames is part of the Berkeley Blockchain Xcelerator, Open Web Collective, and Outlier Ventures Base Camp.\r\n\r\nI have been in the game industry since 2003, on numerous roles including programming, game design and project management. My passion lies in exploring the intersection of new technologies and game design.\r\n\r\nI discuss what's new on AI x Games during #NPCFridays (https://npcday.substack.com/). I'm currently leading Gitcoin KERNEL's Gaming Guild \ud83c\udf31 (https://kernel.community/en/build/games), and am part of the pioneer batch of Platform Co-ops NOW.",
+     "avatar": {
+      "id": 22000,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/paul_54e972bba0.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "446919839776207",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 56596.62,
+  "volume24h": 0.75,
+  "holderCount": 636,
+  "devHoldingPercentage": 1.65,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 449541.782655056,
+  "fdvInVirtual": 449541.782655056,
+  "top10HolderPercentage": 99.61,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0.75,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:47.871964+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/21279"
+}

@@ -1,0 +1,141 @@
+{
+ "data": {
+  "id": 134300,
+  "uid": "46ccf2b0-1a24-4b2d-8cad-3aeb3e59ab3b",
+  "createdAt": "2026-08-15T18:53:44.256Z",
+  "walletAddress": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad",
+  "name": "Tenor Finance by Virtuals",
+  "description": "Introducing Tenor Foundation\nTenor Finance is a non-custodial decentralized finance (DeFi) protocol that enables users to lend and borrow digital assets at fixed interest rates and fixed maturities. Built on top of the Morpho protocol, Tenor provides a transparent, capital-efficient, and secure marketplace for on-chain credit, giving users greater certainty over borrowing costs and lending returns.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "TENORFI",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0xd29316845DC2bF155B94Df0CA4FB23C56bBD3d80",
+  "preTokenPair": "0x25463c8610b48F63eF2f5e3578EB13e2B1F80ff3",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Tenor0nBased",
+    "WEBSITE": "https://tenoronbase.xyz/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Tenor0nBased"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Token Utility\nThe TENOR Token serves as the native utility and governance asset of the Tenor Finance ecosystem, aligning incentives among users, liquidity providers, and protocol stakeholders.\nGovernance\nToken holders can participate in decentralized governance by proposing and voting on protocol upgrades, treasury allocations, risk parameters, and ecosystem initiatives.\nStaking\nUsers may stake TENOR tokens to earn protocol incentives, participate in ecosystem rewards, and strengthen network security.\nFee Benefits\nHolding or staking TENOR may provide:\nReduced borrowing fees\nLower protocol transaction costs\nEnhanced lending incentives\nAccess to premium platform features\nLiquidity Incentives\nLiquidity providers and active participants can earn TENOR token rewards through incentive programs designed to support ecosystem growth and deepen market liquidity.\nEcosystem Rewards\nTENOR tokens are distributed through community campaigns, referral programs, ecosystem partnerships, and contributor incentives to encourage long-term engagement.\nTreasury & Ecosystem Development\nA portion of the token supply is allocated to fund protocol development, ecosystem expansion, strategic partnerships, grants, and community initiatives.\nGovernance Alignment\nThe token aligns the interests of users, developers, liquidity providers, and governance participants, ensuring that the protocol evolves in a decentralized and community-driven manner.",
+  "showFounderVideo": false,
+  "roadmap": "Product Roadmap\nPhase 1 \u2014 Foundation \u2705\nLaunch Fixed-Rate Lending Protocol\nIntegration with Morpho\nSmart Contract Deployment\nSecurity Audits\nMainnet Launch\nPhase 2 \u2014 Growth \ud83d\ude80\nInstitutional Lending Features\nConditional Offers\nOTC Lending Agreements\nAuto-Renew Positions\nAdvanced Portfolio Dashboard\nMulti-Asset Support\nPhase 3 \u2014 Ecosystem Expansion \ud83c\udf10\nCross-Chain Deployment\nDAO Governance\nAPI & SDK for Developers\nInstitutional Risk Management Tools\nYield Marketplace\nLiquidity Aggregation\nPhase 4 \u2014 Global Financial Infrastructure\nTokenized Real World Assets (RWA)\nPermissioned Institutional Markets\nGlobal Credit Marketplace\nDecentralized Fixed Income Hub\nEnterprise Integration",
+  "additionalDetails": "Additional Details\nSecurity First\nTenor Finance is built with a security-first architecture using audited smart contracts and a fully non-custodial design, ensuring users always retain ownership of their assets.\nTransparent Finance\nEvery lending agreement, interest payment, and settlement is executed entirely on-chain, providing full transparency and verifiable financial records.\nCapital Efficiency\nBy leveraging Morpho's lending infrastructure, capital is allocated more efficiently, enabling competitive borrowing rates and attractive lending yields.\nInstitutional Ready\nTenor Finance is designed to support both retail and institutional participants through advanced lending tools, automation, and customizable financing structures.\nPredictable Returns\nUnlike variable-rate lending protocols, fixed-rate lending provides certainty for cash flow planning, treasury management, and long-term investment strategies.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T18:53:39.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad",
+  "usdcV3PoolAddress": null,
+  "overview": "How It Works\nTenor Finance simplifies decentralized fixed-rate lending by connecting borrowers and lenders through an efficient on-chain marketplace powered by Morpho infrastructure.\nStep 1 \u2014 Connect Your Wallet\nUsers securely connect their preferred Web3 wallet without creating an account or giving custody of their assets.\nStep 2 \u2014 Choose Your Strategy\nUsers can either:\nLend digital assets to earn fixed, predictable returns.\nBorrow against eligible collateral with fixed interest rates and predefined maturities.\nStep 3 \u2014 Lock Fixed Terms\nBorrowers and lenders agree on:\nLoan amount\nFixed interest rate\nLoan maturity date\nEligible collateral\nOnce matched, the loan is executed automatically through smart contracts.\nStep 4 \u2014 Position Management\nThroughout the loan lifecycle, users can:\nMonitor positions in real time\nAdd collateral when necessary\nRepay before maturity\nAutomatically renew positions (where supported)\nStep 5 \u2014 Settlement\nAt maturity, borrowers repay the principal plus fixed interest, while lenders receive their principal together with the agreed yield. All settlements occur transparently on-chain.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129697,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T18:51:41.070Z",
+    "updatedAt": "2026-08-15T18:51:41.070Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134300,
+     "creator": {
+      "id": 627413
+     }
+    },
+    "user": {
+     "id": 627413,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Tenor0nBased"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Tenor0nBased"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x8FC956cBB7653b64EC043E836Cee81EB782aE0ad",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8500000000059",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9509.8,
+  "volume24h": 553.81,
+  "holderCount": 3,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8500.000000058999,
+  "fdvInVirtual": 8500.000000058999,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 553.81,
+  "virtualsPoolVol24h": 553.81,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 553.81,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:16.855359+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134300"
+}

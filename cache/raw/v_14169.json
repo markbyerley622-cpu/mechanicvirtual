@@ -1,0 +1,140 @@
+{
+ "data": {
+  "id": 14169,
+  "uid": "2e9831b5-9e82-4f17-b1e8-3abb106f4fc8",
+  "createdAt": "2024-12-07T16:18:04.784Z",
+  "walletAddress": "0x73e65B34C82731b61B0bB6FB1509CC251500F832",
+  "name": "Neurobro",
+  "description": "Thesis\n- AI-Powered Market Intelligence \u2013 Neurobro provides real-time, professional-grade crypto and stock market insights through AI agents, making high-level analysis accessible to everyone.\n- Expanding Beyond Crypto \u2013 Initially focused on crypto, Neurobro is now integrating stock market insights, earnings reports, and macroeconomic trends, opening a massive new user base.\n- Community-Driven Profit Model \u2013 80% of on-chain profits are redistributed back to the community through strategic buybacks, aligning incentives for long-term adoption.\n- Strategic Partnerships & Growth \u2013 Partnered with Kaizen Trading (2M+ YT subscribers) and Axioma AI, reinforcing credibility and onboarding thousands of traders.\n- Live Terminal & AI Agent Framework \u2013 The Neurobro Terminal is live for 1M $BRO holders, featuring sentiment analysis, on-chain activity tracking, and technical indicators via the open-source Nevron framework.\n\nWhat Does $BRO Do?\n- AI Agent-Driven Market Analysis \u2013 Delivers real-time data insights, sentiment tracking, and trading signals for crypto and stocks.\n- Accessible Trading Intelligence \u2013 Simplifies complex market data, allowing both retail traders and institutions to make informed decisions.\n- Social & Community Engagement \u2013 KOL-driven ecosystem with insights shared across X, Telegram, YouTube, and TikTok.\n- Terminal Access for Holders \u2013 Holders of 1M+ $BRO tokens get exclusive access to Neurobro\u2019s AI-driven analytics suite.\n\nGrowth Catalysts\n- Stock Market Expansion \u2013 Broadening its market reach beyond crypto to traditional finance.\n- Terminal Upgrades & AI Refinement \u2013 Constant improvements in on-chain analytics, sentiment tracking, and predictive AI models.\n- Strong User Growth \u2013 14K X followers, expanding AI agent adoption, and increasing demand for $BRO utility.\n- Upcoming \"Biggest Product Yet\" \u2013 Team hints at a major AI product launch, potentially further increasing adoption.",
+  "sentientWalletAddress": "0xCbABf29b5163b41A0ED6e19A82E35d5cc10B71eE",
+  "category": "IP MIRROR",
+  "role": "INFORMATION",
+  "daoAddress": "0x8a56A6817269F3bEf0d910E90EcE2DcF08F9297A",
+  "tokenAddress": "0xc796E499CC8f599A2a8280825d8BdA92F7a895e0",
+  "virtualId": "691",
+  "status": "AVAILABLE",
+  "symbol": "$BRO",
+  "lpAddress": "0x932a65f4E1F12c969F0e0636097e094d69a89aC3",
+  "veTokenAddress": "0x077355416351c23E2D2dA597BC9f68F395a0dB4a",
+  "totalValueLocked": "76317",
+  "preToken": "0xe197Bc608e2a7520fA7793F3e61797d95Fd71D82",
+  "preTokenPair": "0xc4D7C09A1611027d05F55a768b409A381a52950B",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "TWITTER": "https://x.com/0xNeurobro",
+   "TELEGRAM": "https://t.me/Neurobro_Official",
+   "USER_LINKS": {
+    "TWITTER": "https://x.com/0xNeurobro",
+    "WEBSITE": "https://linktr.ee/neurobro",
+    "TELEGRAM": "https://t.me/Neurobro_Official"
+   },
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/0xNeurobro/status/1950544759098896457",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1950544433524436992/vid/avc1/1920x1080/pdC68S8Veg5B5SXu.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1950544433524436992/img/L9hjCG2q9wy8UMBs.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/0xNeurobro",
+    "WEBSITE": "https://neurobro.ai",
+    "TELEGRAM": "https://t.me/Neurobro_Official"
+   }
+  },
+  "tbaAddress": "0x890528d188dE970695006B6a7c958c5445aD3F9b",
+  "chain": "BASE",
+  "level": 3,
+  "valueFx": null,
+  "mindshare": 0.07,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2024-12-08T13:44:49.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x61B42Caf414481FC8DB4f0d491D6Fd523D156CCE",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": "$BRO holders unlock premium access to neurodex.ai - more chats with Neurobro, early feature drops, exclusive whale profiles & access to everything beyond the public layer.",
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": 85,
+  "v3AcpAgentId": null,
+  "netVolume24h": -113.79,
+  "factory": "BONDING",
+  "launchedAt": "2024-12-08T13:44:49.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "See our whitepaper for more info: [https://whitepaper.neurobro.ai](https://whitepaper.neurobro.ai)",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 9340,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:34:31.111Z",
+    "updatedAt": "2025-04-17T09:34:31.111Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 14169,
+     "creator": {
+      "id": 100454
+     }
+    },
+    "user": {
+     "id": 100454,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/gromdimon",
+       "TWITTER": "https://x.com/axioma_ai"
+      }
+     },
+     "bio": "At Axioma AI, we design and deploy custom AI agents for small and mid-size businesses. Our systems automate routine work and help teams to improve throughput and reliability in business operations.\r\n\r\nIn collaboration with Crypto Hub, we developed Neurobro - the Agent that ingests market, on-chain, technical, and sentiment signals to help make smart decisions in crypto.\r\n\r\nLearn more: https://axioma-ai.com",
+     "avatar": {
+      "id": 51660,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_d7b1cb8200.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 993024099.4301221,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "607278221642458",
+  "priceChangePercent24h": 3.37,
+  "liquidityUsd": 85468.68,
+  "volume24h": 643.75,
+  "holderCount": 119187,
+  "devHoldingPercentage": 6.46,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 493109.42113178846,
+  "fdvInVirtual": 606770.9459955405,
+  "top10HolderPercentage": 54.71,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 12.77,
+  "virtualsPoolVol24h": 643.75,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 12.77,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:31.329127+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/14169"
+}

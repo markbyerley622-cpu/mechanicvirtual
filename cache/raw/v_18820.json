@@ -1,0 +1,123 @@
+{
+ "data": {
+  "id": 18820,
+  "uid": "66a7ece0-6c0d-4e7c-8bad-ce1a5f873665",
+  "createdAt": "2025-01-11T20:25:23.932Z",
+  "walletAddress": "0x80a8F11201Bc1962D0Dfff0a5B9C49B14bb2b7c2",
+  "name": "Ribbita",
+  "description": "Crypto and fintech are merging into a single ecosystem. We\u2019re committed to championing the winning protocol in a battle driven by attention, social status, memes, and cutting-edge technology. Our core principle is straightforward: Better money makes life better.\n\n",
+  "sentientWalletAddress": "0x6a30a843efC24fEC1C7bf81cfcD72410d5163246",
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0x72623E98901f15Ae9a185DC89F05b3F46E6fCD69",
+  "tokenAddress": "0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00",
+  "virtualId": "826",
+  "status": "AVAILABLE",
+  "symbol": "TIBBIR",
+  "lpAddress": "0x0c3b466104545efa096b8f944c1e524E1d0D4888",
+  "veTokenAddress": "0x52F523158878AFE3b1E19BdF52E7c783e025A4Ad",
+  "totalValueLocked": "1648248",
+  "preToken": "0x2Add0704eF5436a1eC0d02FCb19Eb880ce553CBa",
+  "preTokenPair": "0x4213c040d6c82a64951f8D0B3721073EB1F9313e",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "TWITTER": "https://x.com/ribbita2012",
+   "TELEGRAM": "",
+   "USER_LINKS": {
+    "WEBSITE": ""
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/ribbita2012"
+   }
+  },
+  "tbaAddress": "0x870A0dba207C3521eE5E9E6ff382074914413Ef4",
+  "chain": "BASE",
+  "level": 3,
+  "valueFx": null,
+  "mindshare": 0.34,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-01-12T00:30:03.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x9d354a652A64C30cA0C72c320eC55436F486f0a1",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -1517.2,
+  "factory": "BONDING",
+  "launchedAt": "2025-01-12T00:30:03.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 13242,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:51:24.451Z",
+    "updatedAt": "2025-04-17T09:51:24.451Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 18820,
+     "creator": {
+      "id": 208532
+     }
+    },
+    "user": {
+     "id": 208532,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 999904783.797368,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "317819066566850940",
+  "priceChangePercent24h": 8.41,
+  "liquidityUsd": 3299243.7,
+  "volume24h": 1511752.75,
+  "holderCount": 74287,
+  "devHoldingPercentage": 0.78,
+  "holderCountPercent24h": 0.11,
+  "mcapInVirtual": 323670112.4627404,
+  "fdvInVirtual": 323670112.4627404,
+  "top10HolderPercentage": 17.79,
+  "priceChangePercent5m": -0.71,
+  "priceChangePercent1h": 0.22,
+  "priceChangePercent6h": -4.31,
+  "volume5m": 14062.62,
+  "volume1h": 28235.34,
+  "volume6h": 274152.55,
+  "virtualsPoolVol24h": 593786.26,
+  "virtualsPoolVol5m": 2539.26,
+  "virtualsPoolVol1h": 9062.63,
+  "virtualsPoolVol6h": 110074.31,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:42.978998+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/18820"
+}

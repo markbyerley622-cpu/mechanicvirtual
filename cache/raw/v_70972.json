@@ -1,0 +1,581 @@
+{
+ "data": {
+  "id": 70972,
+  "uid": "7aae1456-844f-4bd3-b7d9-4f9f8c7aab72",
+  "createdAt": "2026-04-06T11:12:35.684Z",
+  "walletAddress": "0xA3eb7D5F29E818A1700D4C4f037e8817E7CdbebC",
+  "name": "Strike Robot",
+  "description": "Strike Robot builds agentic humanoid robotics for industry. Powered by SR Agentic and the SR Platform, enabling intelligent robots to operate and scale across real-world industrial environments.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x1e67419De63eFBA31C1184F6DbfB3937b66765EB",
+  "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+  "virtualId": "1206",
+  "status": "AVAILABLE",
+  "symbol": "SR",
+  "lpAddress": "0x93e7c445d77E6506b77C869C469e4305c15c075B",
+  "veTokenAddress": "0x51F519b9bdAcadD969ae728EEA72fE78777428b3",
+  "totalValueLocked": "93105",
+  "preToken": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+  "preTokenPair": "0x745c62E112435AfcbD942504002d1ddd305Ce0dB",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/StrikeRobot_ai/status/2033751537223405795",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2033750373211705344/vid/avc1/3840x2160/-xHaVKUQJCutQA12.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2033750373211705344/img/UoMdVCEPabmmf6Kh.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/StrikeRobot_ai",
+    "WEBSITE": "https://strikerobot.ai/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "StrikeRobot_ai"
+   }
+  },
+  "tbaAddress": "0x316eDd321424C52F3Af770B8925Fd232A86C0341",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-04-13T04:38:33.663Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "STRIKEROBOT.AI generates revenue through a Physical AI BPO model, including RaaS subscriptions, teleoperated services, data licensing, government contracts, and hardware upsells. In Stage 2, the SR Platform enables enterprises to train robots via Environment-as-a-Service using $SR. The $SR token powers access, staking, revenue sharing, and platform usage, aligning token value with real-world operations and ecosystem growth \n",
+  "showFounderVideo": false,
+  "roadmap": "## **Phase 1 \u2014 Foundation &amp; Initial Launch**\n\n### **\\* SR Agentic**\n\nBuild and validate the **SafeGuard ASF simulation environment** in NVIDIA Isaac Lab\n\nTrain the core perception stack including **DINOv3 visual detection and GVHMR human pose tracking**\n\nAchieve baseline system performance targets\n\n*\\*\\* 95% worker and anomaly detection accuracy*\n\n*\\*\\* \\&lt;50ms perception latency*\n\nConduct controlled **teleoperation pilots** at partner industrial sites to generate early real-world operational data\n\n### **\\* SR Platform**\n\n* Build the initial **SR Platform simulation infrastructure** used internally to train SR Agentic models\n* Establish the **dual-engine simulation workflow** connecting NVIDIA Isaac Lab and MuJoCo\n* Create the initial **industrial environment asset pipeline** for robotics training and simulation\n\n### **\\* Ecosystem**\n\n* Deploy **$SR token** and launch on the **Virtuals platform** in collaboration with Virtuals and Eastworld Labs\n* Establish the initial community, liquidity, and ecosystem presence around Strike Robot\n\n***\n\n## **Phase 2 \u2014 Capability Expansion &amp; Early B2B**\n\n### **\\* SR Agentic**\n\n* Complete the **KungfuBot locomotion stack** (WALK, RUN, STAIR, CAREFUL) with sim-to-real transfer validated on **Unitree G1 hardware**\n* Implement the **agentic reasoning layer** using ReAct-based decision loops and fleet coordination\n* Deploy **Milvus vector database** for shared fleet intelligence across robots\n* Expand SR Agentic use cases beyond security patrol into **equipment inspection, leak detection, and emergency response**\n\n### **\\* SR Platform**\n\n* Launch **SR Platform (Strike Robot Platform)** as a robotics RL training infrastructure for humanoid robots\n* Introduce the **Generative Text-to-CAD engine** for rapid industrial environment generation\n* Release the **Unified Asset Manager** to synchronize simulation assets across Isaac Lab and MuJoCo\n* Provide **Environment-as-a-Service access** for enterprises to generate environments and train humanoid robots for custom operational scenarios\n\n### **\\* Commercial**\n\n* Begin licensing the **SR Agentic framework** to enterprise clients in high-risk industries including nuclear, petrochemical, and high-voltage infrastructure\n* Target milestone: **first enterprise pilot contracts and autonomous patrol deployments**\n\n***\n\n## **Phase 3 \u2014 Commercial Scale &amp; Framework Licensing**\n\n### **\\* SR Agentic**\n\n* Deploy **safe physical intervention capabilities** including controlled contact and worker guidance behaviors\n* Complete integration of the full **six-layer SR Agentic architecture**\n* Scale humanoid deployments across industrial facilities in **Japan, Korea, and Southeast Asia**\n* Expand the **industrial robotics use-case library** to accelerate enterprise onboarding\n\n### **\\* SR Platform**\n\n* Expand **SR Platform** with advanced robotics training and simulation infrastructure\n* Launch the **Sim-to-Real Scorer** for automated readiness validation of robot policies\n* Introduce **teleoperation and imitation learning modules** for human-in-the-loop robot training\n* Enable enterprises to train humanoid robots for **custom operational environments** using SR Platform\n\n### **\\* Commercial**\n\n* Package SR Agentic as a **configurable enterprise robotics framework**\n* Drive adoption through **B2B licensing and deployment partnerships**\n\n*\\* Target milestone*\n\n* \\&gt; 99% anomaly detection accuracy\n* Reliable safe human\u2013robot interaction\n* Multiple active enterprise deployments\n\n***\n\n## **Phase 4 \u2014 Platform &amp; Ecosystem Growth**\n\n### **\\* SR Agentic**\n\n* Expand humanoid deployments into nuclear decommissioning, high-voltage grid monitoring, and radiation zone inspection\n* Operate large-scale robotic fleets across industrial infrastructure\n* Improve predictive safety capabilities through accumulated operational data\n\n### **\\* SR Platform**\n\n* Mature **SR Platform** into a full **enterprise robotics development environment**\n* Launch a **web-based portal** for simulation orchestration, environment generation, and robotics training management\n* Release **SDKs and developer tools** enabling third-party robotics development\n\n### **\\* Ecosystem**\n\n* Deepen partnerships with **Virtuals, Eastworld Labs**, and robotics data infrastructure partners such as **Reppo and Motoniq**\n* Grow an ecosystem of enterprises and developers building on **SR Platform**\n\n*\\* Target milestone*\n\n* Multi-market deployments across **Asia and G7 markets**\n* Recurring revenue from **Robot-as-a-Service (RaaS)** and **platform licensing**\n* Strike Robot positioned as a core infrastructure layer for **industrial humanoid robotics**",
+  "additionalDetails": "\u2022 Strike Robot isn\u2019t just robots. It\u2019s a 2-layer system: SR Agentic (SafeGuard ASF) and SR Platform\n\n\u2022 SR Agentic \\= SafeGuard ASF. These are robots that don\u2019t just detect, they detect \u2192 reason \u2192 physically act in real environments\n\n\u2022 SR Platform is the orchestration layer, managing fleets, assigning tasks, streaming data, and scaling operations across factories\n\n\u2022 We don\u2019t sell hardware. We deliver physical intelligence as a service, running 24/7\n\n\u2022 Teleoperation today equals revenue plus real-world data. Autonomy tomorrow equals infinite scale\n\n\u2022 The real moat isn\u2019t the robot. It\u2019s the fleet intelligence loop, where one robot learns and the entire fleet upgrades instantly",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019ef78e-9b42-73e5-89a0-e6e978761c26",
+  "netVolume24h": -3719.55,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-04-13T03:00:13.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x0982B1b0402Bd01188Ada44daA344274c37F1283",
+  "overview": "Strike Robot is built around two core pillars: **SR Agentic** and the **SR Platform**. Together they form a full-stack system for developing, training, and deploying humanoid robots in real-world industrial environments.\n\n[https://strikerobot.ai/](https://strikerobot.ai/)\n\n[https://strikerobot.gitbook.io/strikerobot](https://strikerobot.gitbook.io/strikerobot)\n\n**1. SR Agentic \u2014 Real-World Robot Intelligence**\n\nSR Agentic is the runtime intelligence system that powers humanoid robots operating in physical environments. It enables robots to perceive surroundings, reason about situations, plan actions, and safely interact with the world.\n\nThe system integrates several layers:\n\n**\\* Perception**\n\nRobots continuously collect data from cameras, thermal sensors, radiation sensors, microphones, and industrial IoT signals. AI vision models process this data to detect workers, machines, hazards, and environmental anomalies such as abnormal heat, smoke, leaks, or unusual sounds.\n\n**\\* Understanding**\n\nThe system tracks human movement, interprets environmental context, and compares sensor signals against historical baselines. This allows the robot to recognize abnormal situations, identify restricted access violations, or detect early warning signs of equipment failure.\n\n**\\* Decision &amp; Reasoning**\n\nSR Agentic uses a hybrid reasoning system combining safety rules and AI reasoning models. The robot evaluates risk levels and determines appropriate responses such as monitoring, investigation, warning workers, or triggering emergency protocols.\n\n**\\* Navigation &amp; Planning**\n\nUsing semantic mapping and path-planning algorithms, robots compute safe movement paths through complex industrial environments. They can navigate obstacles, workers, machinery, and multi-level structures while continuously updating their trajectory in real time.\n\n**\\* Physical Action**\n\nRobots perform tasks such as patrol, inspection, safety alerts, environmental scanning, and interaction with industrial infrastructure. Integration with factory systems allows robots to trigger alarms, stop machines, or log incidents when necessary.\n\nSR Agentic is designed for real hardware deployment and operates under physical constraints such as latency, sensor noise, and safe contact forces.\n\n***\n\n### **2. SR Platform \u2014 Robotics RL Training Platform**\n\n### The SR Platform provides the infrastructure for training and developing robot behaviors before deploying them in the real world. It operates as an Environment-as-a-Service platform that allows enterprises to generate simulation environments and train humanoid robots for their specific operational scenarios.\n\n**\\* Generative Environment Modeling**\n\nA **Text-to-CAD engine** converts natural language prompts into editable 3D environments and robot assets. Enterprises can rapidly create digital models of factories, facilities, or industrial infrastructure without manually building simulation scenes.\n\n**\\* Dual-Engine Training System**\n\nRobot behaviors are trained using reinforcement learning in **NVIDIA Isaac Lab**, enabling high-speed simulation for rapid policy learning. These policies are then validated in **MuJoCo**, which provides high-fidelity physics simulation to ensure accurate motion behavior.\n\n**\\* Unified Asset Management**\n\nThe platform automatically synchronizes assets between simulation engines, ensuring consistent physics parameters such as mass, friction, and joint limits across both environments.\n\n**\\* Sim-to-Real Evaluation**\n\nThe **Sim-to-Real Scorer** evaluates trained policies under real-world constraints such as motor latency, sensor noise, and unexpected disturbances. This produces readiness reports to determine whether a policy can safely transfer to physical robots.\n\n**\\* Human-in-the-Loop Training**\n\nThrough teleoperation systems connected via ROS 2, human operators can control robots using VR headsets or joysticks. These demonstrations are captured as training data, enabling imitation learning and hybrid autonomy workflows.\n\n***\n\n### **3. Continuous Learning Loop**\n\nStrike Robot creates a closed feedback loop between **training and deployment**.\n\nRobot deployments powered by **SR Agentic** generate operational data from real environments. This data feeds back into the **SR Platform**, improving training models and enabling continuous learning.\n\nOver time, the system accumulates large-scale datasets from real industrial environments, allowing robots to become safer, more reliable, and better adapted to complex real-world scenarios.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 66210,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-04-06T08:32:43.543Z",
+    "updatedAt": "2026-04-07T08:57:15.738Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 70972,
+     "creator": {
+      "id": 580104
+     }
+    },
+    "user": {
+     "id": 580104,
+     "socials": {
+      "VERIFIED_LINKS": {},
+      "VERIFIED_USERNAMES": {}
+     },
+     "bio": "SR Agentic (SafeGuard ASF) + SR Platform \u2014 deploying embodied AI from simulation to real-world operations, powering Physical AI BPOs ",
+     "avatar": {
+      "id": 67491,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/l77_PL_76u_400x400_7ae1f66e35.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 66239,
+    "isAccepted": true,
+    "title": "Founding Member & CTO",
+    "createdAt": "2026-04-06T11:39:23.500Z",
+    "updatedAt": "2026-04-07T08:57:15.751Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 70972,
+     "creator": {
+      "id": 580104
+     }
+    },
+    "user": {
+     "id": 583672,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/bendsc-cmd"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "bendsc-cmd"
+      }
+     },
+     "bio": "Building agentic AI for real-world robotics. Leading SafeGuard ASF \u2014 autonomous humanoid systems for industrial safety.",
+     "avatar": {
+      "id": 86196,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_04_06_18_50_05_52668149b3.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 66412,
+    "isAccepted": true,
+    "title": "Perception, SLAM & Sensor Fusion Lead",
+    "createdAt": "2026-04-07T08:57:15.765Z",
+    "updatedAt": "2026-04-07T09:01:31.744Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 70972,
+     "creator": {
+      "id": 580104
+     }
+    },
+    "user": {
+     "id": 583778,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/thanhnguyencanh"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "thanhnguyencanh"
+      }
+     },
+     "bio": "Specialized in bridging the gap between simulation and real-world autonomy. Architecting the next generation of Physical AI. Deploying autonomous systems that navigate human-centric spaces with precision and safety.",
+     "avatar": {
+      "id": 86327,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/thanh_578a260bfb.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 19864,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-04-06T08:33:03.667Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28189,
+      "recipientAddress": "0xA3eb7D5F29E818A1700D4C4f037e8817E7CdbebC",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-04-06T08:33:03.772Z",
+      "updatedAt": "2026-04-13T03:01:50.587Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28141,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-04-06T08:33:03.667Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-06T08:33:03.741Z",
+      "updatedAt": "2026-04-06T08:33:03.741Z"
+     }
+    ]
+   },
+   {
+    "id": 19869,
+    "name": "Marketing & Growth Ecosystem",
+    "description": "Allocated for ecosystem growth and community expansion.",
+    "isLocked": true,
+    "amount": 60000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 15465601,
+    "linearBips": [
+     55,
+     9945
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     179
+    ],
+    "startsAt": "2026-05-13T03:00:00.000Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28759,
+      "recipientAddress": "0xc2c24441C886F24bE2cdeE5Aa96a4511bB8DFB48",
+      "amount": 60000000,
+      "actualId": "1",
+      "createdAt": "2026-04-12T02:41:27.730Z",
+      "updatedAt": "2026-04-13T03:01:50.605Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28741,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-05-13T03:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-04-12T02:41:27.689Z",
+      "updatedAt": "2026-04-12T02:41:27.689Z"
+     }
+    ]
+   },
+   {
+    "id": 19870,
+    "name": "Contributor (Data & SR Platform)",
+    "description": "Allocated to core contributors building the Strike Robot platform, including robotics engineers, AI researchers, and early contributors.",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 15465601,
+    "linearBips": [
+     55,
+     9945
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     179
+    ],
+    "startsAt": "2026-07-13T03:00:00.000Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28197,
+      "recipientAddress": "0xA86A5Bf039F5256e3494c7e177a3A2990B9240B4",
+      "amount": 100000000,
+      "actualId": "2",
+      "createdAt": "2026-04-06T08:53:06.829Z",
+      "updatedAt": "2026-04-13T03:01:50.615Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28149,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-07-13T03:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-04-06T08:53:06.791Z",
+      "updatedAt": "2026-04-06T08:53:06.791Z"
+     }
+    ]
+   },
+   {
+    "id": 19879,
+    "name": "Treasury",
+    "description": "Reserved for long-term protocol development, research, and ecosystem support.",
+    "isLocked": true,
+    "amount": 80000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-09-13T03:00:00.000Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28211,
+      "recipientAddress": "0x00720028A814147BC9067189f84BEd9037Dedf0f",
+      "amount": 80000000,
+      "actualId": "3",
+      "createdAt": "2026-04-06T11:10:48.693Z",
+      "updatedAt": "2026-04-13T03:01:50.624Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28164,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-09-13T03:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-04-06T11:10:48.659Z",
+      "updatedAt": "2026-04-06T11:10:48.659Z"
+     }
+    ]
+   },
+   {
+    "id": 19880,
+    "name": "Operational Deployment Budget (Hardware & Infrastructure)",
+    "description": "Supports the acquisition of robotics hardware, compute systems, and infrastructure required for real-world deployment and operation of agentic robot fleets.",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 15465601,
+    "linearBips": [
+     55,
+     9945
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     179
+    ],
+    "startsAt": "2026-06-13T03:00:00.000Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28761,
+      "recipientAddress": "0x9d69179673b37AD3FD82973B656eFF585C144b99",
+      "amount": 100000000,
+      "actualId": "4",
+      "createdAt": "2026-04-12T02:43:08.442Z",
+      "updatedAt": "2026-04-13T03:01:50.632Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28743,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-06-13T03:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-04-12T02:43:08.412Z",
+      "updatedAt": "2026-04-12T02:43:08.412Z"
+     }
+    ]
+   },
+   {
+    "id": 20109,
+    "name": "Mindshare Incentives",
+    "description": "Allocated to reward community contributors who create content, drive awareness, and help shape the narrative around Strike Robot. Distributed through structured campaigns (e.g., Mindshare Challenge) based on impact, quality, and consistency.",
+    "isLocked": true,
+    "amount": 20000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 9072001,
+    "linearBips": [
+     625,
+     9375
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     15
+    ],
+    "startsAt": "2026-05-13T03:00:00.000Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28762,
+      "recipientAddress": "0x1C970033993024A94FDF92a49fA6b471FfB3F364",
+      "amount": 20000000,
+      "actualId": "5",
+      "createdAt": "2026-04-12T02:45:18.155Z",
+      "updatedAt": "2026-04-13T03:01:50.640Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28744,
+      "type": "LINEAR",
+      "duration": 16,
+      "startsAt": "2026-05-13T03:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "weeks",
+      "createdAt": "2026-04-12T02:45:18.096Z",
+      "updatedAt": "2026-04-12T02:45:18.096Z"
+     }
+    ]
+   },
+   {
+    "id": 20588,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 86492600,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-07-14T03:00:13.000Z",
+    "project": {
+     "id": 1303,
+     "unlockerAddress": "0x2EEd797680E3B20805D88eD1185A4d93b6C29d65",
+     "futureTokenAddress": "0x6E62FACDf42EE26Df06924a5EE26BAE520603302",
+     "trackerTokenAddress": "0x62610E5fA71f3A0849dC26F6c23CF7d9CE6d5B28",
+     "tokenAddress": "0x10c56F005a379f8eAfc88ff5c3f40d30F0031AC9",
+     "createdAt": "2026-04-13T03:01:38.490Z",
+     "updatedAt": "2026-04-13T16:38:17.240Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 28965,
+      "recipientAddress": "0xA3eb7D5F29E818A1700D4C4f037e8817E7CdbebC",
+      "amount": 86492600,
+      "actualId": "6",
+      "createdAt": "2026-04-13T16:38:17.213Z",
+      "updatedAt": "2026-04-13T16:38:29.442Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 28947,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-07-14T03:00:13.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-04-13T16:38:17.181Z",
+      "updatedAt": "2026-04-13T16:38:17.181Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 2,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": null
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "360000000000000000000000000",
+  "initialPurchase": "16364000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "2334146432076498",
+  "priceChangePercent24h": 25.31,
+  "liquidityUsd": 376735.38,
+  "volume24h": 11649.55,
+  "holderCount": 21287,
+  "devHoldingPercentage": 0.05,
+  "holderCountPercent24h": 0.02,
+  "mcapInVirtual": 997859.4419812845,
+  "fdvInVirtual": 2499031.8042157916,
+  "top10HolderPercentage": 92.77,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 4.88,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 5750.21,
+  "virtualsPoolVol24h": 11649.55,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 5750.21,
+  "circulatingSupply": 427505073.49,
+  "isDelegatedOwner": false
+ }
+}

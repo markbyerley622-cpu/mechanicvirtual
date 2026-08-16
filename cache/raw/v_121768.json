@@ -1,0 +1,181 @@
+{
+ "data": {
+  "id": 121768,
+  "uid": "483f80b6-70a2-4733-90ff-e79b59c978d6",
+  "createdAt": "2026-07-24T15:11:49.394Z",
+  "walletAddress": "0x9Ac02C49a8fA60E00b36D7BE38868848a50F2c36",
+  "name": "GTR Trade by Virtuals",
+  "description": "https://gtr.trade\nCryptos top trading platform to trade all markets. Memes, Perps, Defi & RWA markets with your friends.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x101C49577E67CC1c219Ad681A92C593D7A838C0e",
+  "tokenAddress": "0xAC2d7192c8BcBfD469C6E74a87c631af3223992b",
+  "virtualId": "65",
+  "status": "AVAILABLE",
+  "symbol": "GTR",
+  "lpAddress": "0x8dA525B1AAFa09db805b765a30AED24F45ad6A74",
+  "veTokenAddress": "0xAdb02409b649D4E7ef4Aa1be4Cf4e75CF592FFDD",
+  "totalValueLocked": null,
+  "preToken": "0xAC2d7192c8BcBfD469C6E74a87c631af3223992b",
+  "preTokenPair": "0x28e38E027F5aB44486f9d993C6D5E4Bef3D58101",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": "0x25251ecF6cD6403e23Ca17e83b313e0C7D9F57A7",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-24T15:16:24.638Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "The GTR token is designed to power the GTR ecosystem, with utility across platform incentives, rewards, governance and ecosystem participation. Additional utility and tokenomics will be introduced as the platform expands.",
+  "showFounderVideo": false,
+  "roadmap": "GTR is building toward an all-in-one on-chain trading platform.\n\nThe roadmap focuses on expanding supported markets and chains, improving trading and portfolio tools, increasing liquidity and execution efficiency, and introducing new asset categories. The long-term goal is to give users one place to discover and trade opportunities across crypto and emerging on-chain markets.",
+  "additionalDetails": "GTR is designed around three principles: self-custody, speed and accessibility. Users maintain ownership of their assets rather than depositing them with a centralized exchange.\nThe platform already provides access to token markets and has pages for emerging products such as PreStocks, including SpaceX and Anthropic markets.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-24T15:11:44.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "GTR is a self-custodial trading platform built to make on-chain markets simple and accessible. Users can discover, buy, sell and manage assets directly from their GTR wallet while retaining control of their funds and private keys.\n\nGTR combines a streamlined trading interface with on-chain execution, enabling users to move between markets without relying on a traditional centralized exchange. The platform supports multiple blockchain ecosystems and is expanding the range of assets available to trade. ",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 117133,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-24T15:08:35.199Z",
+    "updatedAt": "2026-07-24T15:08:35.199Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 121768,
+     "creator": {
+      "id": 622317
+     }
+    },
+    "user": {
+     "id": 622317,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 47175,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 506277034,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-25T15:11:44.000Z",
+    "project": {
+     "id": 7789,
+     "unlockerAddress": "0x62f2aF2Ac8a5B4d868ABb08B0Ac4ee7af697c35d",
+     "futureTokenAddress": "0xbd71143b2E9c7E5e8438C062B424E5e9fbbDe600",
+     "trackerTokenAddress": "0x26d4bFcbE56BA93907E01343DC0DDd0B77414856",
+     "tokenAddress": "0xAC2d7192c8BcBfD469C6E74a87c631af3223992b",
+     "createdAt": "2026-07-25T03:15:28.096Z",
+     "updatedAt": "2026-07-25T03:15:28.096Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 54933,
+      "recipientAddress": "0x9Ac02C49a8fA60E00b36D7BE38868848a50F2c36",
+      "amount": 506277034,
+      "actualId": "0",
+      "createdAt": "2026-07-25T03:15:14.937Z",
+      "updatedAt": "2026-07-25T03:15:44.850Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 56473,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-25T15:11:44.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-25T03:15:14.912Z",
+      "updatedAt": "2026-07-25T03:15:14.912Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 70
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "31896254910635",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 15384.61,
+  "volume24h": 0,
+  "holderCount": 27,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 15747.913578770776,
+  "fdvInVirtual": 31896.25491063528,
+  "top10HolderPercentage": 99.99,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 493722966,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:32.822958+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/121768"
+}

@@ -1,0 +1,258 @@
+{
+ "data": {
+  "id": 100640,
+  "uid": "0c066c48-698c-4898-8dff-07480c3bb65e",
+  "createdAt": "2026-07-12T08:47:07.554Z",
+  "walletAddress": "0x4B4289FAE3B0BeF4e3f970fDFb19dBC982216B63",
+  "name": "convik",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/cvkk_962a63e87d.jpg)\n\nConvik is the AI-native investing layer for tokenized stocks and ETFs on Robinhood Chain. Users express an investment thesis in natural language, and Convik transforms it into an actively managed, onchain portfolio.\n\nAn AI agent researches the thesis against the live universe of tokenized equities, constructs a weighted portfolio, deploys it from the user's own smart account, and re-underwrites daily with written reasoning.\n\nThe user stays in full control: assets never leave their wallet,and every agent action comes with an explanation.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x2117C5fd630e69023E5B7fD279Ec109Cc6a65CE8",
+  "tokenAddress": "0x45e685B324ef6726099A738D3A5a98F2cCbe29Bb",
+  "virtualId": "32",
+  "status": "AVAILABLE",
+  "symbol": "CONVIK",
+  "lpAddress": "0x1F51CDee2AA7b4BF004789B98D1B98DA220F8aa9",
+  "veTokenAddress": "0x825438FFD45B83E94BcC02D3a1632b74FD9b129C",
+  "totalValueLocked": "32379",
+  "preToken": "0x45e685B324ef6726099A738D3A5a98F2cCbe29Bb",
+  "preTokenPair": "0xbe8800636Ae1e4aC62D6f88E17f11a1007435fb6",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/convik_ai/status/2076221137990615384",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2076220712906305536/vid/avc1/2848x1424/jXnVbjEPkIHOdLGx.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2076220712906305536/img/UAA78OA3GyyD8lak.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/convik_ai",
+    "WEBSITE": "https://convik.xyz/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "convik_ai"
+   }
+  },
+  "tbaAddress": "0xF1ADB0f3a0eB64f0dabEB3269110fA9E7E2C3117",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-15T13:05:13.163Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Token holders get access to higher-tier AI models for thesis research and faster re-underwriting cycles. Free users get daily updates. Staked holders can unlock 12-hour or 6-hour cycles for faster response to market moves",
+  "showFounderVideo": false,
+  "roadmap": "Ready for Launch\n\n\u00a0 - Webapp live on Robinhood Chain mainnet\u00a0\n\n\u00a0 - Full thesis-to-portfolio flow with AI agent\n\n\u00a0 - Session key contracts with on-chain risk caps\n\n\u00a0 - Dashboard with decision feed and performance tracking\n\n\u00a0 - Public index publishing with verified PnL\n\n\u00a0 - Mirror functionality for copying top indices\n\n\u00a0 - Explore page with leaderboards and filtering\n\n\u00a0\n\nExpansion\n\n\u00a0 - Additional tokenized assets as Robinhood Chain expands listings\n\n\u00a0 - Backtest engine for thesis validation before deployment\n\n\u00a0 - Multi-thesis portfolios and custom allocation rules\n\n\u00a0 - Mobile app",
+  "additionalDetails": "Asset Universe\n\nConvik supports tokenized stocks (AAPL, NVDA, TSLA, GOOGL, META, MSFT, AMZN, AMD, PLTR, COIN, and more), ETFs (SPY, QQQ, SGOV, SLV), and stablecoins (USDG). \n\nRisk Controls\n\nOn-chain enforcement includes maximum single trade size (default 20% of portfolio), daily turnover cap (35%), slippage limit (1%), and a drawdown circuit breaker (18%) that freezes agent trading until the user intervenes.\n\nTransparency\n\nEvery agent action produces a written rationale referencing concrete data. Users see exactly why each position is held, when changes happen, and what the agent considered before acting.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-15T13:00:33.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xdB3c57b596372DD8211c145f79a22Dd7064EfdAC",
+  "overview": "Thesis to Portfolio: You describe what you believe. \"AI infrastructure will outperform broad tech over the next year.\" The agent parses your thesis, scores every token in the registry for relevance, and builds a basket with position weights and per-holding rationale.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/convik_app1_bf10742b20.jpg)\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/convik_app_c1c4b53755.jpg)\n\nNon-Custodial by Design: Your funds live in an ERC-4337 smart account that you own. Convik operates through a restricted session key with hard caps enforced on-chain: whitelisted trading venues only, maximum trade size limits,slippage bounds, and zero withdrawal permission. You can pause or revoke the agent instantly.\n\nDaily Re-Underwriting: Each morning the agent reviews your portfolio against fresh market data. It decides to hold, rebalance, or rotate positions, and writes a note explaining why. Every decision, including the choice to do nothing, gets a timestamp and a rationale stored on-chain.\n\nPublish and Mirror: Top-performing portfolios can be published as public indices with chain-verified track records. Other users can mirror an index into their own account, copying the strategy while keeping custody of their own assets.\n\n###",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 95944,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-09T17:21:52.222Z",
+    "updatedAt": "2026-07-09T17:21:52.222Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 100640,
+     "creator": {
+      "id": 609165
+     }
+    },
+    "user": {
+     "id": 609165,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/unseenfleet"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "unseenfleet"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 110997,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/dave_b661d31d10.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 31938,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-15T13:00:33.000Z",
+    "project": {
+     "id": 4635,
+     "unlockerAddress": "0x4Ba05dd5fCDf53b06130f5353e1473A0017b7B1c",
+     "futureTokenAddress": "0x2818c63ea8A751e96C52658484DC13DDcDDE2d3d",
+     "trackerTokenAddress": "0x215C4228A3f025C73C2Ee7F92C4ae8f3faEaA834",
+     "tokenAddress": "0x45e685B324ef6726099A738D3A5a98F2cCbe29Bb",
+     "createdAt": "2026-07-15T13:01:29.214Z",
+     "updatedAt": "2026-07-16T01:05:11.487Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 39410,
+      "recipientAddress": "0x4B4289FAE3B0BeF4e3f970fDFb19dBC982216B63",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-09T17:21:58.201Z",
+      "updatedAt": "2026-07-15T13:01:46.939Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 40542,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-15T13:00:33.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-09T17:21:58.180Z",
+      "updatedAt": "2026-07-13T05:24:10.318Z"
+     }
+    ]
+   },
+   {
+    "id": 38119,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 68557350,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-16T13:00:33.000Z",
+    "project": {
+     "id": 4635,
+     "unlockerAddress": "0x4Ba05dd5fCDf53b06130f5353e1473A0017b7B1c",
+     "futureTokenAddress": "0x2818c63ea8A751e96C52658484DC13DDcDDE2d3d",
+     "trackerTokenAddress": "0x215C4228A3f025C73C2Ee7F92C4ae8f3faEaA834",
+     "tokenAddress": "0x45e685B324ef6726099A738D3A5a98F2cCbe29Bb",
+     "createdAt": "2026-07-15T13:01:29.214Z",
+     "updatedAt": "2026-07-16T01:05:11.487Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 45719,
+      "recipientAddress": "0x4B4289FAE3B0BeF4e3f970fDFb19dBC982216B63",
+      "amount": 68557350,
+      "actualId": "1",
+      "createdAt": "2026-07-16T01:05:11.455Z",
+      "updatedAt": "2026-07-16T01:05:27.634Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 47064,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-16T13:00:33.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-16T01:05:11.429Z",
+      "updatedAt": "2026-07-16T01:05:11.429Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 61
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": false,
+  "virtualTokenValue": "69735430818734",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 21658.29,
+  "volume24h": 156.25,
+  "holderCount": 195,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 47520.69677600976,
+  "fdvInVirtual": 69740.7937075438,
+  "top10HolderPercentage": 96.42,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 156.25,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 681442650,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:16.678869+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/100640"
+}

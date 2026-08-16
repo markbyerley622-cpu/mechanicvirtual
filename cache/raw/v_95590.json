@@ -1,0 +1,201 @@
+{
+ "data": {
+  "id": 95590,
+  "uid": "1d74a8d1-4946-4a31-9979-290064ef6471",
+  "createdAt": "2026-07-02T12:21:54.425Z",
+  "walletAddress": "0xF1C3C6a73D333880b5d246eD656Eb874E691096d",
+  "name": "RAXOL",
+  "description": "**Tldr; All Raxol agent revenue goes back into buying Raxol token forever.**\n**Shared revenue strategy, simple games.**\n\nRaxol Agent takes a 1-8 Bps fee when routing orders through Riddler, the initial protocol solver for the Xochi Dark Pool.\n\nSee [https://xochi.fi/whitepaper](https://xochi.fi/whitepaper) for further delineation.\n\\--\n\n***Raxol is the FOSS agent runtime that transacts on Virtuals ACP through Xochi.fi where the execution happens. Xochi is essentially a privacy Cowswap available across 5 EVM chains, and now also on Robinhood Chain.***\n\n***It is the first bridge for private swaps native to Robinhood Chain.***\u00a0\n\n***@Axol\\_io is the team building the Raxol agent and underlying infra.***\n[https://github.com/DROOdotFOO/raxol](https://github.com/DROOdotFOO/raxol)",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xD4e6e22Af77f725b872F421d8d90D1A9f56839C0",
+  "tokenAddress": "0xf44702b17d9abD53815F703e772F35E9c71A53af",
+  "virtualId": "1",
+  "status": "AVAILABLE",
+  "symbol": "RAXOL",
+  "lpAddress": "0xA20b68e2e1De71F1426B546ed5514bF253215A48",
+  "veTokenAddress": "0xF2fCA08A20a1b442998aE4f0B2Faa44eF77bFa91",
+  "totalValueLocked": "102620",
+  "preToken": "0xf44702b17d9abD53815F703e772F35E9c71A53af",
+  "preTokenPair": "0x5698eea2b0199Eb779Cac4b29bE9Cfa993DC5D21",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/axol_io",
+    "WEBSITE": "https://axol.io/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "axol_io"
+   }
+  },
+  "tbaAddress": "0x86b868c3eDC35d88114e7339546B0c8625e23953",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-02T12:36:12.555Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "**Tldr; All Raxol agent revenue goes back into buying Raxol token forever.**\n**Shared revenue strategy, simple games.**\n\nRaxol Agent takes a 1-8 Bps fee when routing orders through Riddler, the initial protocol solver for the Xochi Dark Pool.\n\nSee [https://xochi.fi/whitepaper](https://xochi.fi/whitepaper) for further delineation.",
+  "showFounderVideo": false,
+  "roadmap": "6 Chains Live: ETH, BASE, OP, ARB, POLY, Robinhood Chain L3\n\nSOON: TRON, SOL\n\nSupported Assets: USDC, USDT, USDG (Paxos/RobinHood), WETH/ETH\n\nWe will be adding more stables to allow your agents to trade FX through our Agentic Dark Pool.",
+  "additionalDetails": "All L1 transactions have stealth addresses, we will enable through our \\[PXE-Bridge]\\(https://github.com/xochi-fi/pxe-bridge) post audit.\nThis will enable L2-privacy crosschain.\n\nWe are accepted into Ethereum Subsidy Program and undergoing auditor selection.\n\nView the code here, Raxol will always be FOSS: [https://github.com/DROOdotFOO/raxol](https://github.com/DROOdotFOO/raxol)\n\nLonger form reasoning: [https://droo.foo/posts/raxol-terminal-for-the-gundam](https://droo.foo/posts/raxol-terminal-for-the-gundam)",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f2997-f6c5-79a1-ae0f-78e63a82fd92",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-02T12:21:47.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x3f350F6c0ac7aD8dc500E6A920B30E689ba1C6B0",
+  "overview": "1\\. Sign an intent. You say what you want.\n\n2\\. Solvers compete. Filled from 6\\* chains in \\~2s (P95 \\&lt;6 seconds).\n\n3\\. Settle privately. Stealth by default. Your keys, your crypto.\n\n\\*We will keep adding chains",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 90885,
+    "isAccepted": true,
+    "title": "DROO",
+    "createdAt": "2026-07-02T11:57:38.279Z",
+    "updatedAt": "2026-07-02T14:07:29.682Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 95590,
+     "creator": {
+      "id": 586912
+     }
+    },
+    "user": {
+     "id": 586912,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/DROOdotFOO",
+       "TWITTER": "https://x.com/axol_io"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "DROOdotFOO",
+       "TWITTER": "axol_io"
+      }
+     },
+     "bio": "Axolotls Recursing until Privacy is simple.",
+     "avatar": {
+      "id": 106565,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Logo_light_background_1_af24f509b2.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 29836,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-02T11:57:43.813Z",
+    "project": {
+     "id": 3202,
+     "unlockerAddress": "0xBEF53670c452253A555B3820c1dB26A278641104",
+     "futureTokenAddress": "0x1965D47A8A162C87Fca9B3E3681EA54753CE097D",
+     "trackerTokenAddress": "0xe8ee6e1AC69B17dFc442f069143CB1ed3cFAc958",
+     "tokenAddress": "0xf44702b17d9abD53815F703e772F35E9c71A53af",
+     "createdAt": "2026-07-02T12:22:34.840Z",
+     "updatedAt": "2026-07-02T12:22:34.840Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 37427,
+      "recipientAddress": "0xF1C3C6a73D333880b5d246eD656Eb874E691096d",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-02T11:57:43.958Z",
+      "updatedAt": "2026-07-02T12:22:51.302Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 38408,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-02T11:57:43.813Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-02T11:57:43.934Z",
+      "updatedAt": "2026-07-02T11:57:43.934Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 320
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1327136217375760",
+  "priceChangePercent24h": -2.37,
+  "liquidityUsd": 107708.99,
+  "volume24h": 17038.55,
+  "holderCount": 1779,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.06,
+  "mcapInVirtual": 995352.16303182,
+  "fdvInVirtual": 1327177.332856632,
+  "top10HolderPercentage": 65.65,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.66,
+  "priceChangePercent6h": 5.17,
+  "volume5m": 0,
+  "volume1h": 137.27,
+  "volume6h": 2759.08,
+  "virtualsPoolVol24h": 17038.55,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 137.27,
+  "virtualsPoolVol6h": 2759.08,
+  "circulatingSupply": 750000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:10.442308+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/95590"
+}

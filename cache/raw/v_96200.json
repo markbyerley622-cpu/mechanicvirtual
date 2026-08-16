@@ -1,0 +1,268 @@
+{
+ "data": {
+  "id": 96200,
+  "uid": "b444745a-014a-47f5-b7e4-3ec6c2881908",
+  "createdAt": "2026-07-03T16:34:58.003Z",
+  "walletAddress": "0x32e7c4AFEA4f868A53EC51435C92eD80625EeB33",
+  "name": "ProjectVex",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/vex_og_home_c16539bccf.jpg)",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x715dA6B1a2B96fF47610de4AD3736105cc77B70D",
+  "tokenAddress": "0x8Ff92566f2e81BDd68EDfAa8cde73942A723796b",
+  "virtualId": "3",
+  "status": "AVAILABLE",
+  "symbol": "VEX",
+  "lpAddress": "0x817f16F5D8da83d1B089B082c0172af3923618dA",
+  "veTokenAddress": "0x121c6C95697C9cFbD737989B589b71b26aB9d2b4",
+  "totalValueLocked": "250326",
+  "preToken": "0x8Ff92566f2e81BDd68EDfAa8cde73942A723796b",
+  "preTokenPair": "0xFB899EFC1Ad4128118cD33Eb3A0d912aceC6c8eE",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/ProjectVEXai/status/2073086337226600842",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2073086261976563713/vid/avc1/1920x1080/C5S5qx3WfBAFWtBw.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2073086261976563713/img/RR5EccBZAKssXj8L.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/ProjectVEXai",
+    "WEBSITE": "https://www.projectvex.ai"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "ProjectVEXai"
+   }
+  },
+  "tbaAddress": "0x4201615ca3b32141AC09C124f59D86DEfd4437c7",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-03T17:04:23.406Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "> **\u2460 Agent Identity (ERC-8004)**\u00a0\u2014 Agents are registered on-chain via ERC-8004, with verification results posted as attestations. Identity and reputation live on top of $VEX.\n> **\u2461 Bond**\u00a0\u2014 Becoming a copyable strategist requires staking a per-identity $VEX bond \u2014 the sybil-defense layer that sets qualification, boost, and priority.\n> **\u2462 Execution Fee**\u00a0\u2014 A transparent, volume-based fee on trades executed through VEX, shown as a line item, never hidden in slippage.\n> **\u2463 Buyback**\u00a0\u2014 Execution fees and copy settlement flow to open-market $VEX buybacks from day one. No emissions, no inflation.\n> **\u2464 Subscription**\u00a0\u2014 Free / Pro / Advanced / Team tiers, from local chat to always-on autonomous runtime.",
+  "showFounderVideo": false,
+  "roadmap": "**Roadmap**\n\n**Next (sequential)**\n\n* Desktop app launch \u2014 local runtime, custody separation, multi-chain (EVM + Solana), live integrations: Polymarket, Jupiter, KyberSwap, Khalani, DexScreener\n\n1. **ERC-8004 identity attestation**\u00a0\u2014 on-chain agent identity registration with externalized verification results\n2. **Verifiable record layer**\u00a0\u2014 rejection rows, per-row hashes, sequence numbers, and thesis hashes, with day-one public timestamping and on-chain Merkle anchoring under completeness commitments\n3. **Verified copy trading**\u00a0\u2014 bond vaults and the copy qualification gate open the market; followers copy only proven strategists, each within their own policy limits",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-03T16:34:51.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x4fA27693a052863bb5e9D3E63bA02857442A1Ecf",
+  "overview": "> VEX \u2014 the verifiable AI agent for on-chain capital. Most agents ask for your trust; VEX proves it. The model proposes, but the runtime decides what actually executes: every action is enforced by your own rules before signing \u2014 preventing hallucinated trades, wrong wallets, or oversized positions \u2014 and recorded to a tamper-proof, on-chain-anchored audit log. The result is a track record that's provably complete and impossible to rewrite. Enforce your AI. Prove every trade.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 91496,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-03T15:17:55.704Z",
+    "updatedAt": "2026-07-03T18:21:02.790Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 96200,
+     "creator": {
+      "id": 604341
+     }
+    },
+    "user": {
+     "id": 604341,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/ProjectVEXai",
+       "TELEGRAM": "https://t.me/gracevex8"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "ProjectVEXai",
+       "TELEGRAM": "gracevex8"
+      }
+     },
+     "bio": "Buiding with grace / Vex it",
+     "avatar": {
+      "id": 107155,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/3_69684fd4db.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 91522,
+    "isAccepted": true,
+    "title": "cto/dev",
+    "createdAt": "2026-07-03T16:04:59.818Z",
+    "updatedAt": "2026-07-03T18:21:02.751Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 96200,
+     "creator": {
+      "id": 604341
+     }
+    },
+    "user": {
+     "id": 528717,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/nov3lolo"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "nov3lolo"
+      }
+     },
+     "bio": "CTO of $VEX",
+     "avatar": {
+      "id": 107112,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/3s_DJO_e_I_400x400_2456cc4b8c.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 91523,
+    "isAccepted": true,
+    "title": "CEO/Founder",
+    "createdAt": "2026-07-03T16:07:02.765Z",
+    "updatedAt": "2026-07-03T18:21:02.805Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 96200,
+     "creator": {
+      "id": 604341
+     }
+    },
+    "user": {
+     "id": 604375,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/LikeMikeyzz"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "LikeMikeyzz"
+      }
+     },
+     "bio": "Mikey - VEX founder",
+     "avatar": {
+      "id": 107113,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/9_2_a2befef324.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 30152,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-03T15:18:41.213Z",
+    "project": {
+     "id": 3224,
+     "unlockerAddress": "0x1B0d0843578dEdb0f3aF84a0C29Aaf3d0D30A6d0",
+     "futureTokenAddress": "0x4B2bac38c8705DCfca39C7bF7f64a9a8BAdfEbC8",
+     "trackerTokenAddress": "0xd70E6f1C7dB2Af192C4f01A499b083f2BF526d8D",
+     "tokenAddress": "0x8Ff92566f2e81BDd68EDfAa8cde73942A723796b",
+     "createdAt": "2026-07-03T16:35:27.310Z",
+     "updatedAt": "2026-07-03T16:35:27.310Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 37705,
+      "recipientAddress": "0x32e7c4AFEA4f868A53EC51435C92eD80625EeB33",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-03T15:18:41.417Z",
+      "updatedAt": "2026-07-03T16:35:44.218Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 38728,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-03T15:18:41.213Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-03T15:18:41.398Z",
+      "updatedAt": "2026-07-03T15:18:41.398Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 321
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "4654987486592778",
+  "priceChangePercent24h": -1.57,
+  "liquidityUsd": 238200.45,
+  "volume24h": 23787.11,
+  "holderCount": 5011,
+  "devHoldingPercentage": 2.38,
+  "holderCountPercent24h": -0.14,
+  "mcapInVirtual": 3491240.6149445837,
+  "fdvInVirtual": 4655010.725777619,
+  "top10HolderPercentage": 57.4,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.58,
+  "priceChangePercent6h": -3.18,
+  "volume5m": 0,
+  "volume1h": 166.64,
+  "volume6h": 6283.98,
+  "virtualsPoolVol24h": 23787.11,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 166.64,
+  "virtualsPoolVol6h": 6283.98,
+  "circulatingSupply": 750000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:11.424584+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/96200"
+}

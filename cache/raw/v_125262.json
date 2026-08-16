@@ -1,0 +1,297 @@
+{
+ "data": {
+  "id": 125262,
+  "uid": "9b15ff27-e53f-496a-8340-527fd338f77f",
+  "createdAt": "2026-07-29T15:26:44.481Z",
+  "walletAddress": "0x2509B303A13016B3A4828eeA284F0E7a14427038",
+  "name": "Wizz by Virtuals",
+  "description": "Wizz started as a contributor network helping Web3 projects grow through bounties, content, research and distribution. Today, we're expanding that network into a data layer for AI Agents by transforming those internet signals into structured, developer-ready data.\n\nBacked by 30,000+ users and 250+ partners, the network continuously generates real-world signals that power AI applications through DataCore. ",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xBb3B70068a75F7943405EF429fb693AB74ae62e1",
+  "tokenAddress": "0xfB60FA2dB6A8C6e7D510aD33551DeFAE89A917BB",
+  "virtualId": "75",
+  "status": "AVAILABLE",
+  "symbol": "WIZZ",
+  "lpAddress": "0x35BB96D951110516D29e1DBeb872c3F46db5d0d3",
+  "veTokenAddress": "0xDd462ABF17354A5FBa37DB1CD6B4911c1C0430E8",
+  "totalValueLocked": null,
+  "preToken": "0xfB60FA2dB6A8C6e7D510aD33551DeFAE89A917BB",
+  "preTokenPair": "0xd2f03B15f17494f9c8211aD01053DF39908830E4",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/WizzHQ",
+    "WEBSITE": "https://wizzhq.xyz"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "WizzHQ"
+   }
+  },
+  "tbaAddress": "0x9C2a35F841172355D23D30C0162EF05ad8bC42f1",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-29T15:31:13.308Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x764913Ee099aCFa4CC62fe30A37814a3A8344f53",
+  "isDevCommitted": false,
+  "tokenUtility": "$WIZZ is the native utility token used for: \n\nProjects: to create and fund bounty campaigns. Instead of paying contributors through multiple assets, projects can launch campaigns directly in $WIZZ, creating a unified reward system across the platform.\n\nContributors: Every contribution, whether it's content creation, research, education, design or community participation, will be rewarded in $WIZZ. \n\nDevs: access DataCore through API subscriptions, usage-based queries and future developer services. As more AI Agents integrate with Wizz, the token becomes the standard payment asset for accessing structured on-chain, social and web data.\n\nEcosystem: $WIZZ is also used to unlock premium platform features, participate in ecosystem incentive programs, receive holder benefits, and support future governance as the platform evolves.",
+  "showFounderVideo": false,
+  "roadmap": "Completed ( Q1 2025 - Q2 2026)\n\nBuilt the Wizz bounty platform, enabling projects to launch campaigns and reward contributors.\nSupported 100+ Web3 projects with community, education and content campaigns.\nBuilt a community of 30,000+ users across the Wizz ecosystem.\nDistributed $100K+  to thousands of contributors through completed bounty campaigns.\n\nNext\n\nQ3 2026: Token Generation Event (TGE) on Robinhood Chain via Virtuals, scheduled buy-and-burn program, holder distribution, wallet connect and verified account linking. \n\nQ4 2026: Launch of the first paid DataCore offering, on-chain bounty settlements, and portable on-chain contributor reputation. \n\nQ1 2027: Verifiable on-chain buybacks, DataCore subscription plans, per-query billing, holder fee discounts, and reward vesting. \n\nQ2 2027: Public DataCore API, recurring revenue reporting, staking for data providers, and community governance over data priorities and protocol fees.\n",
+  "additionalDetails": "Buyback & Burn Mechanism\n\nDuring the first 13 months after launch, the protocol will buy back and burn $WIZZ on a published schedule, beginning with a higher burn rate during the initial launch period before transitioning to a steady monthly burn.\n\nIn addition to the scheduled programme, 25% of all protocol revenue is permanently burned. Since most revenue is collected in $WIZZ, these burns are primarily executed directly from protocol revenue and scale with platform usage.\n",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-29T15:26:39.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x554147429c77A65c40885F5279E56E87FF1B2843",
+  "overview": "Wizz has two core products: DataCore and Bounties.\n\nDataCore aggregates on-chain, social and web data into structured data that AI agents and developers can integrate through a single platform. At the same time, the Bounties enables Web3 projects to launch bounties for content, research, education and distribution, generating valuable human intelligence alongside real-time internet data.\n\nTogether, it creates a continuously growing ecosystem where AI Agents and communities benefit from the same network.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 120640,
+    "isAccepted": true,
+    "title": "Wizz",
+    "createdAt": "2026-07-29T14:25:31.461Z",
+    "updatedAt": "2026-07-29T14:36:15.831Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 125262,
+     "creator": {
+      "id": 624096
+     }
+    },
+    "user": {
+     "id": 624096,
+     "socials": null,
+     "bio": "Wizz started as a contributor network helping Web3 projects grow through bounties, content, research and distribution. Today, we're expanding that network into a data layer for AI Agents by transforming those internet signals into structured, developer-ready data.",
+     "avatar": {
+      "id": 136879,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/wizzlogo_688b9e5f3f.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 49289,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-29T14:36:35.420Z",
+    "project": {
+     "id": 8618,
+     "unlockerAddress": "0x6a2683A6ec8C9f69b05A0B8AAF5d8A67ddAe9B3A",
+     "futureTokenAddress": "0xE6c82fCD18e2215a3CF62eF4ABAf00Db04030772",
+     "trackerTokenAddress": "0xF0da04F4a4C3444eb40D2271D595f8cB048C7b2A",
+     "tokenAddress": "0xfB60FA2dB6A8C6e7D510aD33551DeFAE89A917BB",
+     "createdAt": "2026-07-29T15:27:36.107Z",
+     "updatedAt": "2026-07-30T03:30:22.610Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 57056,
+      "recipientAddress": "0x2509B303A13016B3A4828eeA284F0E7a14427038",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-29T14:36:35.567Z",
+      "updatedAt": "2026-07-29T15:27:52.122Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 58607,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-29T14:36:35.420Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-29T14:36:35.548Z",
+      "updatedAt": "2026-07-29T14:36:35.548Z"
+     }
+    ]
+   },
+   {
+    "id": 49322,
+    "name": "Contributors & Power Users Rewards",
+    "description": "This allocation is dedicated to the early contributors and power users who helped shape Wizz by participating in beta testing and providing valuable feedback. To protect the token from immediate sell pressure, these rewards will be distributed 36 hours af",
+    "isLocked": true,
+    "amount": 20000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-30T18:30:00.000Z",
+    "project": {
+     "id": 8618,
+     "unlockerAddress": "0x6a2683A6ec8C9f69b05A0B8AAF5d8A67ddAe9B3A",
+     "futureTokenAddress": "0xE6c82fCD18e2215a3CF62eF4ABAf00Db04030772",
+     "trackerTokenAddress": "0xF0da04F4a4C3444eb40D2271D595f8cB048C7b2A",
+     "tokenAddress": "0xfB60FA2dB6A8C6e7D510aD33551DeFAE89A917BB",
+     "createdAt": "2026-07-29T15:27:36.107Z",
+     "updatedAt": "2026-07-30T03:30:22.610Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 57091,
+      "recipientAddress": "0x2509B303A13016B3A4828eeA284F0E7a14427038",
+      "amount": 20000000,
+      "actualId": "1",
+      "createdAt": "2026-07-29T14:52:24.154Z",
+      "updatedAt": "2026-07-29T15:27:52.130Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 58642,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-30T18:30:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-29T14:52:24.123Z",
+      "updatedAt": "2026-07-29T14:52:24.123Z"
+     }
+    ]
+   },
+   {
+    "id": 49678,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 240005540,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-30T15:26:39.000Z",
+    "project": {
+     "id": 8618,
+     "unlockerAddress": "0x6a2683A6ec8C9f69b05A0B8AAF5d8A67ddAe9B3A",
+     "futureTokenAddress": "0xE6c82fCD18e2215a3CF62eF4ABAf00Db04030772",
+     "trackerTokenAddress": "0xF0da04F4a4C3444eb40D2271D595f8cB048C7b2A",
+     "tokenAddress": "0xfB60FA2dB6A8C6e7D510aD33551DeFAE89A917BB",
+     "createdAt": "2026-07-29T15:27:36.107Z",
+     "updatedAt": "2026-07-30T03:30:22.610Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 57459,
+      "recipientAddress": "0x2509B303A13016B3A4828eeA284F0E7a14427038",
+      "amount": 240005540,
+      "actualId": "2",
+      "createdAt": "2026-07-30T03:30:22.369Z",
+      "updatedAt": "2026-07-30T03:30:40.076Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 59011,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-30T15:26:39.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-30T03:30:22.345Z",
+      "updatedAt": "2026-07-30T03:30:22.345Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0.5,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "20000000000000000000000000",
+  "initialPurchase": "766000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "1029495888451913",
+  "priceChangePercent24h": 16.69,
+  "liquidityUsd": 89448.2,
+  "volume24h": 16965.56,
+  "holderCount": 430,
+  "devHoldingPercentage": 1,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 525037.1997032536,
+  "fdvInVirtual": 1029663.9256346085,
+  "top10HolderPercentage": 89.81,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.31,
+  "priceChangePercent6h": -1.81,
+  "volume5m": 0,
+  "volume1h": 3.88,
+  "volume6h": 999.59,
+  "virtualsPoolVol24h": 16965.56,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 3.88,
+  "virtualsPoolVol6h": 999.59,
+  "circulatingSupply": 509994460,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:45.459261+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/125262"
+}

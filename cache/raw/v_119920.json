@@ -1,0 +1,565 @@
+{
+ "data": {
+  "id": 119920,
+  "uid": "bdb0d67b-0efd-4936-a554-db438283f366",
+  "createdAt": "2026-07-22T14:47:17.460Z",
+  "walletAddress": "0xcBeE4c1F9BD961911d9606FB6fbC06D7ee5c39CC",
+  "name": "Juiceman by Virtuals",
+  "description": "Juiceman is the execution layer for agentic markets: you say what you want, the agent handles everything underneath. Intent in. Execution out. No dashboard in sight.\n\nAnd $JUICEMAN is the unignorable core of its flywheel:\n usage \u2192 revenue \u2192 buybacks \u2192 growth. \nEvery phase of the product feeds the token.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xAf214852C9a4be5F95f5C24D7d42A774A5eeFb60",
+  "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+  "virtualId": "61",
+  "status": "AVAILABLE",
+  "symbol": "JUICEMAN",
+  "lpAddress": "0x8388a38A0Bf174c65dE68b664E756530328973A3",
+  "veTokenAddress": "0x1394F96558b622974e766Ef63a1E23FE3b1F8f2e",
+  "totalValueLocked": "71967",
+  "preToken": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+  "preTokenPair": "0x4b0f66A8e1C693DD489f221A09F9Ecb67e1aEFF6",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Juiceman_gg",
+    "WEBSITE": "https://juiceman.gg"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Juiceman_gg"
+   }
+  },
+  "tbaAddress": "0xBEDB7aDD40B14Fa987a3ec3722d82B91E9BFFD31",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-22T15:01:02.395Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-22T14:47:12.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xD97E248351ddf60f75E234C23014ea568A62f835",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 115279,
+    "isAccepted": true,
+    "title": "Juiceman",
+    "createdAt": "2026-07-22T14:10:35.685Z",
+    "updatedAt": "2026-07-22T16:12:14.969Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 119920,
+     "creator": {
+      "id": 620778
+     }
+    },
+    "user": {
+     "id": 620778,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Juiceman_gg"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "Juiceman_gg"
+      }
+     },
+     "bio": "The Chain Agnostic DeFi Agent on Robinhood.",
+     "avatar": {
+      "id": 131296,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/boy_juiceman_0f8cab739a.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 45503,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-22T14:12:40.980Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53187,
+      "recipientAddress": "0xcBeE4c1F9BD961911d9606FB6fbC06D7ee5c39CC",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-22T14:12:41.877Z",
+      "updatedAt": "2026-07-22T14:48:44.099Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54720,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-22T14:12:40.980Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T14:12:41.821Z",
+      "updatedAt": "2026-07-22T14:12:41.821Z"
+     }
+    ]
+   },
+   {
+    "id": 45510,
+    "name": "Protocol Rewards",
+    "description": "Allocated toward product campaigns, ecosystem incentives, and user acquisition.",
+    "isLocked": true,
+    "amount": 70000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     82126,
+     82127
+    ],
+    "linearEndTimestampRelative": 5266127,
+    "linearBips": [
+     1000,
+     0,
+     3000,
+     6000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "startsAt": "2026-07-22T15:30:00.000Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53241,
+      "recipientAddress": "0xe50dBF7E6a7eF01f543122255d84Fc01D9C645F0",
+      "amount": 70000000,
+      "actualId": "1",
+      "createdAt": "2026-07-22T14:43:55.881Z",
+      "updatedAt": "2026-07-22T14:48:44.111Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54777,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-22T15:30:00.000Z",
+      "bips": 1000,
+      "durationUnit": null,
+      "createdAt": "2026-07-22T14:43:55.801Z",
+      "updatedAt": "2026-07-22T14:43:55.801Z"
+     },
+     {
+      "id": 54778,
+      "type": "LINEAR",
+      "duration": 3,
+      "startsAt": "2026-07-23T14:18:46.185Z",
+      "bips": 9000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T14:43:55.843Z",
+      "updatedAt": "2026-07-22T14:43:55.843Z"
+     }
+    ]
+   },
+   {
+    "id": 45512,
+    "name": "Strategic Treasury Reserve",
+    "description": "Reserved for protocol treasury and strategic initiatives.",
+    "isLocked": true,
+    "amount": 70000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     83206,
+     83207
+    ],
+    "linearEndTimestampRelative": 5267207,
+    "linearBips": [
+     1000,
+     0,
+     3000,
+     6000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "startsAt": "2026-07-22T15:30:00.000Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53242,
+      "recipientAddress": "0x9965c79E70024891b9D371ac8D8422A305C1D990",
+      "amount": 70000000,
+      "actualId": "2",
+      "createdAt": "2026-07-22T14:44:24.771Z",
+      "updatedAt": "2026-07-22T14:48:44.121Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54779,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-22T15:30:00.000Z",
+      "bips": 1000,
+      "durationUnit": null,
+      "createdAt": "2026-07-22T14:44:24.687Z",
+      "updatedAt": "2026-07-22T14:44:24.687Z"
+     },
+     {
+      "id": 54780,
+      "type": "LINEAR",
+      "duration": 3,
+      "startsAt": "2026-07-23T14:36:46.185Z",
+      "bips": 9000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T14:44:24.733Z",
+      "updatedAt": "2026-07-22T14:44:24.733Z"
+     }
+    ]
+   },
+   {
+    "id": 45516,
+    "name": "Protocol Development",
+    "description": "support ongoing product and protocol development.",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     83206,
+     83207
+    ],
+    "linearEndTimestampRelative": 5267207,
+    "linearBips": [
+     3000,
+     0,
+     2333,
+     4667
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "startsAt": "2026-07-22T15:30:00.000Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53243,
+      "recipientAddress": "0x9a7C3eF17905a5be472E50164AbE4a78d6e75f28",
+      "amount": 50000000,
+      "actualId": "3",
+      "createdAt": "2026-07-22T14:44:53.287Z",
+      "updatedAt": "2026-07-22T14:48:44.131Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54781,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-22T15:30:00.000Z",
+      "bips": 3000,
+      "durationUnit": null,
+      "createdAt": "2026-07-22T14:44:53.050Z",
+      "updatedAt": "2026-07-22T14:44:53.050Z"
+     },
+     {
+      "id": 54782,
+      "type": "LINEAR",
+      "duration": 3,
+      "startsAt": "2026-07-23T14:36:46.185Z",
+      "bips": 7000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T14:44:53.206Z",
+      "updatedAt": "2026-07-22T14:44:53.206Z"
+     }
+    ]
+   },
+   {
+    "id": 45517,
+    "name": "Marketing & Growth",
+    "description": "marketing and growth treasury for launch, partnerships, and ecosystem expansion.",
+    "isLocked": true,
+    "amount": 40000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-22T15:30:00.000Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53239,
+      "recipientAddress": "0x57f267f1e63C6479B02A831691049BfAA90f62A5",
+      "amount": 40000000,
+      "actualId": "4",
+      "createdAt": "2026-07-22T14:42:42.114Z",
+      "updatedAt": "2026-07-22T14:48:44.142Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54775,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-22T15:30:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-22T14:42:42.009Z",
+      "updatedAt": "2026-07-22T14:42:42.009Z"
+     }
+    ]
+   },
+   {
+    "id": 45524,
+    "name": "Advisor Allocation",
+    "description": "allocated to active advisors based on performance and milestones.",
+    "isLocked": true,
+    "amount": 20000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-22T15:30:00.000Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53240,
+      "recipientAddress": "0x7a801819B9608e670469Ef130fAd59EbEC83879A",
+      "amount": 20000000,
+      "actualId": "5",
+      "createdAt": "2026-07-22T14:43:26.662Z",
+      "updatedAt": "2026-07-22T14:48:44.152Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54776,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-22T15:30:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-22T14:43:26.513Z",
+      "updatedAt": "2026-07-22T14:43:26.513Z"
+     }
+    ]
+   },
+   {
+    "id": 45977,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 124804333,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-23T14:47:12.000Z",
+    "project": {
+     "id": 7121,
+     "unlockerAddress": "0x19907616EB762FC9dCBD2C012bAaFb7f561C03f2",
+     "futureTokenAddress": "0xf0B1836EdEd50C06a85ad65bB9eb80624AC57894",
+     "trackerTokenAddress": "0x7FbE473E7AD3662bcAf9800Cd3C0CccFA9BaCcb5",
+     "tokenAddress": "0xD0D179A76dB0988296cb7ca9658f0D4Bf40578bC",
+     "createdAt": "2026-07-22T14:48:27.459Z",
+     "updatedAt": "2026-07-23T03:00:09.682Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 53684,
+      "recipientAddress": "0xcBeE4c1F9BD961911d9606FB6fbC06D7ee5c39CC",
+      "amount": 124804333,
+      "actualId": "6",
+      "createdAt": "2026-07-23T03:00:09.635Z",
+      "updatedAt": "2026-07-23T03:00:26.701Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 55225,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-23T14:47:12.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-23T03:00:09.602Z",
+      "updatedAt": "2026-07-23T03:00:09.602Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "250000000000000000000000000",
+  "initialPurchase": "18182000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "321737205775657",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 54726.95,
+  "volume24h": 0,
+  "holderCount": 160,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 179577.31568255526,
+  "fdvInVirtual": 321737.20582454884,
+  "top10HolderPercentage": 99.87,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 558149049.78,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:26.939128+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/119920"
+}

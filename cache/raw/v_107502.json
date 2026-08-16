@@ -1,0 +1,408 @@
+{
+ "data": {
+  "id": 107502,
+  "uid": "bc9bb84a-847b-4dbc-8335-09a1f61e0908",
+  "createdAt": "2026-07-14T16:33:01.560Z",
+  "walletAddress": "0x7512d023F550100E70E407A4A5df227FEE985637",
+  "name": "HoodRich",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/hood_rich_twitter_banner_e3a6eb1f0a.png)HOOD.RICH turns real gold, luxury watches, and Stock Tokens into mystery boxes, with every prize and its odds shown before you choose. Stock Tokens are available only in supported regions. Open a box, then keep, sell, or ship a supported prize.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x795Df0Fd02D8c072098aD0b69a7A32E7A4705Dca",
+  "tokenAddress": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+  "virtualId": "25",
+  "status": "AVAILABLE",
+  "symbol": "RICH",
+  "lpAddress": "0x60569669C7a9eCC435008097f8527c2f6C3a881A",
+  "veTokenAddress": "0xe2448cAbD56B08FFD4E809C8E04ABD92837b3869",
+  "totalValueLocked": "28042",
+  "preToken": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+  "preTokenPair": "0x898177c51332Bd402501faD658ca6BfB7013e15f",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "WEBSITE": "https://hood.rich"
+   }
+  },
+  "tbaAddress": "0x65a1C5bcA033F6255cdF82dA42699f7bd45fE882",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-14T16:39:35.553Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-14T16:32:54.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xD7e13d9935e5F4f5cC76901456D8Bc5c0F4e4Bfe",
+  "overview": "HOW BOXES by HOOD.RICH WORK\n\nPick a box.\nPay with USDG.\nPull a prize.\nStash it or sell it for USDG.\n\nThat's the loop.\nYou decide the rest.\n\nWHAT CAN YOU PULL?\n\nStock tokens (e.g., AAPL, TSLA, SPCX)\nCertified & vaulted bullion\nLuxury watches\nStreetwear, memes, PSA graded cards\n\nDifferent boxes.\nDifferent price points.\nDifferent grails.\n\nTHE PULL IS YOURS. NOW MAKE THE CALL.\n\nSTASH IT\nAdd it to your collection.\n\nSELL IT BACK\nRequest a USDG offer when available and funded.\n\nSHIP IT\nRequest tracked delivery for eligible physical prizes.\n\nBUILD YOUR HOOD.\n\nClaim your link. Share it. Earn [$RICH](https://x.com/search?q=%24RICH\\&src=cashtag_click) and USDG rewards.\n\nEarn up to 10% in monthly USDG from eligible completed box spend at every referral level.\n\nYour crew puts you on the map.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 102843,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-14T14:10:11.123Z",
+    "updatedAt": "2026-07-14T14:10:11.123Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 107502,
+     "creator": {
+      "id": 613898
+     }
+    },
+    "user": {
+     "id": 613898,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/GooseXBT",
+       "TELEGRAM": "https://t.me/goosexbt"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "GooseXBT",
+       "TELEGRAM": "goosexbt"
+      }
+     },
+     "bio": "GOOSEXBT. Get RICH in the Hood.",
+     "avatar": {
+      "id": 119030,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/goosexbt_572eaeda18.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 36085,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-14T14:10:31.458Z",
+    "project": {
+     "id": 4431,
+     "unlockerAddress": "0x24f89972b19bF53eFaEb0E44211137373e468770",
+     "futureTokenAddress": "0x9646d7f3Bd43Ecb8De3d89765C8E595e13526501",
+     "trackerTokenAddress": "0x615b927218B90ed2e2E55830c40cb784a0Af5Ab6",
+     "tokenAddress": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+     "createdAt": "2026-07-14T16:34:28.068Z",
+     "updatedAt": "2026-07-15T04:33:59.576Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43539,
+      "recipientAddress": "0x7512d023F550100E70E407A4A5df227FEE985637",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-14T14:10:31.642Z",
+      "updatedAt": "2026-07-14T16:34:44.121Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44882,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-14T14:10:31.458Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T14:10:31.559Z",
+      "updatedAt": "2026-07-14T14:10:31.559Z"
+     }
+    ]
+   },
+   {
+    "id": 36087,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-13T14:47:56.334Z",
+    "project": {
+     "id": 4431,
+     "unlockerAddress": "0x24f89972b19bF53eFaEb0E44211137373e468770",
+     "futureTokenAddress": "0x9646d7f3Bd43Ecb8De3d89765C8E595e13526501",
+     "trackerTokenAddress": "0x615b927218B90ed2e2E55830c40cb784a0Af5Ab6",
+     "tokenAddress": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+     "createdAt": "2026-07-14T16:34:28.068Z",
+     "updatedAt": "2026-07-15T04:33:59.576Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43586,
+      "recipientAddress": "0x7512d023F550100E70E407A4A5df227FEE985637",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2026-07-14T14:47:56.907Z",
+      "updatedAt": "2026-07-14T16:34:44.131Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44929,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-13T14:47:56.334Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T14:47:56.725Z",
+      "updatedAt": "2026-07-14T14:47:56.725Z"
+     }
+    ]
+   },
+   {
+    "id": 36123,
+    "name": "JACKPOT BOX",
+    "description": "A high-risk mystery box with $RICH rewards, real chains, and SPY, NVDA, or SPCX Stock Token prizes.",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-14T16:35:28.078Z",
+    "project": {
+     "id": 4431,
+     "unlockerAddress": "0x24f89972b19bF53eFaEb0E44211137373e468770",
+     "futureTokenAddress": "0x9646d7f3Bd43Ecb8De3d89765C8E595e13526501",
+     "trackerTokenAddress": "0x615b927218B90ed2e2E55830c40cb784a0Af5Ab6",
+     "tokenAddress": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+     "createdAt": "2026-07-14T16:34:28.068Z",
+     "updatedAt": "2026-07-15T04:33:59.576Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43973,
+      "recipientAddress": "0x480F5E43EB9f9433f0e39ea51C51b29129c28187",
+      "amount": 30000000,
+      "actualId": "2",
+      "createdAt": "2026-07-14T15:43:40.291Z",
+      "updatedAt": "2026-07-14T16:34:44.139Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 45316,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-14T16:35:28.078Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-14T15:43:40.268Z",
+      "updatedAt": "2026-07-14T16:34:28.552Z"
+     }
+    ]
+   },
+   {
+    "id": 36128,
+    "name": "Marketing & Rewards",
+    "description": "Reward tokens dedicated towards increasing mindshare and advancing hood.rich",
+    "isLocked": true,
+    "amount": 20000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-28T11:00:00.000Z",
+    "project": {
+     "id": 4431,
+     "unlockerAddress": "0x24f89972b19bF53eFaEb0E44211137373e468770",
+     "futureTokenAddress": "0x9646d7f3Bd43Ecb8De3d89765C8E595e13526501",
+     "trackerTokenAddress": "0x615b927218B90ed2e2E55830c40cb784a0Af5Ab6",
+     "tokenAddress": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+     "createdAt": "2026-07-14T16:34:28.068Z",
+     "updatedAt": "2026-07-15T04:33:59.576Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 43596,
+      "recipientAddress": "0x480F5E43EB9f9433f0e39ea51C51b29129c28187",
+      "amount": 20000000,
+      "actualId": "3",
+      "createdAt": "2026-07-14T14:52:53.693Z",
+      "updatedAt": "2026-07-14T16:34:44.148Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 44939,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-28T11:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-14T14:52:53.638Z",
+      "updatedAt": "2026-07-14T14:52:53.638Z"
+     }
+    ]
+   },
+   {
+    "id": 36897,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 1533507,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-15T16:32:54.000Z",
+    "project": {
+     "id": 4431,
+     "unlockerAddress": "0x24f89972b19bF53eFaEb0E44211137373e468770",
+     "futureTokenAddress": "0x9646d7f3Bd43Ecb8De3d89765C8E595e13526501",
+     "trackerTokenAddress": "0x615b927218B90ed2e2E55830c40cb784a0Af5Ab6",
+     "tokenAddress": "0x731A14a44bD6Ded453D47A794FE35BaE1433c93d",
+     "createdAt": "2026-07-14T16:34:28.068Z",
+     "updatedAt": "2026-07-15T04:33:59.576Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 44468,
+      "recipientAddress": "0x7512d023F550100E70E407A4A5df227FEE985637",
+      "amount": 1533507,
+      "actualId": "4",
+      "createdAt": "2026-07-15T04:33:59.543Z",
+      "updatedAt": "2026-07-15T04:34:19.355Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 45798,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-15T16:32:54.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T04:33:59.522Z",
+      "updatedAt": "2026-07-15T04:33:59.522Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "150000000000000000000000000",
+  "initialPurchase": "7793000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "110028602073650",
+  "priceChangePercent24h": 0.39,
+  "liquidityUsd": 26164.78,
+  "volume24h": 148.7,
+  "holderCount": 358,
+  "devHoldingPercentage": 0.11,
+  "holderCountPercent24h": -13.11,
+  "mcapInVirtual": 73275.15327975844,
+  "fdvInVirtual": 110042.90311047551,
+  "top10HolderPercentage": 93.51,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.17,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 2.5,
+  "virtualsPoolVol24h": 148.7,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 2.5,
+  "circulatingSupply": 665964593.74,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:47.642070+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/107502"
+}

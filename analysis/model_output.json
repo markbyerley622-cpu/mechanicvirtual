@@ -1,0 +1,510 @@
+﻿{
+  "config": {
+    "factories": {
+      "BONDING_V5_current": {
+        "x0": 1000000000.0,
+        "y0": 8500.0
+      },
+      "BONDING_V5_alt": {
+        "x0": 1000000000.0,
+        "y0": 3150.0
+      },
+      "BONDING_V4": {
+        "x0": 1000000000.0,
+        "y0": 5700.0
+      },
+      "BONDING_V2": {
+        "x0": 1000000000.0,
+        "y0": 6300.0
+      },
+      "BONDING_V1": {
+        "x0": 1000000000.0,
+        "y0": 6000.0
+      }
+    },
+    "default_factory": "BONDING_V5_current",
+    "virtual_usd": 0.559582,
+    "trading_fee_pct": 1.0,
+    "graduation_virtual_floor": 42000.0,
+    "observed": {
+      "median_post_grad_liquidity_usd": 59339.22,
+      "p25_post_grad_liquidity_usd": 15655.64,
+      "median_daily_turnover": 0.0096,
+      "median_team_alloc_pct": 25.0,
+      "median_hours_to_graduation": 0.1247,
+      "pct_zero_founder_prebuy": 66.3,
+      "median_founder_prebuy_virtual": 12122.0
+    }
+  },
+  "launch_state": {
+    "factory": "BONDING_V5_current",
+    "x0_tokens": 1000000000.0,
+    "y0_virtual_fictional": 8500.0,
+    "k": 8500000000000.0,
+    "launch_price_virtual_per_token": 8.5e-06,
+    "launch_fdv_virtual": 8500.0,
+    "launch_fdv_usd": 4756.45,
+    "founder_capital_required_usd": 0.0,
+    "note": "y0 is a virtual reserve. No one deposits it. Founder cash to open a curve is zero."
+  },
+  "graduation": {
+    "virtual_in": 42000.0,
+    "usd_in": 23502.444,
+    "tokens_sold": 831683168.3168317,
+    "tokens_sold_pct": 83.16831683168317,
+    "price_after_virtual": 0.0003000294117647059,
+    "price_multiple_from_launch": 35.29757785467128,
+    "fdv_virtual_after": 300029.4117647059,
+    "fdv_usd_after": 167891.05829411765
+  },
+  "capital_ladder": [
+    {
+      "usd_in": 10000,
+      "virtual_in": 17870.48,
+      "tokens_out": 675470664.89,
+      "pct_of_supply": 67.547,
+      "avg_price_virtual": 2.6456340481273376e-05,
+      "marginal_price_virtual": 8.070696310858932e-05,
+      "price_multiple_vs_launch": 9.49,
+      "fdv_virtual_after": 80706.96,
+      "fdv_usd_after": 45162.16,
+      "graduated": false
+    },
+    {
+      "usd_in": 25000,
+      "virtual_in": 44676.2,
+      "tokens_out": 838799737.56,
+      "pct_of_supply": 83.88,
+      "avg_price_virtual": 5.3262063324395565e-05,
+      "marginal_price_virtual": 0.0003271051913552285,
+      "price_multiple_vs_launch": 38.48,
+      "fdv_virtual_after": 327105.19,
+      "fdv_usd_after": 183042.18,
+      "graduated": true
+    },
+    {
+      "usd_in": 50000,
+      "virtual_in": 89352.41,
+      "tokens_out": 912333975.72,
+      "pct_of_supply": 91.233,
+      "avg_price_virtual": 9.793826806293254e-05,
+      "marginal_price_virtual": 0.0011060029946563074,
+      "price_multiple_vs_launch": 130.12,
+      "fdv_virtual_after": 1106002.99,
+      "fdv_usd_after": 618899.37,
+      "graduated": true
+    },
+    {
+      "usd_in": 100000,
+      "virtual_in": 178704.82,
+      "tokens_out": 954157576.35,
+      "pct_of_supply": 95.416,
+      "avg_price_virtual": 0.0001872906775400065,
+      "marginal_price_virtual": 0.004044676437096018,
+      "price_multiple_vs_launch": 475.84,
+      "fdv_virtual_after": 4044676.44,
+      "fdv_usd_after": 2263328.13,
+      "graduated": true
+    },
+    {
+      "usd_in": 250000,
+      "virtual_in": 446762.05,
+      "tokens_out": 981144398.66,
+      "pct_of_supply": 98.114,
+      "avg_price_virtual": 0.00045534790597122837,
+      "marginal_price_virtual": 0.023907719451115552,
+      "price_multiple_vs_launch": 2812.67,
+      "fdv_virtual_after": 23907719.45,
+      "fdv_usd_after": 13378329.47,
+      "graduated": true
+    },
+    {
+      "usd_in": 500000,
+      "virtual_in": 893524.09,
+      "tokens_out": 990482469.95,
+      "pct_of_supply": 99.048,
+      "avg_price_virtual": 0.0009021099533565981,
+      "marginal_price_virtual": 0.09383620009681615,
+      "price_multiple_vs_launch": 11039.55,
+      "fdv_virtual_after": 93836200.1,
+      "fdv_usd_after": 52509048.52,
+      "graduated": true
+    },
+    {
+      "usd_in": 1000000,
+      "virtual_in": 1787048.19,
+      "tokens_out": 995218480.85,
+      "pct_of_supply": 99.522,
+      "avg_price_virtual": 0.0017956340481273378,
+      "marginal_price_virtual": 0.3717809449719725,
+      "price_multiple_vs_launch": 43738.93,
+      "fdv_virtual_after": 371780944.97,
+      "fdv_usd_after": 208041924.75,
+      "graduated": true
+    }
+  ],
+  "recoverability": [
+    {
+      "usd_in": 10000,
+      "virtual_in": 17870.48,
+      "tokens_bought": 675470664.89,
+      "virtual_returned_if_fully_sold": 17514.86,
+      "usd_returned": 9801.0,
+      "round_trip_loss_usd": 199.0,
+      "round_trip_loss_pct": 1.99,
+      "note": "loss is fee + own price impact; the principal is NOT locked, it is recoverable minus this"
+    },
+    {
+      "usd_in": 50000,
+      "virtual_in": 89352.41,
+      "tokens_bought": 912333975.72,
+      "virtual_returned_if_fully_sold": 87574.3,
+      "usd_returned": 49005.0,
+      "round_trip_loss_usd": 995.0,
+      "round_trip_loss_pct": 1.99,
+      "note": "loss is fee + own price impact; the principal is NOT locked, it is recoverable minus this"
+    },
+    {
+      "usd_in": 250000,
+      "virtual_in": 446762.05,
+      "tokens_bought": 981144398.66,
+      "virtual_returned_if_fully_sold": 437871.48,
+      "usd_returned": 245025.0,
+      "round_trip_loss_usd": 4975.0,
+      "round_trip_loss_pct": 1.99,
+      "note": "loss is fee + own price impact; the principal is NOT locked, it is recoverable minus this"
+    }
+  ],
+  "min_viable_liquidity": [
+    {
+      "fdv_usd": 1000000.0,
+      "float_pct": 20.0,
+      "circulating_mcap_usd": 200000.0,
+      "reference_trade_usd": 1000.0,
+      "max_impact_pct": 2.0,
+      "required_liquidity_usd": 98000.0,
+      "liquidity_as_pct_of_mcap": 49.0,
+      "liquidity_as_pct_of_fdv": 9.8,
+      "daily_volume_capacity_usd": 94080.0
+    },
+    {
+      "fdv_usd": 5000000.0,
+      "float_pct": 20.0,
+      "circulating_mcap_usd": 1000000.0,
+      "reference_trade_usd": 5000.0,
+      "max_impact_pct": 2.0,
+      "required_liquidity_usd": 490000.0,
+      "liquidity_as_pct_of_mcap": 49.0,
+      "liquidity_as_pct_of_fdv": 9.8,
+      "daily_volume_capacity_usd": 470400.0
+    },
+    {
+      "fdv_usd": 10000000.0,
+      "float_pct": 20.0,
+      "circulating_mcap_usd": 2000000.0,
+      "reference_trade_usd": 10000.0,
+      "max_impact_pct": 2.0,
+      "required_liquidity_usd": 980000.0,
+      "liquidity_as_pct_of_mcap": 49.0,
+      "liquidity_as_pct_of_fdv": 9.8,
+      "daily_volume_capacity_usd": 940800.0
+    },
+    {
+      "fdv_usd": 25000000.0,
+      "float_pct": 20.0,
+      "circulating_mcap_usd": 5000000.0,
+      "reference_trade_usd": 25000.0,
+      "max_impact_pct": 2.0,
+      "required_liquidity_usd": 2450000.0,
+      "liquidity_as_pct_of_mcap": 49.0,
+      "liquidity_as_pct_of_fdv": 9.8,
+      "daily_volume_capacity_usd": 2352000.0
+    },
+    {
+      "fdv_usd": 50000000.0,
+      "float_pct": 20.0,
+      "circulating_mcap_usd": 10000000.0,
+      "reference_trade_usd": 50000.0,
+      "max_impact_pct": 2.0,
+      "required_liquidity_usd": 4900000.0,
+      "liquidity_as_pct_of_mcap": 49.0,
+      "liquidity_as_pct_of_fdv": 9.8,
+      "daily_volume_capacity_usd": 4704000.0
+    },
+    {
+      "fdv_usd": 100000000.0,
+      "float_pct": 20.0,
+      "circulating_mcap_usd": 20000000.0,
+      "reference_trade_usd": 100000.0,
+      "max_impact_pct": 2.0,
+      "required_liquidity_usd": 9800000.0,
+      "liquidity_as_pct_of_mcap": 49.0,
+      "liquidity_as_pct_of_fdv": 9.8,
+      "daily_volume_capacity_usd": 9408000.0
+    }
+  ],
+  "sensitivity": [
+    {
+      "scenario": "S1 ultra-low float",
+      "circulating_pct": 5,
+      "liquidity_pct_of_fdv": 5,
+      "vested_locked_pct": 90,
+      "fdv_usd": 10000000,
+      "circulating_mcap_usd": 500000.0,
+      "lp_notional_usd": 500000.0,
+      "cash_side_of_lp_usd": 250000.0,
+      "reference_trade_usd": 2500.0,
+      "price_impact_pct": 0.99,
+      "meets_impact_target": true,
+      "mcap_per_cash_committed": 2.0,
+      "sell_capacity_before_10pct_drop_usd": 13523.14
+    },
+    {
+      "scenario": "S2 low float",
+      "circulating_pct": 10,
+      "liquidity_pct_of_fdv": 10,
+      "vested_locked_pct": 80,
+      "fdv_usd": 10000000,
+      "circulating_mcap_usd": 1000000.0,
+      "lp_notional_usd": 1000000.0,
+      "cash_side_of_lp_usd": 500000.0,
+      "reference_trade_usd": 5000.0,
+      "price_impact_pct": 0.99,
+      "meets_impact_target": true,
+      "mcap_per_cash_committed": 2.0,
+      "sell_capacity_before_10pct_drop_usd": 27046.28
+    },
+    {
+      "scenario": "S3 moderate",
+      "circulating_pct": 20,
+      "liquidity_pct_of_fdv": 10,
+      "vested_locked_pct": 70,
+      "fdv_usd": 10000000,
+      "circulating_mcap_usd": 2000000.0,
+      "lp_notional_usd": 1000000.0,
+      "cash_side_of_lp_usd": 500000.0,
+      "reference_trade_usd": 10000.0,
+      "price_impact_pct": 1.961,
+      "meets_impact_target": true,
+      "mcap_per_cash_committed": 4.0,
+      "sell_capacity_before_10pct_drop_usd": 27046.28
+    },
+    {
+      "scenario": "S4 high float",
+      "circulating_pct": 25,
+      "liquidity_pct_of_fdv": 15,
+      "vested_locked_pct": 60,
+      "fdv_usd": 10000000,
+      "circulating_mcap_usd": 2500000.0,
+      "lp_notional_usd": 1500000.0,
+      "cash_side_of_lp_usd": 750000.0,
+      "reference_trade_usd": 12500.0,
+      "price_impact_pct": 1.639,
+      "meets_impact_target": true,
+      "mcap_per_cash_committed": 3.33,
+      "sell_capacity_before_10pct_drop_usd": 40569.42
+    },
+    {
+      "scenario": "S5 Virtuals default",
+      "circulating_pct": 72,
+      "liquidity_pct_of_fdv": 6,
+      "vested_locked_pct": 25,
+      "fdv_usd": 10000000,
+      "circulating_mcap_usd": 7200000.0,
+      "lp_notional_usd": 600000.0,
+      "cash_side_of_lp_usd": 300000.0,
+      "reference_trade_usd": 36000.0,
+      "price_impact_pct": 10.714,
+      "meets_impact_target": false,
+      "mcap_per_cash_committed": 24.0,
+      "sell_capacity_before_10pct_drop_usd": 16227.77
+    }
+  ],
+  "example_unlock_team_25pct": [
+    {
+      "month": 0,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 1,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 2,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 3,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 4,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 5,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 6,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 7,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 8,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 9,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 10,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 11,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 12,
+      "unlocked_tokens": 0.0,
+      "unlocked_pct": 0.0
+    },
+    {
+      "month": 13,
+      "unlocked_tokens": 41666666.67,
+      "unlocked_pct": 16.667
+    },
+    {
+      "month": 14,
+      "unlocked_tokens": 83333333.33,
+      "unlocked_pct": 33.333
+    },
+    {
+      "month": 15,
+      "unlocked_tokens": 125000000.0,
+      "unlocked_pct": 50.0
+    },
+    {
+      "month": 16,
+      "unlocked_tokens": 166666666.67,
+      "unlocked_pct": 66.667
+    },
+    {
+      "month": 17,
+      "unlocked_tokens": 208333333.33,
+      "unlocked_pct": 83.333
+    },
+    {
+      "month": 18,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 19,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 20,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 21,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 22,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 23,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 24,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 25,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 26,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 27,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 28,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 29,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 30,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 31,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 32,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 33,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 34,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 35,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    },
+    {
+      "month": 36,
+      "unlocked_tokens": 250000000.0,
+      "unlocked_pct": 100.0
+    }
+  ]
+}

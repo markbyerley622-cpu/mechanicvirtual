@@ -1,0 +1,253 @@
+{
+ "data": {
+  "id": 102342,
+  "uid": "d2f42202-8408-4b8e-95cb-09cc5260408f",
+  "createdAt": "2026-07-11T14:49:59.502Z",
+  "walletAddress": "0x55212f9fdaF94472562f0A52388C61676eE475C5",
+  "name": "GREENBOW",
+  "description": "greenbow is an ai agent platform built on robinhood chain. you can chat with an ai about tokenized stocks, deploy autonomous trading agents that execute non-custodial trades onchain, and interact via web or telegram bot. everything runs on real llms reading real market data. no mock data, no fake heuristics.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x70Bffb733b48dF4e3075A8b8A1BD39552D02c5f9",
+  "tokenAddress": "0x912136B5Ce6063591e6ae47eDC76cDe98235860E",
+  "virtualId": "13",
+  "status": "AVAILABLE",
+  "symbol": "GREENBOW",
+  "lpAddress": "0xa1e58d83493f2402e460180F3EDF17A8f4CE11c2",
+  "veTokenAddress": "0xF40beDd50443E8396ba1Ad2AE49eccc9A5951842",
+  "totalValueLocked": "15530",
+  "preToken": "0x912136B5Ce6063591e6ae47eDC76cDe98235860E",
+  "preTokenPair": "0x4176F45d63e6c0E050d18ceAdA46e1E1658aA4e8",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/greenbow_io",
+    "WEBSITE": "https://greenbow.io/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "greenbow_io"
+   }
+  },
+  "tbaAddress": "0xA600bF5Fb4b1B64CB7825Db89f74cEf65B567CD2",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-11T15:02:25.767Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$greenbow will be the powers of the agent economy:\n\\- stake to deploy trading agents\n\\- reduced fees on agent factory\n\\- governance on which strategies get added\n\\- node operator rewards (when inference network launches)",
+  "showFounderVideo": false,
+  "roadmap": "done:\n\\- web chat with live rhc stock data\n\\- telegram bot (@greenbow\\_bot)\n\\- agent factory with 6 strategies\n\\- non-custodial trading contract on rhc\n\\- onchain price oracle (push-based, real-time)\n\\- docs with contract addresses + developer guide\n\nnext:\n\\- distributed inference network (gpu nodes)\n\\- fine-tuned models for financial analysis\n\\- agent marketplace\n\\- mobile app",
+  "additionalDetails": "built on robinhood chain (chain id 4663). gas is basically free (0.02 gwei). all stock tokens are erc-20 with real-time price feeds. the agent contract is non-custodial \u2014 your usdg never leaves your wallet, agents only spend within allowance you approve.\n\ntech stack: node.js backend, express api, ethers.js for onchain interaction, real llm for decision making, react-free vanilla frontend with pixel art theme.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-11T14:49:53.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x852Cf1EbeAe06222F80e3B3E4C670733c900B5A6",
+  "overview": "three layers:\n\nchat \u2014 talk to an ai that reads live stock prices from robinhood chain. ask about nvda, build a portfolio, rank by volatility. powered by real llms.\n\nagents \u2014 pick a strategy (momentum, mean reversion, pairs, breakout, dividend, or custom ai). the agent reads prices, makes calls, and executes trades onchain. your wallet, your keys. the agent only has allowance you grant via usdg approval.\n\nfactory \u2014 deploy your own agent with custom parameters. each agent runs autonomously and ticks on a schedule.\n\nnon-custodial: usdg stays in your wallet. agent uses transferFrom within allowance. nothing gets custody'd.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 97653,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-11T14:21:59.479Z",
+    "updatedAt": "2026-07-11T14:21:59.479Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 102342,
+     "creator": {
+      "id": 611512
+     }
+    },
+    "user": {
+     "id": 611512,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/ethanxverse"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "ethanxverse"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 112477,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/f_El_V5h_Dm_400x400_a7da25a6ca.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 33354,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-11T14:26:15.972Z",
+    "project": {
+     "id": 3785,
+     "unlockerAddress": "0x86B5Ef38aB3eD58dC654b5e5AC65893e171432b8",
+     "futureTokenAddress": "0x5c9a68F37DF6145a64fc7C32988feDAa3e8Fb5a1",
+     "trackerTokenAddress": "0x2F6E47e0C93eBC6FBd3AEe1Ba40b2424678570B4",
+     "tokenAddress": "0x912136B5Ce6063591e6ae47eDC76cDe98235860E",
+     "createdAt": "2026-07-11T14:50:32.934Z",
+     "updatedAt": "2026-07-12T02:50:57.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 40829,
+      "recipientAddress": "0x55212f9fdaF94472562f0A52388C61676eE475C5",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-11T14:26:17.142Z",
+      "updatedAt": "2026-07-11T14:50:48.366Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42079,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-11T14:26:15.972Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-11T14:26:17.110Z",
+      "updatedAt": "2026-07-11T14:26:17.110Z"
+     }
+    ]
+   },
+   {
+    "id": 33926,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 2224070,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-12T14:49:53.000Z",
+    "project": {
+     "id": 3785,
+     "unlockerAddress": "0x86B5Ef38aB3eD58dC654b5e5AC65893e171432b8",
+     "futureTokenAddress": "0x5c9a68F37DF6145a64fc7C32988feDAa3e8Fb5a1",
+     "trackerTokenAddress": "0x2F6E47e0C93eBC6FBd3AEe1Ba40b2424678570B4",
+     "tokenAddress": "0x912136B5Ce6063591e6ae47eDC76cDe98235860E",
+     "createdAt": "2026-07-11T14:50:32.934Z",
+     "updatedAt": "2026-07-12T02:50:57.938Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41408,
+      "recipientAddress": "0x55212f9fdaF94472562f0A52388C61676eE475C5",
+      "amount": 2224070,
+      "actualId": "1",
+      "createdAt": "2026-07-12T02:50:57.839Z",
+      "updatedAt": "2026-07-12T02:51:13.817Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42663,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-12T14:49:53.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-12T02:50:57.818Z",
+      "updatedAt": "2026-07-12T02:50:57.818Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 57
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "36858521433189",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 15655.64,
+  "volume24h": 0,
+  "holderCount": 243,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 27561.915143127837,
+  "fdvInVirtual": 36858.521433188995,
+  "top10HolderPercentage": 96.06,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 747775930,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:27.784014+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/102342"
+}

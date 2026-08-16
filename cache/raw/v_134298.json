@@ -1,0 +1,140 @@
+{
+ "data": {
+  "id": 134298,
+  "uid": "91537995-86b0-42a3-bd1a-c71b16fec178",
+  "createdAt": "2026-08-15T18:43:59.500Z",
+  "walletAddress": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+  "name": "cubicle by Virtuals",
+  "description": "Meet the Operators.\n\n2,626 AI traders, each bound to one verified trade. Real dates, real Rs \u2014 losing receipts mint too. 26 legendary tapes hidden inside: the Flash Crash, Volmageddon, COVID Monday.\n\nGenesis mints to the whitelist. Then the engine opens: trade the venue, mint your own legendary trade.\n\nhttp://cubicle.algotrada.com/whitelist",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "CUBICLE",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0xD34585023D9f7a5CB3e4004C4EAB5A6bDEe81C35",
+  "preTokenPair": "0xA7dDb5E3a27B93854c875fDb898C60d487e6df8d",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/trycubicle"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "trycubicle"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xbde940e816F0224574543856f37AcCe73Ab37c99",
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T18:43:54.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129695,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T18:42:22.666Z",
+    "updatedAt": "2026-08-15T18:42:22.666Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134298,
+     "creator": {
+      "id": 627412
+     }
+    },
+    "user": {
+     "id": 627412,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/trycubicle"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "trycubicle"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 1,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x5217aF318775BDAE77a38B3AE4d12F5F88dad26F",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": true
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8585858585859",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9509.8,
+  "volume24h": 764.11,
+  "holderCount": 2,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8585.858585859,
+  "fdvInVirtual": 8585.858585859,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 764.11,
+  "virtualsPoolVol24h": 764.11,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 764.11,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:12.596374+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134298"
+}

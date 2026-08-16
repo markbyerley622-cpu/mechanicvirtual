@@ -1,0 +1,242 @@
+{
+ "data": {
+  "id": 41450,
+  "uid": "ef175e2c-89c5-4fa7-a14a-506a3265208d",
+  "createdAt": "2025-11-20T23:59:16.374Z",
+  "walletAddress": "0x82acef3Fc82A2e39fd352496E4CB5545D33D4bF1",
+  "name": "BLACK HOLE",
+  "description": "Your transactions. Your balance. Your business. Period.",
+  "sentientWalletAddress": "0x39F8AD7613856CD2E6475db43b42eEc6ECC52b56",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xe8864A9fbC6CCa03038B198008B865B51a89504b",
+  "tokenAddress": "0xd63F21E7f4205d59c5b486273C42e261d5CD4d1d",
+  "virtualId": "1146",
+  "status": "AVAILABLE",
+  "symbol": "BLKH",
+  "lpAddress": "0x3aD1521C7742301E011d2dd6Ba6F1758C55de090",
+  "veTokenAddress": "0xC5AEbcC0629F4dd6F700b17e868430A283A8d842",
+  "totalValueLocked": "38283",
+  "preToken": "0xd63F21E7f4205d59c5b486273C42e261d5CD4d1d",
+  "preTokenPair": "0x8EAF525cD59E0FA4c6fD3F587a4C95657B5cB55A",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/blkh_io/status/1991643937799307367",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1991643838071316480/vid/avc1/1280x720/f_KQHayGLoWU79oq.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1991643838071316480/img/UbWDguzpqfzG8UYo.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/blkh_io/status/1992983426731749422",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1992982821732831233/vid/avc1/1920x1080/5T8yfa7JMIPfLUdb.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1992982821732831233/img/6e7K00rW97rJu-zt.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/blkh_io",
+    "WEBSITE": "https://blkh.io/"
+   }
+  },
+  "tbaAddress": "0xEb77b4B6b4aABAbF1E0314158aE2da933E9BBE49",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-11-25T15:38:04.024Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x8E0D51aBB1BFA4B894629ba3231042Ed5A7168Cb",
+  "isDevCommitted": true,
+  "tokenUtility": "$BLKH\n\nACCESS TIER: Holding $BLKH provides gated access to the BlackHole Protocol Mainnet App and advanced privacy features.\n\nPROTOCOL REVENUE: Black Hole Protocol fees are used to programmatically buy back $BLKH from the open market. These acquired tokens serve as the primary incentive for stakers who actively contribute to protocol governance.\n\nGOVERNANCE: Protocol sovereignty. Stakers hold voting power over privacy parameters, fee structures, and future integrations.",
+  "showFounderVideo": true,
+  "roadmap": "### **PHASE 1: IGNITION**\n\n* **Sepolia Testnet Live:**\u00a0BlackHoleWallet Smart Account and Sharding Factory deployed to Base Sepolia.\n* **Genesis Token Launch:**\u00a0$BLKH TGE on Virtuals Protocol.\n* **Privacy Set Initialization:**\u00a0Compilation of\u00a0BlackHoleVerifier, deployment of ShieldedPool\u00a0and activation of ZK-Ingress on Base Sepolia.\n* **Atomic Swaps Beta:**\u00a0Proof-of-Concept deployment for private batch swaps.\n* **Network Stress Testing:**\u00a0Extensive validation of circuit integrity and functionality on Base Sepolia.\n\n### **PHASE 2: INTEGRATION**\n\n* **Compliance Layer:**\u00a0Implementation of Privacy Pools and Proof of Innocence logic for regulatory compatibility.\n* **Security Verification:**\u00a0Full external audits and ZK-circuit verification by renowned audit firms\n* **Mainnet Ingress:**\u00a0Deployment of the ZK-SNARKs privacy set on Base Mainnet.\n* **Terminal Decryption:**\u00a0Distribution of Beta Access Keys to \"Event Horizon\" stakers/holders.\n* **Agentic Privacy (ACP):**\u00a0Integration of Black Hole infrastructure for Virtuals ACP Agents, enabling private automated strategies.\n\n### **PHASE 3: EGRESS**\n\n* **Private DeFi Module:**\u00a0Launch of atomic, batch-executed private swaps via DEX aggregators.\n* **The Black Hole SDK:**\u00a0Opening the privacy layer for third-party dApps and wallets.\n* **Protocol Sovereignty (DAO):**\u00a0Transferring ownership of the protocol to the Event Horizon.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019e4031-2371-7014-95b8-49f32b40c854",
+  "netVolume24h": 182.66,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-11-25T14:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xb65AF135F649CA56B8D43b4194198aC4b7Dc7e20",
+  "overview": "Public ledgers are surveillance machines by default.\u00a0**BLACK HOLE**\u00a0is the privacy infrastructure that corrects this failure. The protocol provides a cryptographic firewall between your identity and your assets, ensuring privacy for humans and agents while rejecting illicit actors.\n\n**1. INGRESS (ERC-4337 & ZK-SNARKs)**\nOnboard in seconds. Deposited assets enter the Shielded Pool, generating a Zero-Knowledge Proof of ownership. This permanently severs the on-chain transaction graph linking you to your past history.\n\n**2. THE SINGULARITY (Balance Sharding)**\nYour net worth is never held in a single address. It is cryptographically deconstructed and distributed across hundreds of anonymous, single-purpose EIP-1167 Minimal Proxy Clones called Shards. To the observer, your balance is zero. To you, it is liquid.\n\n**3. PRIVATE DEFI (Atomic Swaps)**\nExecute trades without leaving the privacy set. Black Hole utilizes Atomic Batch Execution to aggregate shards, route them through DEX aggregators, and deposit the output into fresh, unlinked shards.\n\n**4. INSTITUTIONAL TRUST (Proof of Innocence)**\nBlack Hole integrates Privacy Pools and Proof of Innocence, allowing users to cryptographically prove their funds are clean without revealing their identity. This ensures regulatory compatibility for institutional flows on Base.\n\n**ACCESS:**\nTop $BLKH holders and stakers will receive early access keys for the Black Hole App.\n\n**WEBSITE:**\n[https://blkh.io/](https://www.google.com/url?sa=E\\&q=https%3A%2F%2Fblkh.io%2F)\n\n*Liquidity seeks gravity.*",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 36535,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-11-20T21:33:03.456Z",
+    "updatedAt": "2025-11-20T21:33:03.456Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41450,
+     "creator": {
+      "id": 531293
+     }
+    },
+    "user": {
+     "id": 531293,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": null,
+     "avatar": {
+      "id": 55700,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/blkh_small_1024_26b5cd79d6.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 12835,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-11-25T14:00:00.000Z",
+    "project": {
+     "id": 196,
+     "unlockerAddress": "0xB9fB5402793d6A6c3311eD75277008aCB5725A64",
+     "futureTokenAddress": "0xd7504D29a25729C26192d7Fb08cC01AdE4EC7206",
+     "trackerTokenAddress": "0x5B8f1E8CbDD0A3bd4BBcf185ba7995cdb0BDcbC6",
+     "tokenAddress": "0xd63F21E7f4205d59c5b486273C42e261d5CD4d1d",
+     "createdAt": "2025-11-25T14:01:35.593Z",
+     "updatedAt": "2025-11-26T03:40:07.965Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20639,
+      "recipientAddress": "0x82acef3Fc82A2e39fd352496E4CB5545D33D4bF1",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-11-20T21:33:03.596Z",
+      "updatedAt": "2025-11-25T14:01:55.024Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20554,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-11-25T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-20T21:33:03.569Z",
+      "updatedAt": "2025-11-20T23:59:16.549Z"
+     }
+    ]
+   },
+   {
+    "id": 12919,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 102047153,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-02-26T14:00:00.000Z",
+    "project": {
+     "id": 196,
+     "unlockerAddress": "0xB9fB5402793d6A6c3311eD75277008aCB5725A64",
+     "futureTokenAddress": "0xd7504D29a25729C26192d7Fb08cC01AdE4EC7206",
+     "trackerTokenAddress": "0x5B8f1E8CbDD0A3bd4BBcf185ba7995cdb0BDcbC6",
+     "tokenAddress": "0xd63F21E7f4205d59c5b486273C42e261d5CD4d1d",
+     "createdAt": "2025-11-25T14:01:35.593Z",
+     "updatedAt": "2025-11-26T03:40:07.965Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20762,
+      "recipientAddress": "0x82acef3Fc82A2e39fd352496E4CB5545D33D4bF1",
+      "amount": 102047153,
+      "actualId": "1",
+      "createdAt": "2025-11-26T03:40:07.928Z",
+      "updatedAt": "2025-11-26T03:40:27.734Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20682,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-02-26T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-26T03:40:07.900Z",
+      "updatedAt": "2025-11-26T03:40:07.900Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "265826122381993",
+  "priceChangePercent24h": 0.37,
+  "liquidityUsd": 184354.94,
+  "volume24h": 1024.35,
+  "holderCount": 5414,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 192290.59021301274,
+  "fdvInVirtual": 275729.24107125535,
+  "top10HolderPercentage": 84.76,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 509.55,
+  "virtualsPoolVol24h": 1024.35,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 509.55,
+  "circulatingSupply": 723369804.63,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:21.606803+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/41450"
+}

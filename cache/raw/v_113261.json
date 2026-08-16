@@ -1,0 +1,286 @@
+{
+ "data": {
+  "id": 113261,
+  "uid": "2842da99-b52a-47e8-8145-a0ab2fde6565",
+  "createdAt": "2026-07-17T14:32:05.976Z",
+  "walletAddress": "0x025C030c3dbD96C8c5FBc9E5BCf5282240eB7696",
+  "name": "Allied master computer  by Virtuals",
+  "description": "allied master computer is the first computer engine trading terminal on virtual robinhood",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xE16cAdE42a3E9872168173CD9ccEaB62d00e1c22",
+  "tokenAddress": "0xE224943D9f9bCf5F978c9c902c8a742d4371e660",
+  "virtualId": "50",
+  "status": "AVAILABLE",
+  "symbol": "AMC",
+  "lpAddress": "0x0BeCD6003C36b4fa3CA43639261e6d60a1299CEa",
+  "veTokenAddress": "0xbDa7FAfE930C33afEc4B72eBa5235EE932daE163",
+  "totalValueLocked": "33615",
+  "preToken": "0xE224943D9f9bCf5F978c9c902c8a742d4371e660",
+  "preTokenPair": "0x822bD6f253cE7D858091aa14adeEA09695A549DA",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": "0x491e49672529E6A8a7d3DaA1344e3Ea814cd4Ccb",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-17T16:51:50.725Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-17T14:31:54.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x527263B4b5F3A190DC87BB6264219ad1835F2A5a",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 108611,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-17T14:26:23.550Z",
+    "updatedAt": "2026-07-17T14:26:23.550Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 113261,
+     "creator": {
+      "id": 617184
+     }
+    },
+    "user": {
+     "id": 617184,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 40816,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-17T14:26:54.011Z",
+    "project": {
+     "id": 5413,
+     "unlockerAddress": "0x828df61DD03D6c5C850DACc1Eb16Cc1aCacEd200",
+     "futureTokenAddress": "0xa57223c8888fe5546960009D70b6f8F875c5298a",
+     "trackerTokenAddress": "0xF611910Ff70f290599bE023E91C65842cf69e19A",
+     "tokenAddress": "0xE224943D9f9bCf5F978c9c902c8a742d4371e660",
+     "createdAt": "2026-07-17T14:33:06.983Z",
+     "updatedAt": "2026-07-18T02:32:54.021Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 48407,
+      "recipientAddress": "0x025C030c3dbD96C8c5FBc9E5BCf5282240eB7696",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-17T14:26:54.361Z",
+      "updatedAt": "2026-07-17T14:33:31.060Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 49891,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-17T14:26:54.011Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-17T14:26:54.242Z",
+      "updatedAt": "2026-07-17T14:26:54.242Z"
+     }
+    ]
+   },
+   {
+    "id": 40823,
+    "name": "Team Initial Buy",
+    "description": "Team Allocation",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-17T14:34:07.087Z",
+    "project": {
+     "id": 5413,
+     "unlockerAddress": "0x828df61DD03D6c5C850DACc1Eb16Cc1aCacEd200",
+     "futureTokenAddress": "0xa57223c8888fe5546960009D70b6f8F875c5298a",
+     "trackerTokenAddress": "0xF611910Ff70f290599bE023E91C65842cf69e19A",
+     "tokenAddress": "0xE224943D9f9bCf5F978c9c902c8a742d4371e660",
+     "createdAt": "2026-07-17T14:33:06.983Z",
+     "updatedAt": "2026-07-18T02:32:54.021Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 48419,
+      "recipientAddress": "0x09b4E852549525378Eb6419A730086eFE0584e23",
+      "amount": 200000000,
+      "actualId": "1",
+      "createdAt": "2026-07-17T14:31:21.920Z",
+      "updatedAt": "2026-07-17T14:33:31.072Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 49906,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-17T14:34:07.087Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-17T14:31:21.839Z",
+      "updatedAt": "2026-07-17T14:33:07.436Z"
+     }
+    ]
+   },
+   {
+    "id": 41474,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 33660,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-18T14:31:54.000Z",
+    "project": {
+     "id": 5413,
+     "unlockerAddress": "0x828df61DD03D6c5C850DACc1Eb16Cc1aCacEd200",
+     "futureTokenAddress": "0xa57223c8888fe5546960009D70b6f8F875c5298a",
+     "trackerTokenAddress": "0xF611910Ff70f290599bE023E91C65842cf69e19A",
+     "tokenAddress": "0xE224943D9f9bCf5F978c9c902c8a742d4371e660",
+     "createdAt": "2026-07-17T14:33:06.983Z",
+     "updatedAt": "2026-07-18T02:32:54.021Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 49052,
+      "recipientAddress": "0x025C030c3dbD96C8c5FBc9E5BCf5282240eB7696",
+      "amount": 33660,
+      "actualId": "2",
+      "createdAt": "2026-07-18T02:32:53.980Z",
+      "updatedAt": "2026-07-18T02:33:11.202Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 50554,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-18T14:31:54.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-18T02:32:53.958Z",
+      "updatedAt": "2026-07-18T02:32:53.958Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "200000000000000000000000000",
+  "initialPurchase": "12122000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "24035756254842",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 12299.79,
+  "volume24h": 0,
+  "holderCount": 80,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 18026.00814757596,
+  "fdvInVirtual": 24035.75626228337,
+  "top10HolderPercentage": 99.97,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 749966340,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:08.255177+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/113261"
+}

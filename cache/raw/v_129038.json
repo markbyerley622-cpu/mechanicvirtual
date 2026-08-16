@@ -1,0 +1,295 @@
+{
+ "data": {
+  "id": 129038,
+  "uid": "ade12c65-103c-4687-ab4f-8fc4e27cf560",
+  "createdAt": "2026-08-04T14:38:34.100Z",
+  "walletAddress": "0x351a6b9B71b7E9C4bc50c3FA01A608271Ba32983",
+  "name": "Veyronn by Virtuals",
+  "description": "Veyronn is an AI Intent based Perp DEX\nSet intents and let AI trade for you instantly.\nBuild by the builders from coinbase, mysten labs, goldman sachs and megaETH",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x2c8560EB7cBd290C129ee7D55f69E3aAb49a3fdA",
+  "tokenAddress": "0xa60e45824ea33f5e909fFfd1F3E5DA4cae7DB300",
+  "virtualId": "80",
+  "status": "AVAILABLE",
+  "symbol": "VEYR",
+  "lpAddress": "0xd2B38AC2b343835bD1842C1c81a008fe871b9469",
+  "veTokenAddress": "0x63f4b4FE91aA0Fec42532Aa7F667dE0904B88f4D",
+  "totalValueLocked": null,
+  "preToken": "0xa60e45824ea33f5e909fFfd1F3E5DA4cae7DB300",
+  "preTokenPair": "0x9340d559c7b058392dAa7B39b0e850e22f15bF0d",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/_Veyronn",
+    "WEBSITE": "https://www.veyronn.live"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "_Veyronn"
+   }
+  },
+  "tbaAddress": "0xdc1D2C9cC2BF3D89122a97638a36806dC0Aebbe5",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-08-04T14:45:44.887Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "47.8% - The liquidity pool that will be put in the market\n25% - ACF Formation\n2.2% - Initial buy for Advisory fees and market making\n25% - Team allocation vested over 1yr",
+  "showFounderVideo": false,
+  "roadmap": "- Beta users will get a smaller starting capital in their account to trade and experiment on veyronn\n- A vault will be created for $VEYR holders to put their tokens and earn yields through veyronn's AI agents\n\u2022 Ongoing workshops and spaces for users explaining platform/trading\n-Bounties and product roasts on veyronn will be done for users to give feedbacks on how product is to be revamped and product is to be made next",
+  "additionalDetails": "The team of Veyronn comprises of Ex Coinbase, Ex Mysten Labs and Ex MegaEth team, The team has prev worked in credible companies and now launching something of their own after they discovered this problem when trading perps.\n",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-04T14:38:29.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xEC51B07E2237a1fCEce1B343A26D73a34B63De88",
+  "overview": "Veyronn is an AI Intent based RWA Perp Dex on robinhood market that simplifies the complicated trading to a very smooth hassle free process.\nDelegate a session to your AI agent ( trained by Veyronn's algorithsm ), set intents and risk parameters and max collateral size and let AI do the trade for you.\nWe have 50+ beta users and are undergoing auditing from famous auditing companies.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 124430,
+    "isAccepted": true,
+    "title": "Div (Ex- Coinbase)",
+    "createdAt": "2026-08-04T14:05:15.551Z",
+    "updatedAt": "2026-08-04T14:48:55.058Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 129038,
+     "creator": {
+      "id": 625669
+     }
+    },
+    "user": {
+     "id": 625669,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 51532,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-08-04T14:13:50.865Z",
+    "project": {
+     "id": 9538,
+     "unlockerAddress": "0xa354169C0a6C28E37Ec21A17Dc6cF75DFdefE1c5",
+     "futureTokenAddress": "0x56C350a106a43B3E1cfe8350aeC431713Efa90FF",
+     "trackerTokenAddress": "0xd58320206021887F6fC5f5Ec88E312f793Abe819",
+     "tokenAddress": "0xa60e45824ea33f5e909fFfd1F3E5DA4cae7DB300",
+     "createdAt": "2026-08-04T14:39:31.583Z",
+     "updatedAt": "2026-08-05T02:45:09.367Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 59306,
+      "recipientAddress": "0x351a6b9B71b7E9C4bc50c3FA01A608271Ba32983",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-08-04T14:13:51.123Z",
+      "updatedAt": "2026-08-04T14:39:37.773Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 60893,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-08-04T14:13:50.865Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-08-04T14:13:51.095Z",
+      "updatedAt": "2026-08-04T14:13:51.095Z"
+     }
+    ]
+   },
+   {
+    "id": 51555,
+    "name": "Advisory",
+    "description": "Advisory",
+    "isLocked": true,
+    "amount": 22000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-08-04T15:00:00.000Z",
+    "project": {
+     "id": 9538,
+     "unlockerAddress": "0xa354169C0a6C28E37Ec21A17Dc6cF75DFdefE1c5",
+     "futureTokenAddress": "0x56C350a106a43B3E1cfe8350aeC431713Efa90FF",
+     "trackerTokenAddress": "0xd58320206021887F6fC5f5Ec88E312f793Abe819",
+     "tokenAddress": "0xa60e45824ea33f5e909fFfd1F3E5DA4cae7DB300",
+     "createdAt": "2026-08-04T14:39:31.583Z",
+     "updatedAt": "2026-08-05T02:45:09.367Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 59329,
+      "recipientAddress": "0x351a6b9B71b7E9C4bc50c3FA01A608271Ba32983",
+      "amount": 22000000,
+      "actualId": "1",
+      "createdAt": "2026-08-04T14:37:03.592Z",
+      "updatedAt": "2026-08-04T14:39:37.782Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 60916,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-08-04T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-08-04T14:37:03.504Z",
+      "updatedAt": "2026-08-04T14:37:03.504Z"
+     }
+    ]
+   },
+   {
+    "id": 51668,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 46556275,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-11-05T14:38:29.000Z",
+    "project": {
+     "id": 9538,
+     "unlockerAddress": "0xa354169C0a6C28E37Ec21A17Dc6cF75DFdefE1c5",
+     "futureTokenAddress": "0x56C350a106a43B3E1cfe8350aeC431713Efa90FF",
+     "trackerTokenAddress": "0xd58320206021887F6fC5f5Ec88E312f793Abe819",
+     "tokenAddress": "0xa60e45824ea33f5e909fFfd1F3E5DA4cae7DB300",
+     "createdAt": "2026-08-04T14:39:31.583Z",
+     "updatedAt": "2026-08-05T02:45:09.367Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 59447,
+      "recipientAddress": "0x351a6b9B71b7E9C4bc50c3FA01A608271Ba32983",
+      "amount": 46556275,
+      "actualId": "2",
+      "createdAt": "2026-08-05T02:45:09.321Z",
+      "updatedAt": "2026-08-05T02:45:16.262Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 61034,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-11-05T14:38:29.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-08-05T02:45:09.243Z",
+      "updatedAt": "2026-08-05T02:45:09.243Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "22000000000000000000000000",
+  "initialPurchase": "837000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "29531641043976",
+  "priceChangePercent24h": -4.07,
+  "liquidityUsd": 13183.69,
+  "volume24h": 1004.28,
+  "holderCount": 125,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.81,
+  "mcapInVirtual": 20773.847581337366,
+  "fdvInVirtual": 29547.729710404004,
+  "top10HolderPercentage": 98.59,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 1004.28,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 703443725,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:49.318828+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/129038"
+}

@@ -1,0 +1,247 @@
+{
+ "data": {
+  "id": 116945,
+  "uid": "c577086e-0a7f-41bc-a044-c966978a6438",
+  "createdAt": "2026-07-28T15:06:32.825Z",
+  "walletAddress": "0x0dE47aF4309c4fA2d0a13FFd1692D5aC52535F16",
+  "name": "Amara Exchange",
+  "description": "Think GMX + Synthetix, built for carbon markets, climate assets, RWAs, AI-powered strategies and 24/7 onchain trading.\n\nAlready developed on Base, Amara is bringing its hybrid DEX infrastructure and climate-market technology into the fast-growing Robinhood Chain ecosystem.\n\nAmara is building:\n\n\u2022 Synthetic carbon perpetuals\n\u2022 Climate and RWA-linked markets\n\u2022 Spot and perpetual trading\n\u2022 AI-powered market intelligence\n\u2022 Automated strategy and liquidity products",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x184E251a06FfD9b223350258aab223f8E2c64e46",
+  "tokenAddress": "0x129B169f0E142114DBa69c2cE49eB3f0181DbCf7",
+  "virtualId": "71",
+  "status": "AVAILABLE",
+  "symbol": "AMARA",
+  "lpAddress": "0x1925d38add281325111C39a04Aa6469F6352E3D6",
+  "veTokenAddress": "0x914e75e149685F935B95E07C7A91cc3fff860037",
+  "totalValueLocked": null,
+  "preToken": "0x129B169f0E142114DBa69c2cE49eB3f0181DbCf7",
+  "preTokenPair": "0x6680edB530994F52d82c86Ca5361Dcf6c34981Df",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/AmaraeXchange",
+    "WEBSITE": "https://amara.exchange"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "AmaraeXchange"
+   }
+  },
+  "tbaAddress": "0x1648709e3d4CfbA281bfD4B203711021faec13E5",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-28T15:13:49.042Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x81e8a773d2FdE84412224B96aA26a830207b6475",
+  "isDevCommitted": false,
+  "tokenUtility": "Staking and ecosystem access\nTrading and protocol fee discounts\nAccess to automated strategies and AI agents\nPremium vaults and market intelligence\nLiquidity and product participation rewards\nAmara Signals and community contribution rewards\nStrategy creator and developer staking\nGovernance and market decision rights\nCross-chain benefits across Base and Robinhood Chain\nRWA, carbon and clean-energy market access",
+  "showFounderVideo": false,
+  "roadmap": "3-Month Amara Roadmap\n\nMonth 1: Relaunch\n\nLaunch AMARA on Robinhood Chain\nComplete Virtuals bonding and Uniswap migration\nIntroduce staking and Amara Signals\nPublish Base holder compensation framework\n\nMonth 2: Product Expansion\n\nLaunch AmaraSwap on Robinhood Chain\nRelease market intelligence features\nBegin liquidity and community reward campaigns\nStart testing automated strategies\n\nMonth 3: Ecosystem Growth\n\nLaunch first Amara Vaults\nIntroduce AI agent and strategy access\nBegin RWA and clean-energy market integrations\nExpand partnerships across Base and Robinhood Chain",
+  "additionalDetails": "Amara ($AMARA) is expanding from Base to Robinhood Chain as the intelligent liquidity layer for onchain real-world markets.\n",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-28T15:06:28.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xDC3Cd08Ef0B749259B6d07f47355ba735b195d2E",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 112297,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-20T13:16:24.576Z",
+    "updatedAt": "2026-07-20T13:16:24.576Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 116945,
+     "creator": {
+      "id": 619268
+     }
+    },
+    "user": {
+     "id": 619268,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/AmaraeXchange"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "AmaraeXchange"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 48350,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-27T15:09:18.731Z",
+    "project": {
+     "id": 8424,
+     "unlockerAddress": "0x0d235Ad362D6ED0AA9fb979A2ca191dE6cd1A7a4",
+     "futureTokenAddress": "0x2AF836403D210F26091D1825975b677938ecee48",
+     "trackerTokenAddress": "0xE9Ce5f2d63C53b0b4232026CDF5bfbBFF9434936",
+     "tokenAddress": "0x129B169f0E142114DBa69c2cE49eB3f0181DbCf7",
+     "createdAt": "2026-07-28T15:07:58.946Z",
+     "updatedAt": "2026-07-28T15:07:58.946Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 56096,
+      "recipientAddress": "0x0dE47aF4309c4fA2d0a13FFd1692D5aC52535F16",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-27T15:09:19.575Z",
+      "updatedAt": "2026-07-28T15:08:15.878Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 57647,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-27T15:09:18.731Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-27T15:09:19.525Z",
+      "updatedAt": "2026-07-27T15:09:19.525Z"
+     }
+    ]
+   },
+   {
+    "id": 48856,
+    "name": "Initial ops",
+    "description": "Initial Ops and Marketing",
+    "isLocked": true,
+    "amount": 29000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-28T15:08:58.961Z",
+    "project": {
+     "id": 8424,
+     "unlockerAddress": "0x0d235Ad362D6ED0AA9fb979A2ca191dE6cd1A7a4",
+     "futureTokenAddress": "0x2AF836403D210F26091D1825975b677938ecee48",
+     "trackerTokenAddress": "0xE9Ce5f2d63C53b0b4232026CDF5bfbBFF9434936",
+     "tokenAddress": "0x129B169f0E142114DBa69c2cE49eB3f0181DbCf7",
+     "createdAt": "2026-07-28T15:07:58.946Z",
+     "updatedAt": "2026-07-28T15:07:58.946Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 56608,
+      "recipientAddress": "0xb3fbef20054059b871a463a2cb10649140836978",
+      "amount": 29000000,
+      "actualId": "1",
+      "createdAt": "2026-07-28T15:01:39.649Z",
+      "updatedAt": "2026-07-28T15:08:15.896Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 58155,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-28T15:08:58.961Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-28T15:01:39.617Z",
+      "updatedAt": "2026-07-28T15:07:59.326Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0.25,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "29000000000000000000000000",
+  "initialPurchase": "1126000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "162495562655307",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 0.08,
+  "volume24h": 0,
+  "holderCount": 134,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -1.47,
+  "mcapInVirtual": 0,
+  "fdvInVirtual": 0,
+  "top10HolderPercentage": 98.51,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 750000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:17.746432+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/116945"
+}

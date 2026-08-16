@@ -1,0 +1,307 @@
+{
+ "data": {
+  "id": 101415,
+  "uid": "555f5334-20fb-422d-a0ce-8561cfcc2e51",
+  "createdAt": "2026-07-12T16:27:36.348Z",
+  "walletAddress": "0x4e17d1849020278274093C52d25053a78dCc6f52",
+  "name": "Kindra",
+  "description": "Kindra is a\u00a0**live, playable 3D MMO on Robinhood Chain -**\u00a0not a promise, a product you can open in your browser right now. It's a cozy skilling world in the spirit of Old School RuneScape: gather, craft, fight bosses, and level up alongside everyone else on the server.\n\n$KINDRA is the token of that world and of\u00a0**Kin \u2014 the Awakened Villager**, Kindra's first AI citizen. Kin isn't a mascot in a pitch deck; Kin is a Virtuals agent with a real body inside the game, wandering Town Plaza and talking to players today. Click \"Play,\" walk to the plaza, and you'll meet the token's namesake in under a minute.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xC462db6aeA03B27B8cbC15f88371aaD4b5FAcF44",
+  "tokenAddress": "0xE44951407D2ed8E73dce4b7002908732BC0d0bC3",
+  "virtualId": "18",
+  "status": "AVAILABLE",
+  "symbol": "KINDRA",
+  "lpAddress": "0x596A9A9a9B9bD56b47b93949c3f6A823C5629200",
+  "veTokenAddress": "0x7d85D1464573Fc8BF1952D263e54adFDE4f7Afdb",
+  "totalValueLocked": "38731",
+  "preToken": "0xE44951407D2ed8E73dce4b7002908732BC0d0bC3",
+  "preTokenPair": "0xFF3993C22fF6bdA80D90A8053049C2Ee779Ef6Ae",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/PlayKindra",
+    "WEBSITE": "https://playkindra.com"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "PlayKindra"
+   }
+  },
+  "tbaAddress": "0xa2B36510A529517E1816510fb4ea3266C88F9585",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-12T19:02:42.730Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$KINDRA is the token of the Kindra economy and its AI citizen, Kin. Planned and in-progress utility:\n\n* **Token-gated citizenship**\u00a0\u2014 verified holders unlock exclusive cosmetics, zones, and events, read from on-chain balance at login.\n* **The Kin agent**\u00a0\u2014 the token is bound to Kin; as the world and the agent's activity grow, that value accrues to $KINDRA via Virtuals' Automated Capital Formation.\n* **Premium cosmetics**\u00a0\u2014 Kindra already runs an in-game premium cosmetic currency; $KINDRA becomes the on-chain gateway to that flex layer.\n* **Community direction**\u00a0\u2014 holders get a voice in Kindra's roadmap and Kin's evolving personality.\n*\n\n$KINDRA is a utility and community token for a live game and its AI agent. It is not an investment contract and confers no promise of profit.",
+  "showFounderVideo": false,
+  "roadmap": "> **Phase 1 \u2014 Live (done):**\u00a0Full 3D MMO shipped and running at playkindra.com. Robinhood Chain wallet login. Kin deployed as a walking, talking AI citizen in Town Plaza. $KINDRA launched on Virtuals.**Phase 2 \u2014 Kin gets smarter:**\u00a0Upgrade Kin from a rule-based brain to a live LLM agent \u2014 open-ended conversation, contextual reactions, and player-directed micro-quests handed out in-world.**Phase 3 \u2014 Token-gated citizenship:**\u00a0Holder perks verified on wallet login \u2014 exclusive cosmetics, areas, and events for $KINDRA holders, read straight from on-chain balance.**Phase 4 \u2014 The agent economy:**\u00a0Kin begins offering services via Virtuals ACP; token-driven community input into Kindra's development and Kin's personality.\n\n***",
+  "additionalDetails": "* **Playable today**\u00a0\u2014 no waitlist, no download. Open app.playkindra.com.\n*\n* **Real, self-built tech**\u00a0\u2014 hand-written 3D client + authoritative server, no game-engine license, no external runtime calls.\n*\n* **Proof, not promises**\u00a0\u2014 the AI citizen this token represents is in the game\u00a0*now*; anyone can log in and watch it exist before they buy.\n*\n* **Built on CC0 art**\u00a0\u2014 KayKit, Quaternius, game-icons.net (credited in-repo), license-safe.\n*\n* **Native to Robinhood Chain**\u00a0\u2014 auto chain-switch, gasless login, Robinhood Wallet + MetaMask + WalletConnect.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f4e67-4f9f-7a53-b2f1-ede36633dab4",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-12T16:27:28.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xE767167E739344d2257dDdaE3192343bBBA29dbE",
+  "overview": "**The game is real and running.**\u00a0Kindra is built from scratch \u2014 a three.js client and an authoritative Node game server, self-hosted with zero third-party runtime dependencies, installable as a PWA. It has persistent accounts, a live economy, wallet login on Robinhood Chain, dozens of biomes, co-op raid bosses, guilds, mounts, and a full-loot PvP wilderness.\n\n**Kin is the on-chain citizen.**\u00a0Kin logs into the game like any player \u2014 same wallet auth, same rate limits, same rules \u2014 but wears a one-of-one robot body and an \"AGENT\" tag so nobody can impersonate the AI or mistake it for a human. Kin greets players by name, answers questions about the world, and reacts to events. The brain is upgradeable to a live LLM without touching anything else.\n\n**$KINDRA ties them together.**\u00a0The token is attached directly to the Kin agent on Virtuals. As Kindra grows \u2014 more players, more of the world exercised on-chain \u2014 that activity accrues to the agent the token represents.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 96720,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2026-07-10T19:12:45.993Z",
+    "updatedAt": "2026-07-11T15:27:46.813Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 101415,
+     "creator": {
+      "id": 610466
+     }
+    },
+    "user": {
+     "id": 610466,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/PlayKindra"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "PlayKindra"
+      }
+     },
+     "bio": "Building playkindra.com",
+     "avatar": {
+      "id": 116854,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_3d_8598a104d3.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 32492,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-10T21:17:18.087Z",
+    "project": {
+     "id": 4051,
+     "unlockerAddress": "0x07Fa9c44d953432b31a01da45E80dE860d1eA3b4",
+     "futureTokenAddress": "0x189df64faADBD014DB3F7Dc470D6BE41c74e9C8E",
+     "trackerTokenAddress": "0x560Ede820A7C9737b243A8e0508e49a588080797",
+     "tokenAddress": "0xE44951407D2ed8E73dce4b7002908732BC0d0bC3",
+     "createdAt": "2026-07-12T16:28:27.226Z",
+     "updatedAt": "2026-07-13T04:28:28.105Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 39917,
+      "recipientAddress": "0x4e17d1849020278274093C52d25053a78dCc6f52",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-10T21:17:18.242Z",
+      "updatedAt": "2026-07-12T16:28:47.791Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 41116,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-10T21:17:18.087Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-10T21:17:18.213Z",
+      "updatedAt": "2026-07-10T21:17:18.213Z"
+     }
+    ]
+   },
+   {
+    "id": 34371,
+    "name": "Team Pre-Buy \u2014 Ecosystem Growth",
+    "description": " team-held allocation purchased at launch price alongside the public. Earmarked for development, marketing, and exchange listings that grow the Kindra ecosystem. Fully vested \u2014 a 30-day cliff, then released linearly over 250 days.",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 21513601,
+    "linearBips": [
+     40,
+     9960
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     249
+    ],
+    "startsAt": "2026-08-13T16:15:00.000Z",
+    "project": {
+     "id": 4051,
+     "unlockerAddress": "0x07Fa9c44d953432b31a01da45E80dE860d1eA3b4",
+     "futureTokenAddress": "0x189df64faADBD014DB3F7Dc470D6BE41c74e9C8E",
+     "trackerTokenAddress": "0x560Ede820A7C9737b243A8e0508e49a588080797",
+     "tokenAddress": "0xE44951407D2ed8E73dce4b7002908732BC0d0bC3",
+     "createdAt": "2026-07-12T16:28:27.226Z",
+     "updatedAt": "2026-07-13T04:28:28.105Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41854,
+      "recipientAddress": "0x31b67637E59bDc1C691dFcE71DB9B5f00362bd52",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2026-07-12T16:25:20.263Z",
+      "updatedAt": "2026-07-12T16:28:47.803Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43114,
+      "type": "LINEAR",
+      "duration": 250,
+      "startsAt": "2026-08-13T16:15:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-07-12T16:25:20.223Z",
+      "updatedAt": "2026-07-12T16:25:20.223Z"
+     }
+    ]
+   },
+   {
+    "id": 34822,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 1862136,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-13T16:27:28.000Z",
+    "project": {
+     "id": 4051,
+     "unlockerAddress": "0x07Fa9c44d953432b31a01da45E80dE860d1eA3b4",
+     "futureTokenAddress": "0x189df64faADBD014DB3F7Dc470D6BE41c74e9C8E",
+     "trackerTokenAddress": "0x560Ede820A7C9737b243A8e0508e49a588080797",
+     "tokenAddress": "0xE44951407D2ed8E73dce4b7002908732BC0d0bC3",
+     "createdAt": "2026-07-12T16:28:27.226Z",
+     "updatedAt": "2026-07-13T04:28:28.105Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 42267,
+      "recipientAddress": "0x4e17d1849020278274093C52d25053a78dCc6f52",
+      "amount": 1862136,
+      "actualId": "2",
+      "createdAt": "2026-07-13T04:28:28.074Z",
+      "updatedAt": "2026-07-13T04:28:45.051Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43565,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-13T16:27:28.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-13T04:28:28.042Z",
+      "updatedAt": "2026-07-13T04:28:28.042Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "100000000000000000000000000",
+  "initialPurchase": "4546000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "304075795495173",
+  "priceChangePercent24h": -5.06,
+  "liquidityUsd": 42737.03,
+  "volume24h": 856.29,
+  "holderCount": 393,
+  "devHoldingPercentage": 0.39,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 197380.78873037157,
+  "fdvInVirtual": 304122.2738648552,
+  "top10HolderPercentage": 83.88,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -2.77,
+  "priceChangePercent6h": -1.79,
+  "volume5m": 0,
+  "volume1h": 296.45,
+  "volume6h": 325.3,
+  "virtualsPoolVol24h": 856.29,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 296.45,
+  "virtualsPoolVol6h": 325.3,
+  "circulatingSupply": 649117067.7,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:20.493101+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/101415"
+}

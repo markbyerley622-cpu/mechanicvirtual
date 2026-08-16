@@ -1,0 +1,406 @@
+{
+ "data": {
+  "id": 116790,
+  "uid": "63823744-8b4f-4c96-8bad-03780dd784b6",
+  "createdAt": "2026-07-20T13:07:09.648Z",
+  "walletAddress": "0x0d7C53A05205224D8aF4C38A873AB9428cDE07fe",
+  "name": "INSIDERS.BOT by Virtuals",
+  "description": "www.insiders.bot is the prediction-market intelligence and execution platform built for traders who want an edge they can act on.\n\nThe agent has studied 2.5B+ trades across 1.8M+ traders and can call more than 20 platform functions. It turns wallet behaviour and live market data into research, signals, smart-money analysis, copy-trading strategies, and trades users can execute from the same interface.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x07D929A05b129e75170cd367Fd727f2c2975702c",
+  "tokenAddress": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+  "virtualId": "56",
+  "status": "AVAILABLE",
+  "symbol": "IN",
+  "lpAddress": "0x69c32a8d365A1bF6F6fbBdB21958FDaB2ba98B98",
+  "veTokenAddress": "0xE4E70075D01a75f60ECfaD3Dfd12A60973E2F99e",
+  "totalValueLocked": "73350",
+  "preToken": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+  "preTokenPair": "0x3FBCDb38025137660bFd735E86c5a4eB60707B0e",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/insidersdotbot",
+    "WEBSITE": "https://www.insiders.bot/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "insidersdotbot"
+   }
+  },
+  "tbaAddress": "0x26d6D131A7DBA1133eee8F3ADd3af56E0019E68b",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-20T13:21:13.161Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-20T13:06:57.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xbc19a4F9828DA5eB99109e3f219193227Bb2A329",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 112141,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-20T11:32:10.882Z",
+    "updatedAt": "2026-07-20T13:15:40.116Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 116790,
+     "creator": {
+      "id": 619328
+     }
+    },
+    "user": {
+     "id": 619328,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/insidersdotbot"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "insidersdotbot"
+      }
+     },
+     "bio": "The agentic terminal for serious prediction market traders. Available on Web and Telegram.\r\nhttps://www.insiders.bot/token/",
+     "avatar": {
+      "id": 127776,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/insiders_logo_b1d2becabc.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 43405,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-20T11:37:02.045Z",
+    "project": {
+     "id": 6365,
+     "unlockerAddress": "0x51bEd62E160268c830C2821BF46FdC34ff4eaFD8",
+     "futureTokenAddress": "0xc5a2233D25a6087182d29812C46062A276B1E87E",
+     "trackerTokenAddress": "0x15a6E7324432491dF7FCA12266541E2235Bf0924",
+     "tokenAddress": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+     "createdAt": "2026-07-20T13:08:38.348Z",
+     "updatedAt": "2026-07-21T01:20:33.034Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51014,
+      "recipientAddress": "0x0d7C53A05205224D8aF4C38A873AB9428cDE07fe",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-20T11:37:02.259Z",
+      "updatedAt": "2026-07-20T13:08:54.481Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 52537,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-20T11:37:02.045Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-20T11:37:02.237Z",
+      "updatedAt": "2026-07-20T11:37:02.237Z"
+     }
+    ]
+   },
+   {
+    "id": 43428,
+    "name": "Marketing & Advisor",
+    "description": "Marketing & Advisor",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-20T13:10:00.000Z",
+    "project": {
+     "id": 6365,
+     "unlockerAddress": "0x51bEd62E160268c830C2821BF46FdC34ff4eaFD8",
+     "futureTokenAddress": "0xc5a2233D25a6087182d29812C46062A276B1E87E",
+     "trackerTokenAddress": "0x15a6E7324432491dF7FCA12266541E2235Bf0924",
+     "tokenAddress": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+     "createdAt": "2026-07-20T13:08:38.348Z",
+     "updatedAt": "2026-07-21T01:20:33.034Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51109,
+      "recipientAddress": "0x0ec94a7cd725ac1a7f93064dbe9b4877f1621f54",
+      "amount": 50000000,
+      "actualId": "1",
+      "createdAt": "2026-07-20T13:03:49.166Z",
+      "updatedAt": "2026-07-20T13:08:54.490Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 52634,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-20T13:10:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-20T13:03:49.053Z",
+      "updatedAt": "2026-07-20T13:03:49.053Z"
+     }
+    ]
+   },
+   {
+    "id": 43431,
+    "name": "Investors",
+    "description": "Investors",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-20T13:15:00.000Z",
+    "project": {
+     "id": 6365,
+     "unlockerAddress": "0x51bEd62E160268c830C2821BF46FdC34ff4eaFD8",
+     "futureTokenAddress": "0xc5a2233D25a6087182d29812C46062A276B1E87E",
+     "trackerTokenAddress": "0x15a6E7324432491dF7FCA12266541E2235Bf0924",
+     "tokenAddress": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+     "createdAt": "2026-07-20T13:08:38.348Z",
+     "updatedAt": "2026-07-21T01:20:33.034Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51111,
+      "recipientAddress": "0x1f4b6daa5673c308258bf280bb4fa4d1c1f63940",
+      "amount": 50000000,
+      "actualId": "2",
+      "createdAt": "2026-07-20T13:04:29.903Z",
+      "updatedAt": "2026-07-20T13:08:54.499Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 52636,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-20T13:15:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-20T13:04:29.798Z",
+      "updatedAt": "2026-07-20T13:04:29.798Z"
+     }
+    ]
+   },
+   {
+    "id": 43436,
+    "name": "Treasury",
+    "description": "Treasury ",
+    "isLocked": true,
+    "amount": 85000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-20T13:15:00.000Z",
+    "project": {
+     "id": 6365,
+     "unlockerAddress": "0x51bEd62E160268c830C2821BF46FdC34ff4eaFD8",
+     "futureTokenAddress": "0xc5a2233D25a6087182d29812C46062A276B1E87E",
+     "trackerTokenAddress": "0x15a6E7324432491dF7FCA12266541E2235Bf0924",
+     "tokenAddress": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+     "createdAt": "2026-07-20T13:08:38.348Z",
+     "updatedAt": "2026-07-21T01:20:33.034Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51113,
+      "recipientAddress": "0xF088EDf0652fB2C69F4d4700559b169C24C57ef0",
+      "amount": 85000000,
+      "actualId": "3",
+      "createdAt": "2026-07-20T13:05:43.568Z",
+      "updatedAt": "2026-07-20T13:08:54.508Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 52638,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-20T13:15:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-20T13:05:43.448Z",
+      "updatedAt": "2026-07-20T13:05:43.448Z"
+     }
+    ]
+   },
+   {
+    "id": 44008,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 93538193,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-21T13:06:57.000Z",
+    "project": {
+     "id": 6365,
+     "unlockerAddress": "0x51bEd62E160268c830C2821BF46FdC34ff4eaFD8",
+     "futureTokenAddress": "0xc5a2233D25a6087182d29812C46062A276B1E87E",
+     "trackerTokenAddress": "0x15a6E7324432491dF7FCA12266541E2235Bf0924",
+     "tokenAddress": "0x6F572E8020247324D7B9dc15c297a32e4187dF1C",
+     "createdAt": "2026-07-20T13:08:38.348Z",
+     "updatedAt": "2026-07-21T01:20:33.034Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 51646,
+      "recipientAddress": "0x0d7C53A05205224D8aF4C38A873AB9428cDE07fe",
+      "amount": 93538193,
+      "actualId": "4",
+      "createdAt": "2026-07-21T01:20:32.966Z",
+      "updatedAt": "2026-07-21T01:20:48.797Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 53176,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-21T13:06:57.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-21T01:20:32.945Z",
+      "updatedAt": "2026-07-21T01:20:32.945Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "185000000000000000000000000",
+  "initialPurchase": "10679000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "221844833750447",
+  "priceChangePercent24h": 0.48,
+  "liquidityUsd": 46342.42,
+  "volume24h": 446.9,
+  "holderCount": 457,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.22,
+  "mcapInVirtual": 145632.66043743302,
+  "fdvInVirtual": 221998.56989631747,
+  "top10HolderPercentage": 93.07,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 1.22,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0.32,
+  "virtualsPoolVol24h": 446.9,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0.32,
+  "circulatingSupply": 656461807,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:16.840264+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/116790"
+}

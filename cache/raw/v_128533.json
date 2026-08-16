@@ -1,0 +1,293 @@
+{
+ "data": {
+  "id": 128533,
+  "uid": "b752597a-f8d8-4ec5-b624-1a4714035cca",
+  "createdAt": "2026-08-03T16:07:28.183Z",
+  "walletAddress": "0xC2ac6ad5aF6eA467891a56793D5AC91b3886A091",
+  "name": "Teresa by Virtuals",
+  "description": "AI Trading-Infrastructure built on Robinhood.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x48451b203b6cDDc83D278b0e008589F3fFA9a4c1",
+  "tokenAddress": "0x08629f9A1cCe96c60cad043197B796105b45eEc6",
+  "virtualId": "79",
+  "status": "AVAILABLE",
+  "symbol": "TRSA",
+  "lpAddress": "0x2b5f4e07eb29d8ab994A7893520E6bC176a267F9",
+  "veTokenAddress": "0x15775b52E39259fA2988A070b9807A2d66e52c47",
+  "totalValueLocked": null,
+  "preToken": "0x08629f9A1cCe96c60cad043197B796105b45eEc6",
+  "preTokenPair": "0x5B44BFe9fcd6968b484166e37cFCAF770b4424b5",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "WEBSITE": "https://app.teresa.space/"
+   }
+  },
+  "tbaAddress": "0x29A01b6B7982B00F0B0Fd68a547F709510134Cb3",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-08-03T16:11:05.200Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-03T16:07:23.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 123924,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-03T14:53:18.310Z",
+    "updatedAt": "2026-08-03T14:53:18.310Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 128533,
+     "creator": {
+      "id": 625628
+     }
+    },
+    "user": {
+     "id": 625483,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 51279,
+    "name": "Reserve",
+    "description": "Token Reserve",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 31449601,
+    "linearBips": [
+     27,
+     9973
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     364
+    ],
+    "startsAt": "2026-08-04T07:00:00.000Z",
+    "project": {
+     "id": 9454,
+     "unlockerAddress": "0x67deC8839dC37BDE96DDF34501acB46f3120A354",
+     "futureTokenAddress": "0x4BDd36018e018cc7e50444CD6c93E5e2292D9B5d",
+     "trackerTokenAddress": "0xcB96391DF74A9e483Af95AaD6837534a21C3C785",
+     "tokenAddress": "0x08629f9A1cCe96c60cad043197B796105b45eEc6",
+     "createdAt": "2026-08-03T16:08:17.673Z",
+     "updatedAt": "2026-08-03T16:08:17.673Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 59057,
+      "recipientAddress": "0xd50fB0e074285E9E6E7c5eA7C6FEF709C72682FC",
+      "amount": 100000000,
+      "actualId": "0",
+      "createdAt": "2026-08-03T15:53:53.893Z",
+      "updatedAt": "2026-08-03T16:08:24.658Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 60638,
+      "type": "LINEAR",
+      "duration": 365,
+      "startsAt": "2026-08-04T07:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-08-03T15:53:53.847Z",
+      "updatedAt": "2026-08-03T15:53:53.847Z"
+     }
+    ]
+   },
+   {
+    "id": 51280,
+    "name": "Trading + Strategy Incentives",
+    "description": "creator and user rewards. released by activity and platform growth",
+    "isLocked": true,
+    "amount": 350000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 31449601,
+    "linearBips": [
+     27,
+     9973
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     364
+    ],
+    "startsAt": "2026-08-04T07:00:00.000Z",
+    "project": {
+     "id": 9454,
+     "unlockerAddress": "0x67deC8839dC37BDE96DDF34501acB46f3120A354",
+     "futureTokenAddress": "0x4BDd36018e018cc7e50444CD6c93E5e2292D9B5d",
+     "trackerTokenAddress": "0xcB96391DF74A9e483Af95AaD6837534a21C3C785",
+     "tokenAddress": "0x08629f9A1cCe96c60cad043197B796105b45eEc6",
+     "createdAt": "2026-08-03T16:08:17.673Z",
+     "updatedAt": "2026-08-03T16:08:17.673Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 59059,
+      "recipientAddress": "0xEb576e4A4029214AB680b472d21CdCe6D63C0ff9",
+      "amount": 350000000,
+      "actualId": "1",
+      "createdAt": "2026-08-03T15:55:11.572Z",
+      "updatedAt": "2026-08-03T16:08:24.667Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 60640,
+      "type": "LINEAR",
+      "duration": 365,
+      "startsAt": "2026-08-04T07:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-08-03T15:55:11.291Z",
+      "updatedAt": "2026-08-03T15:55:11.291Z"
+     }
+    ]
+   },
+   {
+    "id": 51281,
+    "name": "Treasury",
+    "description": "ops, audits, listings",
+    "isLocked": true,
+    "amount": 150000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 31449601,
+    "linearBips": [
+     27,
+     9973
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     364
+    ],
+    "startsAt": "2026-08-04T07:00:00.000Z",
+    "project": {
+     "id": 9454,
+     "unlockerAddress": "0x67deC8839dC37BDE96DDF34501acB46f3120A354",
+     "futureTokenAddress": "0x4BDd36018e018cc7e50444CD6c93E5e2292D9B5d",
+     "trackerTokenAddress": "0xcB96391DF74A9e483Af95AaD6837534a21C3C785",
+     "tokenAddress": "0x08629f9A1cCe96c60cad043197B796105b45eEc6",
+     "createdAt": "2026-08-03T16:08:17.673Z",
+     "updatedAt": "2026-08-03T16:08:17.673Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 59060,
+      "recipientAddress": "0x6374b31cD1F2D32FB831CCc90f94B9BC32aC53Be",
+      "amount": 150000000,
+      "actualId": "2",
+      "createdAt": "2026-08-03T15:55:58.949Z",
+      "updatedAt": "2026-08-03T16:08:24.676Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 60641,
+      "type": "LINEAR",
+      "duration": 365,
+      "startsAt": "2026-08-04T07:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-08-03T15:55:58.848Z",
+      "updatedAt": "2026-08-03T15:55:58.848Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "600000000000000000000000000",
+  "initialPurchase": "12879000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "51086569291058",
+  "priceChangePercent24h": -2.4,
+  "liquidityUsd": 20702.8,
+  "volume24h": 983.03,
+  "holderCount": 386,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 21427.19279795223,
+  "fdvInVirtual": 51090.13181332383,
+  "top10HolderPercentage": 99.73,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 47.92,
+  "virtualsPoolVol24h": 983.03,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 47.92,
+  "circulatingSupply": 419429080.78,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:47.225298+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/128533"
+}

@@ -1,0 +1,299 @@
+{
+ "data": {
+  "id": 102830,
+  "uid": "c19028a2-50e3-405d-aed3-8e6d61f047c7",
+  "createdAt": "2026-07-11T19:42:49.129Z",
+  "walletAddress": "0x1f22d624563684525355Aa635833F13a34Cd0556",
+  "name": "RoodFi",
+  "description": "**RoodFi \u2014 Tax Liens, Onchain**\n\nFor over a century, US county governments have auctioned tax lien certificates \u2014 a first-position claim on real property that pays statutory interest of 8\u201325% per year. It's one of the oldest and most defensive yield assets in America, but access has been limited to institutions and auction insiders.\n\nRoodFi changes that. We tokenize tax lien and tax deed markets and bring them fully onchain, built on Robinhood Chain.\n\n**What's live today**\n\n* A working dApp on Robinhood Chain testnet: roodfi.vercel.app\n* Onchain lien markets across 6 US counties (Maricopa AZ, Miami-Dade FL, Cook IL, Harris TX, Wayne MI, Pima AZ)\n* Real wallet connect, USDC-settled buy/sell, and portfolio tracking \u2014 every transaction verifiable on the explorer\n* Smart contracts deployed and open for anyone to test with faucet funds\n\n**How it works**\n\n1. Each lien certificate is issued onchain with its statutory rate, redemption window, and parcel reference embedded\n2. Investors fund positions in USDC and earn the statutory rate at redemption\n3. A 24/7 secondary market lets holders exit before redemption \u2014 no more waiting years for liquidity\n\n**Why $ROOD**\n\n$ROOD is the token behind the RoodFi ecosystem: early access to new lien markets, curation of county offerings, and governance as we move from testnet to real-world lien origination.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xf5F331b29fd47e7e667faA50f207407520A409f8",
+  "tokenAddress": "0xc7c9341765C3bEebf0Ea2aB05e69b68991A9A470",
+  "virtualId": "16",
+  "status": "AVAILABLE",
+  "symbol": "ROODFI",
+  "lpAddress": "0x71C0b46A9aBCF819C5BB887c7b060B6f7E9643C2",
+  "veTokenAddress": "0x8FA6d08679bd4737495e2Ef137b94c55925D254E",
+  "totalValueLocked": "17238",
+  "preToken": "0xc7c9341765C3bEebf0Ea2aB05e69b68991A9A470",
+  "preTokenPair": "0x61d9e72cfa70162da2F2f189F86e36919Ca0dB8e",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/_RoodFi"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "_RoodFi"
+   }
+  },
+  "tbaAddress": "0x57483FFA14383c9E43DBc626540ed087c65E5763",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-11T19:51:51.192Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$ROOD is the coordination token of the RoodFi protocol:\n\n* **Early access**\u00a0\u2014 $ROOD holders get priority allocation when new county lien markets open, before public funding\n* **Market curation**\u00a0\u2014 signal and vote on which counties and asset types (liens vs. deeds) RoodFi lists next\n* **Staking tiers**\u00a0\u2014 stake $ROOD to unlock higher funding caps and reduced marketplace fees\n* **Governance**\u00a0\u2014 vote on protocol parameters: listing standards, fee structure, and treasury allocation\n* **Fee value flow**\u00a0\u2014 origination and secondary-market fees accrue to the protocol treasury governed by $ROOD holders\n\nUtility rolls out progressively along the roadmap \u2014 early access and curation first, staking and fee flows as markets expand to mainnet.",
+  "showFounderVideo": false,
+  "roadmap": "**Phase 1 \u2014 Testnet Launch \u2726 Live now**\n\n* RoodFi dApp live on Robinhood Chain testnet (roodfi.vercel.app)\n* Smart contracts deployed: tokenized lien markets across 6 US counties\n* Wallet connect, USDC-settled buy/sell, portfolio & onchain funding data\n* $ROOD launch on Virtuals\n\n**Phase 2 \u2014 Market Expansion**\n\n* Expand to 20+ county lien and deed markets\n* Secondary marketplace: peer-to-peer position trading with orderbook\n* Yield dashboard: track statutory interest accrual in real time\n* $ROOD staking for early access to new market openings\n\n**Phase 3 \u2014 Mainnet & Real Assets**\n\n* Deploy on Robinhood Chain mainnet with audited contracts\n* Partner with lien origination desks and county auction aggregators\n* Legal/SPV structure for real-world lien custody\n* Real USDC settlement, KYC-gated markets where required\n\n**Phase 4 \u2014 Protocol Governance**\n\n* $ROOD governance over new county listings and market parameters\n* Revenue share from origination and marketplace fees to the protocol treasury\n* Institutional vaults and diversified lien index products",
+  "additionalDetails": "RoodFi is live today as a working product, not a whitepaper. The dApp runs on Robinhood Chain testnet with deployed smart contracts:\n\n* **App:**\u00a0roodfi.vercel.app \u00b7\u00a0**Docs:**\u00a0roodfi.vercel.app/docs \u00b7\u00a0**X:**\u00a0@\\_RoodFi\n* **Markets contract:**\u00a00x0CAbaF87573f43633E9E48E30ff8E9A4C15EfF7f\n* **Test USDC (faucet):**\u00a00xCb491345DF6d033E17a82D6970a709D17ac15f9e\n* Six county markets live: Maricopa AZ (16%), Miami-Dade FL (12.5%), Cook IL (9%), Harris TX (25%), Wayne MI (18%), Pima AZ (16%)\n\nAnyone can verify every buy, sell, and faucet claim on the Robinhood Chain explorer. Try the full flow now: connect a wallet, claim test USDC, and buy a lien position onchain in under a minute.\n\nWhy Robinhood Chain? It's an EVM-compatible L2 purpose-built for tokenized real-world assets, secured by the Arbitrum stack \u2014 the natural home for bringing a regulated, real-estate-linked asset class onchain.\n\n*Current deployment is testnet-only with demo funds. Mainnet with audited contracts and real-world lien origination is on the roadmap.*",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-11T19:42:40.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x782f84e50172Ef6D2618e10A6f6d3Fd20c3f01Ae",
+  "overview": "**1. Counties issue tax liens**\n\nWhen property taxes go unpaid, US counties auction tax lien certificates \u2014 a first-position claim on the property that earns a statutory interest rate (8\u201325% depending on the state) until the owner redeems.\n\n**2. RoodFi tokenizes the market**\n\nEach lien market is issued onchain on Robinhood Chain, with its statutory rate, maximum term, face value, and collateral coverage embedded in the smart contract. No discretionary payouts \u2014 terms are enforced by code.\n\n**3. Investors fund positions in USDC**\n\nConnect a wallet, pick a county market, and buy a position with USDC. Positions appear in your portfolio instantly and every transaction is verifiable on the block explorer.\n\n**4. Earn at redemption \u2014 or exit early**\n\nWhen the property owner redeems, holders receive principal plus the statutory rate. Don't want to wait? List your position on the 24/7 secondary market for instant USDC settlement.\n\n**5. $ROOD ties it together**\n\n$ROOD holders get early access to new county markets, help curate offerings, and govern the protocol as RoodFi scales from testnet to real-world lien origination.\n\n*Live now on Robinhood Chain testnet with demo funds: roodfi.vercel.app*",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 98141,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-11T17:16:51.724Z",
+    "updatedAt": "2026-07-11T17:16:51.724Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 102830,
+     "creator": {
+      "id": 611761
+     }
+    },
+    "user": {
+     "id": 611761,
+     "socials": null,
+     "bio": null,
+     "avatar": {
+      "id": 113206,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Ahnc_MI_Rn_400x400_ef8c2b5af0.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 33689,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-11T19:03:23.526Z",
+    "project": {
+     "id": 3819,
+     "unlockerAddress": "0x3E4a7D8D95b9504F0FcDF94D01e55cc9187AEC16",
+     "futureTokenAddress": "0x345D831614135B81a2c23384f3f9B861bE912698",
+     "trackerTokenAddress": "0x3e1c7d2468CEC16de97Ba520A855762bB58a6Ed2",
+     "tokenAddress": "0xc7c9341765C3bEebf0Ea2aB05e69b68991A9A470",
+     "createdAt": "2026-07-11T19:43:27.806Z",
+     "updatedAt": "2026-07-12T07:45:08.989Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41164,
+      "recipientAddress": "0x1f22d624563684525355Aa635833F13a34Cd0556",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-11T19:03:23.655Z",
+      "updatedAt": "2026-07-11T19:43:44.390Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42416,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-11T19:03:23.526Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-11T19:03:23.631Z",
+      "updatedAt": "2026-07-11T19:03:23.631Z"
+     }
+    ]
+   },
+   {
+    "id": 33695,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 16000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-10T19:04:13.543Z",
+    "project": {
+     "id": 3819,
+     "unlockerAddress": "0x3E4a7D8D95b9504F0FcDF94D01e55cc9187AEC16",
+     "futureTokenAddress": "0x345D831614135B81a2c23384f3f9B861bE912698",
+     "trackerTokenAddress": "0x3e1c7d2468CEC16de97Ba520A855762bB58a6Ed2",
+     "tokenAddress": "0xc7c9341765C3bEebf0Ea2aB05e69b68991A9A470",
+     "createdAt": "2026-07-11T19:43:27.806Z",
+     "updatedAt": "2026-07-12T07:45:08.989Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41170,
+      "recipientAddress": "0x1f22d624563684525355Aa635833F13a34Cd0556",
+      "amount": 16000000,
+      "actualId": "1",
+      "createdAt": "2026-07-11T19:04:19.994Z",
+      "updatedAt": "2026-07-11T19:43:44.399Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42422,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-10T19:04:13.543Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-11T19:04:19.902Z",
+      "updatedAt": "2026-07-11T19:04:19.902Z"
+     }
+    ]
+   },
+   {
+    "id": 34085,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 584372,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-12T19:42:40.000Z",
+    "project": {
+     "id": 3819,
+     "unlockerAddress": "0x3E4a7D8D95b9504F0FcDF94D01e55cc9187AEC16",
+     "futureTokenAddress": "0x345D831614135B81a2c23384f3f9B861bE912698",
+     "trackerTokenAddress": "0x3e1c7d2468CEC16de97Ba520A855762bB58a6Ed2",
+     "tokenAddress": "0xc7c9341765C3bEebf0Ea2aB05e69b68991A9A470",
+     "createdAt": "2026-07-11T19:43:27.806Z",
+     "updatedAt": "2026-07-12T07:45:08.989Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41564,
+      "recipientAddress": "0x1f22d624563684525355Aa635833F13a34Cd0556",
+      "amount": 584372,
+      "actualId": "2",
+      "createdAt": "2026-07-12T07:45:08.947Z",
+      "updatedAt": "2026-07-12T07:45:28.184Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42822,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-12T19:42:40.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-12T07:45:08.921Z",
+      "updatedAt": "2026-07-12T07:45:08.921Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "16000000000000000000000000",
+  "initialPurchase": "602000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "43713557619706",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 18134.6,
+  "volume24h": 0,
+  "holderCount": 226,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 32193.55727043541,
+  "fdvInVirtual": 43713.557619706,
+  "top10HolderPercentage": 96.36,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 736466190.89,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:32.306442+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/102830"
+}

@@ -1,0 +1,253 @@
+{
+ "data": {
+  "id": 114531,
+  "uid": "22e4f040-74b4-4c36-9ca8-d6f013fc9fb2",
+  "createdAt": "2026-07-18T14:01:45.152Z",
+  "walletAddress": "0xC18E4aE830273Af36B7ee0a3f3d7965D664E3EfE",
+  "name": "SmartSentinels Units",
+  "description": "$UNITS is the SmartSentinels currency that fuels deployed agents on Robinhood Chain \u2014 launched by Virtuals with ACF. It powers Prediction, AIDA medical AI (aida-ai.health), the AI Auditor, Swarm Wars, Labs tools, NFT mints, free-tier unlocks, and more agents as they ship. SSTL (SmartSentinels Token) rewards useful work via PoUW; $UNITS fuels access, utility and growth. Rising FDV funds the network \u2014 an investment in UNITS is an investment in every SmartSentinels agent. https://smartsentinels.net",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xFb385754667d44367D887b4749bbf205C5e94B61",
+  "tokenAddress": "0x028A02eBD8e91d63A37aeF74f17Dc38CE958d974",
+  "virtualId": "52",
+  "status": "AVAILABLE",
+  "symbol": "UNITS",
+  "lpAddress": "0x95351973Af0c1316Cf45922d280cc5cf7b45acEB",
+  "veTokenAddress": "0xbA7e468B4870A64C37404CF65Ae4C993A90444c0",
+  "totalValueLocked": "20541",
+  "preToken": "0x028A02eBD8e91d63A37aeF74f17Dc38CE958d974",
+  "preTokenPair": "0x5844d5e6273187CD5eFddE1893A8F44E8F9B27Fd",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/SmartSentinels_",
+    "WEBSITE": "https://smartsentinels.net"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "SmartSentinels_"
+   }
+  },
+  "tbaAddress": "0xB6d785478d33121Be06c700031e0c0D6CaD3FF7D",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-18T14:15:15.882Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-18T14:01:38.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x4E21F74143660ee576F4D2aC26BD30729a849f55",
+  "usdcV3PoolAddress": "0xa08Caa765125d42040A4b32fa106caBdc8B55e90",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 109881,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-18T07:09:42.075Z",
+    "updatedAt": "2026-07-18T07:09:42.075Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 114531,
+     "creator": {
+      "id": 609801
+     }
+    },
+    "user": {
+     "id": 609801,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/SmartSentinels_"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "SmartSentinels_"
+      }
+     },
+     "bio": "SmartSentinels - Tokenizing AI labor. Reinventing crypto mining via PoUW & iNFTs. Mint is Live, secure your AI worker.\r\nhttps://smartsentinels.net",
+     "avatar": {
+      "id": 119575,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Untitled_design_25_86d39a7f62.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 41694,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-18T07:15:07.373Z",
+    "project": {
+     "id": 5839,
+     "unlockerAddress": "0x938Cd0FB8b4F4c1BB4da7ec674cdbf8920C42e8b",
+     "futureTokenAddress": "0x0e2145fB746320D2de765db60C6F60a65AC0c3d8",
+     "trackerTokenAddress": "0xB51a78820bFAA770C69439dD03C13306581D9bF0",
+     "tokenAddress": "0x028A02eBD8e91d63A37aeF74f17Dc38CE958d974",
+     "createdAt": "2026-07-18T14:02:43.508Z",
+     "updatedAt": "2026-07-19T02:15:15.288Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 49273,
+      "recipientAddress": "0xC18E4aE830273Af36B7ee0a3f3d7965D664E3EfE",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-18T07:15:07.558Z",
+      "updatedAt": "2026-07-18T14:02:58.843Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 50792,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-18T07:15:07.373Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-18T07:15:07.510Z",
+      "updatedAt": "2026-07-18T07:15:07.510Z"
+     }
+    ]
+   },
+   {
+    "id": 42451,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 163300382,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-19T14:01:38.000Z",
+    "project": {
+     "id": 5839,
+     "unlockerAddress": "0x938Cd0FB8b4F4c1BB4da7ec674cdbf8920C42e8b",
+     "futureTokenAddress": "0x0e2145fB746320D2de765db60C6F60a65AC0c3d8",
+     "trackerTokenAddress": "0xB51a78820bFAA770C69439dD03C13306581D9bF0",
+     "tokenAddress": "0x028A02eBD8e91d63A37aeF74f17Dc38CE958d974",
+     "createdAt": "2026-07-18T14:02:43.508Z",
+     "updatedAt": "2026-07-19T02:15:15.288Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 50042,
+      "recipientAddress": "0xC18E4aE830273Af36B7ee0a3f3d7965D664E3EfE",
+      "amount": 163300382,
+      "actualId": "1",
+      "createdAt": "2026-07-19T02:15:15.260Z",
+      "updatedAt": "2026-07-19T02:15:31.743Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 51564,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-19T14:01:38.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-19T02:15:15.239Z",
+      "updatedAt": "2026-07-19T02:15:15.239Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 5,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x4E21F74143660ee576F4D2aC26BD30729a849f55",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 64
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "79227744011441",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 23197.23,
+  "volume24h": 0.3,
+  "holderCount": 149,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 46482.88714651422,
+  "fdvInVirtual": 79236.68215945656,
+  "top10HolderPercentage": 99.38,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0.3,
+  "virtualsPoolVol24h": 0.3,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0.3,
+  "circulatingSupply": 586699618,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:11.185467+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/114531"
+}

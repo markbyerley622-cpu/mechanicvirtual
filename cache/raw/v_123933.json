@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 123933,
+  "uid": "44cab78d-715e-47df-bc70-4bd1c1be5fb2",
+  "createdAt": "2026-07-27T17:17:31.063Z",
+  "walletAddress": "0xCa11f81315d6c4f5e484F7d7846991cDA0b9e26D",
+  "name": "Mage by Virtuals",
+  "description": "Mage is the AI agent that lives in your iMessages. Memecoins, perps, and tokenized stocks, all through text.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x83d0fa8bcA76c9504fc04e0220A34e1614aD3Cc6",
+  "tokenAddress": "0xdd19509dE0E2aA000D7ce5B3E0dF638178B6F3C2",
+  "virtualId": "70",
+  "status": "AVAILABLE",
+  "symbol": "MAGE",
+  "lpAddress": "0x650087B5f154C8968f04FF5D0EB8133D61F73d5F",
+  "veTokenAddress": "0x2644A9BC1A984A09Dd6539defC2f76A1780372d9",
+  "totalValueLocked": null,
+  "preToken": "0xdd19509dE0E2aA000D7ce5B3E0dF638178B6F3C2",
+  "preTokenPair": "0xfb19313d89fEe67a250E2781EA54FA6321969404",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/magetrading",
+    "WEBSITE": "https://ma.ge"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "magetrading"
+   }
+  },
+  "tbaAddress": "0x552F2b24723c8F57afB2E44A084adF71AdB032C6",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-27T17:31:13.640Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Trade execution fees go towards $MAGE buybacks on the open market.",
+  "showFounderVideo": false,
+  "roadmap": "live now: \n - Scan and trade tokenized Stocks and Memecoins on Robinhood Chain, with additional support for Base and Solana. \n - Trade perps with Lighter\n - Bridge across chains with ease. \n - Source trading insights from paste.trade\n - Companion web app\n - Prediction markets in early alpha.\n\nnext up: \n - price alerts \n - stop-losses\n - referrals\n - ios app \n - group trading\nand more.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-27T17:17:24.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xc5309b305c52499f8655504f8f8C99f4efab2A2b",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 119306,
+    "isAccepted": true,
+    "title": "Mage",
+    "createdAt": "2026-07-27T15:12:18.540Z",
+    "updatedAt": "2026-07-27T23:11:47.084Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 123933,
+     "creator": {
+      "id": 623274
+     }
+    },
+    "user": {
+     "id": 623274,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 48401,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-27T16:21:10.351Z",
+    "project": {
+     "id": 8229,
+     "unlockerAddress": "0x527a19937a65cC786411378dcbF811d4BF8e54c2",
+     "futureTokenAddress": "0x00E355A97f5B86A827B6ec6167A88507AF9a8D8f",
+     "trackerTokenAddress": "0xB977b07eECcc646Bc50fBA86c74C8158CF1eC12C",
+     "tokenAddress": "0xdd19509dE0E2aA000D7ce5B3E0dF638178B6F3C2",
+     "createdAt": "2026-07-27T17:18:57.775Z",
+     "updatedAt": "2026-07-27T17:18:57.775Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 56147,
+      "recipientAddress": "0xCa11f81315d6c4f5e484F7d7846991cDA0b9e26D",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-27T16:21:10.553Z",
+      "updatedAt": "2026-07-27T17:19:15.364Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 57698,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-27T16:21:10.351Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-27T16:21:10.493Z",
+      "updatedAt": "2026-07-27T16:21:10.493Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 345
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "20292953920620",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 11034.2,
+  "volume24h": 0,
+  "holderCount": 129,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 15219.715440465001,
+  "fdvInVirtual": 20292.95392062,
+  "top10HolderPercentage": 99.83,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 750000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:38.392195+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/123933"
+}

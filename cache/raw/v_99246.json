@@ -1,0 +1,255 @@
+{
+ "data": {
+  "id": 99246,
+  "uid": "64d6069e-264c-44e0-8cc2-ad63c461fcf4",
+  "createdAt": "2026-07-08T07:11:31.998Z",
+  "walletAddress": "0xa5fA26949217CB443Bc42AfED4277CEDCFF09f8e",
+  "name": "\u2726 sparkleware \u2726",
+  "description": "Sparkleware is the holographic discovery registry for Aeon AI-agent\n\nskill packs \u2014 the card catalog and storefront for the Aeon ecosystem.\n\nEvery skill pack becomes a collectible holographic card you can browse,\n\nsearch in plain language, and install with one command. It runs entirely\n\nin the browser (static, no backend), and it's listed in both Aeon's and\n\nMiroShark's official ecosystems, with a first-party \\`sparkleware-catalog\\`\n\nskill living inside Aeon core. sparkleware.fun \u2726",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x3f736D8712113235b568eedd17866a254d8b2589",
+  "tokenAddress": "0x1dAe71A215eE5C696cb644F030597AE4F32831C0",
+  "virtualId": "12",
+  "status": "AVAILABLE",
+  "symbol": "SPARKLE",
+  "lpAddress": "0xBe755b96630b261BA818fc7de6a9E02172d78579",
+  "veTokenAddress": "0xA5e3Ec1577443BcaABE781c21Edf6FcE2495C533",
+  "totalValueLocked": "15131",
+  "preToken": "0x1dAe71A215eE5C696cb644F030597AE4F32831C0",
+  "preTokenPair": "0x4eD009e24F0B8eAd277f185cC671AC360B858bb2",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/sparklewarefun",
+    "WEBSITE": "https://www.sparkleware.fun/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "sparklewarefun"
+   }
+  },
+  "tbaAddress": "0x7EE46eea04830A428c32A1693FA634AF86c62EEA",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-10T21:30:55.683Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "$sparkle is the community and culture token of the sparkleware ecosystem \u2014\n\na coordination layer for the people who build, collect, and compose Aeon\n\nskill packs. Its core purpose is alignment and support: rallying the\n\ncommunity and funding continued development of the open registry (creator\n\nfees route back into building).\n\nWe're intentionally starting as a community/culture token rather than\n\nover-promising hard utility. Directions we're exploring as the registry\n\ngrows: curated/featured pack placement, collector + loadout perks, and\n\nrewards for pack authors \u2014 always designed to complement the broader Aeon\n\neconomy, never to extract from it. Utility will be earned and shipped,\n\nnot just claimed. \u2726",
+  "showFounderVideo": false,
+  "roadmap": "Shipped: the registry + in-browser semantic search, the Compose/Loadout\n\ndeck-builder (packs \u2192 LOADOUT.md), the Skill Atlas, the x402 paid-skill\n\ndirectory, holographic collection cards, the Phylax pre-pay safety surface,\n\nan ecosystem map, an MCP server, and inclusion in both the Aeon and MiroShark\n\necosystems.\n\nNext:\n\n\u2022 Deeper x402 coverage as the paid-skill economy grows.\n\n\u2022 Phylax safety verdicts surfaced directly on pack cards once the audit\n\n engine matures.\n\n\u2022 Richer agent-native discovery (agents composing their own loadouts).\n\n\u2022 Broader ecosystem coverage as new packs, kits, and integrations ship.\n\nDirection: the canonical, neutral place to discover, compose, and trust\n\nAeon skill packs.",
+  "additionalDetails": "Sparkleware is open-source (MIT) and deliberately neutral \u2014 it indexes the\n\nwhole ecosystem rather than pushing a single integration. It's built and\n\nmaintained independently, with a Y2K-holographic design ethos. It's already\n\npart of Aeon's and MiroShark's official ECOSYSTEM registries and ships a\n\nfirst-party catalog skill inside Aeon core, so agents can pull the live pack\n\ncatalog. Everything is static, auditable, and free to use.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f40be-c805-7202-bc2e-1fda6fdde3da",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-08T07:11:24.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xCFb0660F23102EafA8Da539Bb84dB502Ef7cB5A8",
+  "overview": "Sparkleware indexes the Aeon skill-pack ecosystem \u2014 verified packs plus\n\nauto-discovered ones \u2014 and turns it into a set of tools:\n\n\u2022 Collection \u2014 every pack as a holographic trading card, by category + rarity.\n\n\u2022 Discover \u2014 semantic search that runs in your browser (no API key); find\n\n packs by what they do, not just their name.\n\n\u2022 Compose / Loadout \u2014 describe an agent in plain words \u2192 the smallest set of\n\n packs that covers it, a shareable \"agent card,\" and a ready-to-use LOADOUT.md.\n\n\u2022 Skill Atlas \u2014 search across Aeon's first-party skills by capability.\n\n\u2022 x402 Rails \u2014 the paid-skill directory: skills that pay for their own compute\n\n over x402 / USDC, priced and indexed in one place, with a pre-pay safety\n\n check via Phylax.\n\n\u2022 Machine-readable /api feeds + an MCP server, so agents (not just people) can\n\n query the registry directly.\n\nEverything is static and self-contained \u2014 no server, no lock-in.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 94548,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-08T06:59:25.340Z",
+    "updatedAt": "2026-07-08T06:59:25.340Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 99246,
+     "creator": {
+      "id": 607600
+     }
+    },
+    "user": {
+     "id": 607600,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/sparkleware",
+       "TWITTER": "https://x.com/sparklewarefun"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "sparkleware",
+       "TWITTER": "sparklewarefun"
+      }
+     },
+     "bio": "\u2726 The discovery catalog for @aeonframework skill packs.\r\nNo PR queue. No gatekeepers. Tag once, indexed forever.\r\nin the canonical registry \u2726",
+     "avatar": {
+      "id": 109781,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/logo_sparkleware_cb8232f5c7.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 31277,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-08T07:00:08.701Z",
+    "project": {
+     "id": 3487,
+     "unlockerAddress": "0xc5f5208F04BeD41993D32dDD98883936555B0b9b",
+     "futureTokenAddress": "0x3Ac0e6cD006326e9f80Ca1d6aeb53F3cD5479d4e",
+     "trackerTokenAddress": "0xf415B975C9B2Baee0F2f30136136E2db771bfd43",
+     "tokenAddress": "0x1dAe71A215eE5C696cb644F030597AE4F32831C0",
+     "createdAt": "2026-07-08T07:12:31.850Z",
+     "updatedAt": "2026-07-08T19:12:24.766Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 38794,
+      "recipientAddress": "0xa5fA26949217CB443Bc42AfED4277CEDCFF09f8e",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-08T07:00:08.874Z",
+      "updatedAt": "2026-07-08T07:12:48.021Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 39876,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-08T07:00:08.701Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-08T07:00:08.851Z",
+      "updatedAt": "2026-07-08T07:00:08.851Z"
+     }
+    ]
+   },
+   {
+    "id": 31614,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 694524,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-09T07:11:24.000Z",
+    "project": {
+     "id": 3487,
+     "unlockerAddress": "0xc5f5208F04BeD41993D32dDD98883936555B0b9b",
+     "futureTokenAddress": "0x3Ac0e6cD006326e9f80Ca1d6aeb53F3cD5479d4e",
+     "trackerTokenAddress": "0xf415B975C9B2Baee0F2f30136136E2db771bfd43",
+     "tokenAddress": "0x1dAe71A215eE5C696cb644F030597AE4F32831C0",
+     "createdAt": "2026-07-08T07:12:31.850Z",
+     "updatedAt": "2026-07-08T19:12:24.766Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 39117,
+      "recipientAddress": "0xa5fA26949217CB443Bc42AfED4277CEDCFF09f8e",
+      "amount": 694524,
+      "actualId": "1",
+      "createdAt": "2026-07-08T19:12:24.746Z",
+      "updatedAt": "2026-07-08T19:12:44.605Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 40217,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-09T07:11:24.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-08T19:12:24.729Z",
+      "updatedAt": "2026-07-08T19:12:24.729Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": true,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 54
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "0",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 0,
+  "volume24h": 0,
+  "holderCount": 234,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 0,
+  "fdvInVirtual": 0,
+  "top10HolderPercentage": 96.35,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 749305476,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:13.752996+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/99246"
+}

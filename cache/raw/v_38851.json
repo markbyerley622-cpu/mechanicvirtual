@@ -1,0 +1,546 @@
+{
+ "data": {
+  "id": 38851,
+  "uid": "f954ad7b-0976-4792-b276-91eb7b47fae0",
+  "createdAt": "2025-10-09T11:35:40.674Z",
+  "walletAddress": "0x1E8622b33637e2417168186410011b6967dce816",
+  "name": "AIxBET",
+  "description": "AIxBET: Your Smart Money Copilot on Prediction Markets\nThink of us as Nansen for prediction markets! Track & Copy top traders, get daily AI signals (70%+ winrate).\nWeb: aixbet.ai\nTerminal: terminal.aixbet.ai\nDocs: docs.aixbet.ai\nX: x.com/aixbet_ai\nTG: t.me/aixbet_ai",
+  "sentientWalletAddress": "0xCc7e3c55A42C69ed5653802561aA1c744368533C",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x28F0ecff74c7033946Fa94520908D1A51A7811d7",
+  "tokenAddress": "0x331aE2aF41C4D3a644CEb5dc79A4b900F7a5b60d",
+  "virtualId": "1122",
+  "status": "AVAILABLE",
+  "symbol": "AXB",
+  "lpAddress": "0x3B3B3DCFF8669297bEf410cDDCeA4c362074135A",
+  "veTokenAddress": "0x7be93ddAD91BCDbfe0cbd9A8c04eee4A3986613F",
+  "totalValueLocked": "73514",
+  "preToken": "0x331aE2aF41C4D3a644CEb5dc79A4b900F7a5b60d",
+  "preTokenPair": "0xdb75461700fD542485012149b437ae3b5730826d",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/aixbet_ai/status/1970837138032984069",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1970836845715169280/vid/avc1/1920x1080/rppob7n93tu5lWYG.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1970836845715169280/img/vJQzXTfjZPUcEYf4.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/aixbet_ai/status/1976323816055054832",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1976322858168242176/vid/avc1/2880x1864/C9QsKVqDkgeTPNuH.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1976322858168242176/img/NJtaKOrjgcAppoVN.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/aixbet_ai",
+    "WEBSITE": "https://www.aixbet.ai/"
+   }
+  },
+  "tbaAddress": "0x37CE449dEb9201375Dbe1c22dEDA0e18F82AFEb4",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-10-10T16:36:36.444Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x025098F553a557478520E7F20ee2c4aa30b5d0dF",
+  "isDevCommitted": true,
+  "tokenUtility": "$AXB Token Utility:\n1. Access & Points \u2013 Lock $AXB to earn Points that unlock all premium features inside the AIxBET ecosystem.\n2. Alpha Pool Access \u2013 Only users with Points (earned by locking $AXB) can join Alpha Pool trades by contributing USDC.\n3. Profit Sharing \u2013 Earn up to 30% of every winning trade from Alpha Pools, paid in USDC and distributed proportionally to your share.\n4. Copy-Trade \u2013 Access the Copy-Trade feature exclusively through Points, using $AXB as the transaction fee.\n5. Base Mini App \u2013 Play our high-RTP (99%+) mini app game on Base and earn multiple bonuses when depositing with $AXB.",
+  "showFounderVideo": false,
+  "roadmap": "**Phase 1 \u2013 Go to Market (Oct 2025)**\n\n* Launch on **Virtuals Unicorn**\n* **AI Agent** live trading\n* **Smart Money Terminal** Beta\n* Community onboarding\n\n**Phase 2 \u2013 Growth (Nov\u2013Dec 2025)**\n\n* **Base App Launch**\n* **Alpha Pool** relaunch + profit-sharing\n* Improve **Terminal features**\n* First **USDC rewards** cycle\n* Strategic **partnerships**\n\n**Phase 3 \u2013 Expansion (2026)**\n\n* Launch **Terminal V2**\n* Integrate with **5 top prediction market platforms**\n* **Personalized AI Agents**\n* Launch **Copy-Trade** feature\n* **Multi-chain** support\n* Advanced **analytics**\n* Global **campaigns**\n* Target **$160M FDV**",
+  "additionalDetails": "**Let\u2019s be real, this bull run won\u2019t last forever.**\nWhen the hype cools off, most people will start hunting for **the next way to make money in Web3**.\nSure, you can short the market\u2026 but not everyone wants to play perps all day.\n\nThat\u2019s where **AIxBET** comes in.\nWe\u2019re building the **alternative game** \u2014 a way for users to **earn passively and profit through prediction markets**, powered entirely by **AI and real on-chain data**.\n\nOur AI Agent isn\u2019t theory, it\u2019s **battle-tested**, trading with our own capital and pulling **+157% ROI in just 67 days**.\nEverything\u2019s verifiable on-chain. No hype. No promises. Just results.\n\nFun fact: AIxBET actually started as a small internal experiment.\nWe trained an AI to watch **Smart Money wallets**, study their betting patterns, when they enter, when they exit, and how conviction forms.\nIt kept learning\u2026 and that experiment evolved into today\u2019s **Smart Money Copilot**.\n\nSo yeah, when the market slows, we\u2019ll still be here.\nSmart Money never sleeps \ud83d\udc9a",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -0.04,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-10-10T15:00:00.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xa8cf1CD4B72A84FEf1c7CfE7A717279b69fcB600",
+  "overview": "# Our AI tracks and analyzes **Smart Money,** the top wallets and traders on platforms like **Polymarket** and studies their on-chain behavior: how they bet, when they enter, when they exit, and their daily PnL.\n\nWe turn all that data into **daily AI Signals** and actionable insights that anyone can use, making prediction markets transparent, data-driven, and easy to follow.\n\n### **Our Business Model**\n\nAIxBET runs on **four core pillars**:\n\n**1. Autonomous AI Agent**\nOur AI trades 24/7 on prediction markets: tracking Smart Money, analyzing wallet moves, and adapting in real time.\nIt\u2019s trained to reach **70%+ signal accuracy**, giving users consistent performance.\n\n**2. Smart Money Terminal**\nYour gateway to see everything Smart Money does.\nTrack bets, view PnL, and copy trades directly from top-performing wallets with full transparency.\n\n**3. Profit-Sharing Pools**\nLock your funds into AI-managed pools and earn a share of real profits, paid in stablecoins or through token buybacks.\n\n**4. Alpha Pool**\nWe\u2019ve already proven it works.\nStarting with **$10,000**, our AI generated **$25,754 in 67 days** \u2014 that\u2019s **+157% ROI**, fully on-chain and verified.\n\n# **Why It Was Built:**\n\nTraditional betting is opaque, you never know who wins or why.\n**AIxBET changes that** by bringing **transparency, automation, and performance** to prediction markets, powered entirely by AI.\n\n**As the landscape of AI-powered prediction markets continues to evolve, it\u2019s important to understand how AIXBET positions itself among current solutions. The following comparison highlights key features, market presence, and the unique advantages that set AIXBET apart from leading competitors in the space.**\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/comparison_A_Ix_Bet_new_2_96c9448fbd.jpg)",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 33819,
+    "isAccepted": true,
+    "title": "Architect",
+    "createdAt": "2025-10-07T16:19:50.266Z",
+    "updatedAt": "2025-10-08T05:00:51.796Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 380847,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TELEGRAM": "https://t.me/jamessolo0x"
+      }
+     },
+     "bio": "Smart Money Follower\r\n\r\nSince 2017, I\u2019ve been building at the intersection of crypto, AI, and prediction markets. In 2024, scaled projects to 1M+ users and 200K+ community.\r\n\r\nNow leading AIxBET \u2014 a network of autonomous AI agents that trade, adapt, and print while you sleep. Fully on-chain. Fully automated. No fluff.",
+     "avatar": {
+      "id": 39916,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_May_30_2025_09_34_37_PM_62c1afccdb.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33943,
+    "isAccepted": true,
+    "title": "Cognitor",
+    "createdAt": "2025-10-08T05:00:25.753Z",
+    "updatedAt": "2025-10-09T11:37:38.820Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 228969,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/exigenttt"
+      }
+     },
+     "bio": "A technology strategist specializing in the convergence of AI and Web3. My expertise involves architecting and developing decentralized applications enhanced by artificial intelligence, with a firm commitment to open-source principles and fostering creative and financial autonomy for users.",
+     "avatar": {
+      "id": 40321,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/20250610_2049_Web3_Programmer_Avatar_simple_compose_01jxd1kc9bf35sbr3thmpsybv1_04354abe7a.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33944,
+    "isAccepted": true,
+    "title": "Synth",
+    "createdAt": "2025-10-08T05:00:25.790Z",
+    "updatedAt": "2025-10-09T11:56:18.147Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 291034,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/agensl",
+       "TWITTER": "https://x.com/whoooagensl"
+      }
+     },
+     "bio": "Frontend developer at AIxBET, building a terminal powered by autonomous AI agents that bet on Polymarket. Focused on Web3, prediction markets, and onchain automation.",
+     "avatar": {
+      "id": 39920,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/nakuponku_logo_077377628b.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33945,
+    "isAccepted": true,
+    "title": "Engineer",
+    "createdAt": "2025-10-08T05:00:25.861Z",
+    "updatedAt": "2025-10-10T04:39:24.231Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 453895,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/windstorms25"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 53053,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/FF_8_Griever_Necklace3_S_f0770b3a21.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33946,
+    "isAccepted": true,
+    "title": "Deployer",
+    "createdAt": "2025-10-08T05:00:25.889Z",
+    "updatedAt": "2025-10-09T17:00:19.166Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 454142,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/azzaky9",
+       "TWITTER": "https://x.com/xoxozaqy_"
+      }
+     },
+     "bio": "Builder at $AXB, crafting on-chain experiences powered by Solidity. I diving deep into smart contract architecture and exploring the limits of what\u2019s possible on EVM networks. I\u2019m actively building and experimenting on the Base chain \u2014 pushing forward the next wave of decentralized innovation.",
+     "avatar": {
+      "id": 53172,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/pfp_2079ac063a.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33947,
+    "isAccepted": true,
+    "title": "Alchemist",
+    "createdAt": "2025-10-08T05:00:25.916Z",
+    "updatedAt": "2025-10-09T12:06:47.893Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 505769,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/arzakyo"
+      }
+     },
+     "bio": "Concocts volatile essences and ethereal herbs into potions that shimmer through the subconscious, leaving traces of calm and wonder.",
+     "avatar": {
+      "id": 52296,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/exat_Lqoa_400x400_a1dbe08f13.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33948,
+    "isAccepted": true,
+    "title": "Backendist",
+    "createdAt": "2025-10-08T05:00:25.945Z",
+    "updatedAt": "2025-10-09T11:48:52.579Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 505806,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Just a normal ferret",
+     "avatar": {
+      "id": 52254,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/fbb0e051f8f92d3c0d46b6fa858ab51e_0287646326.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 33949,
+    "isAccepted": true,
+    "title": "Navigator",
+    "createdAt": "2025-10-08T05:00:51.553Z",
+    "updatedAt": "2025-10-09T13:52:13.173Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 38851,
+     "creator": {
+      "id": 380847
+     }
+    },
+    "user": {
+     "id": 12054,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/robbie_jeo",
+       "TELEGRAM": "https://t.me/robby678"
+      }
+     },
+     "bio": "just a lucky guy who always gets lucky",
+     "avatar": {
+      "id": 53052,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Aug_26_2025_01_50_49_PM_a2af94c720.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 10671,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-10-10T15:00:00.000Z",
+    "project": {
+     "id": 148,
+     "unlockerAddress": "0xB6B392b0FfC73974cb60A5887b0e4cC934Ab2b21",
+     "futureTokenAddress": "0x8e298aB12f603545f6A9a436768B1B7B1e9Ec423",
+     "trackerTokenAddress": "0xdaa216C43fE2526Ac5De36AA4ee910979d34C853",
+     "tokenAddress": "0x331aE2aF41C4D3a644CEb5dc79A4b900F7a5b60d",
+     "createdAt": "2025-10-10T16:00:23.957Z",
+     "updatedAt": "2025-11-03T10:00:06.457Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 17623,
+      "recipientAddress": "0x1E8622b33637e2417168186410011b6967dce816",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-10-07T16:19:50.305Z",
+      "updatedAt": "2025-10-10T16:01:51.113Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 17582,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-10-07T16:19:50.274Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-10-07T16:19:50.287Z",
+      "updatedAt": "2025-10-07T16:19:50.287Z"
+     }
+    ]
+   },
+   {
+    "id": 10902,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 260000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-11-09T15:00:00.000Z",
+    "project": {
+     "id": 148,
+     "unlockerAddress": "0xB6B392b0FfC73974cb60A5887b0e4cC934Ab2b21",
+     "futureTokenAddress": "0x8e298aB12f603545f6A9a436768B1B7B1e9Ec423",
+     "trackerTokenAddress": "0xdaa216C43fE2526Ac5De36AA4ee910979d34C853",
+     "tokenAddress": "0x331aE2aF41C4D3a644CEb5dc79A4b900F7a5b60d",
+     "createdAt": "2025-10-10T16:00:23.957Z",
+     "updatedAt": "2025-11-03T10:00:06.457Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 17964,
+      "recipientAddress": "0x1E8622b33637e2417168186410011b6967dce816",
+      "amount": 260000000,
+      "actualId": "3",
+      "createdAt": "2025-10-09T11:20:43.197Z",
+      "updatedAt": "2025-10-15T07:02:56.232Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 17927,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-11-09T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-10-09T11:20:43.153Z",
+      "updatedAt": "2025-10-15T07:02:15.973Z"
+     }
+    ]
+   },
+   {
+    "id": 10937,
+    "name": "Ecosystem & Growth",
+    "description": "Fuels ecosystem expansion, partnerships, and product development",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-10-11T15:00:00.000Z",
+    "project": {
+     "id": 148,
+     "unlockerAddress": "0xB6B392b0FfC73974cb60A5887b0e4cC934Ab2b21",
+     "futureTokenAddress": "0x8e298aB12f603545f6A9a436768B1B7B1e9Ec423",
+     "trackerTokenAddress": "0xdaa216C43fE2526Ac5De36AA4ee910979d34C853",
+     "tokenAddress": "0x331aE2aF41C4D3a644CEb5dc79A4b900F7a5b60d",
+     "createdAt": "2025-10-10T16:00:23.957Z",
+     "updatedAt": "2025-11-03T10:00:06.457Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 17967,
+      "recipientAddress": "0xdC4029Acb3Ea434b856d86d5be310eF8c883C788",
+      "amount": 100000000,
+      "actualId": "2",
+      "createdAt": "2025-10-09T11:21:36.461Z",
+      "updatedAt": "2025-10-10T16:01:51.133Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 17930,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-10-11T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-10-09T11:21:36.423Z",
+      "updatedAt": "2025-10-09T11:21:36.423Z"
+     }
+    ]
+   },
+   {
+    "id": 12266,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 28641297,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-01-11T15:00:00.000Z",
+    "project": {
+     "id": 148,
+     "unlockerAddress": "0xB6B392b0FfC73974cb60A5887b0e4cC934Ab2b21",
+     "futureTokenAddress": "0x8e298aB12f603545f6A9a436768B1B7B1e9Ec423",
+     "trackerTokenAddress": "0xdaa216C43fE2526Ac5De36AA4ee910979d34C853",
+     "tokenAddress": "0x331aE2aF41C4D3a644CEb5dc79A4b900F7a5b60d",
+     "createdAt": "2025-10-10T16:00:23.957Z",
+     "updatedAt": "2025-11-03T10:00:06.457Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 19468,
+      "recipientAddress": "0x1E8622b33637e2417168186410011b6967dce816",
+      "amount": 28641297,
+      "actualId": "4",
+      "createdAt": "2025-11-03T10:00:06.427Z",
+      "updatedAt": "2025-11-03T10:00:26.013Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 19479,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-01-11T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-03T10:00:06.404Z",
+      "updatedAt": "2025-11-03T10:00:06.404Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "359999999999999999999998715",
+  "initialPurchase": "56565656565656565656565",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "756595309705574",
+  "priceChangePercent24h": 1.49,
+  "liquidityUsd": 83364.67,
+  "volume24h": 1.13,
+  "holderCount": 7319,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.03,
+  "mcapInVirtual": 565480.1249874235,
+  "fdvInVirtual": 769727.6573108264,
+  "top10HolderPercentage": 98.07,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.55,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 1.02,
+  "virtualsPoolVol24h": 1.13,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 1.02,
+  "circulatingSupply": 747401044.83,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:13.849298+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/38851"
+}

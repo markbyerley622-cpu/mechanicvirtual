@@ -1,0 +1,192 @@
+{
+ "data": {
+  "id": 108011,
+  "uid": "5ff1941a-7501-4de1-9c71-676a107d4995",
+  "createdAt": "2026-07-14T20:14:00.180Z",
+  "walletAddress": "0xac563Ac23BAC8d803992502088eBF46AB892f95c",
+  "name": "Merrymen",
+  "description": "**MERRYMEN**![\ud83c\udff9](https://abs.twimg.com/emoji/v2/svg/1f3f9.svg \"Bow and arrow\"),your own band of autonomous trading agents.\n\nWE run 24/7 on your machine, trade only within your on chain permission walls, and never take custody of your funds.\n\nName them. Chat with them. Control them from Telegram.\n\nSelf hosted.\nOpen source.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xdB5aCEEb2C504833c103e165f8B336eA8a8ec02a",
+  "tokenAddress": "0xA15cD06dD305269A0f48BeBEB30aa3588Fba7b32",
+  "virtualId": "33",
+  "status": "AVAILABLE",
+  "symbol": "MERRYMEN",
+  "lpAddress": "0x27F8f8F1b080c7349c0F3BD66fe07732FBFFd427",
+  "veTokenAddress": "0xe0f5945b4D64Bf36f3E2C40f54066ACAA538D08F",
+  "totalValueLocked": "31301",
+  "preToken": "0xA15cD06dD305269A0f48BeBEB30aa3588Fba7b32",
+  "preTokenPair": "0x039785D473493C4E54E924bcf5047F9262DccBfc",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "WEBSITE": "https://merrymen.dev"
+   }
+  },
+  "tbaAddress": "0x76206f591e41BE78804600733673551a01159790",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-15T13:14:31.208Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "**Premium/hosted access** \u2014 the core stays free and open; the token unlocks the convenience layer (managed hosting, priority features) for people who don't want to self-host.",
+  "showFounderVideo": false,
+  "roadmap": "**Shipped** \n\nNon-custodial agent wallets + on-chain permission wall (per-trade / daily / ops / drawdown / expiry caps)\n\nReal Uniswap-v3 execution with pre-trade simulation; ERC-8056 multiplier-aware positions & P\\&L\n\n**Paper trading**: The full loop at live prices, zero funds\n\nLLM strategist (Groq free by default, Anthropic upgrade); plain-English Telegram control + PC control\n\nSelf-hosted CLI + local dashboard, cross-platform (Linux / macOS / Windows), MIT open source\n\n**In progress / planned**\n\nOn-chain drawdown-breaker contracts deployed and wired into the grant\n\nTEE-backed key custody (keys never touch disk in plaintext)\n\nPublic agent scoreboard + strategy marketplace (share and run community bots)\n\nMulti-user hosted option for those who don't want to self-host",
+  "additionalDetails": "**Open source, MIT-licensed** \u2014 read every line: github.com/millw14/merrymen\n\n**Self-hosted, non-custodial** \u2014 runs entirely on your machine; nothing is stored server-side\n\n**Install:** npm i -g merrymen (Linux / macOS / Windows), or the one-line installer\n\n**Verifiable safety** \u2014 the dashboard's \"prove the wall\" fires malicious intents (e.g. \"send everything to 0xdEaD\") through the live policy so you watch each one bounce\n\n**Links:** Website merrymen.dev \u00b7 Docs merrymen.dev/docs \u00b7 X @MerrymenAI",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-14T20:13:52.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "**Merrymen is a self-hosted band of autonomous trading agents for Robinhood Chain agents you never have to trust.**\n\nThe one rule of the house: **the model proposes, deterministic code disposes.**\n\n**You mint an agent wallet locally.** Merrymen generates the keys on your machine; they never leave it. There's no custody, no server-side account, no \"trust us.\"\n\n**You set the caps.** Per-trade, daily, ops/day, drawdown breaker, key expiry enforced by the account contract **on-chain**, not by a promise. Even a fully compromised agent cannot spend past the wall.\n\n**The agent works the market 24/7.** A strategist (a built-in bot, or an LLM you plug in) proposes buys/sells; deterministic code validates every intent against the on-chain policy wall before anything is signed. Every trade is simulated first.\n\n**You start in paper mode zero funds.** Fills simulate at the live on-chain Chainlink prices, so you can watch the band trade in minutes. Add a bundler key when you're ready to go live; the same wall then signs for real.\n\n**You steer it from Telegram.** Chat in plain English, check the book, trade, get pings and a daily report, even control your PC all inside the same permission walls.\n\nAnyone can ship a trading agent.\n\nThe hard, defensible thing is one you don't have to trust: **your machine, your keys, caps the chain itself enforces verifiable in the block explorer.**",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 103351,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-14T18:16:51.598Z",
+    "updatedAt": "2026-07-14T18:16:51.598Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 108011,
+     "creator": {
+      "id": 614105
+     }
+    },
+    "user": {
+     "id": 614105,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/MerrymenAI"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "MerrymenAI"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 37028,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 26105407,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-15T20:13:52.000Z",
+    "project": {
+     "id": 4596,
+     "unlockerAddress": "0x11dA723A45c8DA7052a64b95948E13333E080801",
+     "futureTokenAddress": "0x8A503d84c8BbcCBCaF1E93e54D5EecdE797199FB",
+     "trackerTokenAddress": "0x3A09328DdE7fa53d2593bCa24452c5d1612D0413",
+     "tokenAddress": "0xA15cD06dD305269A0f48BeBEB30aa3588Fba7b32",
+     "createdAt": "2026-07-15T08:15:13.503Z",
+     "updatedAt": "2026-07-15T08:15:13.503Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 44599,
+      "recipientAddress": "0xac563Ac23BAC8d803992502088eBF46AB892f95c",
+      "amount": 26105407,
+      "actualId": "0",
+      "createdAt": "2026-07-15T08:14:58.146Z",
+      "updatedAt": "2026-07-15T08:15:31.412Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 45929,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-15T20:13:52.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-15T08:14:58.039Z",
+      "updatedAt": "2026-07-15T08:14:58.039Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 60
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "35287808366107",
+  "priceChangePercent24h": -4.74,
+  "liquidityUsd": 18138.53,
+  "volume24h": 828.81,
+  "holderCount": 438,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 34366.605766571774,
+  "fdvInVirtual": 35298.53414372542,
+  "top10HolderPercentage": 69.01,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -5.25,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 305.06,
+  "virtualsPoolVol24h": 828.81,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 305.06,
+  "circulatingSupply": 973894593,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:50.880354+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/108011"
+}

@@ -1,0 +1,241 @@
+{
+ "data": {
+  "id": 102330,
+  "uid": "e465019b-e441-446e-a997-f78712586264",
+  "createdAt": "2026-07-11T14:24:26.748Z",
+  "walletAddress": "0x8d50e2FbbD9A0b539c76F205761366a8Fbbab4ca",
+  "name": "Fletcher",
+  "description": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/fletcher_page_intro_ffc352b7d6.png)\n\n**Fletcher is the first EVM liquidity layer for graded collectible cards.**\u00a0It brings the multi-billion-dollar market for physical trading cards \u2014 Pok\u00e9mon, One Piece, sports, and more \u2014 fully on-chain, turning authenticated, professionally graded slabs into liquid, tradable real-world assets on Robinhood Chain.\nEvery card on Fletcher is real. In partnership with Collector Crypt, each asset is authenticated by PSA, CGC, or BGS, held in insured professional custody, and represented on-chain as a Mirror NFT backed 1:1 by the physical slab. All settlement is on-chain and denominated in USDG.\n\nThe result is a market that did not exist before: real graded cards you can rip, own, trade, and instantly cash out from a single wallet, with provenance and ownership verifiable end to end.\n\nFletcher launched through Virtuals and is live on Robinhood Chain, bringing over $50M of authenticated graded collectibles into on-chain liquidity.\n**$FLETCHER:**\u00a0`0x5f18b02b8320ef1c5b7d7a5a8bad482a767f4716`",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x9f3ff7ce4107E8096Cd0c500c93f7bE189093B08",
+  "tokenAddress": "0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716",
+  "virtualId": "15",
+  "status": "AVAILABLE",
+  "symbol": "FLETCHER",
+  "lpAddress": "0x3859304dB902E3cc529e4418FE200A22B8De027B",
+  "veTokenAddress": "0x7d31b2b9Af7E0C581569EFA142F332dBa500c3B9",
+  "totalValueLocked": "35226",
+  "preToken": "0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716",
+  "preTokenPair": "0x77dBA2307a7DA3CD49149639797e8b0395145c20",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Fletcher_cards",
+    "WEBSITE": "https://fletcher.cards"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Fletcher_cards"
+   }
+  },
+  "tbaAddress": "0x68da83E61950c962CDE88e5379CC7DAf3db8D2Ac",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-11T15:09:45.532Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/fletcher_page_roadmap_46a578a1ef.png)\n\n**Phase 1 \u2014 Live now**\n\nEVM liquidity layer live on Robinhood Chain with USDG settlement\n$50M+ of authenticated Collector Crypt inventory on-chain\nMirror NFT issuance with 1:1 custody backing and on-chain verification\nGacha across Pok\u00e9mon, One Piece, sports, and sealed product\nHyper Pack: posted-odds game, provably fair via Chainlink VRF\nGrail Break: first $FLETCHER burn game; Flywheel holder giveaways with verifiable draws\nInstant buyback at 80% of market, and a marketplace of 90,000+ graded listings\nTweet-to-rip agentic X interface and Virtuals ACP integration\n\n**Phase 2 \u2014 In progress**\n\nBuyback-and-burn loop tied to protocol revenue\nExpanded game library and higher-tier grail pools\nDeeper agentic commerce and ACP tooling for third-party agents\nNew real-world asset categories beyond trading cards\n\n**Phase 3 \u2014 Ahead**\n\nCross-chain liquidity and settlement\nScaling authenticated inventory toward full graded-market coverage\nCommunity governance over pools, rewards, and treasury",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f5d04-6c0f-77d8-9951-daf769bb21c1",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-11T14:24:18.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0xf2984137d28a5b2394f8216cef7faf0e4222b8f3",
+  "usdcV3PoolAddress": null,
+  "overview": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/fletcher_page_howitworks_14880e478b.png)\n\nFletcher connects three layers: real-world custody, an on-chain mirror asset, and native liquidity.\n\n**1. Authentication & custody.**\u00a0Every card is sourced and authenticated through Collector Crypt. Grading is performed by PSA, CGC, or BGS, and the physical slab is held in insured, secure custody. Nothing is tokenized until the real asset is confirmed in the vault.\n\n**2. Mirror NFT issuance.**\u00a0Once the physical card is verified in custody, Fletcher mints a Mirror NFT on Robinhood Chain, collateralized 1:1 by that exact slab. The token is a\u00a0*title*\u00a0to the asset, not an image of it. Its grade, certification number, and year are read directly from the graded slab and never manually assigned, so the on-chain metadata and the physical card always match. Both sides are independently verifiable.\n\n**3. Ripping a pack.**\u00a0Users open gacha packs priced in USDG, and each pull maps to a real graded card drawn from live inventory. The purchase saga is atomic and self-healing: every paid rip resolves to either a delivered card or an automatic refund, with no manual intervention. Provably fair modes (Hyper Pack) freeze posted odds on-chain at entry and resolve the roll with Chainlink VRF, with the prize fully funded and locked before randomness is drawn \u2014 guaranteeing solvency.\n\n**4. Instant liquidity.**\u00a0Holders are never stuck with an illiquid asset. Any card can be sold back to the protocol instantly for 80% of live market value, settled in USDG on-chain, with no listings, counterparties, or wait time. Liquidity is a native protocol primitive, not a bolt-on marketplace.\n\n**5. Agentic access.**\u00a0Fletcher is natively agent-operable. Through the Virtuals Agent Commerce Protocol (ACP) and a public X interface, autonomous agents and users trigger real on-chain purchases in plain language. A single tweet tagging @Fletcher\\_cards executes the full saga, pulls a real graded slab, tokenizes it, and delivers it to the buyer's wallet.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 97641,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-11T14:16:44.021Z",
+    "updatedAt": "2026-07-11T14:16:44.021Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 102330,
+     "creator": {
+      "id": 611523
+     }
+    },
+    "user": {
+     "id": 611523,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 33344,
+    "name": "Team Supply",
+    "description": "Team Supply",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2026-07-11T15:30:00.000Z",
+    "project": {
+     "id": 3783,
+     "unlockerAddress": "0xa7d6511B3a63F84DB91D6Ca25D99009Bd8c9cCa7",
+     "futureTokenAddress": "0x27ea4be7854dD925e2d49c9f87f6fbB8C10f3240",
+     "trackerTokenAddress": "0x0C2f68E982aA230ee7BC0E7c56cC539928C5A511",
+     "tokenAddress": "0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716",
+     "createdAt": "2026-07-11T14:25:39.340Z",
+     "updatedAt": "2026-07-12T02:25:17.672Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 40823,
+      "recipientAddress": "0x8d50e2FbbD9A0b539c76F205761366a8Fbbab4ca",
+      "amount": 50000000,
+      "actualId": "0",
+      "createdAt": "2026-07-11T14:19:35.863Z",
+      "updatedAt": "2026-07-11T14:25:54.864Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42069,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2026-07-11T15:30:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2026-07-11T14:19:35.805Z",
+      "updatedAt": "2026-07-11T14:19:35.805Z"
+     }
+    ]
+   },
+   {
+    "id": 33910,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 5552744,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-12T14:24:18.000Z",
+    "project": {
+     "id": 3783,
+     "unlockerAddress": "0xa7d6511B3a63F84DB91D6Ca25D99009Bd8c9cCa7",
+     "futureTokenAddress": "0x27ea4be7854dD925e2d49c9f87f6fbB8C10f3240",
+     "trackerTokenAddress": "0x0C2f68E982aA230ee7BC0E7c56cC539928C5A511",
+     "tokenAddress": "0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716",
+     "createdAt": "2026-07-11T14:25:39.340Z",
+     "updatedAt": "2026-07-12T02:25:17.672Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41392,
+      "recipientAddress": "0x8d50e2FbbD9A0b539c76F205761366a8Fbbab4ca",
+      "amount": 5552744,
+      "actualId": "1",
+      "createdAt": "2026-07-12T02:25:17.644Z",
+      "updatedAt": "2026-07-12T02:25:35.244Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 42647,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-12T14:24:18.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-12T02:25:17.624Z",
+      "updatedAt": "2026-07-12T02:25:17.624Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x8d50e2FbbD9A0b539c76F205761366a8Fbbab4ca",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": true
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "50000000000000000000000000",
+  "initialPurchase": "452000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "16338934572757",
+  "priceChangePercent24h": -9.2,
+  "liquidityUsd": 12700.64,
+  "volume24h": 705.89,
+  "holderCount": 425,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.47,
+  "mcapInVirtual": 16248.208651841733,
+  "fdvInVirtual": 16338.934572757002,
+  "top10HolderPercentage": 87.53,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 1.13,
+  "priceChangePercent6h": 2.54,
+  "volume5m": 0,
+  "volume1h": 75.31,
+  "volume6h": 116.35,
+  "virtualsPoolVol24h": 705.89,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 75.31,
+  "virtualsPoolVol6h": 116.35,
+  "circulatingSupply": 994447256,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:26.839465+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/102330"
+}

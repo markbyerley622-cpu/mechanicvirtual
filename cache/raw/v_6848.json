@@ -1,0 +1,255 @@
+{
+ "data": {
+  "id": 6848,
+  "uid": "0bbeec43-2cda-4bff-85e0-1a1ba9edfa1f",
+  "createdAt": "2024-11-26T20:33:18.641Z",
+  "walletAddress": "0xB70399fc376c1B3Cf3493556d2f14942323eF44f",
+  "name": "Wickr",
+  "description": "Wickr is a sophisticated AI agent that delivers professional-grade technical analysis for any cryptocurrency token across multiple blockchains. Simply provide a contract address, and Wickr will generate comprehensive trading insights using advanced pattern recognition, support/resistance identification, and multi-timeframe analysis - accessible via Telegram, Twitter, Farcaster and web interface.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "GENESIS",
+  "symbol": "WICKR",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/WickrFun",
+    "WEBSITE": "https://wickr.fun/"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": null,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": null,
+  "factory": "BONDING",
+  "launchedAt": null,
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "# **Wickr: AI-Powered Crypto Analysis Agent**\n\n# Overview\n\nWickr is an advanced AI agent designed to provide comprehensive technical analysis for cryptocurrency tokens across multiple blockchains. It leverages cutting-edge artificial intelligence to analyze market data and generate detailed, actionable trading insights accessible through multiple platforms including Telegram, Twitter, Web interface, and Farcaster.\n\nUnlike traditional analysis tools or paid subscription services, Wickr democratizes access to professional-grade technical analysis, enabling both retail and institutional traders to make better-informed decisions based on detailed market insights.\n\n# **Core Capabilities**\n\n# **Multi-Chain Token Analysis**\n\nWickr supports analysis of tokens across various blockchains including:\n\n\\- Ethereum\n\n\\- Solana\n\n\\- Base\n\n\\- Additional EVM-compatible chains\n\nUsers simply need to provide a contract address, and Wickr automatically detects the network and retrieves the relevant token analysis.\n\n# **Comprehensive Technical Analysis**\n\nWickr generates detailed technical analysis reports including:\n\n**1. Overall Trend Assessment**\n\n&#x20;  \\- Bullish, bearish, or neutral classification\n\n&#x20;  \\- Detailed explanation across multiple timeframes (10m, 1h, 4h, 1d, 1w)\n\n![Overview](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/1471d0dd-6a7f-4564-5b61-4f011b7af300/original \"overview\")\n\n2\\. **Support and Resistance Levels**\n\n&#x20;  \\- Precise price levels identification\n\n&#x20;  \\- Analysis of strength and significance\n\n![sr](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/3ffac2dc-7497-4feb-27f2-0235c0a2b200/original \"sr\")\n\n3\\. **Volume Analysis**\n\n&#x20;  \\- Trading volume patterns and anomalies\n\n&#x20;  \\- Volume-price relationship assessment\n\n![vol](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/1fb8bf8e-2fd2-4ea6-85ca-c4b5adddd800/original \"vol\")\n\n4\\. **Price Forecasts**\n\n&#x20;  \\- Short-term outlook (24-48 hours)\n\n&#x20;  \\- Medium-term outlook (1-2 weeks)\n\n&#x20;  \\- Long-term outlook (1-3 months)\n\n&#x20;  \\- Specific price targets with probabilities\n\n![forecast](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/6f29f1d7-022d-4e8a-d034-d4194d541e00/original \"forecast\")\n\n5\\. **Chart Pattern Recognition**\n\n&#x20;  \\- Identification of 15+ technical patterns (head and shoulders, double tops/bottoms, etc.)\n\n&#x20;  \\- Pattern completion percentage and reliability assessment\n\n&#x20;  \\- Timeframe-specific pattern analysis\n\n![patterm](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/1a8c8923-c6f5-4b53-443a-0033b2d73300/original \"patterm\")\n\n6\\. **Fibonacci Retracement Levels**\n\n&#x20;  \\- Calculation of key Fibonacci levels\n\n&#x20;  \\- Analysis of their significance for trading decisions\n\n![fib](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/f802bbda-d466-445e-12da-cf35f8100600/original \"fib\")\n\n7\\. **Actionable Trading Plans**\n\n&#x20;  \\- Entry point recommendations (aggressive, moderate, conservative)\n\n&#x20;  \\- Stop-loss placement strategies\n\n&#x20;  \\- Take-profit targets with probability estimates\n\n&#x20;  \\- Position sizing recommendations\n\n&#x20;  \\- Risk-reward ratio calculations\n\n![](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/b93a1bbd-e9b2-476e-b47a-3c5f83949700/original)\n\n# **Multi-Platform Accessibility**\n\nWickr is designed to meet traders where they are, with seamless integration across:\n\n\\- **Telegram Bot**: Quick analysis on-the-go\n\n\\- **Twitter/X**: Sharing analysis with the broader crypto community\n\n\\- **Web Interface**: Detailed interactive analysis with charts\n\n\\- **Farcaster**: Native integration with Web3 social platforms\n\n![x](https://wrpcd.net/cdn-cgi/imagedelivery/BXluQx4ige9GuW0Ia56BHw/2e8651dc-f321-4006-dfcf-82382ed6e300/original \"x\")\n\n# **Roadmap**\n\n# **Q3 2025**\n\n\\- **Additional Chain Support**: Add support for more EVM chains\n\n\\- **Real-time Alerts**: Implement automated alert system for pattern breakouts and significant price movements\n\n\\- **API for Developers**: Public API for integrating Wickr analysis into third-party trading platforms\n\n\\- **Watchlist Feature**: Allow users to track multiple tokens with custom notification preferences\n\n# **Q**4 **2025**\n\n\\- **Community Features**: Collaborative analysis and sharing features for traders\n\n\\- **Historical Backtesting**: Allow users to test trading strategies against Wickr's historical analysis\n\n\\- **AI-powered Portfolio Management**: Smart portfolio allocation recommendations based on analysis\n\n\\- **Additional Market Support**: Expand beyond crypto to traditional markets&#x20;\n\n# **Competitive Advantage**\n\nWickr distinguishes itself in the crowded crypto analysis space through:\n\n1\\. **AI-powered Analysis**: Leveraging advanced AI models to provide context-aware analysis that improves over time\n\n2\\. **Multi-chain Support**: Comprehensive analysis across multiple blockchains from a single interface\n\n3\\. **Multi-platform Accessibility**: Meeting users where they are with consistent experience across platforms\n\n4\\. **Structured, Actionable Insights**: Converting complex technical analysis into clear trading plans\n\n# **Vision**\n\nWickr aims to democratize access to professional-grade cryptocurrency analysis, making institutional-quality insights available to all traders regardless of their experience level or portfolio size. By continuously improving our AI models and expanding platform availability, we strive to become the most trusted source of cryptocurrency trading intelligence in the market.",
+  "metadata": null,
+  "projectMembers": [],
+  "tokenomics": [
+   {
+    "id": 512,
+    "name": "Marketing / Airdrop",
+    "description": "Tokens reserved to promote the project, reward early supporters, and grow the community.",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 5443201,
+    "linearBips": [
+     1000,
+     9000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     9
+    ],
+    "startsAt": "2025-05-30T00:00:00.000Z",
+    "project": null,
+    "recipients": [
+     {
+      "id": 2202,
+      "recipientAddress": "0xAF2015dC134890d4087660B7B24c73c092D12405",
+      "amount": 100000000,
+      "actualId": null,
+      "createdAt": "2025-05-14T05:49:05.440Z",
+      "updatedAt": "2025-05-14T05:49:05.440Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 2222,
+      "type": "LINEAR",
+      "duration": 10,
+      "startsAt": "2025-05-30T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "weeks",
+      "createdAt": "2025-05-14T05:49:05.407Z",
+      "updatedAt": "2025-05-14T05:49:05.407Z"
+     }
+    ]
+   },
+   {
+    "id": 513,
+    "name": "Team",
+    "description": "Allocated to core contributors to support long-term commitment and project development.",
+    "isLocked": true,
+    "amount": 150000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 8467201,
+    "linearBips": [
+     666,
+     9334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     14
+    ],
+    "startsAt": "2025-07-21T00:00:00.000Z",
+    "project": null,
+    "recipients": [
+     {
+      "id": 2195,
+      "recipientAddress": "0x8F8597630BB485647d03bcfF199105b6b999c7EE",
+      "amount": 150000000,
+      "actualId": null,
+      "createdAt": "2025-05-14T05:30:35.798Z",
+      "updatedAt": "2025-05-14T05:30:35.798Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 2215,
+      "type": "LINEAR",
+      "duration": 15,
+      "startsAt": "2025-07-21T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "weeks",
+      "createdAt": "2025-05-14T05:30:35.737Z",
+      "updatedAt": "2025-05-14T05:30:35.737Z"
+     }
+    ]
+   },
+   {
+    "id": 520,
+    "name": "CEX / Liquidity",
+    "description": "Tokens set aside to support centralized exchange listings and ensure healthy market liquidity.",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 2419201,
+    "linearBips": [
+     2000,
+     8000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     4
+    ],
+    "startsAt": "2025-06-24T00:00:00.000Z",
+    "project": null,
+    "recipients": [
+     {
+      "id": 2193,
+      "recipientAddress": "0xDfdB1CDd94F8eec6C6bf2D17E4c55E54596eddDD",
+      "amount": 50000000,
+      "actualId": null,
+      "createdAt": "2025-05-14T05:30:03.776Z",
+      "updatedAt": "2025-05-14T05:30:03.776Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 2213,
+      "type": "LINEAR",
+      "duration": 5,
+      "startsAt": "2025-06-24T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "weeks",
+      "createdAt": "2025-05-14T05:30:03.726Z",
+      "updatedAt": "2025-05-14T05:30:03.726Z"
+     }
+    ]
+   },
+   {
+    "id": 522,
+    "name": "Treasury",
+    "description": "Reserved for future initiatives, strategic partnerships, and long-term sustainability of the project.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 11491201,
+    "linearBips": [
+     500,
+     9500
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     19
+    ],
+    "startsAt": "2025-08-21T00:00:00.000Z",
+    "project": null,
+    "recipients": [
+     {
+      "id": 2196,
+      "recipientAddress": "0x731dCD3A80eF9A111BBe4be5FB97bB0a1D842a58",
+      "amount": 200000000,
+      "actualId": null,
+      "createdAt": "2025-05-14T05:30:43.964Z",
+      "updatedAt": "2025-05-14T05:30:43.964Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 2216,
+      "type": "LINEAR",
+      "duration": 20,
+      "startsAt": "2025-08-21T00:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "weeks",
+      "createdAt": "2025-05-14T05:30:43.928Z",
+      "updatedAt": "2025-05-14T05:30:43.928Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:11.823550+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/6848"
+}

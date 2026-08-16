@@ -1,0 +1,351 @@
+{
+ "data": {
+  "id": 72059,
+  "uid": "c7573132-aa95-458e-9711-d4208b270634",
+  "createdAt": "2026-04-13T03:16:13.056Z",
+  "walletAddress": "0x70434389e58F5aFcf8e43B9EeF066472Af3044Fb",
+  "name": "OpenGradient",
+  "description": "OpenGradient is the Network for Open Intelligence \u2014 a decentralized AI infrastructure network that hosts, executes, and verifies model inference at scale with its network of TEEs and GPUs.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": "0xFbC2051AE2265686a469421b2C5A2D5462FbF5eB",
+  "virtualId": "1207",
+  "status": "AVAILABLE",
+  "symbol": "OPG",
+  "lpAddress": "0x2b75b90fb01e5fc87d4d263033841397b015ceeb",
+  "veTokenAddress": null,
+  "totalValueLocked": "382024",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/OpenGradient/status/2045849964539171274",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2045849894360084480/vid/avc1/1920x1080/BKoTmqSQqSfWegIb.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2045849894360084480/img/IDB-03tDD-ayVINy.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/OpenGradient"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "OpenGradient"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": "0xFbC2051AE2265686a469421b2C5A2D5462FbF5eB",
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x28dc829e5EDa7c3899557416b8fC97E6873a55aa",
+  "isDevCommitted": false,
+  "tokenUtility": "$OPG is OpenGradient's native token powering verifiable AI across five functions:\n1. Inference Payments \u2014 Permissionless, pay-as-you-go LLM access via the x402 protocol, settled in $OPG on Base with TEE attestations.\n2. Model Monetization \u2014 Engineers upload models to the Model Hub and earn $OPG automatically per inference query.\n3. Staking & Security \u2014 DPoS secures the Attestation Registry; honest validators earn rewards, malicious ones get slashed.\n4. App Access \u2014 $OPG unlocks premium features across BitQuant, MemSync, and Twin.fun.\n5. Governance \u2014 Token holders vote on upgrades and treasury allocation.",
+  "showFounderVideo": false,
+  "roadmap": "**Q2 2026 - Token Launch and Network Activation**\n\n**April (In Progress)**\n\nFocus: launch execution\n\n* Execute TGE (April 6)\n* Go live on centralized exchanges\n* Open 7-day airdrop claim window\n* Begin canonical bridge deployment (Base \u2194 OpenGradient)\n* Launch OpenGradient mainnet\n\n**May**\n\nFocus: liquidity, ecosystem growth, and validator pipeline\n\n* Launch DEX liquidity pools (Uniswap, Aerodrome on Base)\n* Distribute first wave of developer grants (Ecosystem Growth Fund)\n* Begin cross-chain bridge integrations\n* Launch post-TGE community growth campaigns\n* Initiate validator onboarding program\n* Develop inference mixing feature (aggregation / routing layer for compute)\n\n**June**\n\nFocus: decentralization and staking\n\n* Launch permissionless validator set\n* Begin first community staking epoch\n* Distribute Ecosystem Grant Program Wave 1\n* Upgrade native agent framework (core developer tooling)\n\n**Q3 - Product Expansion and Interoperability**\n\n**July**\n\nFocus: governance and monetization\n\n* Activate on-chain governance (OGIP framework)\n* Launch Model Hub v2 with improved monetization features\n* Introduce managed autonomous agent services\n\n**August**\n\nFocus: interoperability and developer UX\n\n* Integrate IBC (Cosmos ecosystem connectivity)\n* Expand TEE provider support (diversifying compute supply)\n* Launch no-code / one-click agent deployment platform\n\n**September**\n\nFocus: cross-chain scaling and enterprise adoption\n\n* Pilot cross-chain inference + settlement\n* Expand to additional L1/L2 ecosystems\n* Accelerate enterprise partnerships and integrations\n\n**Q4 2026 - Scale, Standardization, and Ecosystem Development**\n\n**October**\n\nFocus: scale and technical breadth\n\n* Reach 10,000+ models on Model Hub\n* Support multiple proof systems (TEE + zkML frameworks like DeepProve, Intel TDX)\n\n**November**\n\nFocus: ecosystem growth and developer engagement\n\n* Launch Ecosystem Grant Program Wave 2\n* Host more developer conferences / hackathon\n\n**December**\n\nFocus: transparency and forward planning\n\n* Publish annual network performance report\n* Release 2027 roadmap",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -3534.1,
+  "factory": "ERC20_PRO",
+  "launchedAt": "2026-04-21T12:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "The project provides infrastructure for verifiable on-chain computing and AI inference, enabling developers to integrate AI model outputs directly into smart contracts. The business model is based on usage-driven demand, where the token is used to access compute, secure the network, and incentivize participants. The vision is to become a foundational layer for secure and verifiable AI applications and agents.\n\nOpenGradient introduces a novel Hybrid AI Compute Architecture (HACA) that separates high-speed AI inference from asynchronous on-chain verification, enabling both low latency and cryptographic trust.\n\nThe network leverages both Trusted Execution Environments (TEEs) and Zero-Knowledge Machine Learning (ZKML) technologies in its nodes to provide verifiable, privacy-preserving AI execution, a key limitation in current AI systems.\n\nIt also integrates a native payment layer (x402) for payment-metered AI inference access for agents, along with infrastructure components such as permissionless model hosting, persistent AI memory (MemSync), and open-source agent frameworks.\n\nThis architecture enables smart contracts and applications to consume AI outputs that are provably correct, positioning OpenGradient as a foundational infrastructure layer for decentralized AI and autonomous agent economies.",
+  "metadata": null,
+  "characterDescription": "",
+  "launchParams": {
+   "submittedAt": "2026-04-15T15:28:02.964Z",
+   "launchTxHash": "0xdummy",
+   "targetFdvUsd": 180000000,
+   "pairedUsdcAmt": 957631,
+   "pairedTokenAmt": 38305195,
+   "tokenPriceInUSD": 0.025,
+   "launchedOnChainAt": "2026-04-15T15:28:02.964Z",
+   "pairedVirtualsAmt": 1409731,
+   "bizNotificationSent": true,
+   "bizNotificationSentAt": "2026-04-21T11:00:10.125Z"
+  },
+  "projectMembers": [
+   {
+    "id": 67299,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-04-13T03:16:13.999Z",
+    "updatedAt": "2026-07-24T09:03:44.095Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 72059,
+     "creator": {
+      "id": 585106
+     }
+    },
+    "user": {
+     "id": 585106,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/advait_jayant"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "advait_jayant"
+      }
+     },
+     "bio": "Chief Strategy Officer @ OpenGradient",
+     "avatar": {
+      "id": 87371,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/a0f22b92_2812_4178_bd9a_9f610df8497e_4788a5f4bb.webp"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 68217,
+    "isAccepted": true,
+    "title": "Cofounder",
+    "createdAt": "2026-04-19T09:50:19.290Z",
+    "updatedAt": "2026-04-21T12:44:07.397Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 72059,
+     "creator": {
+      "id": 585106
+     }
+    },
+    "user": {
+     "id": 585000,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/Marblez",
+       "TWITTER": "https://x.com/0xDeltaHedged"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "Marblez",
+       "TWITTER": "0xDeltaHedged"
+      }
+     },
+     "bio": "Matthew Wang is the Cofounder & CEO of OpenGradient. Before starting OpenGradient, he worked as a quantitative research engineer at Two Sigma and has deep expertise across quantitative trading, artificial intelligence, and large-scale ML systems.",
+     "avatar": {
+      "id": 87260,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/pfp_8db33f174d.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 68414,
+    "isAccepted": true,
+    "title": "CSO",
+    "createdAt": "2026-04-20T08:58:53.303Z",
+    "updatedAt": "2026-04-21T12:44:07.411Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 72059,
+     "creator": {
+      "id": 585106
+     }
+    },
+    "user": {
+     "id": 585106,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/advait_jayant"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "advait_jayant"
+      }
+     },
+     "bio": "Chief Strategy Officer @ OpenGradient",
+     "avatar": {
+      "id": 87371,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/a0f22b92_2812_4178_bd9a_9f610df8497e_4788a5f4bb.webp"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 68626,
+    "isAccepted": true,
+    "title": "CTO",
+    "createdAt": "2026-04-21T12:44:07.433Z",
+    "updatedAt": "2026-04-21T12:47:28.376Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 72059,
+     "creator": {
+      "id": 585106
+     }
+    },
+    "user": {
+     "id": 585233,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/adambalogh",
+       "TWITTER": "https://x.com/kukac24"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "adambalogh",
+       "TWITTER": "kukac24"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 87433,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/profile_66f9289f2c.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 20625,
+    "name": "Ecosystem",
+    "description": "10% at TGE; 60-month linear",
+    "isLocked": false,
+    "amount": 400000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 20627,
+    "name": "Foundation",
+    "description": "33.33% at TGE; 48-month linear",
+    "isLocked": false,
+    "amount": 150000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 20633,
+    "name": "Core Contributors",
+    "description": "12-month cliff; 36-month linear",
+    "isLocked": false,
+    "amount": 150000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 20635,
+    "name": "Investors & Advisors",
+    "description": "12-month cliff; 36-month linear",
+    "isLocked": false,
+    "amount": 100000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 20636,
+    "name": "Staking Rewards",
+    "description": "96-month linear",
+    "isLocked": false,
+    "amount": 100000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 20637,
+    "name": "Liquidity Provisioning & Launch",
+    "description": "100% at TGE",
+    "isLocked": false,
+    "amount": 60000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   },
+   {
+    "id": 20638,
+    "name": "Airdrop",
+    "description": "100% at TGE",
+    "isLocked": false,
+    "amount": 40000000,
+    "linearStartTimestampRelative": null,
+    "linearEndTimestampRelative": null,
+    "linearBips": null,
+    "numOfUnlocksForEachLinear": null,
+    "startsAt": null,
+    "project": null,
+    "recipients": [],
+    "releases": []
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": false,
+  "virtualTokenValue": "172109546645161399",
+  "priceChangePercent24h": 7.34,
+  "liquidityUsd": 440594.47,
+  "volume24h": 85116.53,
+  "holderCount": 5810,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.03,
+  "mcapInVirtual": 32871209.920271717,
+  "fdvInVirtual": 173006367.98912477,
+  "top10HolderPercentage": 92.78,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.24,
+  "priceChangePercent6h": -1.21,
+  "volume5m": 1311.05,
+  "volume1h": 6099.34,
+  "volume6h": 18768.72,
+  "virtualsPoolVol24h": 11296.39,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 178.36,
+  "virtualsPoolVol6h": 3184.05,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:55.999829+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/72059"
+}

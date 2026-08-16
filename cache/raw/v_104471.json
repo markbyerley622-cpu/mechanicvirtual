@@ -1,0 +1,297 @@
+{
+ "data": {
+  "id": 104471,
+  "uid": "9dba3b86-02e1-4749-baab-22e3e4777663",
+  "createdAt": "2026-07-12T18:11:18.810Z",
+  "walletAddress": "0x4f8350223Ec409F67dab7DA2D518bF1F2ab72E9C",
+  "name": "Hyperium",
+  "description": "Hyperium - Dev on steroids\n\nOne window. Every project. The daily driver for the solo dev who runs ten stacks before lunch.\n\nHyperium collapses the whole workday into a single native cockpit: real terminals per project, an ambient notes brain that writes itself, voice braindump that never leaves your machine, a health coach, and your own leverage tools one keystroke away.\nPure Rust, one \\~20 MB binary, 100% local, self-updating, on Mac & Windows. With Templates, you scaffold\nan entire project in one shot, no inference, no tokens, no wait. This is the switch that turns a blank folder into a running project, and a solo dev into something monstrous.\n\nStop switching. Start ascending.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x7826DBC5F41deA61B0f47e33e9EdA100c1fd6d5E",
+  "tokenAddress": "0x316fb7a2a0729698D61956015705ddaFbCfa0a81",
+  "virtualId": "17",
+  "status": "AVAILABLE",
+  "symbol": "HYP",
+  "lpAddress": "0x3602372D1f95d29ebcF292eDE7Fd236bcC0afc05",
+  "veTokenAddress": "0x448e85AE77697F1aeaa6BDDb4FE2CDA0706651E5",
+  "totalValueLocked": "77082",
+  "preToken": "0x316fb7a2a0729698D61956015705ddaFbCfa0a81",
+  "preTokenPair": "0xd1d73d2abd33c59aC7C41E421ee9bBDd1cD27753",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/Hyperium_RH",
+    "WEBSITE": "https://www.hyperium.run/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "Hyperium_RH"
+   }
+  },
+  "tbaAddress": "0xE7948e6FC054EC350617E0fb62243013cb300B66",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-12T18:16:16.100Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-12T18:11:12.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x6062F7D29D3A12352e854D2bb0379c827f6fAE7E",
+  "overview": "Hyperium is a dev cockpit: one native window that holds a solo developer's entire workday, so you stop juggling ten apps and start flying one.\n\nOpen a project from the sidebar and everything it needs is already there. A grid of real terminals (claude, ssh, ftp, server, RDP) runs live in the middle, each a true shell process, split and resizable, safe to kill with no zombies left behind. That is the core loop: pick a project, work in real terminals, never lose your place.\n\nThe part that sets it apart is the ambient memory. Speak or type a raw thought and Hyperium files it into a living NOTES.md, sorted into State, Decisions, Tasks and Ideas. You never maintain a tracker by hand again; the record writes itself from what you actually said, and your coding assistant can read it back as context.\n\nVoice is one keystroke. Press, talk, done. Whisper transcribes right on your machine, so the recording is never uploaded, and you are back in the flow before the note is even filed.\n\nEverything ships as one signed Rust binary of about 20 MB. No Electron, no bundled browser, nothing phoning home. Notes sync only to a server you host, encrypted end to end before they leave, and every update is code signed and verified before it is allowed to run.\n\nKey features:\n\\- Real per-project terminals (claude, ssh, ftp, server, RDP), split and tree-kill safe\n\\- Ambient notes: a self-writing NOTES.md built from your voice and text dumps\n\\- One-key voice braindump with fully local Whisper transcription\n\\- A Ctrl+Space palette of internal tools: command memo, media converter, machine doctor, health heatmap\n\\- A market of expert guidelines that drop into a project in one click\n\\- Encrypted sync to your own server and signed, verified self-updates\n\\- One self-contained binary, pure Rust, about 20 MB, fully native\n\nHyperium is not a multi-agent orchestrator. It is one person's daily driver, where every feature earns its place by removing real friction.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 99787,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-12T17:47:00.947Z",
+    "updatedAt": "2026-07-12T17:47:00.947Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 104471,
+     "creator": {
+      "id": 612503
+     }
+    },
+    "user": {
+     "id": 612503,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 34405,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-12T17:48:52.008Z",
+    "project": {
+     "id": 4057,
+     "unlockerAddress": "0x1c8363B5096d34Ce7B254C81a05c9AFd5F4e7b04",
+     "futureTokenAddress": "0x1141Ba4B2Ba47740129EB54C2fc04B7E28c3eAf6",
+     "trackerTokenAddress": "0xcF453f7C143339fB70BF383f61A6649534eF5537",
+     "tokenAddress": "0x316fb7a2a0729698D61956015705ddaFbCfa0a81",
+     "createdAt": "2026-07-12T18:12:27.797Z",
+     "updatedAt": "2026-07-13T06:15:15.680Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41888,
+      "recipientAddress": "0x4f8350223Ec409F67dab7DA2D518bF1F2ab72E9C",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-12T17:48:52.180Z",
+      "updatedAt": "2026-07-12T18:12:44.836Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43148,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-12T17:48:52.008Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-12T17:48:52.145Z",
+      "updatedAt": "2026-07-12T17:48:52.145Z"
+     }
+    ]
+   },
+   {
+    "id": 34409,
+    "name": "Team Initial Buy",
+    "description": "Initial team allocation, to be used for marketing, ecosystem growth, and future listings.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 8553601,
+    "linearBips": [
+     100,
+     9900
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     99
+    ],
+    "startsAt": "2026-07-13T11:49:00.000Z",
+    "project": {
+     "id": 4057,
+     "unlockerAddress": "0x1c8363B5096d34Ce7B254C81a05c9AFd5F4e7b04",
+     "futureTokenAddress": "0x1141Ba4B2Ba47740129EB54C2fc04B7E28c3eAf6",
+     "trackerTokenAddress": "0xcF453f7C143339fB70BF383f61A6649534eF5537",
+     "tokenAddress": "0x316fb7a2a0729698D61956015705ddaFbCfa0a81",
+     "createdAt": "2026-07-12T18:12:27.797Z",
+     "updatedAt": "2026-07-13T06:15:15.680Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 41892,
+      "recipientAddress": "0xa7aa5ED9961d331B899503139C3751b5Ab10CdE1",
+      "amount": 200000000,
+      "actualId": "1",
+      "createdAt": "2026-07-12T17:55:03.573Z",
+      "updatedAt": "2026-07-12T18:12:44.845Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43152,
+      "type": "LINEAR",
+      "duration": 100,
+      "startsAt": "2026-07-13T11:49:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2026-07-12T17:55:03.526Z",
+      "updatedAt": "2026-07-12T17:55:03.526Z"
+     }
+    ]
+   },
+   {
+    "id": 34861,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 260619,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-13T18:11:12.000Z",
+    "project": {
+     "id": 4057,
+     "unlockerAddress": "0x1c8363B5096d34Ce7B254C81a05c9AFd5F4e7b04",
+     "futureTokenAddress": "0x1141Ba4B2Ba47740129EB54C2fc04B7E28c3eAf6",
+     "trackerTokenAddress": "0xcF453f7C143339fB70BF383f61A6649534eF5537",
+     "tokenAddress": "0x316fb7a2a0729698D61956015705ddaFbCfa0a81",
+     "createdAt": "2026-07-12T18:12:27.797Z",
+     "updatedAt": "2026-07-13T06:15:15.680Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 42306,
+      "recipientAddress": "0x4f8350223Ec409F67dab7DA2D518bF1F2ab72E9C",
+      "amount": 260619,
+      "actualId": "2",
+      "createdAt": "2026-07-13T06:15:15.639Z",
+      "updatedAt": "2026-07-13T06:15:32.587Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43604,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-13T18:11:12.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-13T06:15:15.613Z",
+      "updatedAt": "2026-07-13T06:15:15.613Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "200000000000000000000000000",
+  "initialPurchase": "12122000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "105150603629825",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 26309.72,
+  "volume24h": 0,
+  "holderCount": 478,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 64878.431784919994,
+  "fdvInVirtual": 105150.60362982501,
+  "top10HolderPercentage": 98.27,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 617004843.96,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:33.280115+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/104471"
+}

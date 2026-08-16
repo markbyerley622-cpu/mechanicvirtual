@@ -1,0 +1,196 @@
+{
+ "data": {
+  "id": 83049,
+  "uid": "28fd838c-e305-40b6-99b2-8ad57471f00b",
+  "createdAt": "2026-06-05T13:55:52.184Z",
+  "walletAddress": "0x6A76D852CD1a17C4fbB61503a07C5f68A001004E",
+  "name": "PEAK",
+  "description": "PEAK token",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x2d780FD6AF82f27E2FB48c87a37867005b77c053",
+  "tokenAddress": "0x296eB9c4D8fCbd00fBc6D5027e4202BF955fA76f",
+  "virtualId": "1221",
+  "status": "AVAILABLE",
+  "symbol": "PEAK",
+  "lpAddress": "0x3c1b3c0dAc6fBCFD2971069B60b91683BC0500E0",
+  "veTokenAddress": "0x40257A1831C160f686DFE89Bc28da9995F4BE498",
+  "totalValueLocked": "40045",
+  "preToken": "0x296eB9c4D8fCbd00fBc6D5027e4202BF955fA76f",
+  "preTokenPair": "0xB5f6129F7DF31e9ba0d1E43026461ef8AaF5D326",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/pabloberlangab"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "pabloberlangab"
+   }
+  },
+  "tbaAddress": "0xd48015aFcb128dA0a9c5C20F0b09831E325FC402",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-06-05T14:24:04.067Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -526.97,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-06-05T13:55:45.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x6A76D852CD1a17C4fbB61503a07C5f68A001004E",
+  "usdcV3PoolAddress": "0xCDC1BBa5A68c104586fde5a0b7b014739538A200",
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 78335,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-06-05T13:55:35.488Z",
+    "updatedAt": "2026-06-05T13:55:35.488Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 83049,
+     "creator": {
+      "id": 590582
+     }
+    },
+    "user": {
+     "id": 588579,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/OxTrenchor"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "OxTrenchor"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 24874,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-06-05T13:55:43.417Z",
+    "project": {
+     "id": 2471,
+     "unlockerAddress": "0x49063F10C27eF2c74bb394542311a4fbb55a41Ab",
+     "futureTokenAddress": "0xe6fcace655f60270451b9C45d9278295868F54D0",
+     "trackerTokenAddress": "0x04e2C411B71e8bb5FbAFD3d8eFF7Bd0da09fD089",
+     "tokenAddress": "0x296eB9c4D8fCbd00fBc6D5027e4202BF955fA76f",
+     "createdAt": "2026-06-05T15:37:38.108Z",
+     "updatedAt": "2026-06-05T16:15:15.436Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 33222,
+      "recipientAddress": "0x384d92776496bce2c6f08d5b8e015eae498e78b3",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-06-05T13:55:43.469Z",
+      "updatedAt": "2026-06-05T16:15:27.593Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 33392,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-06-05T13:55:43.417Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-06-05T13:55:43.442Z",
+      "updatedAt": "2026-06-05T13:55:43.442Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "twitter",
+   "feeDelegatedRecipient": "pabloberlangab",
+   "feeDelegationVaultAddress": "0xD7e8FB15f59d1C860EBa47f5c53A6aA03cC8A5B3",
+   "feeDelegationClaimed": true,
+   "feeDelegatedRecipientId": "1898452674145550336"
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 293
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "883173952040351",
+  "priceChangePercent24h": 6.99,
+  "liquidityUsd": 205154.28,
+  "volume24h": 4876.05,
+  "holderCount": 5721,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.03,
+  "mcapInVirtual": 662380.4640302632,
+  "fdvInVirtual": 898297.0958928571,
+  "top10HolderPercentage": 71.55,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.15,
+  "volume5m": 0,
+  "volume1h": 20.9,
+  "volume6h": 2038.35,
+  "virtualsPoolVol24h": 3811.78,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 5.52,
+  "virtualsPoolVol6h": 1920.5,
+  "circulatingSupply": 750000000,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:06.775463+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/83049"
+}

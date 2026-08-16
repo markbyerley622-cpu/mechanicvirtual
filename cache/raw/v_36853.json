@@ -1,0 +1,865 @@
+{
+ "data": {
+  "id": 36853,
+  "uid": "81f0dbd5-1cf9-4a7c-865c-1f3ea4621856",
+  "createdAt": "2025-08-22T10:22:16.059Z",
+  "walletAddress": "0x558F8E8dD2cFD982a62dB0D16310437430aB24C1",
+  "name": "Fyni AI",
+  "description": "FYNI is the first Hyper-Personalized crypto co-pilot by Kryptos(backed by Yzi Labs & Virtuals Ventures). Fyni can pull financial data from 5,000+ CeFi and DeFi platforms, it unifies your portfolio, adapts to your goals, and delivers proactive insights.",
+  "sentientWalletAddress": "0x464d1cB6571DdD0Df775fDC77e80BfC5b0b79aaF",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x0D74e2B2AF7F3b39F8D3572e6782383eE89fDeee",
+  "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+  "virtualId": "1104",
+  "status": "AVAILABLE",
+  "symbol": "FYNI",
+  "lpAddress": "0x7eA0fFd8B69a8e824F632D0a3ddf78A3D216271c",
+  "veTokenAddress": "0xD546F45B6bd521BF76c62FF3ce45699F80cF381f",
+  "totalValueLocked": "51676",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/FyniAI/status/1959013923996553660",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1959013867276685312/vid/avc1/1280x720/J7xXdreib8uK2ILa.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1959013867276685312/img/BsPyN9R1C6hkGAAR.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/FyniAI/status/1959009989483258166",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1959009705193312256/vid/avc1/1280x720/Yy-zFOg3bxzJ5nGG.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1959009705193312256/img/y6DxMGDDkfuPOVZ7.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/FyniAI",
+    "WEBSITE": "https://fyni.ai"
+   }
+  },
+  "tbaAddress": "0xb0aD8666486DfB5b7878B82BA4140EC3FAa6B4C3",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-09-04T14:02:43.636Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x456CAfAE9A3015590862689B0Ff92bD71b8A0e74",
+  "merkleDistributor": "0x8A47e2dd7bF6b0AC7910177b9279426f43610337",
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xFD20D1f4075A44efB8d6B816DB0A72e25182aEc9",
+  "isDevCommitted": false,
+  "tokenUtility": "The $FYNI token powers personalization and value flows across the Fyni ecosystem:\n\nAccess & Personalization \u2013 Unlock advanced modules, extended memory, and deeper context.\n\nStaking \u2013 Enhance and customize your agent\u2019s capabilities.\n\nAgent-to-Agent Transactions \u2013 Seamless micro-payments for services and delegated tasks.\n\nGovernance \u2013 Community-driven decisions on new features, modules, and integrations.\n\nValue Accrual \u2013 \n\n1) Users can pay in Stables and Alts to access Fyni, and all the fees collected are used to buy back.\n\n2) From the token tax collected by the Team, 40\u201350% is allocated to buyback $FYNI, reinforcing sustainable token value.\n",
+  "showFounderVideo": false,
+  "roadmap": "## Q3 2025 \u2013 Genesis Launch\n\n* $FYNI pledging opens on **Virtuals Genesis (Sept 3)**\n* Token launch & initial community distribution\n* **Fyni Beta goes live** with:\n * Connect all accounts (via KryptosConnect)\n * Daily portfolio digests\n * Goals and risk-level customization\n * Proactive insights and strategies\n* LP pool creation on **Aerodrome**, incentives scheduled after the first launch week\n\n***\n\n### Q3\u2013Q4 2025 \u2013 Core Utility Rollout\n\n* Introduction of **staking for $FYNI** to unlock rewards & enhanced features\n* Early **DeFi protocol collaborations** (hints: Perps, Balancer, others)\n\n***\n\n### Q4 2025 \u2013 Post-Launch Growth\n\n* **Arbus Chirps Campaign** to drive awareness and adoption\n* ACP collaborations: Fyni connects with other agents in the Virtuals ecosystem\n* Personalization upgrades: character modes & extended memory\n* Expanded digest modules: advanced yield strategies\n* Strategic partnerships with additional DeFi & infra partners\n* Introduction of **usage tiers** on Fyni\n* Buyback mechanism for $FYNI initiated from revenues\n\n***\n\n### 2026 \u2013 Ecosystem Expansion\n\n* Developers enabled to build new financial AI agents powered by **Kryptos + $FYNI**",
+  "additionalDetails": "## **Why Fyni**\n\nUnlike reactive bots or boring GPT Chatbots, **Fyni is proactive** \u2014 learning, anticipating, and acting in ways no financial agent has before.\n\nWith the infrastructure from **KryptosConnect** and **ACP collaboration,** it sets the standard for financial AI agents in Web3.\n\n## Strategic Value Alignment:\n\nKryptos is currently pre-TGE, with plans to launch its own token in the future. $FYNI holders will be directly incentivized through an airdrop when the Kryptos token launches, aligning incentives across both ecosystems.\n\nThis model ensures that $FYNI captures value from two layers:\n\n1. The AI agent ecosystem \u2014 starting with Fyni, the hyper-personalized financial co-pilot.\n2. The underlying data infrastructure \u2014 powered by KryptosConnect\u2019s 5,000+ integrations across CeFi, DeFi, wallets, and protocols.\n\nTogether, this creates a sustainable value accrual mechanism linking Kryptos\u2019 long-term success to $FYNI holders.\n\n## Kryptos' Commitment:\n\n\"At Kryptos, we are are committed to make FYNI, the de-facto financial co-pilot in Crypto. We are prioritizing the long-term success and sustainable growth of FYNI and its ecosystem. This includes a dedicated team, resource allocation, and building strategic partnerships, while leveraging our proven Kryptos infrastructure.\" - Sukesh Tedla, Founder & CEO",
+  "revenueConnectWallet": null,
+  "acpAgentId": 3925,
+  "v3AcpAgentId": null,
+  "netVolume24h": 29.18,
+  "factory": "BONDING",
+  "launchedAt": "2025-09-04T14:02:43.636Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "## **Fyni Agent Overview**\n\nFyni simplifies Crypto Finance by consolidating accounts, monitoring activity, and surfacing personalized opportunities. Think of it as your **always-on financial co-pilot.**\n\n## **Core Capabilities**\n\n* **Hyper Personalized** \u2013 Tailored insights based on each user\u2019s unique financial footprint.\n* **Unified Context** \u2013 CeFi + DeFi coverage across exchanges, wallets, and protocols.\n* **Proactive by Design** \u2013 Anticipates risks, surfaces opportunities, and delivers daily digests.\n* **Collaborative via ACP** \u2013 Trades insights and tasks seamlessly with other agents.\n* **Execution-Ready** \u2013 Plans can be actioned manually or via delegated AI agents.\n* **Customizable** \u2013 Character personalization, goal-setting, and risk alignment.\n* **Privacy First** \u2013 Memory is stored off-chain, ensuring personalization without compromising data security.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Untitled_1594_x_852_px_08ee9214cf.png)\n\n## **About Kryptos**\n\nFyni is powered by **Kryptos**, the team building Crypto Financial Data Standardization Protocol. Backed by YZi Labs, Gate Labs, Virtuals Ventures and other leading investors \u2014 Kryptos recently raised funding at a $35M FDV.\n\n#### Leadership Team:\n\n* Sukesh Tedla (Founder & CEO) - 3x Founder, Co-Founder of Telos Network and Kryptos, proven track record in building successful Web3 businesses.\n* Akash Srivastava (Co-Founder & CTO): Web3 and AI techie with 6+ years of experience building high-impact, scalable products.\n* Akash Sinha (COO) - Led Operations and Marketing for 10x crypto giants, scaled communities to millions.\n\n### Proven Track Record:\n\n* 5,000+ integrations across wallets, exchanges, and protocols\n* $300M+ assets tracked daily across 200k+ accounts\n* Serving 35k+ users and 50+ institutions in 35+ countries\n\nBy leveraging Kryptos\u2019s infrastructure, Fyni gains **unmatched coverage, reliability, and interoperability**.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/2_bddc534580.png)\n\n**Our Goal:** To set the standard for crypto financial AI agents \u2014 making complex financial management simple, intelligent, and agent-driven.\n\n### **Proactive by Design**\n\nUnlike reactive chatbots that wait for input, **Fyni anticipates what matters most in your financial journey.**\n\n* **Risk Prevention**: Identifies liquidation risks, tax triggers, or upcoming obligations before they cause issues.\n* **Opportunity Discovery**: Surfaces new yield, staking, or airdrop opportunities as they arise.\n* **Daily Digests & Nudges**: Provides contextual updates aligned with your goals and risk tolerance.\n* **Adaptive Learning**: Evolves with your actions and portfolio changes, constantly fine-tuning personalization.\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/3_5f73962986.png)\n\nWith this proactive model, Fyni acts less like a support tool and more like a **financial ally that moves before you do.**",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 31676,
+    "isAccepted": true,
+    "title": "Kryptos Labs",
+    "createdAt": "2025-08-22T10:22:16.211Z",
+    "updatedAt": "2025-08-23T07:10:34.507Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36853,
+     "creator": {
+      "id": 496286
+     }
+    },
+    "user": {
+     "id": 496286,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/FyniAI"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "FyniAI"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 50647,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Iconography_Logo_1024_1024_d58415c0b4.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31742,
+    "isAccepted": true,
+    "title": "CEO",
+    "createdAt": "2025-08-22T22:06:11.908Z",
+    "updatedAt": "2025-08-24T09:03:21.086Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36853,
+     "creator": {
+      "id": 496286
+     }
+    },
+    "user": {
+     "id": 485712,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/sukeshtedla"
+      }
+     },
+     "bio": "Founder and CEO at Kryptos\r\n\r\nPreviously Co-Founder of Telos Network.",
+     "avatar": {
+      "id": 50616,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Aug_22_2025_11_55_06_PM_dcb1de6abf.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31762,
+    "isAccepted": true,
+    "title": "Design Lead",
+    "createdAt": "2025-08-23T06:30:50.421Z",
+    "updatedAt": "2025-08-23T15:08:29.361Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36853,
+     "creator": {
+      "id": 496286
+     }
+    },
+    "user": {
+     "id": 496640,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "At the intersection of AI and Web3, shaping FYNI to make crypto smarter, clearer, and more personal.",
+     "avatar": {
+      "id": 50635,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Aug_23_2025_12_45_39_AM_5b528506af.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31763,
+    "isAccepted": true,
+    "title": "CTO",
+    "createdAt": "2025-08-23T06:31:46.899Z",
+    "updatedAt": "2025-08-23T13:15:29.896Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36853,
+     "creator": {
+      "id": 496286
+     }
+    },
+    "user": {
+     "id": 496647,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Akash16s"
+      }
+     },
+     "bio": "Building Fyni.ai and Kryptos.io",
+     "avatar": {
+      "id": 50636,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Aug_23_2025_12_24_24_AM_212a3f6d23.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31764,
+    "isAccepted": true,
+    "title": "Marketing Lead",
+    "createdAt": "2025-08-23T07:06:14.956Z",
+    "updatedAt": "2025-08-25T10:19:31.587Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36853,
+     "creator": {
+      "id": 496286
+     }
+    },
+    "user": {
+     "id": 496657,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/perforinatwts",
+       "TELEGRAM": "https://t.me/perforina"
+      }
+     },
+     "bio": "Only sweet spots for FYNI and Kryptos.io <3",
+     "avatar": {
+      "id": 51235,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Aug_23_2025_12_42_42_AM_96a1b0a55a.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31765,
+    "isAccepted": true,
+    "title": "COO",
+    "createdAt": "2025-08-23T07:10:34.557Z",
+    "updatedAt": "2025-08-25T09:53:34.736Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36853,
+     "creator": {
+      "id": 496286
+     }
+    },
+    "user": {
+     "id": 496660,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/kryptos_sky",
+       "TELEGRAM": "https://t.me/officialpartnerships"
+      }
+     },
+     "bio": "COO @ FYNI (backed by Virtuals) and kryptos.io (Backed by YZi Labs, Gate); making sure to bring the world\u2019s first hyper-personalised financial AI agents to life.",
+     "avatar": {
+      "id": 50641,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_Aug_23_2025_12_23_02_AM_d4647450e7.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 9105,
+    "name": "Pre-TGE Campaigns",
+    "description": "For Marketing activities before the Launch",
+    "isLocked": true,
+    "amount": 5000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-10-03T22:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16146,
+      "recipientAddress": "0x4eFD25BF8c43296f28a6b4D9D667f14DAC337078",
+      "amount": 5000000,
+      "actualId": "0",
+      "createdAt": "2025-09-01T15:32:17.213Z",
+      "updatedAt": "2025-09-04T14:28:11.040Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16064,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-09-01T15:32:17.190Z",
+      "updatedAt": "2025-09-01T15:32:17.190Z"
+     }
+    ]
+   },
+   {
+    "id": 9106,
+    "name": "Advisors Tranche - 1",
+    "description": "Advisory incentives",
+    "isLocked": true,
+    "amount": 30000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 2505601,
+    "linearBips": [
+     333,
+     9667
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     29
+    ],
+    "startsAt": "2025-10-03T22:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16149,
+      "recipientAddress": "0x70d0C5CfAf038Fc206Ab270135B1AA34d9d4F5A3",
+      "amount": 10000000,
+      "actualId": "1",
+      "createdAt": "2025-09-01T15:33:38.578Z",
+      "updatedAt": "2025-09-04T14:28:11.055Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 16150,
+      "recipientAddress": "0xfb1bc9Fc63a4e32467497226d74012c2600D0a25",
+      "amount": 10000000,
+      "actualId": "2",
+      "createdAt": "2025-09-01T15:33:38.583Z",
+      "updatedAt": "2025-09-04T14:28:11.078Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 16151,
+      "recipientAddress": "0xfA7399843Cfc0F9aFBe17702125fABD0186B8874",
+      "amount": 10000000,
+      "actualId": "3",
+      "createdAt": "2025-09-01T15:33:38.589Z",
+      "updatedAt": "2025-09-04T14:28:11.088Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16069,
+      "type": "LINEAR",
+      "duration": 30,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2025-09-01T15:33:38.547Z",
+      "updatedAt": "2025-09-01T15:33:38.547Z"
+     }
+    ]
+   },
+   {
+    "id": 9107,
+    "name": "Team Tranche - 1",
+    "description": "Team Allocation",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 7689601,
+    "linearBips": [
+     111,
+     9889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     89
+    ],
+    "startsAt": "2025-10-03T22:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16158,
+      "recipientAddress": "0xC2e53D9a3Bb688353b8Dcf10c656BFa6946862c5",
+      "amount": 50000000,
+      "actualId": "4",
+      "createdAt": "2025-09-01T15:37:46.440Z",
+      "updatedAt": "2025-09-04T14:28:11.098Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16075,
+      "type": "LINEAR",
+      "duration": 90,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2025-09-01T15:37:46.408Z",
+      "updatedAt": "2025-09-01T15:37:46.408Z"
+     }
+    ]
+   },
+   {
+    "id": 9108,
+    "name": "Team Tranche - 2",
+    "description": "Team Allocation",
+    "isLocked": true,
+    "amount": 170000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 15465601,
+    "linearBips": [
+     55,
+     9945
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     179
+    ],
+    "startsAt": "2026-02-03T23:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16161,
+      "recipientAddress": "0xC2e53D9a3Bb688353b8Dcf10c656BFa6946862c5",
+      "amount": 170000000,
+      "actualId": "5",
+      "createdAt": "2025-09-01T15:41:57.906Z",
+      "updatedAt": "2025-09-04T14:28:11.117Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16080,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2026-02-03T23:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2025-09-01T15:41:57.855Z",
+      "updatedAt": "2025-09-01T15:41:57.855Z"
+     }
+    ]
+   },
+   {
+    "id": 9109,
+    "name": "Advisors - 2",
+    "description": "Advisory Tokens",
+    "isLocked": true,
+    "amount": 20000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 15465601,
+    "linearBips": [
+     55,
+     9945
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     179
+    ],
+    "startsAt": "2025-10-03T22:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16154,
+      "recipientAddress": "0x70d0C5CfAf038Fc206Ab270135B1AA34d9d4F5A3",
+      "amount": 15000000,
+      "actualId": "6",
+      "createdAt": "2025-09-01T15:36:16.536Z",
+      "updatedAt": "2025-09-04T14:28:11.135Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 16155,
+      "recipientAddress": "0xfb1bc9Fc63a4e32467497226d74012c2600D0a25",
+      "amount": 2500000,
+      "actualId": "7",
+      "createdAt": "2025-09-01T15:36:16.543Z",
+      "updatedAt": "2025-09-04T14:28:11.144Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 16156,
+      "recipientAddress": "0xfA7399843Cfc0F9aFBe17702125fABD0186B8874",
+      "amount": 2500000,
+      "actualId": "8",
+      "createdAt": "2025-09-01T15:36:16.549Z",
+      "updatedAt": "2025-09-04T14:28:11.153Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16072,
+      "type": "LINEAR",
+      "duration": 180,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2025-09-01T15:36:16.499Z",
+      "updatedAt": "2025-09-01T15:36:16.499Z"
+     }
+    ]
+   },
+   {
+    "id": 9110,
+    "name": "Marketing & Growth",
+    "description": "For Marketing and Growth activities",
+    "isLocked": true,
+    "amount": 70000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-10-03T22:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16145,
+      "recipientAddress": "0xF1488723a98CB0905fBbA9D9DF821402223CF759",
+      "amount": 70000000,
+      "actualId": "9",
+      "createdAt": "2025-09-01T15:31:54.836Z",
+      "updatedAt": "2025-09-04T14:28:11.179Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16063,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-09-01T15:31:54.802Z",
+      "updatedAt": "2025-09-01T15:31:54.802Z"
+     }
+    ]
+   },
+   {
+    "id": 9111,
+    "name": "Community & Staking Rewards",
+    "description": "Incentives for Community campaigns and Staking Rewards",
+    "isLocked": true,
+    "amount": 150000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2025-10-03T22:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16162,
+      "recipientAddress": "0xe2e0457eEfe6a38DF6cfF91974f2B96b3188c1B1",
+      "amount": 150000000,
+      "actualId": "10",
+      "createdAt": "2025-09-01T15:42:31.316Z",
+      "updatedAt": "2025-09-04T14:28:11.189Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16081,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-09-01T15:42:31.291Z",
+      "updatedAt": "2025-09-01T15:42:31.291Z"
+     }
+    ]
+   },
+   {
+    "id": 9112,
+    "name": "Treasury Fund",
+    "description": "Fyni Strategic Treasury",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2025-12-01T23:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 15335,
+      "recipientAddress": "0x1776668e81ee8a304ac783cf8cbf20C5B13d6493",
+      "amount": 250000000,
+      "actualId": "11",
+      "createdAt": "2025-08-22T20:53:58.837Z",
+      "updatedAt": "2025-09-04T14:28:11.198Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15232,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2025-12-01T23:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-22T20:53:58.814Z",
+      "updatedAt": "2025-08-22T20:53:58.814Z"
+     }
+    ]
+   },
+   {
+    "id": 9139,
+    "name": "Liquidity Provisioning",
+    "description": "Aerodrome Liquidity Pool creation after 1st week and Bribes to grow the liquidity",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2530800,
+     2530801
+    ],
+    "linearEndTimestampRelative": 14022001,
+    "linearBips": [
+     2000,
+     0,
+     400,
+     7600
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     19
+    ],
+    "startsAt": "2025-09-04T15:00:00.000Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16160,
+      "recipientAddress": "0x46bD0b92eAfdF11C0B9ed6b54DdD685F3Df3bC64",
+      "amount": 50000000,
+      "actualId": "12",
+      "createdAt": "2025-09-01T15:41:28.402Z",
+      "updatedAt": "2025-09-04T14:28:11.209Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16078,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-04T15:00:00.000Z",
+      "bips": 2000,
+      "durationUnit": null,
+      "createdAt": "2025-09-01T15:41:28.337Z",
+      "updatedAt": "2025-09-01T15:41:28.337Z"
+     },
+     {
+      "id": 16079,
+      "type": "LINEAR",
+      "duration": 20,
+      "startsAt": "2025-10-03T22:00:00.000Z",
+      "bips": 8000,
+      "durationUnit": "weeks",
+      "createdAt": "2025-09-01T15:41:28.371Z",
+      "updatedAt": "2025-09-01T15:41:28.371Z"
+     }
+    ]
+   },
+   {
+    "id": 9663,
+    "name": "Rocket Fuel Sale",
+    "description": "Allocation for the $100k funds raised on Rocket Fuel at $1.8m FDV to provide additional liquidity",
+    "isLocked": true,
+    "amount": 55000000,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-09-04T14:03:43.636Z",
+    "project": {
+     "id": 129,
+     "unlockerAddress": "0x54d1d1fF244852F084a3c0b90DdB100f215331bc",
+     "futureTokenAddress": "0x4AcEe3d39a5d25B47B036D21Ec5BEA94097A1Ff5",
+     "trackerTokenAddress": "0xAf18a54629290c00082fE346DAEdec5b1DDEa8C4",
+     "tokenAddress": "0x22c0a2e55AeD8B317A285ccbd4f3D8eE24C9e5e3",
+     "createdAt": "2025-09-04T14:03:11.978Z",
+     "updatedAt": "2025-09-04T14:28:09.144Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16163,
+      "recipientAddress": "0x66086F17d5EAc05889F13375675a5F126538bb47",
+      "amount": 55000000,
+      "actualId": "13",
+      "createdAt": "2025-09-01T15:44:56.252Z",
+      "updatedAt": "2025-09-04T14:28:11.232Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16082,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-09-04T14:03:43.636Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-09-01T15:44:56.228Z",
+      "updatedAt": "2025-09-04T14:03:12.004Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "392992219491732",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 57796.91,
+  "volume24h": 4.2,
+  "holderCount": 7892,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 390880.0799715657,
+  "fdvInVirtual": 392992.219491732,
+  "top10HolderPercentage": 95.76,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 4.2,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:04.962922+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/36853"
+}

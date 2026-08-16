@@ -1,0 +1,136 @@
+{
+ "data": {
+  "id": 19308,
+  "uid": "088a386c-f269-4f1e-a3b2-0082228f118a",
+  "createdAt": "2025-01-15T15:26:21.553Z",
+  "walletAddress": "0x6d0267156f1c6CE44Caa4BF129B76009d3d41830",
+  "name": "aidog_agent",
+  "description": "1.Trade US&HK stocks, Gold, Forex with leverage without opening a bank account;\n\n2. One-click investment in a gold portfolio for Crypto;\n\n3.Maximize DeFi Yields Automatically.",
+  "sentientWalletAddress": "0x36B81c3db0631961Ab4e89683004C8789d5e2E3B",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x8d9ea2650170C57050997608b3F4e920c1B2d78B",
+  "tokenAddress": "0x80394Ae69F14444605032a7f2D74c8AB7d16A51d",
+  "virtualId": "916",
+  "status": "AVAILABLE",
+  "symbol": "AIDOG",
+  "lpAddress": "0xDaAe8AfdEb4d31e4F6A0cDB9d490D4188d48C0A9",
+  "veTokenAddress": "0x893b6271951fC62B8b53975359c772c2BB645EbC",
+  "totalValueLocked": "559081",
+  "preToken": "0x0A32C7fc74A35a9BFd99623C2aF309BB9469733E",
+  "preTokenPair": "0xBB98d02284E4c57726C5EA07d0f08ac93Abc4C9F",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "TWITTER": "https://x.com/aidog_agent",
+   "TELEGRAM": "",
+   "USER_LINKS": {
+    "WEBSITE": ""
+   },
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/aidog_agent/status/1981689413324460190",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1981688908581584896/vid/avc1/1280x880/z1BIs7wmeG9d0PBd.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1981688908581584896/img/0SNINoBdq4VNlV23.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/aidog_agent",
+    "WEBSITE": "http://aidog.xyz"
+   }
+  },
+  "tbaAddress": "0xc1ABc51a3eE8D2F19d738a5956e8a623C499857B",
+  "chain": "BASE",
+  "level": 3,
+  "valueFx": null,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-02-15T10:16:07.000Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": "1. Serve as the margin for opening positions in RWAPerp.  \n2. Act as the settlement asset for the house pool.  \n3. Function as system shares for value appreciation.",
+  "showFounderVideo": null,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 371.79,
+  "factory": "BONDING",
+  "launchedAt": "2025-02-15T10:16:07.000Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "AIDOG is a comprehensive investment system that encompasses multiple investment systems, each with distinct functions.\n\nFor example, RWAPerp allows users to trade US stocks, HK stocks, Gold, Indices, and Forex with leverage without needing to open a bank account.\n\nAnother example is the ability to invest in the most attractive portfolio in Crypto with a single click, and access the highest-yield pool in DeFi. It dynamically switches to the safest, highest-yield paths\u2014\u2014no expertise needed.\n\nThe ultimate goal of AIDOG is to create an intelligent investment agent capable of conversing with users, understanding their investment style, risk preferences, and goals, and automatically allocating their funds to suitable investment systems to achieve optimal returns.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 13673,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:53:16.479Z",
+    "updatedAt": "2025-04-17T09:53:16.479Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 19308,
+     "creator": {
+      "id": 216883
+     }
+    },
+    "user": {
+     "id": 216883,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/larry_lawliet"
+      }
+     },
+     "bio": "Bitcoin since 2013, building Web3",
+     "avatar": {
+      "id": 22385,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/e1170a90_aa37_4d2e_9101_00fe38395238_ea41905a14.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "10598267843388374",
+  "priceChangePercent24h": 2.54,
+  "liquidityUsd": 667238.8,
+  "volume24h": 5062.1,
+  "holderCount": 6734,
+  "devHoldingPercentage": 0.01,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 10764126.086878799,
+  "fdvInVirtual": 10764126.086878799,
+  "top10HolderPercentage": 63.7,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0.7,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 2465.99,
+  "virtualsPoolVol24h": 5062.1,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 2465.99,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:43.926726+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/19308"
+}

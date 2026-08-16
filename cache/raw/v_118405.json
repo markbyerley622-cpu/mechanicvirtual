@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 118405,
+  "uid": "ba8cc1b4-7da0-4362-b52a-a65c5bd5edc2",
+  "createdAt": "2026-07-21T13:49:13.028Z",
+  "walletAddress": "0x3C03a71D05AbE8Ee233771A44EC270d239D84e24",
+  "name": "NOVA by Virtuals",
+  "description": "NOVA token",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xdBA470a48F39815EDdbB3690d761b62295B0dc31",
+  "tokenAddress": "0xdAf318038E6769abD913F9Ee80eE985f8926Ee62",
+  "virtualId": "59",
+  "status": "AVAILABLE",
+  "symbol": "NOVA",
+  "lpAddress": "0x56f86BE6C501632e7dc51C5ce3a436CECC33a304",
+  "veTokenAddress": "0xB9D34767A8bF8A7Ad4a8cf64d5e265BA6F206066",
+  "totalValueLocked": "12437",
+  "preToken": "0xdAf318038E6769abD913F9Ee80eE985f8926Ee62",
+  "preTokenPair": "0xEC1a4bDDAf5DaE6536cEA084e920f4D11aDAb62a",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": null,
+  "tbaAddress": "0x82542DA817EEab53b3Ea4919CCc5A2af10a4d4A1",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-21T14:08:14.606Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-21T13:49:05.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x3C03a71D05AbE8Ee233771A44EC270d239D84e24",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 113760,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-21T13:48:56.133Z",
+    "updatedAt": "2026-07-21T13:48:56.133Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 118405,
+     "creator": {
+      "id": 619905
+     }
+    },
+    "user": {
+     "id": 588579,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/OxTrenchor"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "OxTrenchor"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 44970,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 9172150,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-22T13:49:05.000Z",
+    "project": {
+     "id": 6901,
+     "unlockerAddress": "0x4EA77559E577f7C73B07577c56A8b73483b5CB72",
+     "futureTokenAddress": "0x76deD4d3D295dAbE79655B67B122F31Bd04bF98C",
+     "trackerTokenAddress": "0x7F9fEde65F8AD44cefEfC9E7C8a4763171C615F5",
+     "tokenAddress": "0xdAf318038E6769abD913F9Ee80eE985f8926Ee62",
+     "createdAt": "2026-07-22T01:50:21.761Z",
+     "updatedAt": "2026-07-22T01:50:21.761Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 52627,
+      "recipientAddress": "0x3C03a71D05AbE8Ee233771A44EC270d239D84e24",
+      "amount": 9172150,
+      "actualId": "0",
+      "createdAt": "2026-07-22T01:50:08.813Z",
+      "updatedAt": "2026-07-22T01:50:37.846Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 54160,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-22T13:49:05.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-22T01:50:08.796Z",
+      "updatedAt": "2026-07-22T01:50:08.796Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "twitter",
+   "feeDelegatedRecipient": "HyperNovaUS",
+   "feeDelegationVaultAddress": "0x68EE9607B24522779b2f0AAAA547c2c59A0fdDd9",
+   "feeDelegationClaimed": true,
+   "feeDelegatedRecipientId": "2069664355692744704"
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 67
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "9622810153736",
+  "priceChangePercent24h": -1.09,
+  "liquidityUsd": 9310.95,
+  "volume24h": 31.44,
+  "holderCount": 711,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 9534.54829558441,
+  "fdvInVirtual": 9624.597783339292,
+  "top10HolderPercentage": 93.68,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.9,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 26.46,
+  "virtualsPoolVol24h": 31.44,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 26.46,
+  "circulatingSupply": 990827850,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:39:22.600573+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/118405"
+}

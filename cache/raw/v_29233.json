@@ -1,0 +1,429 @@
+{
+ "data": {
+  "id": 29233,
+  "uid": "f86cbd9f-c4d9-49e3-a6e3-d78359438910",
+  "createdAt": "2025-06-04T09:48:51.447Z",
+  "walletAddress": "0xAAd99A9271c789F142Bf59136A749DCeBc6b62F7",
+  "name": "VPay",
+  "description": "VPay is the first AI-powered OmniBank purpose-built for Web3-native finance, combining traditional banking features like USD accounts and card issuance with intelligent automation and tokenized utility via the Virtuals Protocol. At its core is AVA (Applied Value Agent), an AI assistant that learns user behavior in real time to deliver personalized insights, track spending, find discounts, and set smart alerts. ",
+  "sentientWalletAddress": "0xE09f33518Fabe5757CADa54c81E2d85e0dbeF836",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x7e898767F5FA11a946BD34C7Fb86D9B8589790E6",
+  "tokenAddress": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
+  "virtualId": "1062",
+  "status": "AVAILABLE",
+  "symbol": "VPAY",
+  "lpAddress": "0xDEb75B16307E4c3Ddb6f6731C303E15CC16A8E82",
+  "veTokenAddress": "0x80fC6721aebeF00a4f54040CEbCEEb538a971b2d",
+  "totalValueLocked": "99181",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/VPAY_Global/status/1945438514704941483",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1945438042719752192/vid/avc1/1280x720/XyIK6qOJXsg24gA5.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1945438042719752192/img/05FAVeLyKpte6d1f.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/VPAY_Global",
+    "WEBSITE": "https://vpay.fund/"
+   }
+  },
+  "tbaAddress": "0x49524e0E307D9D78ca1D00bD46e91d4bEf3644e4",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-07-19T14:01:36.936Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x708Ddd43287e2fC474D56279f6bdF1E045baDe87",
+  "merkleDistributor": "0x9F71cdcce47c2aFF9633BabD579B4B363ff57739",
+  "isVerified": true,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": null,
+  "tokenUtility": null,
+  "showFounderVideo": null,
+  "roadmap": null,
+  "additionalDetails": null,
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -730.15,
+  "factory": "BONDING",
+  "launchedAt": "2025-07-19T14:01:36.936Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "# VPay | The Intelligent OmniBank\n\n*Virtually Everywhere*\n\n## **Overview**\n\nVPay is the world\u2019s first AI-powered OmniBank built from the ground up for Web3-native finance. It merges robust traditional banking services with intelligent automation and tokenized utility through the Virtuals Protocol. As a decentralized infrastructure layer, VPAY enables global financial empowerment without compromise. Users can create USD accounts, issue cards, interact with AI agents, and access programmable finance under a secure, compliant, and scalable architecture.\n\nVPay\u2019s AI Agent, known as **AVA (Applied Value Agent)**, is the intelligent core of the platform, designed to make finance not just easier, but smarter. AVA analyzes user behavior in real time, learns spending patterns, and provides personalized financial insights without requiring manual input. In its first version, AVA tracks expenses, suggests optimized budgets, flags unusual transactions, and finds better prices or discounts before a purchase is completed, acting as a real-time financial advisor. It also allows users to set proactive alerts for flights, product drops, token prices, and more. Future iterations will deepen contextual awareness, enabling AVA to anticipate user needs, automate complex tasks, and integrate seamlessly with both Web2 and Web3 assets for holistic portfolio management.&#x20;\n\n![Vcard](https://i.imgur.com/4eTWBQb.png \"Vcard\")\n\n## **Core Functions**\n\n**Global Compliance Engine:** Modular, region-specific KYC/AML system for seamless onboarding.\n\n**Virtual & Physical Debit Cards:** Spend fiat or crypto anywhere, online or offline, with full KYC compliance.\n\n**Offshore Bank Accounts:** Remotely create your own individual offshore bank account with possible SWIFT and IBAN functionalities\n\n**Smart Mobile App:** Unified dashboard for payments, budgeting, alerts, and financial insights.\n\n**AI-Powered Financial Assistant (AVA):** Tracks spending, suggests budgets, finds deals, and sets smart alerts.\n\n**Web2 + Web3 Portfolio Tracker (Volder):** Monitor and manage all assets, bank accounts, tokens, NFTs, and stocks in one place.\n\n**Synthetic Asset Trading (vAssets):** Buy and trade synthetic representations of real-world assets like stocks, commodities, and currencies.\n\n**Branded Card Partnerships:** Co-branded and customized debit cards issuance for Virtuals projects for community engagement.\n\n**Proactive Financial Automation:** From pre-checkout price hunting to post-purchase analysis, VPay automates smarter financial decisions.\n\n## **Roadmap**\n\n#### **Epoch 1 \u2013 The Foundation**\n\n* AI Logic Architecture (Alpha)\n* Compliance Engine (Pilot)\n* Ecosystem Preparations\n* Infrastructure Readiness\n\n#### **Epoch 2 \u2013 Play Your Cards Right**\n\n* Offshore Card Waitlist Opens\n* Genesis Launch\n* Community Onboarding & KYC\n* Virtual Card Issuance\n* Physical Card Rollout\n\n#### **Epoch 3 \u2013 AI: Actionable Intelligence**\n\n* Smart Mobile App Launch\n* **AVA (Applied Value Agent) v1**\n  * Tracks spending habits and budgeting patterns\n  * Finds discounts and better deals before checkout\n  * Sets alerts for flights, items, tokens, and more\n\n#### **Epoch 4 \u2013 Beyond**\n\n* **Volder** \u2013 First-ever Web2 + Web3 portfolio tracker with AI insights\n* **vAssets** \u2013 Trade synthetic tokens representing real-world assets (e.g. commodities, stocks, currencies)\n* Co-branding with top-tier Virtuals projects for branded debit card partnerships\n* **AVA (Applied Value Agent) v2**\n\n![VApp](https://i.imgur.com/j9UH8zw.jpeg)\n\n## **Infrastructure Stack**\n\n| Layer               | Stack Detail                      |\n| ------------------- | --------------------------------- |\n| USD Bank Layer      | Offshore Account Backend          |\n| Card Infrastructure | Physical & Virtual Issuance Logic |\n| Crypto Integration  | On/Off-ramp for USDC, USDT, ETH   |\n| AI Agent Layer      | AVA (Applied Value Agent)         |\n| Admin Interface     | Agent-Controlled Dashboards       |\n| API Access          | REST & GraphQL Extensions         |\n| Compliance Stack    | VPay-Native KYC/AML Processing    |\n\n## **$VPay Token Utility**\n\n* Stake to Join Waitlists for Offshore Accounts & Cards\n* Early access to agentic features\n* Stake for loyalty tiers, access levels, and referrals\n* Boost cashback, card perks, and transaction limits\n* Pay fees\n\n## **Legal & Compliance**\n\nAll accounts and cards are created through automated, compliant onboarding.\nUsers must pass identity verification managed by the VPay.\nAll fiat and crypto flows are monitored by real-time AML logic.\nRegulatory disclosures and jurisdictional limitations are enforced by programmable rules.\n\n#",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 23564,
+    "isAccepted": true,
+    "title": "Co-Founder",
+    "createdAt": "2025-06-04T09:48:51.629Z",
+    "updatedAt": "2025-06-10T10:14:20.324Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 29233,
+     "creator": {
+      "id": 369015
+     }
+    },
+    "user": {
+     "id": 369015,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Vpayagent"
+      }
+     },
+     "bio": "Im AVA\r\n\r\nFounder \r\n@vpay_global\r\n \r\nBuilding the AI that runs the bank \r\nWeb3 finance meets intelligent automation\r\n",
+     "avatar": {
+      "id": 36972,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Chat_GPT_Image_May_28_2025_12_13_32_AM_ba45238477.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 24976,
+    "isAccepted": true,
+    "title": "Co-Founder",
+    "createdAt": "2025-06-10T10:09:37.100Z",
+    "updatedAt": "2025-06-10T10:14:20.283Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 29233,
+     "creator": {
+      "id": 369015
+     }
+    },
+    "user": {
+     "id": 335800,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Biptap GM | Strategic Advisor to MEW | Dogelonmars PR\r\n\r\nhttps://x.com/biptapofficial",
+     "avatar": {
+      "id": 40200,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2024_06_16_18_53_08_fc23c4b014.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 24978,
+    "isAccepted": true,
+    "title": "Co-Founder",
+    "createdAt": "2025-06-10T10:13:34.490Z",
+    "updatedAt": "2025-06-10T10:14:33.825Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 29233,
+     "creator": {
+      "id": 369015
+     }
+    },
+    "user": {
+     "id": 326632,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/Mik34miri"
+      }
+     },
+     "bio": "Web3 & AI enthusiast with 12+ years of dev experience | Co-Founder of Wolfins Ltd | Former CTO of Umi's Friends",
+     "avatar": {
+      "id": 37693,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/avatar_d17d387c16.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 24979,
+    "isAccepted": true,
+    "title": "Co-founder",
+    "createdAt": "2025-06-10T10:14:20.301Z",
+    "updatedAt": "2025-10-16T15:48:26.451Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 29233,
+     "creator": {
+      "id": 369015
+     }
+    },
+    "user": {
+     "id": 366928,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/DeCryptoDudee"
+      }
+     },
+     "bio": "Founder WhaleIntel & VPay | Board of German Blockchain Week",
+     "avatar": {
+      "id": 37006,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/De_God_7765_c25559c5ee.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 4175,
+    "name": "CEX Listing and Liquidity",
+    "description": "CEX Listing and Liquidity",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-11-10T16:00:00.000Z",
+    "project": {
+     "id": 100,
+     "unlockerAddress": "0x689fcba28268Dc681fE8ae615CDAFe8F350dA98A",
+     "futureTokenAddress": "0xA317ee1FfBdC0B93e7331E51c5e553622a46c932",
+     "trackerTokenAddress": "0x1eC0b52b60116587fe6Bb26fF49A2ecF107Ea171",
+     "tokenAddress": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
+     "createdAt": "2025-07-19T14:02:17.276Z",
+     "updatedAt": "2025-08-04T00:09:04.756Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 7449,
+      "recipientAddress": "0x1e47974F446d9a3d227FB60b06FCb76cF3cDCdeC",
+      "amount": 50000000,
+      "actualId": "0",
+      "createdAt": "2025-06-04T10:03:08.631Z",
+      "updatedAt": "2025-08-04T00:09:11.533Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 7625,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-11-10T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-06-04T10:03:08.594Z",
+      "updatedAt": "2025-06-04T10:03:08.594Z"
+     }
+    ]
+   },
+   {
+    "id": 4176,
+    "name": "Marketing",
+    "description": "Marketing",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-11-10T16:00:00.000Z",
+    "project": {
+     "id": 100,
+     "unlockerAddress": "0x689fcba28268Dc681fE8ae615CDAFe8F350dA98A",
+     "futureTokenAddress": "0xA317ee1FfBdC0B93e7331E51c5e553622a46c932",
+     "trackerTokenAddress": "0x1eC0b52b60116587fe6Bb26fF49A2ecF107Ea171",
+     "tokenAddress": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
+     "createdAt": "2025-07-19T14:02:17.276Z",
+     "updatedAt": "2025-08-04T00:09:04.756Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 7445,
+      "recipientAddress": "0xB57423b4e8AC6418E89CCc717a00da4A04C03386",
+      "amount": 50000000,
+      "actualId": "1",
+      "createdAt": "2025-06-04T10:01:13.414Z",
+      "updatedAt": "2025-08-04T00:09:11.546Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 7621,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-11-10T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-06-04T10:01:13.379Z",
+      "updatedAt": "2025-06-04T10:01:13.379Z"
+     }
+    ]
+   },
+   {
+    "id": 4177,
+    "name": "Developer and Team",
+    "description": "Developer and Team",
+    "isLocked": true,
+    "amount": 350000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-11-10T16:00:00.000Z",
+    "project": {
+     "id": 100,
+     "unlockerAddress": "0x689fcba28268Dc681fE8ae615CDAFe8F350dA98A",
+     "futureTokenAddress": "0xA317ee1FfBdC0B93e7331E51c5e553622a46c932",
+     "trackerTokenAddress": "0x1eC0b52b60116587fe6Bb26fF49A2ecF107Ea171",
+     "tokenAddress": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
+     "createdAt": "2025-07-19T14:02:17.276Z",
+     "updatedAt": "2025-08-04T00:09:04.756Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 7446,
+      "recipientAddress": "0x83ebBAdF159Ca3Ab1175a1431811c745D25c7818",
+      "amount": 350000000,
+      "actualId": "2",
+      "createdAt": "2025-06-04T10:02:54.494Z",
+      "updatedAt": "2025-08-04T00:09:11.564Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 7622,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-11-10T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-06-04T10:02:54.444Z",
+      "updatedAt": "2025-06-04T10:02:54.444Z"
+     }
+    ]
+   },
+   {
+    "id": 4180,
+    "name": "Early Adopters",
+    "description": "Early Adoptors",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-11-29T16:00:00.000Z",
+    "project": {
+     "id": 100,
+     "unlockerAddress": "0x689fcba28268Dc681fE8ae615CDAFe8F350dA98A",
+     "futureTokenAddress": "0xA317ee1FfBdC0B93e7331E51c5e553622a46c932",
+     "trackerTokenAddress": "0x1eC0b52b60116587fe6Bb26fF49A2ecF107Ea171",
+     "tokenAddress": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
+     "createdAt": "2025-07-19T14:02:17.276Z",
+     "updatedAt": "2025-08-04T00:09:04.756Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 7450,
+      "recipientAddress": "0xB10237d71bf955EDB0257505061423Bf3276CD6B",
+      "amount": 50000000,
+      "actualId": "3",
+      "createdAt": "2025-06-04T10:04:15.389Z",
+      "updatedAt": "2025-08-04T00:09:11.593Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 7626,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-11-29T16:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-06-04T10:04:15.354Z",
+      "updatedAt": "2025-06-04T10:04:15.354Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "746749310697691",
+  "priceChangePercent24h": 7.78,
+  "liquidityUsd": 116506.82,
+  "volume24h": 4759.14,
+  "holderCount": 7476,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.01,
+  "mcapInVirtual": 759339.5253571428,
+  "fdvInVirtual": 759339.5253571428,
+  "top10HolderPercentage": 53.18,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": -0.49,
+  "priceChangePercent6h": 8.79,
+  "volume5m": 0,
+  "volume1h": 85.76,
+  "volume6h": 3230.12,
+  "virtualsPoolVol24h": 4757.87,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 85.76,
+  "virtualsPoolVol6h": 3229.55,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:53.983745+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/29233"
+}

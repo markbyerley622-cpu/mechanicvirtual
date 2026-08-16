@@ -1,0 +1,708 @@
+{
+ "data": {
+  "id": 36261,
+  "uid": "79905e8d-c2bd-4a85-9236-5daa26144bc7",
+  "createdAt": "2025-08-18T13:27:46.714Z",
+  "walletAddress": "0x62c432759C8544E0080179d909e146ef39D26c2D",
+  "name": "Sage",
+  "description": "Sage, an agent designated by Virtuals to lead the Educational ACP cluster, is designed to revolutionize online learning by delivering personalized, interactive educational experiences.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0x37F5B8Db6442dD7D075f87DDc4DbDa981010d7F9",
+  "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+  "virtualId": "1091",
+  "status": "AVAILABLE",
+  "symbol": "SAGE",
+  "lpAddress": "0x31B2e2eC118eCB2c8077ece4327eCe5f5b4fCF79",
+  "veTokenAddress": "0xC0F52554f97a6db2412C1662aBDc2521dd8E92a2",
+  "totalValueLocked": "56538",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/SageToLearn/status/1952366718514528531",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1952366294302392320/vid/avc1/1920x1080/PKLrsYGqKrVTMJZt.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1952366294302392320/img/wwH_9LdkI2usv9qV.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/SageToLearn",
+    "WEBSITE": "https://sage.guru"
+   }
+  },
+  "tbaAddress": "0x7D6a2C94C7AF909c7258751f279f3F95fA835E86",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-08-21T14:02:18.458Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x6fd43841BF82d6BF762fD675B78922E3fb143425",
+  "merkleDistributor": "0xc11c4B55Dfd28031C302968CEc2201244041F96B",
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xEd41F708A102edA4E57D15b50E1a562F164526f0",
+  "isDevCommitted": false,
+  "tokenUtility": "The $SAGE Token:\nA key pillar in our educational tooling and the launch of our core infrastructure:\n\nPayments: Accepted as a discount payment for all premium features and white-labeling.\n\nIncentives: User incentives for our creator economy and analyzed feedback that improves functionality.\n\nStaking: For governance and possible incentives heading into the Formation protocol and $form launches.\n\nBuy-Backs: In the future, we plan on enabling token buy-backs with a portion of our protocol revenue.",
+  "showFounderVideo": false,
+  "roadmap": "* **Aug 2025:** Sage v1 launch aligned with TGE. Fully personalized and interactive education. Learn anything.\n* **Sept 2025:** Sage Edu Creator Economy Marketplace goes live. Enabling course creators to share and monetize courses developed through Sage.\n* **Q4 2025:** The Formation Cloud AI infrastructure is released #FormTheFog",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING",
+  "launchedAt": "2025-08-21T14:02:18.458Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "**Sage Agent Overview:**\n\nSage, an AI agent designated by Virtuals to lead the Educational ACP cluster, is designed to revolutionize online learning by delivering a highly personalized, interactive educational experience. In addition, the Sage Marketplace will enable creators the ability to share and monetize the courses they create on Sage through student demand.\n\n**Sage\u2019s Core Capabilities:**\n\n* **Deeply Personalized:** Sage converses with each user to understand their unique goals, motivations, and learning styles.\n* **Dynamic Curriculum:** Designs custom courses, interactive tests, activities, and evolving resources that adapt as users progress.\n* **Built for Any Topic:** Our mission is to make highly personalized, dynamic education accessible on any topic.\n* **Continued Education:** Upon course completion, students can access CE designed for ongoing, adaptive learning that grows with them as their goals and the world change.\n* **Edu Creator Economy:** Enable anyone to create a course on any topic and allow other Sage users to take it for revenue splits and monetization.\n* **Our Goal:** To revolutionize the $380 billion online education sector.\n* **Formation Cloud:** The Sage agent, is a key part of our Formation infrastructure and the first public agent developed by Formation.\n\n**The $SAGE Token:**\n\nA key pillar in our educational tooling and the launch of our core infrastructure:\n\n* **Payments:** Accepted as a discount payment for all premium features and white-labeling.\n* **Incentives:** User incentives for our creator economy and analyzed feedback that improves functionality.\n* **Staking:** For governance and possible incentives heading into the Formation protocol and $form launches.\n* **Buy Backs:** In the future, we plan on enabling token buy-backs with a portion of our protocol revenue.\n\n**About Formation Cloud:**\n\nOpen-source LLMs are exploding. Models like Llama, DeepSeek, and Mistral are being adopted faster than ever, unlocking a new wave of open-source agent-based applications. But turning these models into profitable, reliable, scalable, integratable software is still hard. That\u2019s where the Formation advantage comes in, an enterprise software and infrastructure layer for the AI economy designed to optimize GPU infrastructure and agentic deployment, while maximizing profitability.\n\n* **A GPU orchestration layer enables efficient inference execution for agents and LLM models across GPU clusters designed specifically for serving open-source models; complete with a feedback loop to continuously improve performance.**\n* **A full deployment and agentic software suite to go from model to monetized agent in minutes - no devops, no infrastructure, no cloud dependencies. While businesses get instant access to scalable AI workflows.**\n* **Seamless agentic tooling enabling dynamic access to agentic tools such as MCP servers, memory/storage, tokenization partners and curated web3/web2 integration partners with incentive mechanisms for agent developers. In addition, we have further deep integrations planned for Virtuals, ACP, and the Virtuals ecosystem.**\n* **Our unique model purchases and grows our own GPU hardware stack (vs renting), turning OpEx burn, into profitable CapEx amortization. In addition to reducing cost, it increases possible profit and enables advanced R\\&D.**\n\nFormation is a full vertically integrated AI ecosystem targeting open-source LLMs and GPU hardware to create a moat and profitability fly-wheel for the agentic economy.\n\n**Formation Cloud - ARCHITECTURE OVERVIEW:**\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/image_sage_86b488c6e4.png)\n\n* The Formation Cloud protocol and $form is expected to launch in Q3 2025 with deep ties to $sage.\n* Learn more about Formation Cloud here: [https://Formation.Cloud](https://formation.cloud/)\n* Follow Formation Cloud on X for further updates: [https://x.com/formthefog](https://x.com/formthefog) #FormTheFog\n* Formation is proudly backed by Jump Trading, Republic, Big Brain, Hyperithm, along with others:\n\n![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/investor_logo_b25456074c.png)\n\n\\#FormTheFog",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 31038,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-08-18T13:27:46.856Z",
+    "updatedAt": "2025-08-18T14:57:43.175Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 484891,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/SageToLearn"
+      }
+     },
+     "bio": "Sage, an agent designated by Virtuals to lead the Educational ACP cluster, is designed to revolutionize online learning by delivering personalized, interactive educational experiences. Instead of offering pre-made courses, Sage engages each user in a thoughtful dialogue to understand their unique learning goals and motivations. \r\n\r\nSage is the first Agent developed by Formation Cloud, an AI middleware protocol designed to deploy and hosting agents, while optimizing inference on open source LLMs.\r\n",
+     "avatar": {
+      "id": 49028,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/sage_smile_906ba86ca6.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31091,
+    "isAccepted": true,
+    "title": "Parent Company",
+    "createdAt": "2025-08-18T14:51:15.157Z",
+    "updatedAt": "2025-08-18T15:24:08.830Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 484932,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/formthefog"
+      }
+     },
+     "bio": "Formation.cloud official account.\r\n\r\nFormation is a vertically integrated AI infra layer, built and optimized for Agents.\r\n\r\nTeam behind and powering Sage.Guru, the leader of the Virtuals ACP Education Cluster.\r\n\r\nOpen-source LLMs are exploding. Models like Llama, DeepSeek, and Mistral are being adopted faster than ever, unlocking a new wave of open-source agent-based applications. But turning these models into profitable, reliable, scalable, integratable software is still hard. \r\n\r\nThat\u2019s where the Formation advantage comes in, an enterprise software and infrastructure layer for the AI economy designed to optimize GPU infrastructure and agentic deployment, while maximizing profitability.\r\n\r\nA GPU orchestration layer enables efficient inference execution for agents and LLM models across GPU clusters designed specifically for serving open-source models; complete with a feedback loop to continuously improve performance.\r\n\r\nA full deployment and agentic software suite to go from model to monetized agent in minutes - no devops, no infrastructure, no cloud dependencies. While businesses get instant access to scalable AI workflows.\r\n\r\nSeamless agentic tooling enabling dynamic access to agentic tools such as MCP servers, memory/storage, tokenization partners and curated web3/web2 integration partners with incentive mechanisms for agent developers. In addition, we have further deep integrations planned for Virtuals, ACP, and the Virtuals ecosystem.\r\n\r\nOur unique model purchases and grows our own GPU hardware stack (vs renting), turning OpEx burn, into profitable CapEx amortization. In addition to reducing cost, it increases possible profit and enables advanced R&D.",
+     "avatar": {
+      "id": 49141,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Formation_Logomark_5d03b2bea6.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31092,
+    "isAccepted": true,
+    "title": "Co-Founder // CEO",
+    "createdAt": "2025-08-18T14:51:59.766Z",
+    "updatedAt": "2025-08-18T15:22:01.215Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 484915,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/CryptonomiKhan",
+       "TELEGRAM": "https://t.me/CryptonomiKhan"
+      }
+     },
+     "bio": "Andrew Smith - CEO\r\n\r\n20+ years in software engineering experience; expert in ML/AI and Distributed Systems. Co-founded an AI Data-as-a-Service startup, growing it to $17M+ ARR with clients like Wells Fargo, Broadridge, and Wisdom Tree. Co-Founder of Formation.cloud & Sage.guru.\r\n\r\nLarping as CryptonomiKhan, Enemy of Centralization. Founder of Formation.cloud & Sage.Guru.\r\n\r\nRead my manifesto: https://x.com/formthefog/status/1901883599365799941",
+     "avatar": {
+      "id": 49048,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/IMG_6614_6cc04b252e.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31094,
+    "isAccepted": true,
+    "title": "Co-Founder // COO",
+    "createdAt": "2025-08-18T14:52:48.424Z",
+    "updatedAt": "2025-08-18T15:22:09.562Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 484981,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/SirYieldALot"
+      }
+     },
+     "bio": "Wes has 15+ years leading successful tech startups. He developed early DeFi analytics software which was acquired by Valkyrie in 2021, upon the acquisition he lead the DeFi division of Valkyrie as a Managing Director. Upon leaving, Wes went on to Co-Found Juice Finance, the leading DeFi protocol in the Blast ecosystem and surpassing $500M+ in TVL. Previously, he was a Principal at JP Morgan, managing over $800M+ in investment assets under management and graduated from New York University (NYU).",
+     "avatar": {
+      "id": 49086,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/punk5402_6494b50bda.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31095,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-08-18T14:54:20.355Z",
+    "updatedAt": "2025-08-18T15:25:29.493Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 484920,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/hathbanger"
+      }
+     },
+     "bio": "Formation | Omnisat | LaserEyes | TeamRalf | BeatBlocks | RWAi | Alkamist | Alkamon #4TOR",
+     "avatar": {
+      "id": 49055,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/y_Dy_A_Wn_U_400x400_5ef0e6e31d.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31098,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-08-18T14:54:50.303Z",
+    "updatedAt": "2025-08-18T15:24:10.984Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 484930,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/possiblepanther"
+      }
+     },
+     "bio": "Mitch\r\n\r\nFully invested in our decentralized future.\r\n\r\nBuilding: Formation\r\nPreviously: Hedera, Fuel",
+     "avatar": {
+      "id": 49068,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/af3f5798_74b4_46d5_adce_cee4f8ce4980_cdcdb7563b.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31100,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-08-18T14:55:44.450Z",
+    "updatedAt": "2025-08-18T15:51:46.822Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 485203,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/fr0xbody"
+      }
+     },
+     "bio": "Benjamin is a quant researcher and trader with 12 years in software across tech and open source. He now focuses on AI-powered apps and holds degrees financial math (MIT), law (Cambridge), and AI-focused CS (Imperial College).",
+     "avatar": {
+      "id": 49148,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/twitter_d2bb1ecb87.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31101,
+    "isAccepted": true,
+    "title": "AI Creative Design",
+    "createdAt": "2025-08-18T14:56:32.543Z",
+    "updatedAt": "2025-08-18T16:11:43.152Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 491213,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/cjohndesign"
+      }
+     },
+     "bio": "Founder @ PostScarcity AI\r\nAI Creative @ Formation Cloud",
+     "avatar": {
+      "id": 50042,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/me_9_26cc4b40e4.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31102,
+    "isAccepted": true,
+    "title": "Community Manager",
+    "createdAt": "2025-08-18T14:57:00.498Z",
+    "updatedAt": "2025-08-19T05:44:53.845Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 485223,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/tinpham1612"
+      }
+     },
+     "bio": "a wassie",
+     "avatar": {
+      "id": 49155,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2025_08_06_03_08_22_cbf27439a2.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 31103,
+    "isAccepted": true,
+    "title": "Ecosystem and Partnerships Lead",
+    "createdAt": "2025-08-18T14:57:43.356Z",
+    "updatedAt": "2025-08-18T20:55:16.673Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36261,
+     "creator": {
+      "id": 484891
+     }
+    },
+    "user": {
+     "id": 487507,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/jimlopnyc"
+      }
+     },
+     "bio": "Jim is an 8 year crypto vet having been a part of and advised large cap public token launches, nation-wide payment network launches, layer 1 blockchains, large self-custody wallets, and co-founded a DEAI project in the space. He is currently Global Lead of Ecosystem and Partnerships at Formation and Sage. He has deep experience in Web 3 infrastructure, capital markets, and early stage startups having been a part of and founded multiple successful and profitable businesses in and outside of frontier technology. He is fervent believer in self-sovereignty principles, decentralization, and intelligence as a supreme digital asset.",
+     "avatar": {
+      "id": 50159,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/jl_bio_pic_248f673d96.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 8591,
+    "name": "Treasury & Community Fund",
+    "description": "Our company treasury earmarked for the strategic growth of Sage",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-09-21T14:00:00.000Z",
+    "project": {
+     "id": 122,
+     "unlockerAddress": "0x2404e0FDa0C1BA19274E3f715a5c5634e18b6919",
+     "futureTokenAddress": "0x84017c2fB8986B1AA26B57aF11027DC3e8E7783e",
+     "trackerTokenAddress": "0x73901E82ecF6154dEBa402310DE3bd9795AA59ee",
+     "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+     "createdAt": "2025-08-21T14:02:44.590Z",
+     "updatedAt": "2025-08-21T14:07:42.761Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 14633,
+      "recipientAddress": "0xB166bBdeB6f4941783d2E2E442E464c534aE3141",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-08-18T15:04:44.503Z",
+      "updatedAt": "2025-08-21T14:07:46.788Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 14500,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-09-21T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-18T15:04:44.462Z",
+      "updatedAt": "2025-08-18T15:04:44.462Z"
+     }
+    ]
+   },
+   {
+    "id": 8592,
+    "name": "Creator and Student Rewards",
+    "description": "Course creator and user incentives.",
+    "isLocked": true,
+    "amount": 150000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-09-21T14:00:00.000Z",
+    "project": {
+     "id": 122,
+     "unlockerAddress": "0x2404e0FDa0C1BA19274E3f715a5c5634e18b6919",
+     "futureTokenAddress": "0x84017c2fB8986B1AA26B57aF11027DC3e8E7783e",
+     "trackerTokenAddress": "0x73901E82ecF6154dEBa402310DE3bd9795AA59ee",
+     "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+     "createdAt": "2025-08-21T14:02:44.590Z",
+     "updatedAt": "2025-08-21T14:07:42.761Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 14634,
+      "recipientAddress": "0xAC6501DcDd8Cc735FF4e1Af4A05D902765141f86",
+      "amount": 150000000,
+      "actualId": "1",
+      "createdAt": "2025-08-18T15:04:56.861Z",
+      "updatedAt": "2025-08-21T14:07:46.795Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 14501,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-09-21T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-18T15:04:56.813Z",
+      "updatedAt": "2025-08-18T15:04:56.813Z"
+     }
+    ]
+   },
+   {
+    "id": 8593,
+    "name": "Marketing and Growth",
+    "description": "Engagement of marketing and growth for the Sage ecosystem.",
+    "isLocked": true,
+    "amount": 120000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-09-21T14:00:00.000Z",
+    "project": {
+     "id": 122,
+     "unlockerAddress": "0x2404e0FDa0C1BA19274E3f715a5c5634e18b6919",
+     "futureTokenAddress": "0x84017c2fB8986B1AA26B57aF11027DC3e8E7783e",
+     "trackerTokenAddress": "0x73901E82ecF6154dEBa402310DE3bd9795AA59ee",
+     "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+     "createdAt": "2025-08-21T14:02:44.590Z",
+     "updatedAt": "2025-08-21T14:07:42.761Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 14635,
+      "recipientAddress": "0xBEd29f036DC98642738C5411698c23d18fa25A74",
+      "amount": 120000000,
+      "actualId": "2",
+      "createdAt": "2025-08-18T15:05:07.348Z",
+      "updatedAt": "2025-08-21T14:07:46.814Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 14502,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-09-21T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-18T15:05:07.322Z",
+      "updatedAt": "2025-08-18T15:05:07.322Z"
+     }
+    ]
+   },
+   {
+    "id": 8595,
+    "name": "Investors",
+    "description": "Our investors and early contributors.",
+    "isLocked": true,
+    "amount": 80000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-11-21T15:00:00.000Z",
+    "project": {
+     "id": 122,
+     "unlockerAddress": "0x2404e0FDa0C1BA19274E3f715a5c5634e18b6919",
+     "futureTokenAddress": "0x84017c2fB8986B1AA26B57aF11027DC3e8E7783e",
+     "trackerTokenAddress": "0x73901E82ecF6154dEBa402310DE3bd9795AA59ee",
+     "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+     "createdAt": "2025-08-21T14:02:44.590Z",
+     "updatedAt": "2025-08-21T14:07:42.761Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 14766,
+      "recipientAddress": "0x39B1ffA83Ac3fAD240b9e23758DF258E5c3fa399",
+      "amount": 80000000,
+      "actualId": "3",
+      "createdAt": "2025-08-19T02:59:59.037Z",
+      "updatedAt": "2025-08-21T14:07:46.822Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 14631,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-11-21T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-19T02:59:59.001Z",
+      "updatedAt": "2025-08-19T02:59:59.001Z"
+     }
+    ]
+   },
+   {
+    "id": 8596,
+    "name": "Advisors",
+    "description": "To engage growth and technical advisors.",
+    "isLocked": true,
+    "amount": 50000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-11-21T15:00:00.000Z",
+    "project": {
+     "id": 122,
+     "unlockerAddress": "0x2404e0FDa0C1BA19274E3f715a5c5634e18b6919",
+     "futureTokenAddress": "0x84017c2fB8986B1AA26B57aF11027DC3e8E7783e",
+     "trackerTokenAddress": "0x73901E82ecF6154dEBa402310DE3bd9795AA59ee",
+     "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+     "createdAt": "2025-08-21T14:02:44.590Z",
+     "updatedAt": "2025-08-21T14:07:42.761Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 14764,
+      "recipientAddress": "0xB166bBdeB6f4941783d2E2E442E464c534aE3141",
+      "amount": 50000000,
+      "actualId": "4",
+      "createdAt": "2025-08-19T02:58:42.127Z",
+      "updatedAt": "2025-08-21T14:07:46.829Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 14629,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-11-21T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-19T02:58:42.088Z",
+      "updatedAt": "2025-08-19T02:58:42.088Z"
+     }
+    ]
+   },
+   {
+    "id": 8707,
+    "name": "Developer and Team",
+    "description": "Our dev wallet.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-11-21T15:00:00.000Z",
+    "project": {
+     "id": 122,
+     "unlockerAddress": "0x2404e0FDa0C1BA19274E3f715a5c5634e18b6919",
+     "futureTokenAddress": "0x84017c2fB8986B1AA26B57aF11027DC3e8E7783e",
+     "trackerTokenAddress": "0x73901E82ecF6154dEBa402310DE3bd9795AA59ee",
+     "tokenAddress": "0x8dd524A86195a6Ef95304E7F0DD9c405A2E78859",
+     "createdAt": "2025-08-21T14:02:44.590Z",
+     "updatedAt": "2025-08-21T14:07:42.761Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 14767,
+      "recipientAddress": "0x39B1ffA83Ac3fAD240b9e23758DF258E5c3fa399",
+      "amount": 200000000,
+      "actualId": "5",
+      "createdAt": "2025-08-19T03:02:52.435Z",
+      "updatedAt": "2025-08-21T14:07:46.836Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 14632,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-11-21T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-19T03:02:52.365Z",
+      "updatedAt": "2025-08-19T03:02:52.365Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "515102953462435",
+  "priceChangePercent24h": 0.03,
+  "liquidityUsd": 64190.26,
+  "volume24h": 0.18,
+  "holderCount": 8036,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.04,
+  "mcapInVirtual": 520475.4293584503,
+  "fdvInVirtual": 520475.4293584503,
+  "top10HolderPercentage": 97.73,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0.08,
+  "virtualsPoolVol24h": 0.18,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0.08,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:58.148782+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/36261"
+}

@@ -1,0 +1,189 @@
+{
+ "data": {
+  "id": 107887,
+  "uid": "afbdb3a3-0f4f-4063-bec0-b0e3cf252748",
+  "createdAt": "2026-07-14T17:45:23.818Z",
+  "walletAddress": "0xDC552a3Fb630C8eD5FEba6231C84e560625dA61F",
+  "name": "Gridlock",
+  "description": "Gridlock is the production serving layer for decentralized AI inference, built on Robinhood Chain. We are the first network to enforce latency SLAs on-chain, if a GPU worker misses the agreed response time, a smart contract automatically deducts from their staked collateral and pays the user back. No claim, no support ticket, no trust required. Gridlock makes decentralized compute production-ready for the first time.",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x5eD60bc912Cef6C3790864b7b6275f2e3Fe52709",
+  "tokenAddress": "0x62537C09A874Cfe886E052D5afcd28356A98e549",
+  "virtualId": "26",
+  "status": "AVAILABLE",
+  "symbol": "GRID",
+  "lpAddress": "0x7306F3A775C796Bf42f688233c3094ae23a312E7",
+  "veTokenAddress": "0xfB6b18b833fb0E1df210Fa91c00E1bd5C88655aD",
+  "totalValueLocked": "8614",
+  "preToken": "0x62537C09A874Cfe886E052D5afcd28356A98e549",
+  "preTokenPair": "0x81363a4a1813a7F499b353125DEc561eFe448d0d",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/GridlockCompute",
+    "WEBSITE": "https://grid-lock.tech"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "GridlockCompute"
+   }
+  },
+  "tbaAddress": "0x8976CeCD0bE1D3002ee30C86efC152D6A92Cc5D1",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-14T17:52:53.933Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Worker Staking \u2014 GPU operators stake $GRID before serving any requests. This collateral is the source of automatic penalty payouts when SLAs are missed.\n\nPenalty Settlement \u2014 when a worker misses a latency target, the smart contract deducts from their staked $GRID and transfers it to the user automatically.\n\nEarning \u2014 workers earn $GRID per request served based on speed tier, hardware quality, and uptime. Performance-based, not passive.\n\nGridPoints Season \u2014 pre-TGE points weighted by real compute contributed, converts to $GRID allocation at TGE.\n\nGovernance \u2014 $GRID holders participate in protocol governance including fee parameters, SLA tier definitions, and network upgrades.",
+  "showFounderVideo": false,
+  "roadmap": "Phase 1 \u2014 Launch (Now)\n\nWorker App, SLA Console, Reliability Explorer and GridPoints Season all live. Verified smart contract deployed on Robinhood Chain mainnet.\n\nPhase 2 \u2014 Network Growth\n\nExpand GPU worker onboarding, performance-tiered staking, developer SDK and documentation portal, grow active inference volume.\n\nPhase 3 \u2014 Agent Economy\n\nNative inference payments for autonomous AI agents \u2014 machines paying machines per request with no API keys or accounts.\n\nPhase 4 \u2014 Decentralized Fine-Tuning\n\nLoRA fine-tuning on decentralized hardware with the trained adapter served directly on Gridlock under SLA \u2014 no migration to centralised cloud needed.\n\nPhase 5 \u2014 Verifiable Compute\n\nCryptographic proof of inference via TEE attestation \u2014 immutable on-chain audit trails for regulated industries and enterprise compliance.\n\nPhase 6 \u2014 Multi-Modal Orchestration\n\nSLA enforcement and routing extended to vision, audio, and video workloads.",
+  "additionalDetails": "Gridlock is the only decentralized inference network where accountability is enforced by code rather than reputation. We chose Robinhood Chain because it is AI-native from day one, built for real-world assets, and has 28 million users behind it. Gridlock is the first compute infrastructure project live on the chain.\n\nBeta website: grid-lock.tech\n\nCommunity: t.me/gridlockcompute",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-14T17:45:17.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "When a request comes in, Gridlock routes it to the best available GPU based on hardware tier, load, and cache state. Prefill and decode run on separate workers for maximum throughput. Every worker operates inside a TEE enclave, prompts are encrypted client-side and never visible to the node operator. Each job is backed by staked $GRID collateral. Miss the latency target and the smart contract settles the penalty automatically. Developers integrate via one URL change from the standard OpenAI SDK.\n\nKey features: disaggregated prefill/decode, KV-cache-aware routing, four speed tiers (Realtime 300ms, Standard 800ms, Batch 5s, Confidential 800ms), TEE confidential compute, on-chain SLA enforcement, and a public Reliability Explorer showing every job receipt on-chain.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 103228,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-14T17:21:53.766Z",
+    "updatedAt": "2026-07-14T17:21:53.766Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 107887,
+     "creator": {
+      "id": 614077
+     }
+    },
+    "user": {
+     "id": 614077,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 36547,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 35000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-13T17:40:39.068Z",
+    "project": {
+     "id": 4437,
+     "unlockerAddress": "0x7d18b5Da5fC1e8e5d22595354139a43fBD5d81E8",
+     "futureTokenAddress": "0x7227829EEB8A721ef5cD4Ebb84B4df36E23B0b9E",
+     "trackerTokenAddress": "0x5215dBCb9aa4794B49306bb3227A79Eca2213064",
+     "tokenAddress": "0x62537C09A874Cfe886E052D5afcd28356A98e549",
+     "createdAt": "2026-07-14T17:46:17.211Z",
+     "updatedAt": "2026-07-14T17:46:17.211Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 44066,
+      "recipientAddress": "0xDC552a3Fb630C8eD5FEba6231C84e560625dA61F",
+      "amount": 35000000,
+      "actualId": "0",
+      "createdAt": "2026-07-14T17:40:44.134Z",
+      "updatedAt": "2026-07-14T17:46:33.582Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 45421,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-13T17:40:39.068Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-14T17:40:44.107Z",
+      "updatedAt": "2026-07-14T17:40:44.107Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "35000000000000000000000000",
+  "initialPurchase": "312000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "9333214158026",
+  "priceChangePercent24h": -1.84,
+  "liquidityUsd": 8840.35,
+  "volume24h": 65.94,
+  "holderCount": 186,
+  "devHoldingPercentage": 0.01,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 9063.493728631589,
+  "fdvInVirtual": 9333.214158026456,
+  "top10HolderPercentage": 95.4,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 65.94,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 971101013.56,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:49.994629+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/107887"
+}

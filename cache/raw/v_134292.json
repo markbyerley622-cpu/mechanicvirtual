@@ -1,0 +1,140 @@
+{
+ "data": {
+  "id": 134292,
+  "uid": "49cbbcaa-641f-4556-ae26-46fbe449ffde",
+  "createdAt": "2026-08-15T18:12:37.229Z",
+  "walletAddress": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238",
+  "name": "Miu Official Token by Virtuals",
+  "description": "The Official Token",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "MIU",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x29a9527420A4dbA28411b1853F80EFF54D36D7ef",
+  "preTokenPair": "0xd43Ca006e0bc0258974a8a34F7AC8CAcD812802f",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/MiuNFTs"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "MiuNFTs"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T18:12:31.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129689,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T18:09:44.146Z",
+    "updatedAt": "2026-08-15T18:09:44.146Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134292,
+     "creator": {
+      "id": 627408
+     }
+    },
+    "user": {
+     "id": 627408,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/MiuNFTs"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "MiuNFTs"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 0,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x64d60CECF492ebf85BE2A0B86E7Bf16b22ffB238",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8500000000000",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9509.8,
+  "volume24h": 0,
+  "holderCount": 1,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8500,
+  "fdvInVirtual": 8500,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:07.281736+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134292"
+}

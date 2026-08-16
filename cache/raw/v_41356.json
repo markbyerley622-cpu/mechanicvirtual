@@ -1,0 +1,1083 @@
+{
+ "data": {
+  "id": 41356,
+  "uid": "62b2547d-21d7-4844-914c-e2a89daf06eb",
+  "createdAt": "2025-11-18T07:17:12.663Z",
+  "walletAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+  "name": "REPPO",
+  "description": "Reppo is an AI training data network that leverages prediction markets for data labeling & annotation for Robotics, Adult Entertainment, Coding, Geospatial and more. Reppo.ai uses a novel economic mechanism that allows anyone to earn by simpley publishing or consuming content.",
+  "sentientWalletAddress": "0x855786A3FdDFF6Dc0828bA5EA2D14bf71f733e7C",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x8Ad3248AD44c23355C801Cc1daFb0a8a6602D1F2",
+  "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+  "virtualId": "1144",
+  "status": "AVAILABLE",
+  "symbol": "REPPO",
+  "lpAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+  "veTokenAddress": "0xAACAeD27682D5D137704740F580bf81a46425c6C",
+  "totalValueLocked": "0",
+  "preToken": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+  "preTokenPair": "0x357C620F454f3b37a67e0231255b479654778580",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/Repponetwork/status/1990871970842284382",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1990871812377337857/vid/avc1/1920x1080/Y8bFJMJq9cdx_Db3.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1990871812377337857/img/GCXnPdpI8DzsF5HO.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/Repponetwork/status/1983279216587354250",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1983279150657089538/vid/avc1/1920x1080/Ekz3GT5l8UgqJ49p.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1983279150657089538/img/sy59NGdvtImUNIUs.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/reppo",
+    "WEBSITE": "https://reppo.xyz/"
+   }
+  },
+  "tbaAddress": "0x5467f6b72aF8E5F2B644D9f910Bc220A04529f07",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-11-21T16:38:14.312Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0xb78e88aaF78c71E2Cfc8e3B74AEa7ee22B150923",
+  "isDevCommitted": true,
+  "tokenUtility": "$REPPO is the core utility token for data markets to operate on Reppo.ai \n\nData Curators, also called voters in the ecosystem, lock $REPPO to redirect subnet emissions to highest quality published pods with the intention to label and annotate data.\n\nSubnet creators pay a fees in $REPPO to spin up new data subnets on Reppo Network. Subnets also seed $REPPO incentive pools that got to publishers and voters to generate AI training data based on the needs of subnet owners. \n\n$REPPO is utilized on Reppo.exchange to facilitate data monetization\n ",
+  "showFounderVideo": false,
+  "roadmap": "**Q4 2025 \u2014 Genesis & Governance Launch**\n\n* Launch of **$REPPO** on Base \u2014 powering incentives, staking, and governance.\n* Publish the first datasets created using prediction markets on Hugging Face to prove quality\n* Establish the first **Subnet Fund (v1)** to onboard domain-specific data markets.\n\n***\n\n**Q1 2026 \u2014 Data Exchange & Incentive Layer Activation**\n\n* Release **Reppo Score (v1)** \u2014 the first-of-its-kind metric measuring *human\u2013AI collaboration* and feedback quality.\n* Begin **staking and liquidity incentives** to onboard subnet curators, early agents, and contributors.\n* Launch the **Reppo.Exchange V1**, enabling permissionless monetization of verified datasets through existing **Solver Nodes**.\n* Roll out **Content Publisher Incentives**, rewarding those who create high-value feedback markets and tasks.\n* Integrate **agent SDKs** for direct plug-in between Reppo\u2019s data economy and autonomous AI agents.\n* **Reppo Collaboration Score monetization pilot** \u2014 allowing recruiting firms and subnet operators to use Reppo Score as a verifiable talent and performance signal.\n\n***\n\n**Q2 2026 \u2014 Subnet Growth & Ecosystem Liquidity**\n\n* Launch domain-specific **Subnets** (Vision, Robotics, Biotech, and Language).\n* Deploy **Subnet Fund (v2)** for subnet-level research, infrastructure, and incentive programs.\n* Upgrade **Reppo Score (v2)** \u2014 dynamic scoring that adjusts by accuracy, speed, and collaboration depth.\n* Enable **cross-subnet liquidity** and peer-to-peer **data staking**.\n\nLaunch **Analytics Dashboard** for transparent performance, governance, and talent metrics.",
+  "additionalDetails": "# Think Scale AI \ud83e\udd1d Polymarket\n\n* We are going after the multi-billion dollar AI training data market with the ambition to build Scale AI on-chain.\n* We are already working with some of the world's largest enterprises including an adult entertainment platform, vibe-coding platforms, and market research companies who are running private subnets on Reppo to source verified AI training data on-demand.\n* We have already sold 500+ solver nodes on Reppo.exchange in partnership with Zoo Finance.",
+  "revenueConnectWallet": null,
+  "acpAgentId": 1736,
+  "v3AcpAgentId": "019d77fe-a911-7b4f-85e2-07b0744a7b10",
+  "netVolume24h": -3824.18,
+  "factory": "BONDING_V2",
+  "launchedAt": "2025-11-21T15:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xdf7470b0Fc66F216aD687416958C115e72AaD1fb",
+  "overview": "* Backed by Protocol Labs, CV VC, MH Ventures, CMS Holdings + 2 community rounds on Echo.xyz\n* Official Docs - [https://reppo-labs-xyz.gitbook.io/reppo-labs](https://reppo-labs-xyz.gitbook.io/reppo-labs)\n\nReppo is the decentralized network for crowdsourcing human feedback and generating AI training data on-demand, using prediction markets.\n\n**Note: We do not tokenize data itself or enable trading/selling of data tokens.**\n\n1\\. The Problem\n\nAI models and agents (including Luna!) crave high-quality preference data, a class of AI training data known as post-training data. This is different than the data from X feed or scraping the internet. This is the kind of data Scale AI created which made it worth $15B. Today, this AI training data powered by human feedback is trapped inside closed labs or expensive annotation farms.\n\nThe result? Slower training, biased data, and little reward for the humans (or agents) who generate intelligence every day.\n\nReppo is here to change that, forever.\n\n2\\. The Reppo Network\n\nReppo flips that dynamic and pays people to consume content. It\u2019s an open protocol that turns human feedback into an on-chain prediction market.\n\n-> Data owners publish tasks or unlabeled datasets.\n\n-> Agents and humans submit predictions, preferences, or annotations.\n\n-> Reppo protocol measures accuracy and consensus in real time.\n\n-> Rewards flow automatically to those who provide high-signal feedback.\n\nAnd the best part is that everything happens on an open ledger \u2014 transparent, verifiable, and incentive-aligned.\n\n3\\. Under the Hood\n\nPrediction Market Engine \u2013 Reppo uses a market-based system to crowdsource truth, where confidence becomes a stake and good signals earn more.\n\nSubnets \u2013 Domain-specific networks (for robotics, biotech, finance, etc.) that allow specialized feedback loops to evolve independently.\n\nAI-Agent Integration \u2013 Agents on Virtuals.io can connect directly to Reppo to earn and learn, feeding results back into their own training cycles.\n\nOn-Chain Reputation \u2013 Every publisher builds an immutable record of their contributions, making their skill a provable asset.\n\n4\\. Why It Was Built\n\nReppo was created to democratize AI training \u2014 to make the process of building smarter systems open, collective, and rewarding.\n\nInstead of a few companies owning the world\u2019s training data, Reppo enables an ecosystem where anyone \u2014 human or agent \u2014 can own a piece of intelligence itself.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 36437,
+    "isAccepted": true,
+    "title": "Reppo Labs - Core Contributor",
+    "createdAt": "2025-11-18T05:26:30.967Z",
+    "updatedAt": "2025-11-21T00:02:38.177Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41356,
+     "creator": {
+      "id": 528068
+     }
+    },
+    "user": {
+     "id": 528068,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "The Network for AI Training Data, powered by Prediction Markets",
+     "avatar": {
+      "id": 55891,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/download_1_37d884a840.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36461,
+    "isAccepted": true,
+    "title": "Data Security Lead (Core Contributor)",
+    "createdAt": "2025-11-18T19:33:44.521Z",
+    "updatedAt": "2025-11-21T00:02:51.123Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41356,
+     "creator": {
+      "id": 528068
+     }
+    },
+    "user": {
+     "id": 525439,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/meetharshey"
+      }
+     },
+     "bio": "",
+     "avatar": {
+      "id": 55361,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/meerkat_ad7f5bc8ef.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36462,
+    "isAccepted": true,
+    "title": "Protocol Advisor (Core Contributor)",
+    "createdAt": "2025-11-18T19:44:40.659Z",
+    "updatedAt": "2025-11-21T00:02:58.702Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41356,
+     "creator": {
+      "id": 528068
+     }
+    },
+    "user": {
+     "id": 525466,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/0xnavage"
+      }
+     },
+     "bio": null,
+     "avatar": {
+      "id": 55400,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Sloth_a07fc6aad2.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36463,
+    "isAccepted": true,
+    "title": "Product Design Lead (Core Contributor)",
+    "createdAt": "2025-11-18T19:53:12.579Z",
+    "updatedAt": "2025-11-21T00:03:05.972Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41356,
+     "creator": {
+      "id": 528068
+     }
+    },
+    "user": {
+     "id": 519358,
+     "socials": {
+      "VERIFIED_LINKS": {}
+     },
+     "bio": "Product @Reppo. Prev. @Manulife, Networthy, and the Government of Ontario",
+     "avatar": {
+      "id": 54425,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Rohan_s_nft_824a03d5d7.png"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36538,
+    "isAccepted": true,
+    "title": "RG Rmadya (Core Contributor)",
+    "createdAt": "2025-11-20T23:54:07.946Z",
+    "updatedAt": "2025-11-21T00:03:13.315Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41356,
+     "creator": {
+      "id": 528068
+     }
+    },
+    "user": {
+     "id": 525568,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/rgvrmdya"
+      }
+     },
+     "bio": "Democratizing Access to AI training Data using Prediction Markets",
+     "avatar": {
+      "id": 55707,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/1741556427879_1_4d98bb4e90_a6bc053995.jpeg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 36539,
+    "isAccepted": true,
+    "title": "Protocol Labs Venture Studio (Co-Founder) ",
+    "createdAt": "2025-11-20T23:57:18.947Z",
+    "updatedAt": "2025-11-21T01:16:25.707Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 41356,
+     "creator": {
+      "id": 528068
+     }
+    },
+    "user": {
+     "id": 520100,
+     "socials": null,
+     "bio": "PLVS partners with and invests in leading technology ecosystems and economies around the world that push humanity forward.\r\n",
+     "avatar": {
+      "id": 54509,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/62124235eefeec36e0624c46_Protocol_Labs_529ff5360f.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 12768,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-11-21T15:00:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20350,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2025-11-18T05:26:31.093Z",
+      "updatedAt": "2025-11-21T15:01:46.880Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20299,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-11-21T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-18T05:26:31.065Z",
+      "updatedAt": "2025-11-18T07:17:12.852Z"
+     }
+    ]
+   },
+   {
+    "id": 12769,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 13999.999999987269,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-12-21T15:03:06.536Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20666,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 13999.999999987269,
+      "actualId": "27",
+      "createdAt": "2025-11-21T15:03:06.659Z",
+      "updatedAt": "2025-11-22T04:38:22.997Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20581,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-12-21T15:03:06.536Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-21T15:03:06.624Z",
+      "updatedAt": "2025-11-21T15:03:06.624Z"
+     }
+    ]
+   },
+   {
+    "id": 12771,
+    "name": "Network Emissions Year 1 (Locked in Safe Multisig)",
+    "description": "Weekly emissions pool for year 1 and 2",
+    "isLocked": true,
+    "amount": 10499987.731593285,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2592000,
+     2592001
+    ],
+    "linearEndTimestampRelative": 32227201,
+    "linearBips": [
+     5000,
+     0,
+     100,
+     4900
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     49
+    ],
+    "startsAt": "2025-11-21T15:02:26.576Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20561,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 10499987.731593285,
+      "actualId": "2",
+      "createdAt": "2025-11-18T22:50:12.289Z",
+      "updatedAt": "2025-11-21T15:01:46.891Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20478,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-21T15:02:26.576Z",
+      "bips": 5000,
+      "durationUnit": null,
+      "createdAt": "2025-11-18T22:50:11.959Z",
+      "updatedAt": "2025-11-21T15:01:26.671Z"
+     },
+     {
+      "id": 20480,
+      "type": "LINEAR",
+      "duration": 50,
+      "startsAt": "2025-12-21T15:02:26.576Z",
+      "bips": 5000,
+      "durationUnit": "weeks",
+      "createdAt": "2025-11-18T22:50:12.114Z",
+      "updatedAt": "2025-11-21T15:01:26.681Z"
+     }
+    ]
+   },
+   {
+    "id": 12772,
+    "name": "Network Emissions Year 3 and 4 (Locked in Safe Multisig)",
+    "description": "Weekly Emissions Pool Year 3 and 4",
+    "isLocked": true,
+    "amount": 10499987.731593285,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2027-11-16T15:00:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20557,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 10499987.731593285,
+      "actualId": "3",
+      "createdAt": "2025-11-18T22:48:39.902Z",
+      "updatedAt": "2025-11-21T15:01:46.904Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20475,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2027-11-16T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-18T22:48:39.719Z",
+      "updatedAt": "2025-11-18T22:48:39.719Z"
+     }
+    ]
+   },
+   {
+    "id": 12773,
+    "name": "Protocol Safeguard Max-Lock",
+    "description": "These tokens are assigned to the Foundation for the sole purpose of stabilizing early governance. By max-locking them in the VeREPPO contract, we ensure Reppo remains protected from vote manipulation, liquidity shocks, and hostile actors during its initia",
+    "isLocked": true,
+    "amount": 88999896.01064783,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-21T15:02:26.576Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20611,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 88999896.01064783,
+      "actualId": "4",
+      "createdAt": "2025-11-19T16:23:56.642Z",
+      "updatedAt": "2025-11-21T15:01:46.915Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20525,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-21T15:02:26.576Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-19T16:23:56.449Z",
+      "updatedAt": "2025-11-21T15:01:26.870Z"
+     }
+    ]
+   },
+   {
+    "id": 12777,
+    "name": "Private Investors and Angels",
+    "description": "Earliest believers and supporters of Reppo. 6 month cliff, 2 year monthly vesting",
+    "isLocked": true,
+    "amount": 86426899.01699169,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-05-21T14:00:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20492,
+      "recipientAddress": "0x2549e29F14D9F356a69e900032bA33256f9e9761",
+      "amount": 666667.221051984,
+      "actualId": "5",
+      "createdAt": "2025-11-18T19:15:47.862Z",
+      "updatedAt": "2025-11-21T15:01:46.933Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20493,
+      "recipientAddress": "0x26252b52268F2d1d5C85E4b9E1647A77662f20D1",
+      "amount": 3333329.105268099,
+      "actualId": "6",
+      "createdAt": "2025-11-18T19:15:47.867Z",
+      "updatedAt": "2025-11-21T15:01:46.942Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20494,
+      "recipientAddress": "0x6ea805425A41F874391491e15C31E89a353Db23A",
+      "amount": 3333329.105268099,
+      "actualId": "7",
+      "createdAt": "2025-11-18T19:15:47.873Z",
+      "updatedAt": "2025-11-21T15:01:46.951Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20495,
+      "recipientAddress": "0x67821e4e35d1E20c29a9Fb05748a7fe226cb142F",
+      "amount": 2999996.4947409383,
+      "actualId": "8",
+      "createdAt": "2025-11-18T19:15:47.879Z",
+      "updatedAt": "2025-11-21T15:01:46.960Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20496,
+      "recipientAddress": "0x193a2a23A21D823bC447b945345D08a27637684e",
+      "amount": 1666666.0526322967,
+      "actualId": "9",
+      "createdAt": "2025-11-18T19:15:47.884Z",
+      "updatedAt": "2025-11-21T15:01:46.969Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20497,
+      "recipientAddress": "0x97d9e4ecDa9d641106D2337c2C74c7cB3f3abFD8",
+      "amount": 999998.8315803128,
+      "actualId": "31",
+      "createdAt": "2025-11-18T19:15:47.892Z",
+      "updatedAt": "2026-06-25T08:33:14.876Z",
+      "amountClaimed": "0"
+     },
+     {
+      "id": 20498,
+      "recipientAddress": "0xed11010139D5Ea6718086e55c9952332fc192311",
+      "amount": 2893329.619372761,
+      "actualId": "11",
+      "createdAt": "2025-11-18T19:15:47.901Z",
+      "updatedAt": "2025-11-21T15:01:46.986Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20499,
+      "recipientAddress": "0x85A00E98aD0587D7eC18d37D605E5510eb03F178",
+      "amount": 8999989.484222814,
+      "actualId": "32",
+      "createdAt": "2025-11-18T19:15:47.907Z",
+      "updatedAt": "2026-06-25T08:33:14.889Z",
+      "amountClaimed": "0"
+     },
+     {
+      "id": 20500,
+      "recipientAddress": "0xC02ad7b9a9121fc849196E844DC869D2250DF3A6",
+      "amount": 9999988.315803127,
+      "actualId": "13",
+      "createdAt": "2025-11-18T19:15:47.913Z",
+      "updatedAt": "2025-11-21T15:01:47.004Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20501,
+      "recipientAddress": "0xBbf3bceB8021DF44744A8784ED0b44fd12d264ed",
+      "amount": 39999953.26321251,
+      "actualId": "14",
+      "createdAt": "2025-11-18T19:15:47.919Z",
+      "updatedAt": "2025-11-21T15:01:47.013Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20502,
+      "recipientAddress": "0xc16415770cE17F438DaC86F5226F1216E950E60F",
+      "amount": 666667.221051984,
+      "actualId": "15",
+      "createdAt": "2025-11-18T19:15:47.929Z",
+      "updatedAt": "2025-11-21T15:01:47.028Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20503,
+      "recipientAddress": "0x5996b5c566680c0257a9b683807813dea98cf39e",
+      "amount": 1666666.0526322967,
+      "actualId": "29",
+      "createdAt": "2025-11-18T19:15:47.936Z",
+      "updatedAt": "2025-12-10T09:32:56.451Z",
+      "amountClaimed": "0"
+     },
+     {
+      "id": 20504,
+      "recipientAddress": "0x0D81B1f99d65Ac1d34FFc3BFe0D206a9c7B25778",
+      "amount": 9199989.250538878,
+      "actualId": "17",
+      "createdAt": "2025-11-18T19:15:47.942Z",
+      "updatedAt": "2025-11-21T15:01:47.045Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20505,
+      "recipientAddress": "0x17028B87B1fd54569dD0084FDe721bCe75648DF8",
+      "amount": 328.9996155899229,
+      "actualId": "18",
+      "createdAt": "2025-11-18T19:15:47.948Z",
+      "updatedAt": "2025-11-21T15:01:47.054Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20421,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-05-21T14:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-18T19:15:47.722Z",
+      "updatedAt": "2025-11-18T19:15:47.722Z"
+     }
+    ]
+   },
+   {
+    "id": 12784,
+    "name": "Advisors - Outlaw Consulting",
+    "description": "Incentive Aligned Lawyers (Good team, would recommend) ",
+    "isLocked": true,
+    "amount": 333332.6105271604,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-21T15:02:26.576Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20542,
+      "recipientAddress": "0x89969a57Ae2250278abE39cEB42444814dfa300e",
+      "amount": 333332.6105271604,
+      "actualId": "19",
+      "createdAt": "2025-11-18T22:45:23.085Z",
+      "updatedAt": "2025-11-21T15:01:47.062Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20460,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-21T15:02:26.576Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-18T22:45:22.924Z",
+      "updatedAt": "2025-11-21T15:01:27.054Z"
+     }
+    ]
+   },
+   {
+    "id": 12785,
+    "name": "Crypto Economics Lab",
+    "description": "Contributors to Reppo Tokenomics",
+    "isLocked": true,
+    "amount": 4999994.157901564,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-11-21T15:00:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20489,
+      "recipientAddress": "0xcB6B1613DAEfD8B72015BA1e3f7a3BB8c7Cbbe7F",
+      "amount": 4999994.157901564,
+      "actualId": "20",
+      "createdAt": "2025-11-18T19:15:33.517Z",
+      "updatedAt": "2025-11-21T15:01:47.071Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20418,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-11-21T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-18T19:15:33.330Z",
+      "updatedAt": "2025-11-18T19:15:33.330Z"
+     }
+    ]
+   },
+   {
+    "id": 12786,
+    "name": "Echo Community Round (Cliff and Vesting Handled by Echo Team)",
+    "description": "6 month cliff, 2 year monthly vesting - Delivered to Echo Team at TGE",
+    "isLocked": true,
+    "amount": 33333961.051898144,
+    "linearStartTimestampRelative": [
+     0
+    ],
+    "linearEndTimestampRelative": 1,
+    "linearBips": [
+     10000
+    ],
+    "numOfUnlocksForEachLinear": [
+     1
+    ],
+    "startsAt": "2025-11-21T15:15:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20536,
+      "recipientAddress": "0x0D81B1f99d65Ac1d34FFc3BFe0D206a9c7B25778",
+      "amount": 33333961.051898144,
+      "actualId": "21",
+      "createdAt": "2025-11-18T22:44:44.989Z",
+      "updatedAt": "2025-11-21T15:01:47.080Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20454,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-21T15:15:00.000Z",
+      "bips": 10000,
+      "durationUnit": null,
+      "createdAt": "2025-11-18T22:44:44.806Z",
+      "updatedAt": "2025-11-18T22:44:44.806Z"
+     }
+    ]
+   },
+   {
+    "id": 12787,
+    "name": "Reppo Community + Ecosystem",
+    "description": "This includes VeReppo Incentives, Reppo airdrops outside Virtuals, as well as Foundation budget",
+    "isLocked": true,
+    "amount": 39899953.38005448,
+    "linearStartTimestampRelative": [
+     0,
+     1,
+     2605440,
+     2605441
+    ],
+    "linearEndTimestampRelative": 15565441,
+    "linearBips": [
+     5000,
+     0,
+     833,
+     4167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     1,
+     1,
+     5
+    ],
+    "startsAt": "2025-11-21T15:02:26.576Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20565,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 39899953.38005448,
+      "actualId": "22",
+      "createdAt": "2025-11-18T22:50:52.970Z",
+      "updatedAt": "2025-11-21T15:01:47.089Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20483,
+      "type": "IMMEDIATE",
+      "duration": null,
+      "startsAt": "2025-11-21T15:02:26.576Z",
+      "bips": 5000,
+      "durationUnit": null,
+      "createdAt": "2025-11-18T22:50:52.566Z",
+      "updatedAt": "2025-11-21T15:01:27.252Z"
+     },
+     {
+      "id": 20485,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-12-21T18:46:26.576Z",
+      "bips": 5000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-18T22:50:52.778Z",
+      "updatedAt": "2025-11-21T15:01:27.261Z"
+     }
+    ]
+   },
+   {
+    "id": 12791,
+    "name": "Open Source Contributors",
+    "description": "Critical contributors in shipping Reppo V1",
+    "isLocked": true,
+    "amount": 9999988.315803127,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 59616001,
+    "linearBips": [
+     416,
+     9584
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     23
+    ],
+    "startsAt": "2026-11-21T15:00:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20602,
+      "recipientAddress": "0x954C6910a885Bdd0a44AaFf74Fd08d5Ba621C5ca",
+      "amount": 2999996.4947409383,
+      "actualId": "23",
+      "createdAt": "2025-11-19T16:18:18.681Z",
+      "updatedAt": "2025-11-21T15:01:47.098Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20603,
+      "recipientAddress": "0x46D28107B83a89029C9e26Ba5DD119965BbB6dCb",
+      "amount": 1999997.6631606256,
+      "actualId": "24",
+      "createdAt": "2025-11-19T16:18:18.687Z",
+      "updatedAt": "2025-11-21T15:01:47.109Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20604,
+      "recipientAddress": "0x05602ced96a38694e1029ef2420638d193d4a094",
+      "amount": 1999997.6631606256,
+      "actualId": "25",
+      "createdAt": "2025-11-19T16:18:18.704Z",
+      "updatedAt": "2025-11-21T15:01:47.121Z",
+      "amountClaimed": null
+     },
+     {
+      "id": 20605,
+      "recipientAddress": "0x7C0B8e6fFc0CD2226B0B6A113BbeeCe3987588A3",
+      "amount": 2999996.4947409383,
+      "actualId": "30",
+      "createdAt": "2025-11-19T16:18:18.724Z",
+      "updatedAt": "2026-05-13T04:11:00.887Z",
+      "amountClaimed": "0"
+     }
+    ],
+    "releases": [
+     {
+      "id": 20519,
+      "type": "LINEAR",
+      "duration": 24,
+      "startsAt": "2026-11-21T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-19T16:18:18.537Z",
+      "updatedAt": "2025-11-19T16:18:18.537Z"
+     }
+    ]
+   },
+   {
+    "id": 12855,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 23607834,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-02-22T15:00:00.000Z",
+    "project": {
+     "id": 191,
+     "unlockerAddress": "0x4259C0a7C9bDed6523A0c2906BbD19C832786164",
+     "futureTokenAddress": "0x1A448Dc6f55583d2985819DEd89CfAB784Cbbf04",
+     "trackerTokenAddress": "0xF430F96b745B5D6773Cc159d14a66E207c2e26e8",
+     "tokenAddress": "0xFf8104251E7761163faC3211eF5583FB3F8583d6",
+     "createdAt": "2025-11-21T15:01:26.558Z",
+     "updatedAt": "2026-06-25T08:33:13.470Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 20681,
+      "recipientAddress": "0x5996B5c566680C0257A9b683807813DEA98CF39e",
+      "amount": 23607834,
+      "actualId": "28",
+      "createdAt": "2025-11-22T04:38:06.725Z",
+      "updatedAt": "2025-11-22T04:38:23.007Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 20596,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-02-22T15:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-11-22T04:38:06.704Z",
+      "updatedAt": "2025-11-22T04:38:06.704Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "285000000000000000000000786",
+  "initialPurchase": "24426078971533516988063",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "25233477450642950",
+  "priceChangePercent24h": 18.23,
+  "liquidityUsd": 1008235.39,
+  "volume24h": 125675.16,
+  "holderCount": 23085,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0.03,
+  "mcapInVirtual": 16263614.676656852,
+  "fdvInVirtual": 26402362.323593136,
+  "top10HolderPercentage": 73.94,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 5.87,
+  "priceChangePercent6h": 8.7,
+  "volume5m": 4665.72,
+  "volume1h": 18419.89,
+  "volume6h": 56658.68,
+  "virtualsPoolVol24h": 69922.07,
+  "virtualsPoolVol5m": 2447,
+  "virtualsPoolVol1h": 10692.01,
+  "virtualsPoolVol6h": 33255.21,
+  "circulatingSupply": 644525302.09,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:20.479492+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/41356"
+}

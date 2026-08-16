@@ -1,0 +1,314 @@
+{
+ "data": {
+  "id": 105677,
+  "uid": "097db2ae-7b07-4af1-acac-7337ea447c85",
+  "createdAt": "2026-07-14T06:13:03.154Z",
+  "walletAddress": "0xc254615002cA63c4aA66c12e0d4d6aBE1BFC51dD",
+  "name": "RAIL20",
+  "description": "**RAIL20** is zero-knowledge private payments on Base and Robinhood Chain.\n\n***\n\n*Deposit ETH or a stablecoin into a per-token pool, then send, swap, or\nbridge without linking your deposits to your withdrawals. Balances,\namounts, and counterparties stay off the public ledger.*\n\nNot a mixer. Arbitrary amounts, instant execution, one pool per token.\n\nLive now: ETH + USDG on Robinhood & ETH + USDC on Base,![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_07_13_07_32_21_a3858eb2f5_2b373735b0.jpg)",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0x2cAFBbd9bB13B589C47f2c98f0fdF771C674EDEa",
+  "tokenAddress": "0xda917699d4C66941bE575fb53044E5df71bbe460",
+  "virtualId": "37",
+  "status": "AVAILABLE",
+  "symbol": "RAIL20",
+  "lpAddress": "0xD89CaAE0A18E34e394D399de7961c76F50C5D51f",
+  "veTokenAddress": "0x3c3a5545aa8616D5e083Ab08C1073f4f67721eC7",
+  "totalValueLocked": "20025",
+  "preToken": "0xda917699d4C66941bE575fb53044E5df71bbe460",
+  "preTokenPair": "0xF7Dcc6053b7fF6e867159EBB306D049C71583d4c",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/railB20/status/2076550084221919520",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2076549830734995456/vid/avc1/1920x1080/bH68QEcaLOncfuez.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2076549830734995456/img/hZi8C0oCDIrZwxMP.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/railB20",
+    "WEBSITE": "https://rail20.org/"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "railB20"
+   }
+  },
+  "tbaAddress": "0x9A4247a9cE00D07b73569D6BAEb69077465D6eDF",
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-07-16T13:05:14.549Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Utility for holders:\nLive at launch\n\\- Discounted protocol fees on all private operations\n\nComing next\n\\- Governance (pool onboarding, chain expansion, fee direction)\n\\- Revenue sharing from protocol fees\n\n***",
+  "showFounderVideo": false,
+  "roadmap": "* \\- Live now :\n ETH + USDC pools on Base. ETH + USDG on Robinhood.\n Private send, Uniswap V3 swap, cross-chain bridge (1Click, Relay/Across).\n Relayer for gasless transactions. Public docs and analytics.\n\n\\- July 16 2026\n$RAIL20 launches on Robinhood Chain via Virtuals.\n\n\\- Next\nMore pool tokens and chains. Additional bridge routes.\n\n\\- Later\nDecentralized relayer network. View keys and selective disclosure.",
+  "additionalDetails": "linktree: [https://linktr.ee/rail20](https://linktr.ee/rail20)\nDocs: [https://docs.rail20.org/](https://docs.rail20.org/)\nStatus: [https://status.rail20.org/](https://status.rail20.org/)\nAnalytics: [https://dune.com/rail20\\_team/rail20-private-payments](https://dune.com/rail20_team/rail20-private-payments)\nSupport: [support@rail20.org](mailto:support@rail20.org)\n\nContracts verified on-chain\n\n[](https://github.com/rail20dev/protocol/blob/main/docs/contracts.md#addresses)\n\n### Base (chain 8453)\n\n[](https://github.com/rail20dev/protocol/blob/main/docs/contracts.md#base-chain-8453)\n\n| Contract | Address | Purpose |\n| --------- | ------------------------------------------ | ------------------------------------------------------------------------------------- |\n| ETH Pool | 0x99205B045Fcf5ff2689ad6B038abF3dd35b79ddE | Shielded pool for native ETH - Poseidon Merkle tree, proof verification, note custody |\n| USDC Pool | 0x764FF96EabEeF2b197f845dD8D39441Ac68FDE11 | Shielded pool for USDC (0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913) |\n\n### Robinhood Chain (chain 4663)\n\n[](https://github.com/rail20dev/protocol/blob/main/docs/contracts.md#robinhood-chain-chain-4663)\n\n| Contract | Address | Purpose |\n| --------- | ------------------------------------------ | ------------------------------------------------------------------- |\n| ETH Pool | 0xBf6a26CEF8f6251B46Cc09D03A0f12Df5972d163 | Shielded pool for native ETH on Robinhood |\n| USDG Pool | 0x04F8d8E4C3f23fE2BfB80c6C46b7d7dfE6f853F0 | Shielded pool for USDG (0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168) |\n\n### Shared\n\n[](https://github.com/rail20dev/protocol/blob/main/docs/contracts.md#shared)\n\n| Contract | Address | Purpose |\n| ------------- | ------------------------------------------ | --------------------------------------------------- |\n| Fee recipient | 0xd962c7a67B74EEe8D418189f7917A18577A4775d | Collects protocol fees on withdrawals (both chains) |\n| Relayer | 0x691685db9D8dB916f305Dc9fB01D23FEfA8101dA | Broadcasts proofs on both chains |\n\nBuilt on standard primitives (Groth16, Poseidon, BN254). Open source at\ngithub.com/rail20dev/protocol. A formal audit is on the roadmap.",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": "019f5f41-d06c-75ef-b733-920ca207191c",
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-07-16T13:00:45.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0xE5e4A17869c48465Daee74eAeEC235118de78684",
+  "overview": "[**Shield/Top up tutorial**](https://youtu.be/ggSAIQGB1Bo?si=aNRawysoX18LADQ6 \"https://youtu.be/ggSAIQGB1Bo?si=aNRawysoX18LADQ6\")\nDeposit ETH or a stablecoin into the privacy pool. You get shielded\nnotes only you can spend.\n\n**Send**\nMove value to any shielded address. Sender, recipient, and amount stay\nhidden. On-chain shows only a commitment and a nullifier.\n\n**Swap & bridge**\nTrade or move across chains straight from your private balance.\nSame-chain swaps route through Uniswap V3. Cross-chain uses 1Click and\nRelay/Across, chosen by destination.\n\nA relayer broadcasts your proof, so you pay no gas and your wallet never\nappears as the sender. It charges a small fee in the token you move.\n\nUnder the hood: ***Groth16 zk-SNARKs, Poseidon Merkle tree, per-token pools***\non each chain.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 100995,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-07-13T14:44:00.812Z",
+    "updatedAt": "2026-07-13T14:44:00.812Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 105677,
+     "creator": {
+      "id": 612653
+     }
+    },
+    "user": {
+     "id": 612653,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/rail20dev",
+       "TWITTER": "https://x.com/railB20"
+      },
+      "VERIFIED_USERNAMES": {
+       "GITHUB": "rail20dev",
+       "TWITTER": "railB20"
+      }
+     },
+     "bio": "Private payment for onchain agents",
+     "avatar": {
+      "id": 114710,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2026_06_20_00_28_29_c087c30dd7.jpg"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 35193,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-07-16T13:00:45.000Z",
+    "project": {
+     "id": 4982,
+     "unlockerAddress": "0x097B70548F71bcd25D4755b5DFa084296e390d17",
+     "futureTokenAddress": "0x436Cc2C5aDB8EC138d51c76691Be123f6a676B42",
+     "trackerTokenAddress": "0x56e9b10d122057e6c806201919EbaEf42769259E",
+     "tokenAddress": "0xda917699d4C66941bE575fb53044E5df71bbe460",
+     "createdAt": "2026-07-16T13:01:27.409Z",
+     "updatedAt": "2026-07-17T01:05:13.501Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 42618,
+      "recipientAddress": "0xc254615002cA63c4aA66c12e0d4d6aBE1BFC51dD",
+      "amount": 250000000,
+      "actualId": "0",
+      "createdAt": "2026-07-13T14:44:41.333Z",
+      "updatedAt": "2026-07-16T13:01:43.720Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43936,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-07-16T13:00:45.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-13T14:44:41.276Z",
+      "updatedAt": "2026-07-14T05:55:47.324Z"
+     }
+    ]
+   },
+   {
+    "id": 35194,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 100000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-08-15T13:00:45.000Z",
+    "project": {
+     "id": 4982,
+     "unlockerAddress": "0x097B70548F71bcd25D4755b5DFa084296e390d17",
+     "futureTokenAddress": "0x436Cc2C5aDB8EC138d51c76691Be123f6a676B42",
+     "trackerTokenAddress": "0x56e9b10d122057e6c806201919EbaEf42769259E",
+     "tokenAddress": "0xda917699d4C66941bE575fb53044E5df71bbe460",
+     "createdAt": "2026-07-16T13:01:27.409Z",
+     "updatedAt": "2026-07-17T01:05:13.501Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 42619,
+      "recipientAddress": "0xc254615002cA63c4aA66c12e0d4d6aBE1BFC51dD",
+      "amount": 100000000,
+      "actualId": "1",
+      "createdAt": "2026-07-13T14:44:46.066Z",
+      "updatedAt": "2026-07-16T13:01:43.730Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 43937,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-08-15T13:00:45.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-13T14:44:46.024Z",
+      "updatedAt": "2026-07-14T05:55:47.353Z"
+     }
+    ]
+   },
+   {
+    "id": 39888,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 96614868,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-10-17T13:00:45.000Z",
+    "project": {
+     "id": 4982,
+     "unlockerAddress": "0x097B70548F71bcd25D4755b5DFa084296e390d17",
+     "futureTokenAddress": "0x436Cc2C5aDB8EC138d51c76691Be123f6a676B42",
+     "trackerTokenAddress": "0x56e9b10d122057e6c806201919EbaEf42769259E",
+     "tokenAddress": "0xda917699d4C66941bE575fb53044E5df71bbe460",
+     "createdAt": "2026-07-16T13:01:27.409Z",
+     "updatedAt": "2026-07-17T01:05:13.501Z",
+     "chain": "ROBINHOOD"
+    },
+    "recipients": [
+     {
+      "id": 47445,
+      "recipientAddress": "0xc254615002cA63c4aA66c12e0d4d6aBE1BFC51dD",
+      "amount": 96614868,
+      "actualId": "2",
+      "createdAt": "2026-07-17T01:05:13.473Z",
+      "updatedAt": "2026-07-17T01:05:28.939Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 48871,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-10-17T13:00:45.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-07-17T01:05:13.459Z",
+      "updatedAt": "2026-07-17T01:05:13.459Z"
+     }
+    ]
+   }
+  ],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 1,
+   "airdropPercent": 0,
+   "needAcf": true,
+   "isProject60days": false,
+   "launchRadarEnabled": true,
+   "isRobotics": false,
+   "feeDelegationType": null,
+   "feeDelegatedRecipient": null,
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": false
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "100000000000000000000000000",
+  "initialPurchase": "4546000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "83299176165741",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 22456.08,
+  "volume24h": 0,
+  "holderCount": 87,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 46096.52559796984,
+  "fdvInVirtual": 83299.17616580312,
+  "top10HolderPercentage": 99.65,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 553385132,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:38:36.568121+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/105677"
+}

@@ -1,0 +1,148 @@
+{
+ "data": {
+  "id": 14925,
+  "uid": "21f80869-eb64-4c76-a275-771d1eca05bb",
+  "createdAt": "2024-12-13T05:30:31.890Z",
+  "walletAddress": "0xb6a596CEDa26111a8DD302dcDeE4Bd2B207f3AAb",
+  "name": "DFY the GM! Oracle",
+  "description": "Say GM! to the market. DFY the GM! Oracle generates long-short conviction for crypto and commodities. Calibrated long-short conviction across independent assets, baskets of assets, many horizons, and multiple ticker granularities.",
+  "sentientWalletAddress": "0x03C6B001dA30E0f983b9e78E6dd9490a72c09A89",
+  "category": "IP MIRROR",
+  "role": "ON_CHAIN",
+  "daoAddress": "0x0A124a635617833BF6B8Eba03FE8c5110409a996",
+  "tokenAddress": "0x62E15a4046eD7751465bcE09653A0dbE77da11Ca",
+  "virtualId": "1168",
+  "status": "AVAILABLE",
+  "symbol": "DFY",
+  "lpAddress": "0x0303Efc787CBA07e38A45eFFE892b1184965D7E2",
+  "veTokenAddress": "0xf83cA9277B1d035561E64F54a0D4E1BD1770b4bA",
+  "totalValueLocked": "42806",
+  "preToken": "0x25Bb8D9eB53eEe8b899ff9E8c9c78674Ce8b9937",
+  "preTokenPair": "0x9aC0B528277d86796fEe5e26F8Aa8811bEb06F2e",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "TWITTER": "https://x.com/dfy_ape",
+   "TELEGRAM": "https://t.me/dfy_apebot",
+   "USER_LINKS": {
+    "TWITTER": "https://x.com/dfy_eth",
+    "WEBSITE": "",
+    "TELEGRAM": "https://t.me/opoai_bot"
+   },
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/agent_dfy/status/1975429695396323685",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1975428701295943680/vid/avc1/720x1280/Y5tqPYeIE3HWRfUz.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1975428701295943680/img/m4wVzZrlLGy5NMOS.jpg"
+   },
+   "FOUNDER_VIDEO": {
+    "TWEET_URL": "https://x.com/agent_dfy/status/1975429695396323685",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1975428701295943680/vid/avc1/720x1280/Y5tqPYeIE3HWRfUz.mp4?tag=14",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1975428701295943680/img/m4wVzZrlLGy5NMOS.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/agent_dfy",
+    "WEBSITE": "https://mutantdefi.com"
+   }
+  },
+  "tbaAddress": "0xB81bF5EF28Db62FaC9cCDF56ceFB8a35428D72fB",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": null,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-01-21T03:34:48.253Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0xA7750C9FEe777eC671993a0Cd32C7d804A6eA172",
+  "merkleDistributor": null,
+  "isVerified": null,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": true,
+  "tokenUtility": "Meet DFY the GM! Oracle, the agent for the GM! Index. Provides \u2018the VIX for directional conviction\u2019 serving blue-chip crypto & commodities.\nIt gives you a powerful normalized score in real-time:\n0.0 = absolute maximum short conviction \ud83d\udd25\n1.0 = absolute maximum long conviction \ud83d\udc8e\nAccess it instantly with atomic x402 micropayments (first snapshot free), or choose from Daily Unlimited ($4.99), Full Suite ($49), or Unlimited Live Pro ($179) with API keys, alerts, bots, dashboards, and white-label widgets. \n\nTraders gain horizon-bound conviction. Developers build smarter agents. Brokers license for high six figures. The expansion into oil, gold and silver unlocks powerful cross-asset strategies.",
+  "showFounderVideo": false,
+  "roadmap": "The DeFi Yield roadmap enhances agent capabilities and expands economic growth while establishing a track record. Key phases include:\n\n1. \\*COMPLETED\\* Token Generation and Launch (2025/H1 2026): DFY token generation event on Virtuals.io. Enable initial liquidity, public purchasing, activate token-gated communities for real-time analysis and reports.\n2. Core System Optimization (H2 2026): Refine DFY agent teams through increased computational mutations and strategy expansions. Establish catalog of successful trading activity, demonstrate value capture.\n3. Network Expansion (2027): Institutional integration. Integrate trading on Wire Network as a Tier 3 node operator. Enhance interoperability with DEXs and blockchains.\n4. Community and Ecosystem Growth (2026 - 2027): Increase bored quant community engagement on X, Telegram, and Discord.\n\nThis roadmap is iterative \u2014 driven by agent performance and market feedback - ensuring DFY remains an evolving force in DeFi.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": 20356,
+  "v3AcpAgentId": "019f247f-4e9a-73c8-9ab7-c04f96b8bf7d",
+  "netVolume24h": 0,
+  "factory": "BONDING",
+  "launchedAt": "2026-01-21T03:34:48.253Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "DFY the GM! Oracle is the agent for the GM! Index. \n\nThe GM! Index provides calibrated long-short conviction cells with omega math underneath. \n\nMutantDefi performs the research and validation system. \n\nThe GM! Oracle commercializes its approved outputs as fixed-fee data services. \n\nPay per call or use a provisioned plan. \n\nNo fund transfer, custody, or percentage fees. Non-custodial data/index product.\n\nNot investment advice. Not selling futures or options.\n\nDFY does not hold customer assets.",
+  "metadata": null,
+  "characterDescription": "",
+  "projectMembers": [
+   {
+    "id": 9989,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2025-04-17T09:37:20.994Z",
+    "updatedAt": "2025-10-07T05:26:00.360Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 14925,
+     "creator": {
+      "id": 21137
+     }
+    },
+    "user": {
+     "id": 21137,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "GITHUB": "https://github.com/gleim",
+       "TWITTER": "https://x.com/billgleim",
+       "TELEGRAM": "https://t.me/configsecret"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "billgleim"
+      }
+     },
+     "bio": "Chop Chop\r\nSecurity IP @ google, motorola \r\nCrypto ML @ consensys, equideum \r\nData Quant Agents @ configsecret",
+     "avatar": {
+      "id": 109752,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/configsecret_60794d77_47f3_4e5e_8a54_b67cce38d891_40eb690558.png"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "346962830430311",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 47218.15,
+  "volume24h": 0,
+  "holderCount": 271,
+  "devHoldingPercentage": 12.48,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 442500.3012262307,
+  "fdvInVirtual": 442500.3012262307,
+  "top10HolderPercentage": 99.71,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:36:35.320893+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/14925"
+}

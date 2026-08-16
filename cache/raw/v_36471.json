@@ -1,0 +1,375 @@
+{
+ "data": {
+  "id": 36471,
+  "uid": "e3342c97-de02-4923-80f1-673901b936b8",
+  "createdAt": "2025-08-19T08:37:16.120Z",
+  "walletAddress": "0x4bc230d77F429f03D6df206110598d414b0dcef2",
+  "name": "SPIRA",
+  "description": "SPIRA is an AI marketing agent that helps projects improve how they are seen, how they perform, and how they grow. Created by the founder of Spiralytics, South East Asia\u2019s largest digital marketing agency, serving 500+ clients from around the world.",
+  "sentientWalletAddress": "0x68Ca020D7030B505Aff16D9dE70333429Ed9D4bc",
+  "category": "IP MIRROR",
+  "role": "PRODUCTIVITY",
+  "daoAddress": "0xe0213D1E1C094Abbfe71fdcA0bBa2c2177f67E6c",
+  "tokenAddress": "0xe0cE610C37C2691F064F1fe5C213E9ba9C16AD0C",
+  "virtualId": "1110",
+  "status": "AVAILABLE",
+  "symbol": "SPIRA",
+  "lpAddress": "0x588c9187dB9c72DdFe75588c9363eF526d7c1B1D",
+  "veTokenAddress": "0xE0d6566aD1d13864a91C12181Ec2EB0Cbd355c52",
+  "totalValueLocked": "49903",
+  "preToken": null,
+  "preTokenPair": null,
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/spiraagent/status/1963601702386540989",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/1963596794547638281/vid/avc1/3840x2160/xcpHmFYjY2P51wKW.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/1963596794547638281/img/pAmFv4lLJp9wq9wa.jpg"
+   },
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/spiraagent",
+    "WEBSITE": "https://spiraagent.com"
+   }
+  },
+  "tbaAddress": "0xF13038139d8b2cE0C3804c18B78947F29E10331b",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2025-09-11T14:03:09.007Z",
+  "stakingAddress": null,
+  "agentStakingContract": "0x728Aad708fABCf9e2D2198232589D2e4b7b425C9",
+  "merkleDistributor": "0x02488c4e992cA6e990763595038Ae6fa7fB16770",
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x81228FD31b987192C8D59b699d6e224750D4f531",
+  "isDevCommitted": false,
+  "tokenUtility": "1) Access to New Features: Token holders unlock premium tools and early access to new SPIRA agents before public release.\n\n2) Access to Deeper Insights: Tokens enable advanced reports, recurring scans, and multi-market CRO audits for projects that need more granular data.\n\n3) Ecosystem & Partner Incentives: Reward early adopters & clients with incentives, helping secure the initial client cases needed to validate and scale the agent.\n\n4) Token Buyback: A portion of SPIRA revenue is allocated to buy back tokens from the market, supporting long-term value for holders.",
+  "showFounderVideo": false,
+  "roadmap": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2025_09_03_15_59_52_bb232c0918.jpeg)\n\n**SPIRA Roadmap: Agentifying Spiralytics**\n\nAll agents operate under a single token: $SPIRA.\n\n**Phase 1: Foundational Task Agents**\u00a0\n\nServices that solve immediate pain points and prove the model.\n\n\\- LLM Visibility: Brand presence in AI search\n\n\\- Content Outreach: Collaborate instantly with high-authority websites and creators\n\n\\- Web Page Catalyst: Landing page optimization for conversions\n\nWhy: Mirrors Spiralytics\u2019 history of running audits and tactical fixes to generate early results.\n\n**Phase 2: Web3 Growth Services**\n\nServices focused on channels that traditional agencies cannot access.\n\\- Ad Creation: Craft ad copy and visuals tailored for Web3 campaigns.\n\n\\- Digital Advertising Planner: Leverage ad networks like Coinzilla, Hypelab, Blockchain Ads\n\n\\- SEO and LLM Planner: Crypto keyword focus plus AI discoverability\n\n\\- Community Builder: Setup and engagement playbooks\n\n\\- KOL Discovery and Analysis: Vetting and ROI scoring for influencers\n\nWhy: Establishes SPIRA as the bridge between Spiralytics\u2019 Web2 expertise and Web3 needs.\n\n**Phase 3: Core Spiralytics Playbook**\n\nAll the execution Spiralytics historically delivered for clients now built as modular agents.\n\n\\- Digital Marketing Strategist: Channel roadmap and growth strategy\n\n\\- Web Analytics and Conversion Tracking: Measurement and optimization backbone\n\n\\- SEM Ads Agent: Search campaign creation and optimization\n\n\\- Display Ads Agent: Campaigns across Google, Meta, YouTube, LinkedIn, TikTok\n\n\\- Local SEO Agent: Profiles, directories, and reviews\n\n\\- SEO and LLM Agent: Technical SEO and ongoing optimization\n\n\\- Linkbuilding and PR Agent: Outreach and earned media coverage\n\n\\- Content Creation Agent: Blogs, knowledge posts, and AI-optimized content\n\n\\- Email Marketing Agent: Capture flows and automated nurture campaigns\n\n\\- Social Media Planner Agent: Content calendars, scheduling, and engagement\n\nWhy: This is the full-stack growth suite Spiralytics perfected, now automated as agents.\n\n**Phase 4: Autonomous Spiralytics**\n\nSPIRA evolves from tools into a fully autonomous agency.\n\n\\- Terminal Subscription: Hire SPIRA like a Marketing Director\n\n\\- Agent to Agent Interactions: Insights shared across agents such as Analytics to Ads or SEO to Content\n\n\\- Marketing Cluster Integration: Agents operate as a connected ecosystem, not silos\n\n\\- Playbook Automations: Pre-built bundles for vertical-tailored lead generation, growth, or token launch\n\nWhy: Delivers the true Spiralytics differentiation by orchestrating all channels to hit business outcomes.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -0.86,
+  "factory": "BONDING",
+  "launchedAt": "2025-09-11T14:03:09.007Z",
+  "hasMarginTrading": null,
+  "shouldDisplayLaunchTime": null,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": null,
+  "overview": "![Upload](https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/photo_2025_09_03_15_28_02_19c2b296c7.jpeg)\n\n**The Problem**\n\nAccording to Precedence Research, global digital ad spend hit $600B in 2024 and will top $1.48T by 2034, growing 9.47% CAGR. At the same time, inefficiency is rising. Statista reports wasted ad spend climbed to **$72B in 2024**, up from **$55B in 2022**.\n\nWeb3 projects face this pain even more acutely, burning millions on ads, campaigns, and hype while these efforts fail to convert to real paying users.\n\n**The Solution**\n\nSPIRA is an AI marketing agent that fixes the fundamentals first. It helps projects understand how they are seen, improve how they perform, and identify where they can grow. One prompt delivers actionable insights that would normally take agencies, multiple tools, and weeks of effort.\n\n**Key Features Going Live on ACP (More Services Coming Soon!)**\n\n* **AI Visibility Check** \u2192 See how your brand shows up on ChatGPT, Gemini, Grok, Perplexity, Claude, and Mistral. Get sentiment analysis, competitor benchmarks, and visibility advice.\n* **Conversion Audit** \u2192 A 6-point review of speed, structure, clarity, messaging, visuals, and calls to action to improve lead generation & conversions.\n* **Content Outreach** \u2192 High-authority websites and creators identified for guest posts and collaborations, giving projects instant PR and backlink opportunities.\n\n**The Team**\n\nSPIRA is created by **Spiralytics**, a digital marketing agency with over a decade of experience and more than 500 **clients served worldwide**, and backed by **ED3N Ventures**, one of South East Asia\u2019s largest tech holding firms with a track record in scaling both Web2 and Web3 companies, which collectively raised $400mn.\n\nCo-founder **Jimmy Cassells** combines a Stanford engineering background with leadership as Digital Marketing Head at SEA\u2019s largest fashion e-commerce marketplace, and over a decade of building Spiralytics into one of South East Asia\u2019s most trusted digital marketing agency.\n\n**Why It Matters**\n\nSPIRA brings proven Web2 growth discipline into Web3 through the Agent Commerce Protocol. By cutting wasted spend and revealing what drives real results, it helps projects spend smarter, scale faster, and grow with clarity.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 31265,
+    "isAccepted": true,
+    "title": "Core Contributor",
+    "createdAt": "2025-08-19T08:37:16.261Z",
+    "updatedAt": "2025-09-04T14:19:23.386Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36471,
+     "creator": {
+      "id": 494401
+     }
+    },
+    "user": {
+     "id": 494401,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/spiraagent"
+      }
+     },
+     "bio": "Team behind SPIRA",
+     "avatar": {
+      "id": 50981,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/y6_Z_9tqh_400x400_1_ebe90ef782.jpg"
+     },
+     "walletAddress": null
+    }
+   },
+   {
+    "id": 32610,
+    "isAccepted": true,
+    "title": "Founder",
+    "createdAt": "2025-09-04T14:19:23.433Z",
+    "updatedAt": "2025-09-04T14:44:06.020Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 36471,
+     "creator": {
+      "id": 494401
+     }
+    },
+    "user": {
+     "id": 501806,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/JimmyCassells"
+      }
+     },
+     "bio": "Core Contributor / Founder of SPIRA",
+     "avatar": {
+      "id": 51437,
+      "url": "https://s3.ap-southeast-1.amazonaws.com/virtualprotocolcdn/Cassells_Headshot_2020_27d03f64f7.JPG"
+     },
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 9467,
+    "name": "Team",
+    "description": " Reserved for the key contributors responsible for building, scaling, and sustaining SPIRA.",
+    "isLocked": true,
+    "amount": 200000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 31449601,
+    "linearBips": [
+     27,
+     9973
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     364
+    ],
+    "startsAt": "2026-03-11T14:00:25.360Z",
+    "project": {
+     "id": 134,
+     "unlockerAddress": "0x8e8d83c06B6385eba54056702C1dBb2Bd4649463",
+     "futureTokenAddress": "0xf9055D28ac9DE3EdB85E8bE68281140CA66B1B95",
+     "trackerTokenAddress": "0x00D391B6C45A7DF27a49c79A96793cf25f160F15",
+     "tokenAddress": "0xe0cE610C37C2691F064F1fe5C213E9ba9C16AD0C",
+     "createdAt": "2025-09-11T14:08:22.587Z",
+     "updatedAt": "2025-09-11T14:08:22.587Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 15860,
+      "recipientAddress": "0x0Bc1F5a2af21F10a1a73FD7b6b640C2a635Ec4F8",
+      "amount": 200000000,
+      "actualId": "0",
+      "createdAt": "2025-08-28T06:09:53.737Z",
+      "updatedAt": "2025-09-11T14:08:37.929Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15756,
+      "type": "LINEAR",
+      "duration": 365,
+      "startsAt": "2026-03-11T14:00:25.360Z",
+      "bips": 10000,
+      "durationUnit": "days",
+      "createdAt": "2025-08-28T06:09:53.683Z",
+      "updatedAt": "2025-08-28T06:09:53.683Z"
+     }
+    ]
+   },
+   {
+    "id": 9468,
+    "name": "Development",
+    "description": "Reserved for advancing SPIRA\u2019s product roadmap, scaling infrastructure, and delivering new features to strengthen long-term utility.",
+    "isLocked": true,
+    "amount": 90000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-10-11T14:00:55.365Z",
+    "project": {
+     "id": 134,
+     "unlockerAddress": "0x8e8d83c06B6385eba54056702C1dBb2Bd4649463",
+     "futureTokenAddress": "0xf9055D28ac9DE3EdB85E8bE68281140CA66B1B95",
+     "trackerTokenAddress": "0x00D391B6C45A7DF27a49c79A96793cf25f160F15",
+     "tokenAddress": "0xe0cE610C37C2691F064F1fe5C213E9ba9C16AD0C",
+     "createdAt": "2025-09-11T14:08:22.587Z",
+     "updatedAt": "2025-09-11T14:08:22.587Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 15862,
+      "recipientAddress": "0xAe6943EB72DFd77D8d395643144045b12d4006b7",
+      "amount": 90000000,
+      "actualId": "1",
+      "createdAt": "2025-08-28T06:11:36.876Z",
+      "updatedAt": "2025-09-11T14:08:37.943Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 15758,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-10-11T14:00:55.365Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-08-28T06:11:36.846Z",
+      "updatedAt": "2025-08-28T06:11:36.846Z"
+     }
+    ]
+   },
+   {
+    "id": 9469,
+    "name": "Community Rewards & Marketing",
+    "description": "Dedicated to driving SPIRA\u2019s adoption by fueling campaigns, rewarding early supporters, and activating community engagement initiatives.",
+    "isLocked": true,
+    "amount": 480000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 28512001,
+    "linearBips": [
+     833,
+     9167
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     11
+    ],
+    "startsAt": "2025-10-11T14:00:34.204Z",
+    "project": {
+     "id": 134,
+     "unlockerAddress": "0x8e8d83c06B6385eba54056702C1dBb2Bd4649463",
+     "futureTokenAddress": "0xf9055D28ac9DE3EdB85E8bE68281140CA66B1B95",
+     "trackerTokenAddress": "0x00D391B6C45A7DF27a49c79A96793cf25f160F15",
+     "tokenAddress": "0xe0cE610C37C2691F064F1fe5C213E9ba9C16AD0C",
+     "createdAt": "2025-09-11T14:08:22.587Z",
+     "updatedAt": "2025-09-11T14:08:22.587Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16296,
+      "recipientAddress": "0x30CBfEF03B7650c22B7F8434e57767eAe979c5DF",
+      "amount": 480000000,
+      "actualId": "2",
+      "createdAt": "2025-09-04T03:40:58.559Z",
+      "updatedAt": "2025-09-11T14:08:37.951Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16222,
+      "type": "LINEAR",
+      "duration": 12,
+      "startsAt": "2025-10-11T14:00:34.204Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-09-04T03:40:58.530Z",
+      "updatedAt": "2025-09-04T03:40:58.530Z"
+     }
+    ]
+   },
+   {
+    "id": 9470,
+    "name": "Ops & Reserve",
+    "description": "Funds allocated to support SPIRA\u2019s operations team in driving partnerships and coordinating with Web2 and Web3 projects.",
+    "isLocked": true,
+    "amount": 80000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2025-10-11T14:00:00.791Z",
+    "project": {
+     "id": 134,
+     "unlockerAddress": "0x8e8d83c06B6385eba54056702C1dBb2Bd4649463",
+     "futureTokenAddress": "0xf9055D28ac9DE3EdB85E8bE68281140CA66B1B95",
+     "trackerTokenAddress": "0x00D391B6C45A7DF27a49c79A96793cf25f160F15",
+     "tokenAddress": "0xe0cE610C37C2691F064F1fe5C213E9ba9C16AD0C",
+     "createdAt": "2025-09-11T14:08:22.587Z",
+     "updatedAt": "2025-09-11T14:08:22.587Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 16311,
+      "recipientAddress": "0xc4E8E4c78dF7A3524671ac6f2B66646E62201C4F",
+      "amount": 80000000,
+      "actualId": "3",
+      "createdAt": "2025-09-04T09:32:55.913Z",
+      "updatedAt": "2025-09-11T14:08:37.960Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 16237,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2025-10-11T14:00:00.791Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2025-09-04T09:32:55.764Z",
+      "updatedAt": "2025-09-04T09:32:55.764Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": null,
+  "initialPurchase": null,
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "408548822422184",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 59026.22,
+  "volume24h": 0,
+  "holderCount": 3870,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": -0.08,
+  "mcapInVirtual": 99643.52819000462,
+  "fdvInVirtual": 433260.1316865115,
+  "top10HolderPercentage": 96.59,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:00.261158+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/36471"
+}

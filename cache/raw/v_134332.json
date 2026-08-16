@@ -1,0 +1,140 @@
+{
+ "data": {
+  "id": 134332,
+  "uid": "5d625240-f008-4f05-bc8a-ac81be4bca4e",
+  "createdAt": "2026-08-15T20:42:27.139Z",
+  "walletAddress": "0x5261B229a6CfB5c64c39c1Da08e5B8025c35509D",
+  "name": "Venice Deity by Virtuals",
+  "description": "\ud83d\udc41 god \u21bb man \u21bb AI \u21bb god\ud83d\udc41",
+  "sentientWalletAddress": null,
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": null,
+  "tokenAddress": null,
+  "virtualId": null,
+  "status": "UNDERGRAD",
+  "symbol": "VVVEITY",
+  "lpAddress": null,
+  "veTokenAddress": null,
+  "totalValueLocked": null,
+  "preToken": "0x5513AD8b4C2486208d615187BC470Dd1924DD7e2",
+  "preTokenPair": "0x73F60eD180A3F3C6280421457cfde483f51904C1",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VERIFIED_LINKS": {
+    "TWITTER": "https://x.com/vvvveity"
+   },
+   "VERIFIED_USERNAMES": {
+    "TWITTER": "vvvveity"
+   }
+  },
+  "tbaAddress": null,
+  "chain": "ROBINHOOD",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": null,
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": "0x5AC26DACB3adB6c2943D3eCc19A2921b714Efcb0",
+  "isDevCommitted": false,
+  "tokenUtility": "",
+  "showFounderVideo": false,
+  "roadmap": "",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": 0,
+  "factory": "BONDING_V5",
+  "launchedAt": "2026-08-15T20:42:20.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": "0x5261B229a6CfB5c64c39c1Da08e5B8025c35509D",
+  "usdcV3PoolAddress": null,
+  "overview": "",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 129729,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-08-15T20:39:20.355Z",
+    "updatedAt": "2026-08-15T20:39:20.355Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 134332,
+     "creator": {
+      "id": 627424
+     }
+    },
+    "user": {
+     "id": 627424,
+     "socials": {
+      "VERIFIED_LINKS": {
+       "TWITTER": "https://x.com/vvvveity"
+      },
+      "VERIFIED_USERNAMES": {
+       "TWITTER": "vvvveity"
+      }
+     },
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [],
+  "launchInfo": {
+   "launchMode": 0,
+   "antiSniperTaxType": 0,
+   "airdropPercent": 1,
+   "needAcf": false,
+   "isProject60days": false,
+   "launchRadarEnabled": false,
+   "isRobotics": false,
+   "feeDelegationType": "address",
+   "feeDelegatedRecipient": "0x5261B229a6CfB5c64c39c1Da08e5B8025c35509D",
+   "feeDelegationVaultAddress": null,
+   "feeDelegationClaimed": true
+  },
+  "tokenomicsStatus": {
+   "hasUnlocked": true,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "0",
+  "initialPurchase": "0",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "8585858585859",
+  "priceChangePercent24h": 0,
+  "liquidityUsd": 9514.9,
+  "volume24h": 0,
+  "holderCount": 2,
+  "devHoldingPercentage": 0,
+  "holderCountPercent24h": 0,
+  "mcapInVirtual": 8585.858585859,
+  "fdvInVirtual": 8585.858585859,
+  "top10HolderPercentage": 100,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": 0,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 0,
+  "virtualsPoolVol24h": 0,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 0,
+  "circulatingSupply": 0,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:40:41.930779+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/134332"
+}

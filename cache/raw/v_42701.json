@@ -1,0 +1,282 @@
+{
+ "data": {
+  "id": 42701,
+  "uid": "1585dc50-453b-45a4-81d5-2b727bf91cc2",
+  "createdAt": "2026-01-06T05:20:30.644Z",
+  "walletAddress": "0xF96aA247BD415f350795E66850646899DF557E4A",
+  "name": "PRXVT",
+  "description": "px402: private x402 payments SDK and playground.\n\nYour AI agent just paid someone. Nobody knows who, not even the blockchain.\n\nZero-knowledge payments for AI agents. Deposit USDC anonymously, agents spend it privately. No transaction graphs, no wallet linking, no surveillance.\n",
+  "sentientWalletAddress": "0x680d34FA35c13336608b6309d8481F562b3b3512",
+  "category": "IP MIRROR",
+  "role": "",
+  "daoAddress": "0xDDBeE11991b375473957eF36b591fC2FFd29e430",
+  "tokenAddress": "0x4b5D32A07b8d3eC5D6928cAa30196f8dd6a7C5A9",
+  "virtualId": "1160",
+  "status": "AVAILABLE",
+  "symbol": "PRXVT",
+  "lpAddress": "0xf19135499CcC96622bc08dBD080aea66e9A08a44",
+  "veTokenAddress": "0x081f302ea9c7cfFE8b404C475357E134A5328CEC",
+  "totalValueLocked": "160871",
+  "preToken": "0x4b5D32A07b8d3eC5D6928cAa30196f8dd6a7C5A9",
+  "preTokenPair": "0xC9d4821Ef8018C2b93668Eb1634087ceAEf47060",
+  "aidesc": null,
+  "firstMessage": null,
+  "socials": {
+   "VIDEO_PITCH": {
+    "TWEET_URL": "https://x.com/HananN782648/status/2008404740812796248",
+    "VIDEO_URL": "https://video.twimg.com/amplify_video/2073086261976563713/vid/avc1/1920x1080/C5S5qx3WfBAFWtBw.mp4",
+    "THUMBNAIL_URL": "https://pbs.twimg.com/amplify_video_thumb/2008404661188112384/img/gcLrNzFiqkNID8uI.jpg"
+   }
+  },
+  "tbaAddress": "0xEB7e0c98bCa744EC17d3B4Dd68abAcaA53774C93",
+  "chain": "BASE",
+  "level": 1,
+  "valueFx": 0,
+  "mindshare": null,
+  "migrateTokenAddress": null,
+  "lpCreatedAt": "2026-01-07T07:39:17.994Z",
+  "stakingAddress": null,
+  "agentStakingContract": null,
+  "merkleDistributor": null,
+  "isVerified": false,
+  "airdropMerkleDistributor": null,
+  "isDevCommitted": false,
+  "tokenUtility": "Revenue Share from Privacy Protocol Fees\n\npx402 Mainnet Fee Model:\nWhen px402 launches on mainnet, a small percentage fee (0.1-5%) will be charged on deposits into the privacy pool. 100% of these protocol fees flow directly to $PRXVT token holders through a reward mechanism.\n\nEarn proportional share of all deposit fees\nFee accrual is automatic\nRevenue scales with adoption \u2014 more agents using px402 = more fees for holders\n$PRXVT is not just px402\u2014it's the value accrual layer for the entire PRXVT privacy infrastructure, inclduing future PRXVT products.",
+  "showFounderVideo": false,
+  "roadmap": "* Optimization\n* Multi-chain support\n* Security audits\n* Mainnet deployment\n* More privacy products.",
+  "additionalDetails": "",
+  "revenueConnectWallet": null,
+  "acpAgentId": null,
+  "v3AcpAgentId": null,
+  "netVolume24h": -1088.58,
+  "factory": "BONDING_V2",
+  "launchedAt": "2026-01-07T06:00:00.000Z",
+  "hasMarginTrading": false,
+  "shouldDisplayLaunchTime": true,
+  "taxRecipient": null,
+  "usdcV3PoolAddress": "0x17cBf47eC0bb740Af90C35e22C19EFD100127782",
+  "overview": "px402: Privacy-Preserving Payments for AI Agents.\n\n## **Purpose**\n\npx402 is a zero-knowledge payment protocol that enables AI agents to make anonymous, untraceable payments on-chain. In a world where every blockchain transaction is public by default, AI agents conducting autonomous transactions create massive privacy leaks\u2014revealing their strategies, counterparties, and financial behavior to competitors and surveillance systems.\n\npx402 solves this by combining zero-knowledge cryptography with ERC-4337 account abstraction, allowing agents to spend funds privately without linking transactions to their identity or previous activity.\n\n## **Open Source**\n\n**SDK:** [**github.com/prxvt/sdk**](https://github.com/prxvt/sdk)\n\n**Playground (Testnet):** [**app.prxvt.com**](https://app.prxvt.com/)\n\n## How It Works\n\n**1. Deposit Phase:**\n\n* Users deposit USDC into a privacy pool contract with fixed denominations (0.10, 0.50, 1.00, 5.00 USDC)\n* Each deposit generates a cryptographic \"note\" containing a secret and nullifier\n* The commitment Poseidon(secret, nullifier, amount) is added to an on-chain Merkle tree\n* The note is the only proof of ownership\u2014no addresses, no wallet links\n\n**2. Payment Phase:**\n\n* Agent loads the note and specifies payment amount + recipient\n* Generates a Groth16 ZK-SNARK proving: \"I know a secret in the Merkle tree, and I'm authorized to spend this amount\"\n* The proof reveals NOTHING about which deposit is being spent, who owns it, or past transaction history\n* Payments are gasless via ERC-4337\u2014the paymaster sponsors gas using the ZK proof as authorization\n\n**3. Change Management (UTXO Model):**\n\n* Like cash, if you spend from a 5 USDC note to pay 0.10 USDC, you get 4.90 USDC \"change\"\n* The change is automatically committed to a new anonymous note\n* Old commitment is marked spent via nullifier hash (prevents double-spending)\n* The new note can be used for future payments\u2014complete unlinkability\n\nPrivacy Guarantees:\n\n* Anonymity set \\= all deposits of same denomination ever made\n* No on-chain link between deposit address and payment recipient\n* Resistant to timing analysis (root buffer allows async proofs)\n* Transaction graph breaks completely at the pool boundary\n\n## Why It Was Built\n\n**Problem:** AI agents making autonomous payments leak critical information:\n\n* Trading strategies (which DEXs, which tokens, when)\n* Supply chain relationships (who pays whom)\n* Pricing data (negotiated rates with vendors)\n* Operational patterns (payment frequency, amounts)\n* Essentially leaking complete agent shopping history\n\n## Solution: px402.\n\nUse Cases:\n\n* Agent shopping history protection\n* AI trading agents hiding their strategy from MEV bots\n* Autonomous supply chain agents protecting vendor relationships\n* AI service marketplaces where pricing is competitive intelligence\n* Cross-agent payments in multi-agent systems (no surveillance)\n* Any scenario where \"who paid whom\" is sensitive information\n\nThe future of AI agents is autonomous. Their payments should be too.",
+  "metadata": null,
+  "projectMembers": [
+   {
+    "id": 37872,
+    "isAccepted": true,
+    "title": "Owner",
+    "createdAt": "2026-01-06T03:56:38.289Z",
+    "updatedAt": "2026-01-06T03:56:38.289Z",
+    "walletAddress": null,
+    "virtual": {
+     "id": 42701,
+     "creator": {
+      "id": 549674
+     }
+    },
+    "user": {
+     "id": 549674,
+     "socials": null,
+     "bio": null,
+     "avatar": null,
+     "walletAddress": null
+    }
+   }
+  ],
+  "tokenomics": [
+   {
+    "id": 13993,
+    "name": "Team",
+    "description": "Default Team Vesting",
+    "isLocked": true,
+    "amount": 250000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2027-01-07T06:00:00.000Z",
+    "project": {
+     "id": 243,
+     "unlockerAddress": "0xA79fb38a3a468Fd022238bB21Ac54797d1949e16",
+     "futureTokenAddress": "0x3AB5b0cFcE3E28D4e86871C0a9Ad8c193b70e66c",
+     "trackerTokenAddress": "0x9E25072Da672dEBbbe2510a2Ae355577A9746A87",
+     "tokenAddress": "0x4b5D32A07b8d3eC5D6928cAa30196f8dd6a7C5A9",
+     "createdAt": "2026-01-07T06:12:47.441Z",
+     "updatedAt": "2026-01-07T19:38:06.687Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 22228,
+      "recipientAddress": "0xF96aA247BD415f350795E66850646899DF557E4A",
+      "amount": 250000000,
+      "actualId": "2",
+      "createdAt": "2026-01-06T03:56:38.349Z",
+      "updatedAt": "2026-01-07T07:25:46.579Z",
+      "amountClaimed": "0"
+     }
+    ],
+    "releases": [
+     {
+      "id": 22142,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2027-01-07T06:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-01-06T03:56:38.328Z",
+      "updatedAt": "2026-01-06T05:20:30.864Z"
+     }
+    ]
+   },
+   {
+    "id": 13996,
+    "name": "Team Initial Buy",
+    "description": "Locked for 30 days, vesting linearly over 6 months",
+    "isLocked": true,
+    "amount": 420000000,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 12960001,
+    "linearBips": [
+     1666,
+     8334
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     5
+    ],
+    "startsAt": "2026-02-05T05:15:44.612Z",
+    "project": {
+     "id": 243,
+     "unlockerAddress": "0xA79fb38a3a468Fd022238bB21Ac54797d1949e16",
+     "futureTokenAddress": "0x3AB5b0cFcE3E28D4e86871C0a9Ad8c193b70e66c",
+     "trackerTokenAddress": "0x9E25072Da672dEBbbe2510a2Ae355577A9746A87",
+     "tokenAddress": "0x4b5D32A07b8d3eC5D6928cAa30196f8dd6a7C5A9",
+     "createdAt": "2026-01-07T06:12:47.441Z",
+     "updatedAt": "2026-01-07T19:38:06.687Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 22231,
+      "recipientAddress": "0xF96aA247BD415f350795E66850646899DF557E4A",
+      "amount": 420000000,
+      "actualId": "1",
+      "createdAt": "2026-01-06T05:15:44.658Z",
+      "updatedAt": "2026-01-07T06:13:09.500Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 22145,
+      "type": "LINEAR",
+      "duration": 6,
+      "startsAt": "2026-02-05T05:15:44.612Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-01-06T05:15:44.640Z",
+      "updatedAt": "2026-01-06T05:15:44.640Z"
+     }
+    ]
+   },
+   {
+    "id": 14109,
+    "name": "Sniper Tax Buyback for Team",
+    "description": "Locked for 3 months, vesting linearly over 9 months",
+    "isLocked": true,
+    "amount": 80889,
+    "linearStartTimestampRelative": [
+     0,
+     1
+    ],
+    "linearEndTimestampRelative": 20736001,
+    "linearBips": [
+     1111,
+     8889
+    ],
+    "numOfUnlocksForEachLinear": [
+     1,
+     8
+    ],
+    "startsAt": "2026-04-08T06:00:00.000Z",
+    "project": {
+     "id": 243,
+     "unlockerAddress": "0xA79fb38a3a468Fd022238bB21Ac54797d1949e16",
+     "futureTokenAddress": "0x3AB5b0cFcE3E28D4e86871C0a9Ad8c193b70e66c",
+     "trackerTokenAddress": "0x9E25072Da672dEBbbe2510a2Ae355577A9746A87",
+     "tokenAddress": "0x4b5D32A07b8d3eC5D6928cAa30196f8dd6a7C5A9",
+     "createdAt": "2026-01-07T06:12:47.441Z",
+     "updatedAt": "2026-01-07T19:38:06.687Z",
+     "chain": "BASE"
+    },
+    "recipients": [
+     {
+      "id": 22365,
+      "recipientAddress": "0xF96aA247BD415f350795E66850646899DF557E4A",
+      "amount": 80889,
+      "actualId": "3",
+      "createdAt": "2026-01-07T19:38:06.653Z",
+      "updatedAt": "2026-01-07T19:38:26.554Z",
+      "amountClaimed": null
+     }
+    ],
+    "releases": [
+     {
+      "id": 22279,
+      "type": "LINEAR",
+      "duration": 9,
+      "startsAt": "2026-04-08T06:00:00.000Z",
+      "bips": 10000,
+      "durationUnit": "months",
+      "createdAt": "2026-01-07T19:38:06.625Z",
+      "updatedAt": "2026-01-07T19:38:06.625Z"
+     }
+    ]
+   }
+  ],
+  "tokenomicsStatus": {
+   "hasUnlocked": false,
+   "daysFromFirstUnlock": 0
+  },
+  "totalSupply": 1000000000,
+  "displayRevenue": false,
+  "initialPurchasedAmount": "420000000000000000000000000",
+  "initialPurchase": "197980000000000000000000",
+  "initialPairAmount": null,
+  "allowUpdateLaunchDate": true,
+  "virtualTokenValue": "2939822096376354",
+  "priceChangePercent24h": 2.79,
+  "liquidityUsd": 247004.28,
+  "volume24h": 2687.17,
+  "holderCount": 5040,
+  "devHoldingPercentage": 2.23,
+  "holderCountPercent24h": 0.06,
+  "mcapInVirtual": 2204768.6991370684,
+  "fdvInVirtual": 2939822.096376354,
+  "top10HolderPercentage": 85.15,
+  "priceChangePercent5m": 0,
+  "priceChangePercent1h": 0,
+  "priceChangePercent6h": -0.71,
+  "volume5m": 0,
+  "volume1h": 0,
+  "volume6h": 135.15,
+  "virtualsPoolVol24h": 2686.67,
+  "virtualsPoolVol5m": 0,
+  "virtualsPoolVol1h": 0,
+  "virtualsPoolVol6h": 135.15,
+  "circulatingSupply": 749966707.8,
+  "isDelegatedOwner": false
+ },
+ "_fetched_at": "2026-08-15T23:37:25.634171+00:00",
+ "_source_url": "https://api.virtuals.io/api/virtuals/42701"
+}
