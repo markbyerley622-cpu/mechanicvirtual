@@ -1,0 +1,81 @@
+{
+  "unlocker": {
+    "probed": [],
+    "mutability": {
+      "source_available": false,
+      "admin_can_cancel_or_alter": null,
+      "evidence_functions": [],
+      "note": "UNRESOLVED - Unlocker implementation is not source-verified on any reachable explorer, so we cannot separate LEVEL 2 from LEVEL 3"
+    },
+    "implementations": {
+      "BASE:0x6c0717a2364733d9250d7207c4e9deb0f742578a": 34,
+      "ROBINHOOD:0x6b7583cade12e36a44d1dbf161cb3285958d0b5c": 72
+    }
+  },
+  "summary": {
+    "projects_classified": 250,
+    "levels": {
+      "LEVEL_0": {
+        "n": 138,
+        "pct": 55.2
+      },
+      "LEVEL_1": {
+        "n": 6,
+        "pct": 2.4
+      },
+      "LEVEL_2_OR_3": {
+        "n": 106,
+        "pct": 42.4
+      }
+    },
+    "admin_can_alter_schedules": null,
+    "mutability_note": "UNRESOLVED - Unlocker implementation is not source-verified on any reachable explorer, so we cannot separate LEVEL 2 from LEVEL 3",
+    "level_definitions": {
+      "0": "no vesting declared",
+      "1": "displayed but not contract-enforced",
+      "2": "contract exists, admin can materially alter",
+      "2_OR_3": "enforced on-chain; immutability unproven (impl source unavailable)",
+      "3": "contract-enforced, immutable",
+      "4": "contract-enforced, immutable, independently verifiable"
+    },
+    "level1_projects": [
+      {
+        "symbol": "ROBO",
+        "app_url": "https://app.virtuals.io/virtuals/45520",
+        "declared_only_pct": 100.0,
+        "liquidity_usd": "393640.18"
+      },
+      {
+        "symbol": "OPG",
+        "app_url": "https://app.virtuals.io/virtuals/72059",
+        "declared_only_pct": 100.0,
+        "liquidity_usd": "440594.47"
+      },
+      {
+        "symbol": "HALO",
+        "app_url": "https://app.virtuals.io/virtuals/130418",
+        "declared_only_pct": 100.0,
+        "liquidity_usd": "950303.51"
+      },
+      {
+        "symbol": "DEUS",
+        "app_url": "https://app.virtuals.io/virtuals/75919",
+        "declared_only_pct": 100.0,
+        "liquidity_usd": "815705.53"
+      },
+      {
+        "symbol": "WICKR",
+        "app_url": "https://app.virtuals.io/virtuals/6848",
+        "declared_only_pct": 0.0,
+        "liquidity_usd": ""
+      },
+      {
+        "symbol": "SLAYER",
+        "app_url": "https://app.virtuals.io/virtuals/16677",
+        "declared_only_pct": 0.0,
+        "liquidity_usd": ""
+      }
+    ],
+    "level1_liquidity_usd": 2600243.69
+  }
+}

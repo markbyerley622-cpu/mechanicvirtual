@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x47A0667A0FF2445c5B9f540D9F692C4852bF8b5C",
+    "implementations": [
+     {
+      "address_hash": "0xD851E9f4C40C7df6a2Ce16065A4EcBC86C7321E7",
+      "name": "AgentVeTokenV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "Staked VANTIS by Virtuals",
+    "private_tags": [],
+    "proxy_type": "eip1167",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "2620088273819689330764388"
+  }
+ ],
+ "next_page_params": null
+}

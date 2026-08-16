@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x1394F96558b622974e766Ef63a1E23FE3b1F8f2e",
+    "implementations": [
+     {
+      "address_hash": "0xD851E9f4C40C7df6a2Ce16065A4EcBC86C7321E7",
+      "name": "AgentVeTokenV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "Staked Juiceman by Virtuals",
+    "private_tags": [],
+    "proxy_type": "eip1167",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "2577090278051541474147924"
+  }
+ ],
+ "next_page_params": null
+}

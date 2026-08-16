@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0xE4E70075D01a75f60ECfaD3Dfd12A60973E2F99e",
+    "implementations": [
+     {
+      "address_hash": "0xD851E9f4C40C7df6a2Ce16065A4EcBC86C7321E7",
+      "name": "AgentVeTokenV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "Staked INSIDERS.BOT by Virtuals",
+    "private_tags": [],
+    "proxy_type": "eip1167",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "2617349847592871326020626"
+  },
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0xd7ae4BB50B3A56a55700D5452e43B973ffb154B9",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "StakingRewards",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "11047722780371293493930"
+  },
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x2aC03e14Cfe755426DaAEe0a4994184Ce81482F8",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "TokenJar",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "1342619575598982996596"
+  }
+ ],
+ "next_page_params": null
+}

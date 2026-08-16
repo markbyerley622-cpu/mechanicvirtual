@@ -1,0 +1,164 @@
+{
+  "checked_at": "2026-08-16T00:18:06.785832+00:00",
+  "rpc_tried": [
+    "https://rpc.mainnet.chain.robinhood.com"
+  ],
+  "chain_id": 4663,
+  "block_number": 37539216,
+  "client_version": "nitro/v3.11.3-rc.9-beb2108/linux-amd64/go1.25.12",
+  "token_existence": [
+    {
+      "project": "ProjectVex",
+      "symbol": "VEX",
+      "app_url": "https://app.virtuals.io/virtuals/96200",
+      "token": "0x8Ff92566f2e81BDd68EDfAa8cde73942A723796b",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    },
+    {
+      "project": "VANTIS by Virtuals",
+      "symbol": "VANTIS",
+      "app_url": "https://app.virtuals.io/virtuals/111724",
+      "token": "0xB6d695d5fbcEbD837f6b9f214c9BeeE8bA90762B",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 999949999.0
+    },
+    {
+      "project": "GRID by Virtuals",
+      "symbol": "GRID",
+      "app_url": "https://app.virtuals.io/virtuals/110464",
+      "token": "0x727701F88f09Fed71eb217Bcea88b3F314CF7079",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    },
+    {
+      "project": "Karma by Virtuals",
+      "symbol": "KARMA",
+      "app_url": "https://app.virtuals.io/virtuals/111515",
+      "token": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    },
+    {
+      "project": "RAXOL",
+      "symbol": "RAXOL",
+      "app_url": "https://app.virtuals.io/virtuals/95590",
+      "token": "0xf44702b17d9abD53815F703e772F35E9c71A53af",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    },
+    {
+      "project": "BLEEEP",
+      "symbol": "BLEP",
+      "app_url": "https://app.virtuals.io/virtuals/105665",
+      "token": "0x6E7e0dB14D23144ef3e78d3294aA408aC38427b8",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    },
+    {
+      "project": "gtr.trade",
+      "symbol": "GTR",
+      "app_url": "https://app.virtuals.io/virtuals/121649",
+      "token": "0x684618c70480A70637692A51A3a9398DFd7ab0f5",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    },
+    {
+      "project": "Wizz by Virtuals",
+      "symbol": "WIZZ",
+      "app_url": "https://app.virtuals.io/virtuals/125262",
+      "token": "0xfB60FA2dB6A8C6e7D510aD33551DeFAE89A917BB",
+      "exists_on_robinhood": true,
+      "exists_on_base": false,
+      "total_supply_robinhood": 1000000000.0
+    }
+  ],
+  "base_tokens_on_robinhood": [
+    {
+      "symbol": "TIBBIR",
+      "token": "0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00",
+      "exists_on_robinhood": false
+    },
+    {
+      "symbol": "TOSHI",
+      "token": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
+      "exists_on_robinhood": false
+    },
+    {
+      "symbol": "REKT",
+      "token": "0xB3e3c89B8D9c88B1fe96856E382959eE6291ebbA",
+      "exists_on_robinhood": false
+    }
+  ],
+  "quote_asset": [
+    {
+      "symbol": "VEX",
+      "app_url": "https://app.virtuals.io/virtuals/96200",
+      "pair": "0xFB899EFC1Ad4128118cD33Eb3A0d912aceC6c8eE",
+      "tokenA": "0x8ff92566f2e81bdd68edfaa8cde73942a723796b",
+      "tokenB": "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "reserve_token": 149759492.50081572,
+      "reserve_quote": 60096.357497679004,
+      "k": 9000000000000.0,
+      "implied_y0": 9000.0
+    },
+    {
+      "symbol": "VANTIS",
+      "app_url": "https://app.virtuals.io/virtuals/111724",
+      "pair": "0xF1B64b5c2d64Cbc84B7D2F6a5c140bF4d4cA0073",
+      "tokenA": "0xb6d695d5fbcebd837f6b9f214c9beee8ba90762b",
+      "tokenB": "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "reserve_token": 61911692.52905782,
+      "reserve_quote": 144641.49878953854,
+      "k": 8955000000000.0,
+      "implied_y0": 8955.0
+    },
+    {
+      "symbol": "GRID",
+      "app_url": "https://app.virtuals.io/virtuals/110464",
+      "pair": "0xC7D307e146BB106cd950E56Fb662C3B4cD5268e6",
+      "tokenA": "0x727701f88f09fed71eb217bcea88b3f314cf7079",
+      "tokenB": "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "reserve_token": 149675716.5629758,
+      "reserve_quote": 60129.99440836661,
+      "k": 9000000000000.0,
+      "implied_y0": 9000.0
+    },
+    {
+      "symbol": "KARMA",
+      "app_url": "https://app.virtuals.io/virtuals/111515",
+      "pair": "0xadc72A650Dc084cb82F253B15f2531D3E554073b",
+      "tokenA": "0xb47f4702deb124cb4eb6286be83c9d84277c6239",
+      "tokenB": "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "reserve_token": 88341979.68599892,
+      "reserve_quote": 101876.8204197985,
+      "k": 8999999999999.998,
+      "implied_y0": 8999.999999999998
+    },
+    {
+      "symbol": "RAXOL",
+      "app_url": "https://app.virtuals.io/virtuals/95590",
+      "pair": "0x5698eea2b0199Eb779Cac4b29bE9Cfa993DC5D21",
+      "tokenA": "0xf44702b17d9abd53815f703e772f35e9c71a53af",
+      "tokenB": "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "reserve_token": 149524171.68197563,
+      "reserve_quote": 60190.93701546921,
+      "k": 9000000000000.0,
+      "implied_y0": 9000.0
+    }
+  ],
+  "quote_addresses_seen": [
+    "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31"
+  ],
+  "quote_matches_base_virtual": false,
+  "quote_token_supply": {
+    "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31": 8980597.129635438
+  }
+}

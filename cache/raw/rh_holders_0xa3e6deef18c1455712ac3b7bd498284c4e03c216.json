@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0xD7b805fbDFFE2937A5B81E92f48B97D5b2068A71",
+    "implementations": [
+     {
+      "address_hash": "0xD851E9f4C40C7df6a2Ce16065A4EcBC86C7321E7",
+      "name": "AgentVeTokenV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "Staked Agentiq by Virtuals",
+    "private_tags": [],
+    "proxy_type": "eip1167",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "2518654202507540105442569"
+  }
+ ],
+ "next_page_params": null
+}

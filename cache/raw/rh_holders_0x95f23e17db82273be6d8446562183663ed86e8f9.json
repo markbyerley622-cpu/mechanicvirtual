@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0xC324bD9D1C2fb23D7ce299Bf8183D9fa2b173BE8",
+    "implementations": [
+     {
+      "address_hash": "0xD851E9f4C40C7df6a2Ce16065A4EcBC86C7321E7",
+      "name": "AgentVeTokenV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "Staked gtr.trade",
+    "private_tags": [],
+    "proxy_type": "eip1167",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "2463056533339994999547870"
+  }
+ ],
+ "next_page_params": null
+}

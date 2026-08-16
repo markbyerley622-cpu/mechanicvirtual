@@ -1,0 +1,564 @@
+{
+  "checked_at": "2026-08-16T00:25:02.293715+00:00",
+  "samples": [
+    {
+      "project": "Ribbita",
+      "symbol": "TIBBIR",
+      "app_url": "https://app.virtuals.io/virtuals/18820",
+      "lp": "0x0c3b466104545efa096b8f944c1e524E1d0D4888",
+      "lp_total_supply": 2292583.2113633556,
+      "pool_virtual": 2316025.425909366,
+      "pool_agent_tokens": 6995265.417497299,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x52F523158878AFE3b1E19BdF52E7c783e025A4Ad",
+          "lp_balance": 2292426.6805008347,
+          "pct_of_lp": 99.9932,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 99.993
+    },
+    {
+      "project": "Toshi",
+      "symbol": "TOSHI",
+      "app_url": "https://app.virtuals.io/virtuals/5700",
+      "lp": "0x368ea6F645DeB6D1a8692fE93C550D2834150865",
+      "lp_total_supply": 1859290.6760207356,
+      "pool_virtual": 46708.18413920394,
+      "pool_agent_tokens": 258775178.89972505,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x06A5CcAadDFEAA137D404d1cef5984610C68c49b",
+          "lp_balance": 1859290.1871413186,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "Rekt",
+      "symbol": "REKT",
+      "app_url": "https://app.virtuals.io/virtuals/17445",
+      "lp": "0xb51d276418fCF23733877Fb0629617667C78C831",
+      "lp_total_supply": 97912966.80739671,
+      "pool_virtual": 49463.61485142949,
+      "pool_agent_tokens": 282264631820.3221,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0xf15C2e001786d2A1599E3DBAda88807ad3fc406D",
+          "lp_balance": 97912966.80739671,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "aixbt",
+      "symbol": "AIXBT",
+      "app_url": "https://app.virtuals.io/virtuals/1199",
+      "lp": "0x7464850CC1cFb54A2223229b77B1BCA2f888D946",
+      "lp_total_supply": 2831426.827622518,
+      "pool_virtual": 670077.3280115441,
+      "pool_agent_tokens": 21176499.122916915,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0xdcebc61cfE342C593885a0721D2fEfA0cfF59463",
+          "lp_balance": 0.3414986355135461,
+          "pct_of_lp": 0.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "HALO",
+      "symbol": "HALO",
+      "app_url": "https://app.virtuals.io/virtuals/130418",
+      "lp": "0x85900924bD09898C73EF8B931691D069a943e54A",
+      "lp_total_supply": 2872281.3232690142,
+      "pool_virtual": 836369.910747215,
+      "pool_agent_tokens": 9864056.434824908,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "XMAQUINA",
+      "symbol": "DEUS",
+      "app_url": "https://app.virtuals.io/virtuals/75919",
+      "lp": "0x3E97c5EC8c73e7d566aCA606472141a9b9a8C1Fa",
+      "lp_total_supply": 3118449.731916775,
+      "pool_virtual": 633264.5193421032,
+      "pool_agent_tokens": 15357423.152400218,
+      "api_fields_present": [
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Caspius",
+      "symbol": "CAS",
+      "app_url": "https://app.virtuals.io/virtuals/73478",
+      "lp": "0x5fF9912F6b7ee031d6e25A03C874a9102814C60C",
+      "lp_total_supply": 2468467.4783017994,
+      "pool_virtual": 324464.7838695785,
+      "pool_agent_tokens": 22639666.24192196,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead",
+        "unlocker"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x01311685Bcb12a703E8330041e90321BF5E7e10A",
+          "lp_balance": 2466226.035443171,
+          "pct_of_lp": 99.9092,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 99.909
+    },
+    {
+      "project": "aidog_agent",
+      "symbol": "AIDOG",
+      "app_url": "https://app.virtuals.io/virtuals/19308",
+      "lp": "0xDaAe8AfdEb4d31e4F6A0cDB9d490D4188d48C0A9",
+      "lp_total_supply": 5094525.362448606,
+      "pool_virtual": 586151.6742314983,
+      "pool_agent_tokens": 55140445.33295115,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x893b6271951fC62B8b53975359c772c2BB645EbC",
+          "lp_balance": 2291383.05192383,
+          "pct_of_lp": 44.9774,
+          "is_contract": true
+        },
+        {
+          "field": "walletAddress",
+          "address": "0x6d0267156f1c6CE44Caa4BF129B76009d3d41830",
+          "lp_balance": 656147.0722577228,
+          "pct_of_lp": 12.8795,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 57.857
+    },
+    {
+      "project": "Luna",
+      "symbol": "LUNA",
+      "app_url": "https://app.virtuals.io/virtuals/68",
+      "lp": "0xa8e64FB120CE8796594670BAE72279C8aA1e5359",
+      "lp_total_supply": 11182226.608031696,
+      "pool_virtual": 1255164.4447318884,
+      "pool_agent_tokens": 156535266.95010716,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x10A718B0BfD9522E00bdDD2647DB2329a1924D5e",
+          "lp_balance": 11180339.887498949,
+          "pct_of_lp": 99.9831,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 99.983
+    },
+    {
+      "project": "G.A.M.E",
+      "symbol": "GAME",
+      "app_url": "https://app.virtuals.io/virtuals/273",
+      "lp": "0xD418dfE7670c21F682E041F34250c114DB5D7789",
+      "lp_total_supply": 15577522.471317383,
+      "pool_virtual": 1560628.0374171587,
+      "pool_agent_tokens": 225857028.9493987,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x974a21754271dD3d71a16F2852F8e226a9276b3E",
+          "lp_balance": 15491933.384829666,
+          "pct_of_lp": 99.4506,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 99.451
+    },
+    {
+      "project": "Keyboard Cat",
+      "symbol": "KEYCAT",
+      "app_url": "https://app.virtuals.io/virtuals/4412",
+      "lp": "0x3b9DdaD7459fDFcFDb7117D53301182dD46b7042",
+      "lp_total_supply": 300286.71111736394,
+      "pool_virtual": 13010.494501636438,
+      "pool_agent_tokens": 19437681.224333454,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0xA2DC81ED98F2cA57d8b8451b275220287082A73C",
+          "lp_balance": 300286.71111736394,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "1000x",
+      "symbol": "1000X",
+      "app_url": "https://app.virtuals.io/virtuals/14910",
+      "lp": "0xC4BB445227c34Ceb0A0FF970a3e501BBEee8b68e",
+      "lp_total_supply": 2291531.1082457146,
+      "pool_virtual": 143221.13560809876,
+      "pool_agent_tokens": 55164785.672811344,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x440547DDbC5Aee67378780718644603a81F14829",
+          "lp_balance": 2291531.1082457146,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "Yunai",
+      "symbol": "YUNAI",
+      "app_url": "https://app.virtuals.io/virtuals/36358",
+      "lp": "0x50aE405573fb6cf40c1977917bFC1DB265082d3E",
+      "lp_total_supply": 2449489.742783178,
+      "pool_virtual": 126457.37812744362,
+      "pool_agent_tokens": 48549242.41235098,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead",
+        "unlocker"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0xd660dD3AD099080FCd6e9201B38D4aa191753865",
+          "lp_balance": 2449489.742783178,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "717ai",
+      "symbol": "WIRE",
+      "app_url": "https://app.virtuals.io/virtuals/16104",
+      "lp": "0x8ffd336d457ADA04a2d5112F8f0C1F1A84577F2f",
+      "lp_total_supply": 2373391.186293758,
+      "pool_virtual": 189909.6229317926,
+      "pool_agent_tokens": 81861356.2111821,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x135D48C8213c4548B52C4A5eE731a35B610D0fde",
+          "lp_balance": 2293490.8752163053,
+          "pct_of_lp": 96.6335,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 96.633
+    },
+    {
+      "project": "PRXVT",
+      "symbol": "PRXVT",
+      "app_url": "https://app.virtuals.io/virtuals/42701",
+      "lp": "0xf19135499CcC96622bc08dBD080aea66e9A08a44",
+      "lp_total_supply": 2388205.0534820003,
+      "pool_virtual": 144081.895145874,
+      "pool_agent_tokens": 48937749.37804385,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead",
+        "unlocker"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x081f302ea9c7cfFE8b404C475357E134A5328CEC",
+          "lp_balance": 2388051.4204212143,
+          "pct_of_lp": 99.9936,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 99.994
+    },
+    {
+      "project": "Waveform",
+      "symbol": "WAVE",
+      "app_url": "https://app.virtuals.io/virtuals/37813",
+      "lp": "0x909487c43334D6d43790CC8A4F73d0BfAdb52F00",
+      "lp_total_supply": 2449489.742783178,
+      "pool_virtual": 117176.5052605187,
+      "pool_agent_tokens": 60094367.58245065,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead",
+        "unlocker"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0xe18C837a459DB963265a5A38D72C54A697f026C6",
+          "lp_balance": 2449489.742783178,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "Cypher Tempre",
+      "symbol": "CPHY",
+      "app_url": "https://app.virtuals.io/virtuals/37924",
+      "lp": "0xbBa541973FB01D4525DdBdD6162Bc203425cfFc6",
+      "lp_total_supply": 2291778.0778757436,
+      "pool_virtual": 108541.61105380734,
+      "pool_agent_tokens": 56392991.925559305,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x967157773BC9AbdFBa7425292dA9E99196FB3530",
+          "lp_balance": 2291778.0778757436,
+          "pct_of_lp": 100.0,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 100.0
+    },
+    {
+      "project": "Vader",
+      "symbol": "VADER",
+      "app_url": "https://app.virtuals.io/virtuals/896",
+      "lp": "0xA1ddDB82501E8fe2d92Ad0E8Ba331313f501de72",
+      "lp_total_supply": 2803025.372220285,
+      "pool_virtual": 176455.0950229572,
+      "pool_agent_tokens": 107947752.90665407,
+      "api_fields_present": [
+        "stakingAddress",
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0xC771f6C2000d66F6b416C71d79E47a9Ab8351f62",
+          "lp_balance": 21.11477367425778,
+          "pct_of_lp": 0.0008,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 0.001
+    },
+    {
+      "project": "Small Thing",
+      "symbol": "ST",
+      "app_url": "https://app.virtuals.io/virtuals/40495",
+      "lp": "0x01E15E0B744B6D875c5081Ae92F620f8223D6800",
+      "lp_total_supply": 2228297.682458953,
+      "pool_virtual": 112810.51137735162,
+      "pool_agent_tokens": 57807247.33918044,
+      "api_fields_present": [
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead",
+        "unlocker"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x7E9396BB586987a8Bb7B59bFD563f61cDBC9343d",
+          "lp_balance": 2228213.5290992116,
+          "pct_of_lp": 99.9962,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 99.996
+    },
+    {
+      "project": "SOVRUN",
+      "symbol": "SOVRN",
+      "app_url": "https://app.virtuals.io/virtuals/17921",
+      "lp": "0x4170c14B1207C4409488Be2216e4D308bDB38549",
+      "lp_total_supply": 756026.655115145,
+      "pool_virtual": 33851.3324963403,
+      "pool_agent_tokens": 20328926.069155622,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x9eE5B43C748e82b8a1A8c596C6888bCC97E8B7b2",
+          "lp_balance": 289595.58007676847,
+          "pct_of_lp": 38.3049,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 38.305
+    },
+    {
+      "project": "Ethy AI",
+      "symbol": "ETHY",
+      "app_url": "https://app.virtuals.io/virtuals/19520",
+      "lp": "0x47006DCFC5AA14B577D3D2a0e39F72046bF4C054",
+      "lp_total_supply": 2352834.5166069847,
+      "pool_virtual": 144238.01658620723,
+      "pool_agent_tokens": 109418008.36309958,
+      "api_fields_present": [
+        "agentStakingContract",
+        "veTokenAddress",
+        "daoAddress",
+        "tbaAddress",
+        "walletAddress",
+        "burn_dead"
+      ],
+      "holders_found": [
+        {
+          "field": "veTokenAddress",
+          "address": "0x3afA5dab74CC0CA06467f7e24C7a1f0445AA7C1A",
+          "lp_balance": 2293172.6917789127,
+          "pct_of_lp": 97.4643,
+          "is_contract": true
+        }
+      ],
+      "pct_of_lp_identified": 97.464
+    }
+  ],
+  "field_coverage": {},
+  "summary": {
+    "checked": 21,
+    "with_staking_field": 13,
+    "lp_fully_accounted_by_staking": 13
+  }
+}

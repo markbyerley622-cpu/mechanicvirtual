@@ -1,0 +1,74 @@
+{
+  "buckets_examined": 383,
+  "matrix": {
+    "app_locked_AND_enforced": 349,
+    "app_locked_BUT_not_enforced": 6,
+    "app_unlocked_BUT_enforced": 0,
+    "app_unlocked_AND_not_enforced": 28
+  },
+  "agreement_pct": 98.43,
+  "divergent_buckets": 6,
+  "divergent_examples": [
+    {
+      "project": "Wickr",
+      "symbol": "WICKR",
+      "app_url": "https://app.virtuals.io/virtuals/6848",
+      "bucket": "Marketing / Airdrop",
+      "amount_tokens": "100000000.0",
+      "pct_of_supply": "",
+      "app_says_locked": true,
+      "actually_enforced": false
+    },
+    {
+      "project": "Wickr",
+      "symbol": "WICKR",
+      "app_url": "https://app.virtuals.io/virtuals/6848",
+      "bucket": "Team",
+      "amount_tokens": "150000000.0",
+      "pct_of_supply": "",
+      "app_says_locked": true,
+      "actually_enforced": false
+    },
+    {
+      "project": "Wickr",
+      "symbol": "WICKR",
+      "app_url": "https://app.virtuals.io/virtuals/6848",
+      "bucket": "CEX / Liquidity",
+      "amount_tokens": "50000000.0",
+      "pct_of_supply": "",
+      "app_says_locked": true,
+      "actually_enforced": false
+    },
+    {
+      "project": "Wickr",
+      "symbol": "WICKR",
+      "app_url": "https://app.virtuals.io/virtuals/6848",
+      "bucket": "Treasury",
+      "amount_tokens": "200000000.0",
+      "pct_of_supply": "",
+      "app_says_locked": true,
+      "actually_enforced": false
+    },
+    {
+      "project": "ThreatSlayerAI by Virtuals",
+      "symbol": "SLAYER",
+      "app_url": "https://app.virtuals.io/virtuals/16677",
+      "bucket": "Developer",
+      "amount_tokens": "10000000.0",
+      "pct_of_supply": "",
+      "app_says_locked": true,
+      "actually_enforced": false
+    },
+    {
+      "project": "ThreatSlayerAI by Virtuals",
+      "symbol": "SLAYER",
+      "app_url": "https://app.virtuals.io/virtuals/16677",
+      "bucket": "Dev Tokens (1 Year Lock)",
+      "amount_tokens": "490000000.0",
+      "pct_of_supply": "",
+      "app_says_locked": true,
+      "actually_enforced": false
+    }
+  ],
+  "interpretation": "isLocked diverges from real enforcement -> buyers relying on the app are misled and an independent verifier has a genuine wedge."
+}

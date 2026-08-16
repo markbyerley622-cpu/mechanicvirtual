@@ -9,8 +9,23 @@ away — a graduated, LP-locked, tradeable market costs a founder about **$500**
 The scarce resource is **order flow**, not capital: 68 graduated agents in our
 sample hold real liquidity and trade under **$50 a day**.
 
-Start with **[docs/virtuals/DECISION_MEMO.md](docs/virtuals/DECISION_MEMO.md)**
-or the **[executive summary](docs/virtuals/EXECUTIVE_SUMMARY.md)**.
+**Phase 2 verified every Phase 1 claim against raw data. Three did not survive.**
+Start with **[PHASE2_DECISION_MEMO.md](docs/virtuals/PHASE2_DECISION_MEMO.md)**.
+
+| Phase 1 claim | Phase 2 finding |
+|---|---|
+| 66.3% commit zero founder capital | 65.5% recomputed; **40.4%** among *graduated* launches |
+| ~98% of bonding capital recoverable | True **only below the graduation floor** |
+| 40% float → ~2% impact | **3.846%**; float has **no** effect at fixed trade size |
+| Enforced vesting is immutable | **Unproven** — Unlocker implementation unverified |
+| Buyers can't spot unenforced vesting | They mostly can — `isLocked` is **98.43%** accurate |
+| LP locked 10 years | True for **91%**; **8.3% never locked**; 9.0% already matured |
+| `ROBINHOOD` unresolved | **Robinhood Chain**, ID 4663, $5.0M bridged quote asset |
+
+Phase 2 also answered the three open questions: graduated LP sits in a per-agent
+`AgentVeTokenV2` clone that releases to the **founder** at `matureAt` (an
+admin-mutable timestamp); `ERC20_PRO` launches like HALO bypass both the Unlocker
+*and* the LP lock; and `ROBINHOOD` is a real Arbitrum Orbit L2.
 
 ---
 
@@ -77,8 +92,17 @@ Quoted reserve vs VIRTUAL the pair actually holds, Base mainnet:
 
 ```
 docs/virtuals/
-  DECISION_MEMO.md        13-section decision memo  <- start here
-  EXECUTIVE_SUMMARY.md    ~5 page summary
+  PHASE2_DECISION_MEMO.md   <- START HERE. 13 questions, answered
+  PHASE2_VERIFICATION.md    every Phase 1 claim reproduced from raw data
+  BONDING_CURVE_FORENSICS.md  synthetic-reserve proof, 34 pairs, H1 20/20
+  GRADUATED_LP.md           who holds and controls LP; lock durations
+  ROBINHOOD_NETWORK.md      chain 4663 resolved on-chain
+  VESTING_ENFORCEMENT.md    LEVEL 0-4 classification + buyer visibility test
+  LIQUIDITY_ANALYSIS.md     turnover segmentation, real diagnosis
+  OPPORTUNITY_MATRIX.md     7 opportunities scored, most killed
+
+  DECISION_MEMO.md        phase 1 memo (superseded in parts)
+  EXECUTIVE_SUMMARY.md    phase 1 summary
   ARCHITECTURE.md         lifecycle, curve mechanics, vesting architecture
   CONTRACTS.md            every address, with evidence and confidence
   API.md                  reverse-engineered API surface + data-quality caveats
@@ -107,6 +131,19 @@ research/
   onchain.py              RPC plumbing
   verify_supply_lp.py     supply + LP verification
   deck_tables.py          builds deck tables
+  # phase 2
+  p2_rpc.py               multi-chain RPC (Base + Robinhood)
+  keccak.py               pure-python keccak-256 for selectors (self-testing)
+  p2_robinhood.py         resolves the ROBINHOOD network
+  p2_curve_proof.py       synthetic-reserve proof with state segmentation
+  p2_lp.py                LP holders via Robinhood Blockscout
+  p2_lp_base.py           Base LP custody via veTokenAddress
+  p2_lp_control.py        withdraw/setMatureAt/removeLpLiquidity semantics
+  p2_lp_risk.py           maturity risk across all graduated agents
+  p2_lock_duration.py     actual lock duration vs the 10-year claim
+  p2_vesting.py           LEVEL 0-4 enforcement classification
+  p2_visibility.py        does isLocked track reality?
+  p2_economics.py         reproduces every Phase 1 number
 
 cache/raw/                every raw response, timestamped
 deck.html                 the slide deck

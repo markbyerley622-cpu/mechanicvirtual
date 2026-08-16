@@ -1,0 +1,688 @@
+{
+  "checked_at": "2026-08-16T00:21:48.403746+00:00",
+  "robinhood": [
+    {
+      "project": "ProjectVex",
+      "symbol": "VEX",
+      "app_url": "https://app.virtuals.io/virtuals/96200",
+      "lp": "0x817f16F5D8da83d1B089B082c0172af3923618dA",
+      "lp_total_supply": 2101443.0449951054,
+      "pool_agent_tokens": 45662829.36990251,
+      "pool_virtual": 212063.16120890295,
+      "liquidity_usd_api": "238200.45",
+      "holders": [
+        {
+          "holder": "0x121c6C95697C9cFbD737989B589b71b26aB9d2b4",
+          "name": "Staked ProjectVex",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2101443.0449951054
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0x121c6C95697C9cFbD737989B589b71b26aB9d2b4",
+      "top_holder_name": "Staked ProjectVex"
+    },
+    {
+      "project": "VANTIS by Virtuals",
+      "symbol": "VANTIS",
+      "app_url": "https://app.virtuals.io/virtuals/111724",
+      "lp": "0x214973Ca4BbF1ed656EFbd715F0ddF2167aDa5f0",
+      "lp_total_supply": 2620088.2738196896,
+      "pool_agent_tokens": 47048748.36942363,
+      "pool_virtual": 157473.18645863116,
+      "liquidity_usd_api": "176693.75",
+      "holders": [
+        {
+          "holder": "0x47A0667A0FF2445c5B9f540D9F692C4852bF8b5C",
+          "name": "Staked VANTIS by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2620088.2738196896
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0x47A0667A0FF2445c5B9f540D9F692C4852bF8b5C",
+      "top_holder_name": "Staked VANTIS by Virtuals"
+    },
+    {
+      "project": "GRID by Virtuals",
+      "symbol": "GRID",
+      "app_url": "https://app.virtuals.io/virtuals/110464",
+      "lp": "0xa0726Fae0881bA6041171ab86D5Ff34E980E0F27",
+      "lp_total_supply": 2101945.7006221456,
+      "pool_agent_tokens": 51585903.19655492,
+      "pool_virtual": 101173.69105690233,
+      "liquidity_usd_api": "114560.85",
+      "holders": [
+        {
+          "holder": "0x2336D8d1bbD9c970F301F4dBa0006171164E75f6",
+          "name": "Staked GRID by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2101945.7006221456
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0x2336D8d1bbD9c970F301F4dBa0006171164E75f6",
+      "top_holder_name": "Staked GRID by Virtuals"
+    },
+    {
+      "project": "Karma by Virtuals",
+      "symbol": "KARMA",
+      "app_url": "https://app.virtuals.io/virtuals/111515",
+      "lp": "0xC5178e5fF03Be87B7b21416a354c7A4f9FB1d04E",
+      "lp_total_supply": 2469948.1218840065,
+      "pool_agent_tokens": 65160531.727161944,
+      "pool_virtual": 115812.72761299642,
+      "liquidity_usd_api": "129976.79",
+      "holders": [
+        {
+          "holder": "0xF84E88C000f0441D59fe94c3F7650547F9018eb1",
+          "name": "Staked Karma by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2469948.1218840065
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xF84E88C000f0441D59fe94c3F7650547F9018eb1",
+      "top_holder_name": "Staked Karma by Virtuals"
+    },
+    {
+      "project": "RAXOL",
+      "symbol": "RAXOL",
+      "app_url": "https://app.virtuals.io/virtuals/95590",
+      "lp": "0xA20b68e2e1De71F1426B546ed5514bF253215A48",
+      "lp_total_supply": 2102854.969908146,
+      "pool_agent_tokens": 72777237.52451009,
+      "pool_virtual": 95658.12745888546,
+      "liquidity_usd_api": "107708.99",
+      "holders": [
+        {
+          "holder": "0xF2fCA08A20a1b442998aE4f0B2Faa44eF77bFa91",
+          "name": "Staked RAXOL",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2102854.969908146
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xF2fCA08A20a1b442998aE4f0B2Faa44eF77bFa91",
+      "top_holder_name": "Staked RAXOL"
+    },
+    {
+      "project": "BLEEEP",
+      "symbol": "BLEP",
+      "app_url": "https://app.virtuals.io/virtuals/105665",
+      "lp": "0xD442400Da03acA056E19836366dfC660FD160450",
+      "lp_total_supply": 2107670.2856558054,
+      "pool_agent_tokens": 64210469.87183939,
+      "pool_virtual": 89288.34341148459,
+      "liquidity_usd_api": "100129.91",
+      "holders": [
+        {
+          "holder": "0xbd0645Ef6d182fDd65d639032C702125F1a44946",
+          "name": "Staked BLEEEP by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2107670.2856558054
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xbd0645Ef6d182fDd65d639032C702125F1a44946",
+      "top_holder_name": "Staked BLEEEP by Virtuals"
+    },
+    {
+      "project": "gtr.trade",
+      "symbol": "GTR",
+      "app_url": "https://app.virtuals.io/virtuals/121649",
+      "lp": "0x95f23e17DB82273bE6D8446562183663ED86E8F9",
+      "lp_total_supply": 2463056.533339995,
+      "pool_agent_tokens": 79232723.76612386,
+      "pool_virtual": 101179.71060008662,
+      "liquidity_usd_api": "114721.29",
+      "holders": [
+        {
+          "holder": "0xC324bD9D1C2fb23D7ce299Bf8183D9fa2b173BE8",
+          "name": "Staked gtr.trade",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2463056.533339995
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xC324bD9D1C2fb23D7ce299Bf8183D9fa2b173BE8",
+      "top_holder_name": "Staked gtr.trade"
+    },
+    {
+      "project": "Wizz by Virtuals",
+      "symbol": "WIZZ",
+      "app_url": "https://app.virtuals.io/virtuals/125262",
+      "lp": "0x35BB96D951110516D29e1DBeb872c3F46db5d0d3",
+      "lp_total_supply": 2364647.499452915,
+      "pool_agent_tokens": 77646830.63586962,
+      "pool_virtual": 79503.19103903898,
+      "liquidity_usd_api": "89448.2",
+      "holders": [
+        {
+          "holder": "0xDd462ABF17354A5FBa37DB1CD6B4911c1C0430E8",
+          "name": "Staked Wizz by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2364647.499452915
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xDd462ABF17354A5FBa37DB1CD6B4911c1C0430E8",
+      "top_holder_name": "Staked Wizz by Virtuals"
+    },
+    {
+      "project": "MONVERA",
+      "symbol": "MONVERA",
+      "app_url": "https://app.virtuals.io/virtuals/105667",
+      "lp": "0x502Be3da0Ad1c83C79A9e64Ac5A05eEc39A44c78",
+      "lp_total_supply": 2609948.2629727162,
+      "pool_agent_tokens": 128419320.07782061,
+      "pool_virtual": 56356.04949879405,
+      "liquidity_usd_api": "63131.27",
+      "holders": [
+        {
+          "holder": "0xa77f9D0e7f85f76846c6A74F4A9Cb57b3c84A72d",
+          "name": "Staked MONVERA by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2609948.2629727162
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xa77f9D0e7f85f76846c6A74F4A9Cb57b3c84A72d",
+      "top_holder_name": "Staked MONVERA by Virtuals"
+    },
+    {
+      "project": "Agentiq by Virtuals",
+      "symbol": "AGENTIQ",
+      "app_url": "https://app.virtuals.io/virtuals/110340",
+      "lp": "0xa3e6dEEf18c1455712ac3B7BD498284c4e03C216",
+      "lp_total_supply": 2518654.20250754,
+      "pool_agent_tokens": 105325375.6980599,
+      "pool_virtual": 61268.91655037085,
+      "liquidity_usd_api": "68595.47",
+      "holders": [
+        {
+          "holder": "0xD7b805fbDFFE2937A5B81E92f48B97D5b2068A71",
+          "name": "Staked Agentiq by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2518654.20250754
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0xD7b805fbDFFE2937A5B81E92f48B97D5b2068A71",
+      "top_holder_name": "Staked Agentiq by Virtuals"
+    },
+    {
+      "project": "wrkr",
+      "symbol": "WRKR",
+      "app_url": "https://app.virtuals.io/virtuals/107202",
+      "lp": "0x62697c10303e0730edE901e6e104D5C07d1168e3",
+      "lp_total_supply": 2666397.5152693316,
+      "pool_agent_tokens": 166127380.29567453,
+      "pool_virtual": 47310.62014044386,
+      "liquidity_usd_api": "53263.3",
+      "holders": [
+        {
+          "holder": "0x2729841607c63BA2aE46bf1D16DCFc333c2fa627",
+          "name": "Staked wrkr by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2666397.5152693316
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0x2729841607c63BA2aE46bf1D16DCFc333c2fa627",
+      "top_holder_name": "Staked wrkr by Virtuals"
+    },
+    {
+      "project": "Kindra",
+      "symbol": "KINDRA",
+      "app_url": "https://app.virtuals.io/virtuals/101415",
+      "lp": "0x596A9A9a9B9bD56b47b93949c3f6A823C5629200",
+      "lp_total_supply": 2102411.955445381,
+      "pool_agent_tokens": 125604244.1416815,
+      "pool_virtual": 37923.56205196283,
+      "liquidity_usd_api": "42737.03",
+      "holders": [
+        {
+          "holder": "0x7d85D1464573Fc8BF1952D263e54adFDE4f7Afdb",
+          "name": "Staked Kindra by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2102411.955445381
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0x7d85D1464573Fc8BF1952D263e54adFDE4f7Afdb",
+      "top_holder_name": "Staked Kindra by Virtuals"
+    },
+    {
+      "project": "Juiceman by Virtuals",
+      "symbol": "JUICEMAN",
+      "app_url": "https://app.virtuals.io/virtuals/119920",
+      "lp": "0x8388a38A0Bf174c65dE68b664E756530328973A3",
+      "lp_total_supply": 2577090.2780515417,
+      "pool_agent_tokens": 147767127.89742652,
+      "pool_virtual": 47254.332959823594,
+      "liquidity_usd_api": "54726.95",
+      "holders": [
+        {
+          "holder": "0x1394F96558b622974e766Ef63a1E23FE3b1F8f2e",
+          "name": "Staked Juiceman by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2577090.2780515417
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 100.0,
+      "top_holder": "0x1394F96558b622974e766Ef63a1E23FE3b1F8f2e",
+      "top_holder_name": "Staked Juiceman by Virtuals"
+    },
+    {
+      "project": "INSIDERS.BOT by Virtuals",
+      "symbol": "IN",
+      "app_url": "https://app.virtuals.io/virtuals/116790",
+      "lp": "0x69c32a8d365A1bF6F6fbBdB21958FDaB2ba98B98",
+      "lp_total_supply": 2629740.1899488415,
+      "pool_agent_tokens": 186585296.10731655,
+      "pool_virtual": 40920.16108114814,
+      "liquidity_usd_api": "46342.42",
+      "holders": [
+        {
+          "holder": "0xE4E70075D01a75f60ECfaD3Dfd12A60973E2F99e",
+          "name": "Staked INSIDERS.BOT by Virtuals",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 2617349.847592871
+        },
+        {
+          "holder": "0xd7ae4BB50B3A56a55700D5452e43B973ffb154B9",
+          "name": "StakingRewards",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 11047.722780371292
+        },
+        {
+          "holder": "0x2aC03e14Cfe755426DaAEe0a4994184Ce81482F8",
+          "name": "TokenJar",
+          "is_contract": true,
+          "is_verified": true,
+          "balance": 1342.619575598983
+        }
+      ],
+      "error": null,
+      "top_holder_pct_of_lp": 99.529,
+      "top_holder": "0xE4E70075D01a75f60ECfaD3Dfd12A60973E2F99e",
+      "top_holder_name": "Staked INSIDERS.BOT by Virtuals"
+    }
+  ],
+  "base": [
+    {
+      "project": "Ribbita",
+      "symbol": "TIBBIR",
+      "app_url": "https://app.virtuals.io/virtuals/18820",
+      "lp": "0x0c3b466104545efa096b8f944c1e524E1d0D4888",
+      "lp_total_supply": 2292583.2113633556,
+      "pool_agent_tokens": 6998168.729218336,
+      "pool_virtual": 2315061.6925760326,
+      "liquidity_usd_api": "3299243.7",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Toshi",
+      "symbol": "TOSHI",
+      "app_url": "https://app.virtuals.io/virtuals/5700",
+      "lp": "0x368ea6F645DeB6D1a8692fE93C550D2834150865",
+      "lp_total_supply": 1859290.6760207356,
+      "pool_agent_tokens": 258775178.89972505,
+      "pool_virtual": 46708.18413920394,
+      "liquidity_usd_api": "1206356.73",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Rekt",
+      "symbol": "REKT",
+      "app_url": "https://app.virtuals.io/virtuals/17445",
+      "lp": "0xb51d276418fCF23733877Fb0629617667C78C831",
+      "lp_total_supply": 97912966.80739671,
+      "pool_agent_tokens": 282264631820.3221,
+      "pool_virtual": 49463.61485142949,
+      "liquidity_usd_api": "167114.71",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Fabric Protocol",
+      "symbol": "ROBO",
+      "app_url": "https://app.virtuals.io/virtuals/45520",
+      "lp": "0x0BdF1509320b344131b257C66871F34DE26F953D",
+      "lp_total_supply": null,
+      "pool_agent_tokens": 13101234.479274724,
+      "pool_virtual": 353898.6186499788,
+      "liquidity_usd_api": "393640.18",
+      "identified_holders": [],
+      "pct_of_lp_identified": null
+    },
+    {
+      "project": "OpenGradient",
+      "symbol": "OPG",
+      "app_url": "https://app.virtuals.io/virtuals/72059",
+      "lp": "0x2b75b90fb01e5fc87d4d263033841397b015ceeb",
+      "lp_total_supply": null,
+      "pool_agent_tokens": 1974284.4388587263,
+      "pool_virtual": 384069.64736952656,
+      "liquidity_usd_api": "440594.47",
+      "identified_holders": [],
+      "pct_of_lp_identified": null
+    },
+    {
+      "project": "aixbt",
+      "symbol": "AIXBT",
+      "app_url": "https://app.virtuals.io/virtuals/1199",
+      "lp": "0x7464850CC1cFb54A2223229b77B1BCA2f888D946",
+      "lp_total_supply": 2831426.827622518,
+      "pool_agent_tokens": 21176499.122916915,
+      "pool_virtual": 670077.3280115441,
+      "liquidity_usd_api": "1107811.72",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "HALO",
+      "symbol": "HALO",
+      "app_url": "https://app.virtuals.io/virtuals/130418",
+      "lp": "0x85900924bD09898C73EF8B931691D069a943e54A",
+      "lp_total_supply": 2872281.3232690142,
+      "pool_agent_tokens": 9864465.1101152,
+      "pool_virtual": 836335.2607472149,
+      "liquidity_usd_api": "950303.51",
+      "identified_holders": [],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "XMAQUINA",
+      "symbol": "DEUS",
+      "app_url": "https://app.virtuals.io/virtuals/75919",
+      "lp": "0x3E97c5EC8c73e7d566aCA606472141a9b9a8C1Fa",
+      "lp_total_supply": 3118449.731916775,
+      "pool_agent_tokens": 15357423.152400218,
+      "pool_virtual": 633264.5193421032,
+      "liquidity_usd_api": "815705.53",
+      "identified_holders": [],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Caspius",
+      "symbol": "CAS",
+      "app_url": "https://app.virtuals.io/virtuals/73478",
+      "lp": "0x5fF9912F6b7ee031d6e25A03C874a9102814C60C",
+      "lp_total_supply": 2468467.4783017994,
+      "pool_agent_tokens": 22639666.24192196,
+      "pool_virtual": 324464.7838695785,
+      "liquidity_usd_api": "473420.85",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "aidog_agent",
+      "symbol": "AIDOG",
+      "app_url": "https://app.virtuals.io/virtuals/19308",
+      "lp": "0xDaAe8AfdEb4d31e4F6A0cDB9d490D4188d48C0A9",
+      "lp_total_supply": 5094525.362448606,
+      "pool_agent_tokens": 55140445.33295115,
+      "pool_virtual": 586151.6742314983,
+      "liquidity_usd_api": "667238.8",
+      "identified_holders": [
+        {
+          "holder": "0x6d0267156f1c6CE44Caa4BF129B76009d3d41830",
+          "balance": 656147.0722577228,
+          "pct_of_lp": 12.879,
+          "name": null,
+          "is_contract": true
+        },
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 12.879
+    },
+    {
+      "project": "Mamo",
+      "symbol": "MAMO",
+      "app_url": "https://app.virtuals.io/virtuals/25437",
+      "lp": "0x4A021bA3ab1F0121e7DF76f345C547db86Cb3468",
+      "lp_total_supply": null,
+      "pool_agent_tokens": 22186533.216732427,
+      "pool_virtual": 349001.79961602663,
+      "liquidity_usd_api": "393488.51",
+      "identified_holders": [],
+      "pct_of_lp_identified": null
+    },
+    {
+      "project": "Luna",
+      "symbol": "LUNA",
+      "app_url": "https://app.virtuals.io/virtuals/68",
+      "lp": "0xa8e64FB120CE8796594670BAE72279C8aA1e5359",
+      "lp_total_supply": 11182226.608031696,
+      "pool_agent_tokens": 156535266.95010716,
+      "pool_virtual": 1255164.4447318884,
+      "liquidity_usd_api": "1428136.72",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "G.A.M.E",
+      "symbol": "GAME",
+      "app_url": "https://app.virtuals.io/virtuals/273",
+      "lp": "0xD418dfE7670c21F682E041F34250c114DB5D7789",
+      "lp_total_supply": 15577522.471317383,
+      "pool_agent_tokens": 225857028.9493987,
+      "pool_virtual": 1560628.0374171587,
+      "liquidity_usd_api": "1777249.02",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Keyboard Cat",
+      "symbol": "KEYCAT",
+      "app_url": "https://app.virtuals.io/virtuals/4412",
+      "lp": "0x3b9DdaD7459fDFcFDb7117D53301182dD46b7042",
+      "lp_total_supply": 300286.71111736394,
+      "pool_agent_tokens": 19437681.224333454,
+      "pool_virtual": 13010.494501636438,
+      "liquidity_usd_api": "14481.15",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    },
+    {
+      "project": "Altcoinist",
+      "symbol": "ALTT",
+      "app_url": "https://app.virtuals.io/virtuals/36124",
+      "lp": "0xfD612E33F07f1070f8f325Bc25fFf94FbeFbd372",
+      "lp_total_supply": null,
+      "pool_agent_tokens": 3407710.016901287,
+      "pool_virtual": 70802.97638656679,
+      "liquidity_usd_api": "240608.45",
+      "identified_holders": [],
+      "pct_of_lp_identified": null
+    },
+    {
+      "project": "1000x",
+      "symbol": "1000X",
+      "app_url": "https://app.virtuals.io/virtuals/14910",
+      "lp": "0xC4BB445227c34Ceb0A0FF970a3e501BBEee8b68e",
+      "lp_total_supply": 2291531.1082457146,
+      "pool_agent_tokens": 55164785.672811344,
+      "pool_virtual": 143221.13560809876,
+      "liquidity_usd_api": "162963.78",
+      "identified_holders": [
+        {
+          "holder": "0x0000000000000000000000000000000000000000",
+          "balance": 1e-15,
+          "pct_of_lp": 0.0,
+          "name": null,
+          "is_contract": false
+        }
+      ],
+      "pct_of_lp_identified": 0.0
+    }
+  ],
+  "locker_candidates": {
+    "0x121c6C95697C9cFbD737989B589b71b26aB9d2b4": {
+      "seen_as_top_holder": 1,
+      "name": "Staked ProjectVex"
+    },
+    "0x47A0667A0FF2445c5B9f540D9F692C4852bF8b5C": {
+      "seen_as_top_holder": 1,
+      "name": "Staked VANTIS by Virtuals"
+    },
+    "0x2336D8d1bbD9c970F301F4dBa0006171164E75f6": {
+      "seen_as_top_holder": 1,
+      "name": "Staked GRID by Virtuals"
+    },
+    "0xF84E88C000f0441D59fe94c3F7650547F9018eb1": {
+      "seen_as_top_holder": 1,
+      "name": "Staked Karma by Virtuals"
+    },
+    "0xF2fCA08A20a1b442998aE4f0B2Faa44eF77bFa91": {
+      "seen_as_top_holder": 1,
+      "name": "Staked RAXOL"
+    },
+    "0xbd0645Ef6d182fDd65d639032C702125F1a44946": {
+      "seen_as_top_holder": 1,
+      "name": "Staked BLEEEP by Virtuals"
+    },
+    "0xC324bD9D1C2fb23D7ce299Bf8183D9fa2b173BE8": {
+      "seen_as_top_holder": 1,
+      "name": "Staked gtr.trade"
+    },
+    "0xDd462ABF17354A5FBa37DB1CD6B4911c1C0430E8": {
+      "seen_as_top_holder": 1,
+      "name": "Staked Wizz by Virtuals"
+    },
+    "0xa77f9D0e7f85f76846c6A74F4A9Cb57b3c84A72d": {
+      "seen_as_top_holder": 1,
+      "name": "Staked MONVERA by Virtuals"
+    },
+    "0xD7b805fbDFFE2937A5B81E92f48B97D5b2068A71": {
+      "seen_as_top_holder": 1,
+      "name": "Staked Agentiq by Virtuals"
+    },
+    "0x2729841607c63BA2aE46bf1D16DCFc333c2fa627": {
+      "seen_as_top_holder": 1,
+      "name": "Staked wrkr by Virtuals"
+    },
+    "0x7d85D1464573Fc8BF1952D263e54adFDE4f7Afdb": {
+      "seen_as_top_holder": 1,
+      "name": "Staked Kindra by Virtuals"
+    },
+    "0x1394F96558b622974e766Ef63a1E23FE3b1F8f2e": {
+      "seen_as_top_holder": 1,
+      "name": "Staked Juiceman by Virtuals"
+    },
+    "0xE4E70075D01a75f60ECfaD3Dfd12A60973E2F99e": {
+      "seen_as_top_holder": 1,
+      "name": "Staked INSIDERS.BOT by Virtuals"
+    },
+    "0xd7ae4BB50B3A56a55700D5452e43B973ffb154B9": {
+      "seen_as_top_holder": 1,
+      "name": "StakingRewards"
+    },
+    "0x2aC03e14Cfe755426DaAEe0a4994184Ce81482F8": {
+      "seen_as_top_holder": 1,
+      "name": "TokenJar"
+    }
+  }
+}

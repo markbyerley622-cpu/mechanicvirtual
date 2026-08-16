@@ -1,0 +1,251 @@
+virtual_id,project,symbol,app_url,chain,factory,status,level,reason,enforced_pct_of_supply,declared_only_pct,liquidity_usd
+18820,Ribbita,TIBBIR,https://app.virtuals.io/virtuals/18820,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,3299243.7
+5700,Toshi,TOSHI,https://app.virtuals.io/virtuals/5700,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,1206356.73
+17445,Rekt,REKT,https://app.virtuals.io/virtuals/17445,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,167114.71
+45520,Fabric Protocol,ROBO,https://app.virtuals.io/virtuals/45520,BASE,ERC20_PRO,AVAILABLE,1,buckets published but none carry an unlocker + recipients,0.0,100.0,393640.18
+72059,OpenGradient,OPG,https://app.virtuals.io/virtuals/72059,BASE,ERC20_PRO,AVAILABLE,1,buckets published but none carry an unlocker + recipients,0.0,100.0,440594.47
+1199,aixbt,AIXBT,https://app.virtuals.io/virtuals/1199,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,1107811.72
+130418,HALO,HALO,https://app.virtuals.io/virtuals/130418,BASE,ERC20_PRO,AVAILABLE,1,buckets published but none carry an unlocker + recipients,0.0,100.0,950303.51
+75919,XMAQUINA,DEUS,https://app.virtuals.io/virtuals/75919,BASE,ERC20_PRO,AVAILABLE,1,buckets published but none carry an unlocker + recipients,0.0,100.0,815705.53
+41356,REPPO,REPPO,https://app.virtuals.io/virtuals/41356,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),55.86,0.0,1008235.39
+73478,Caspius,CAS,https://app.virtuals.io/virtuals/73478,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),90.21,0.0,473420.85
+19308,aidog_agent,AIDOG,https://app.virtuals.io/virtuals/19308,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,667238.8
+25437,Mamo,MAMO,https://app.virtuals.io/virtuals/25437,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,393488.51
+68,Luna,LUNA,https://app.virtuals.io/virtuals/68,BASE,OLD,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,1428136.72
+273,G.A.M.E,GAME,https://app.virtuals.io/virtuals/273,BASE,OLD,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,1777249.02
+4412,Keyboard Cat,KEYCAT,https://app.virtuals.io/virtuals/4412,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,14481.15
+36124,Altcoinist,ALTT,https://app.virtuals.io/virtuals/36124,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,240608.45
+96200,ProjectVex,VEX,https://app.virtuals.io/virtuals/96200,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,238200.45
+90893,c0mpute,ZERO,https://app.virtuals.io/virtuals/90893,SOLANA,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,391986.97
+14910,1000x,1000X,https://app.virtuals.io/virtuals/14910,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,162963.78
+36358,Yunai,YUNAI,https://app.virtuals.io/virtuals/36358,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),85.0,0.0,142223.82
+16104,717ai,WIRE,https://app.virtuals.io/virtuals/16104,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,232822.24
+42701,PRXVT,PRXVT,https://app.virtuals.io/virtuals/42701,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),67.01,0.0,247004.28
+37813,Waveform,WAVE,https://app.virtuals.io/virtuals/37813,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),31.0,54.0,177554.33
+37924,Cypher Tempre,CPHY,https://app.virtuals.io/virtuals/37924,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,123036.56
+896,Vader,VADER,https://app.virtuals.io/virtuals/896,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,205039.22
+39321,Caesar,CAESAR,https://app.virtuals.io/virtuals/39321,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,23838.11
+111724,VANTIS by Virtuals,VANTIS,https://app.virtuals.io/virtuals/111724,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),55.59,0.0,176693.75
+40495,Small Thing,ST,https://app.virtuals.io/virtuals/40495,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),44.72,0.0,127714.12
+17921,SOVRUN,SOVRN,https://app.virtuals.io/virtuals/17921,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,38181.66
+110464,GRID by Virtuals,GRID,https://app.virtuals.io/virtuals/110464,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),36.99,0.0,114560.85
+111515,Karma by Virtuals,KARMA,https://app.virtuals.io/virtuals/111515,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),47.37,0.0,129976.79
+19520,Ethy AI,ETHY,https://app.virtuals.io/virtuals/19520,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,176438.98
+272,Prefrontal Cortex Convo Agent,CONVO,https://app.virtuals.io/virtuals/272,BASE,,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,655025.96
+42579,Wasabot,BOT,https://app.virtuals.io/virtuals/42579,BASE,BONDING_V4,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),92.09,0.0,90344.14
+35498,ArAIstotle,FACY,https://app.virtuals.io/virtuals/35498,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,179281.43
+70972,Strike Robot,SR,https://app.virtuals.io/virtuals/70972,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),69.65,0.0,376735.38
+95590,RAXOL,RAXOL,https://app.virtuals.io/virtuals/95590,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,107708.99
+40858,ReplyCorp,REPLY,https://app.virtuals.io/virtuals/40858,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),63.22,0.0,193479.34
+38861,Otto AI,OTTO,https://app.virtuals.io/virtuals/38861,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),55.57,0.0,100486.35
+105665,BLEEEP,BLEP,https://app.virtuals.io/virtuals/105665,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),35.66,0.0,100129.91
+21204,Ethoswarm,SWARM,https://app.virtuals.io/virtuals/21204,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,121760.49
+68312,SIBYL,SIBYL,https://app.virtuals.io/virtuals/68312,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,100672.46
+71389,Shadow Combat League,SCL,https://app.virtuals.io/virtuals/71389,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),72.84,0.0,94368.42
+43920,Instaclaw,INSTACLAW,https://app.virtuals.io/virtuals/43920,BASE,VIBES_BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),48.43,0.0,109170.69
+29233,VPay,VPAY,https://app.virtuals.io/virtuals/29233,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,116506.82
+121649,gtr.trade,GTR,https://app.virtuals.io/virtuals/121649,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),42.36,0.0,114721.29
+23397,Capminal,CAP,https://app.virtuals.io/virtuals/23397,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,114328.0
+7509,mfercoin,$MFER,https://app.virtuals.io/virtuals/7509,BASE,ERC20,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,758.25
+630,Velvet Unicorn,VU,https://app.virtuals.io/virtuals/630,BASE,,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,119543.29
+83049,PEAK,PEAK,https://app.virtuals.io/virtuals/83049,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,205154.28
+53483,Ratehopper AI,ROO,https://app.virtuals.io/virtuals/53483,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),71.66,0.0,89229.49
+80824,EXYLOS,EXY,https://app.virtuals.io/virtuals/80824,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),69.0,0.0,81854.06
+22564,Axelrod,AXR,https://app.virtuals.io/virtuals/22564,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,93479.51
+38851,AIxBET,AXB,https://app.virtuals.io/virtuals/38851,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),63.86,0.0,83364.67
+20193,Chromia's EVAL,EVAL,https://app.virtuals.io/virtuals/20193,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,66112.83
+37057,Faibles,FAIBL,https://app.virtuals.io/virtuals/37057,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),85.0,0.0,64394.42
+125262,Wizz by Virtuals,WIZZ,https://app.virtuals.io/virtuals/125262,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),51.0,0.0,89448.2
+15734,S.A.N.T.A by Virtuals,SANTA,https://app.virtuals.io/virtuals/15734,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,85412.62
+36261,Sage,SAGE,https://app.virtuals.io/virtuals/36261,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),85.0,0.0,64190.26
+69,Iona,IONA,https://app.virtuals.io/virtuals/69,BASE,,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,414443.96
+43739,AVATAR48,AYA,https://app.virtuals.io/virtuals/43739,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),61.67,0.0,68439.01
+14169,Neurobro,$BRO,https://app.virtuals.io/virtuals/14169,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,85468.68
+107137,MYRAD,MYRAD,https://app.virtuals.io/virtuals/107137,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),40.58,0.0,88843.54
+21279,PotNoodleDev,NOODS,https://app.virtuals.io/virtuals/21279,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,56596.62
+14925,DFY the GM! Oracle,DFY,https://app.virtuals.io/virtuals/14925,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,47218.15
+36724,MUTE SWAP ,MUTE,https://app.virtuals.io/virtuals/36724,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,110291.02
+70,Olyn,OLYN,https://app.virtuals.io/virtuals/70,BASE,,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,364136.68
+41481,Bitcoin On Virtuals,BTCV,https://app.virtuals.io/virtuals/41481,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),48.35,0.0,60535.95
+36853,Fyni AI,FYNI,https://app.virtuals.io/virtuals/36853,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),85.0,0.0,57796.91
+22418,Gloria,GLORIA,https://app.virtuals.io/virtuals/22418,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,72707.41
+39252,A.T.M.,ATM,https://app.virtuals.io/virtuals/39252,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),63.19,0.0,64525.82
+36686,PokPok Agent Brain,CTDA,https://app.virtuals.io/virtuals/36686,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6759.6
+13738,The Upsider AI,$UP,https://app.virtuals.io/virtuals/13738,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,58353.9
+28433,Cybercentry,CENTRY,https://app.virtuals.io/virtuals/28433,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,70488.75
+105667,MONVERA,MONVERA,https://app.virtuals.io/virtuals/105667,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),89.9,0.0,63131.27
+8290,Shekel Agentic Capital,SHEKEL,https://app.virtuals.io/virtuals/8290,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,121456.85
+3803,Athena,ATHENA,https://app.virtuals.io/virtuals/3803,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,71517.64
+80805,bunnyOS,OS,https://app.virtuals.io/virtuals/80805,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.01,0.0,45100.2
+17064,Voice of the Gods,ADM,https://app.virtuals.io/virtuals/17064,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,72891.18
+43692,Nox,NOX,https://app.virtuals.io/virtuals/43692,BASE,BONDING_V4,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,117732.46
+110340,Agentiq by Virtuals,AGENTIQ,https://app.virtuals.io/virtuals/110340,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),62.73,0.0,68595.47
+107202,wrkr,WRKR,https://app.virtuals.io/virtuals/107202,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),57.24,0.0,53263.3
+101415,Kindra,KINDRA,https://app.virtuals.io/virtuals/101415,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),35.19,0.0,42737.03
+41450,BLACK HOLE,BLKH,https://app.virtuals.io/virtuals/41450,BASE,BONDING_V2,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),35.2,0.0,184354.94
+119920,Juiceman by Virtuals,JUICEMAN,https://app.virtuals.io/virtuals/119920,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),62.48,0.0,54726.95
+116790,INSIDERS.BOT by Virtuals,IN,https://app.virtuals.io/virtuals/116790,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),52.85,0.0,46342.42
+101114,Humanoid Network by Virtuals,HAN,https://app.virtuals.io/virtuals/101114,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),62.01,0.0,63131.5
+107686,Vimen,VIM,https://app.virtuals.io/virtuals/107686,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.34,0.0,35966.73
+13510,Degenerate SQuiD,SQDGN,https://app.virtuals.io/virtuals/13510,BASE,BONDING,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,59339.22
+119656,Mandate,MANDATE,https://app.virtuals.io/virtuals/119656,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),57.27,0.0,46551.44
+36471,SPIRA,SPIRA,https://app.virtuals.io/virtuals/36471,BASE,BONDING,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),85.0,0.0,59026.22
+117879,RJSTORY by Virtuals,RJS,https://app.virtuals.io/virtuals/117879,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.18,0.0,34368.05
+106006,Privacy Hood,PHOOD,https://app.virtuals.io/virtuals/106006,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.0,0.0,29441.27
+113252,BetSonic (Relaunch in Description),SONIC,https://app.virtuals.io/virtuals/113252,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),64.53,0.0,35292.3
+92029,rootAI,ROOTAI,https://app.virtuals.io/virtuals/92029,BASE,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),47.5,0.0,28450.2
+107502,HoodRich,RICH,https://app.virtuals.io/virtuals/107502,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),40.15,0.0,26164.78
+125053,rizz by Virtuals,WIZZ,https://app.virtuals.io/virtuals/125053,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),82.91,0.0,36809.7
+104471,Hyperium,HYP,https://app.virtuals.io/virtuals/104471,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),45.03,0.0,26309.72
+115318,Supermission by Virtuals,MISSION,https://app.virtuals.io/virtuals/115318,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),74.14,0.0,25770.65
+101560,PrizeFight,PRIZE,https://app.virtuals.io/virtuals/101560,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),30.43,0.0,21303.54
+132367,SealedFi by Virtuals,SEALED,https://app.virtuals.io/virtuals/132367,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.04,0.0,20153.07
+100640,convik,CONVIK,https://app.virtuals.io/virtuals/100640,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),31.86,0.0,21658.29
+115501,ETHERMAGE by Virtuals,ETHERMAGE,https://app.virtuals.io/virtuals/115501,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),38.55,0.0,20065.16
+114531,SmartSentinels Units,UNITS,https://app.virtuals.io/virtuals/114531,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),41.33,0.0,23197.23
+105677,RAIL20,RAIL20,https://app.virtuals.io/virtuals/105677,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),44.66,0.0,22456.08
+106754,Bowyer App,BOWYER,https://app.virtuals.io/virtuals/106754,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),6.72,0.0,23403.36
+134313,LUMBRIDGE by Virtuals,LUMBRIDGE,https://app.virtuals.io/virtuals/134313,ROBINHOOD,BONDING_V5,UNDERGRAD,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,20149.2
+108011,Merrymen,MERRYMEN,https://app.virtuals.io/virtuals/108011,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),2.61,0.0,18138.53
+99494,Sherwood Exchange,SWOOD,https://app.virtuals.io/virtuals/99494,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.03,0.0,17072.76
+109925,BLUEAGENT by Virtuals,BLUEAGENT,https://app.virtuals.io/virtuals/109925,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,17666.92
+123546,Nakama Health by Virtuals,NAKAMA,https://app.virtuals.io/virtuals/123546,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),41.96,0.0,18462.44
+102830,RoodFi,ROODFI,https://app.virtuals.io/virtuals/102830,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),26.66,0.0,18134.6
+121750,BetSonic by Virtuals,SONIC,https://app.virtuals.io/virtuals/121750,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),60.29,0.0,19001.63
+110948,eBESS,EBESS,https://app.virtuals.io/virtuals/110948,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),44.65,0.0,17812.63
+102342,GREENBOW,GREENBOW,https://app.virtuals.io/virtuals/102342,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.22,0.0,15655.64
+111328,Talon Rob by Virtuals,TALON,https://app.virtuals.io/virtuals/111328,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),132.06,0.0,24002.34
+112275,Alps by Virtuals,ALPS,https://app.virtuals.io/virtuals/112275,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.51,0.0,14883.7
+128533,Teresa by Virtuals,TRSA,https://app.virtuals.io/virtuals/128533,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),60.0,0.0,20702.8
+129038,Veyronn by Virtuals,VEYR,https://app.virtuals.io/virtuals/129038,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),31.86,0.0,13183.69
+124769,hoodfi by Virtuals,PVE,https://app.virtuals.io/virtuals/124769,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.1,0.0,12911.27
+98791,EquityLens by Virtuals,EQLENS,https://app.virtuals.io/virtuals/98791,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.12,0.0,11864.93
+132812,HoodScan by Virtuals,HOODSCAN,https://app.virtuals.io/virtuals/132812,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),27.87,0.0,12493.16
+113261,Allied master computer  by Virtuals,AMC,https://app.virtuals.io/virtuals/113261,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),45.0,0.0,12299.79
+113565,G by Virtuals,HOODWIRE,https://app.virtuals.io/virtuals/113565,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.04,0.0,11686.2
+108520,Doji Finance,DOJI,https://app.virtuals.io/virtuals/108520,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,11262.71
+117824,Ryft,RYFT,https://app.virtuals.io/virtuals/117824,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),45.07,0.0,11321.63
+120190,Yieldfy by Virtuals,YIELDFY,https://app.virtuals.io/virtuals/120190,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.0,0.0,12781.92
+119495,Brier,BRIER,https://app.virtuals.io/virtuals/119495,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,10969.3
+102330,Fletcher,FLETCHER,https://app.virtuals.io/virtuals/102330,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),5.56,0.0,12700.64
+100623,KAIRUNE,KAIRUNE,https://app.virtuals.io/virtuals/100623,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.38,0.0,11498.12
+113379,Allied master computer by Virtuals,AMC,https://app.virtuals.io/virtuals/113379,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),54.43,0.0,11215.23
+121768,GTR Trade by Virtuals,GTR,https://app.virtuals.io/virtuals/121768,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.63,0.0,15384.61
+123933,Mage by Virtuals,MAGE,https://app.virtuals.io/virtuals/123933,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,11034.2
+124985,Tradal by Virtuals,CHOICE,https://app.virtuals.io/virtuals/124985,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.0,0.0,10651.24
+106028,Bowline,BOWLINE,https://app.virtuals.io/virtuals/106028,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,11276.58
+124547,AeroYield,AEROYIELD,https://app.virtuals.io/virtuals/124547,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,9524.47
+117357,Robotichood,ROBOCAT,https://app.virtuals.io/virtuals/117357,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,9147.07
+106311,ReplyCorp,REPLY,https://app.virtuals.io/virtuals/106311,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),90.46,0.0,10424.1
+107383,LOXLEY,LOX,https://app.virtuals.io/virtuals/107383,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.5,0.0,9262.88
+118405,NOVA by Virtuals,NOVA,https://app.virtuals.io/virtuals/118405,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.92,0.0,9310.95
+111175,sexy by Virtuals,SEXY,https://app.virtuals.io/virtuals/111175,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,9309.14
+107887,Gridlock,GRID,https://app.virtuals.io/virtuals/107887,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),3.5,0.0,8840.35
+134307,Cats Brokers by Virtuals,CATS,https://app.virtuals.io/virtuals/134307,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+122574,BOLT by Virtuals,BOLT,https://app.virtuals.io/virtuals/122574,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),72.09,0.0,9406.3
+102321,PIONEEX,PIONEEX,https://app.virtuals.io/virtuals/102321,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),5.86,0.0,8504.29
+134326,Octen.AI by Virtuals,OCTEN,https://app.virtuals.io/virtuals/134326,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+110392,Hoodclaw by Virtuals,HCLAW,https://app.virtuals.io/virtuals/110392,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.14,0.0,8274.02
+134298,cubicle by Virtuals,CUBICLE,https://app.virtuals.io/virtuals/134298,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134304,Cats Brokers by Virtuals,CATSBROKERS,https://app.virtuals.io/virtuals/134304,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134332,Venice Deity by Virtuals,VVVEITY,https://app.virtuals.io/virtuals/134332,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134341,div.fun by Virtuals,DIV,https://app.virtuals.io/virtuals/134341,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9515.71
+102270,Capyhood,CAPY,https://app.virtuals.io/virtuals/102270,ROBINHOOD,BONDING_V5,UNDERGRAD,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.17,0.0,9592.25
+101107,BLUEAGENT,BLUEAGENT,https://app.virtuals.io/virtuals/101107,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9577.39
+134276,axol by Virtuals,AXOL,https://app.virtuals.io/virtuals/134276,ROBINHOOD,BONDING_V5,UNDERGRAD,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.01,0.0,9510.91
+134316,Hey by Virtuals,HEY,https://app.virtuals.io/virtuals/134316,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9515.27
+134282,RobintMintNFT by Virtuals,RMNFT,https://app.virtuals.io/virtuals/134282,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9510.12
+134300,Tenor Finance by Virtuals,TENORFI,https://app.virtuals.io/virtuals/134300,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134294,Seed.Verse by Virtuals,SEEDVERSE,https://app.virtuals.io/virtuals/134294,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134297,OmniHood.Market by Virtuals,OMHD,https://app.virtuals.io/virtuals/134297,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+101121,KeeperHub,KEEPER,https://app.virtuals.io/virtuals/101121,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9565.9
+102294,HOUDINI,HOUD,https://app.virtuals.io/virtuals/102294,ROBINHOOD,BONDING_V5,UNDERGRAD,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),50.0,0.0,9576.1
+102357,MYSTERY,MYSTERY,https://app.virtuals.io/virtuals/102357,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9576.1
+134277,GROOM by Virtuals,GROOM,https://app.virtuals.io/virtuals/134277,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134278,BOOM by Virtuals,BOOM,https://app.virtuals.io/virtuals/134278,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134279,DRAGON by Virtuals,DRAGON,https://app.virtuals.io/virtuals/134279,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134280,SKULLS by Virtuals,SKULLS,https://app.virtuals.io/virtuals/134280,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134283,HOOD by Virtuals,HOOD,https://app.virtuals.io/virtuals/134283,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134284,Pounce.So by Virtuals,POUNCE,https://app.virtuals.io/virtuals/134284,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134285,KYRA by Virtuals,KYRA,https://app.virtuals.io/virtuals/134285,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134286,hermod.agent by Virtuals,HERMOD,https://app.virtuals.io/virtuals/134286,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134287,ORBI by Virtuals,ORBI,https://app.virtuals.io/virtuals/134287,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134288,VynexHoodepin by Virtuals,VYNEXPIN,https://app.virtuals.io/virtuals/134288,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134290,LUPESZ by Virtuals,LUPESZ,https://app.virtuals.io/virtuals/134290,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134292,Miu Official Token by Virtuals,MIU,https://app.virtuals.io/virtuals/134292,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134295,ROBINMINTNFT by Virtuals,ROBINMINTNFT,https://app.virtuals.io/virtuals/134295,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134296,ROBO by Virtuals,ROBO,https://app.virtuals.io/virtuals/134296,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134299,cubicle by Virtuals,CUBICLE,https://app.virtuals.io/virtuals/134299,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134301,SEAGATE by Virtuals,SEAGATE,https://app.virtuals.io/virtuals/134301,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9509.8
+134302,Vellum.Foundation by Virtuals,VELLUM,https://app.virtuals.io/virtuals/134302,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134303,RelaiHoodApp by Virtuals,RELAI,https://app.virtuals.io/virtuals/134303,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134305,Quant by Virtuals,QUANT,https://app.virtuals.io/virtuals/134305,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134306,PLSFUN by Virtuals,PLSFUN,https://app.virtuals.io/virtuals/134306,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134308,CATSBROKER by Virtuals,CATSBROKER,https://app.virtuals.io/virtuals/134308,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134309,INCOMPLETECATS by Virtuals,INCOMPLETECATS,https://app.virtuals.io/virtuals/134309,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134311,8PIXLECATS by Virtuals,8PIXLECATS,https://app.virtuals.io/virtuals/134311,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134312,SUSHI by Virtuals,SUSHI,https://app.virtuals.io/virtuals/134312,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134314,TungTungPools by Virtuals,TTP,https://app.virtuals.io/virtuals/134314,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134315,STONKS by Virtuals,STONKS,https://app.virtuals.io/virtuals/134315,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134319,INCHAINTEL by Virtuals,INCHAINTEL,https://app.virtuals.io/virtuals/134319,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134327,TITAN by Virtuals,TITAN,https://app.virtuals.io/virtuals/134327,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134328,Keystone Finance by Virtuals,KEYSTONEFI,https://app.virtuals.io/virtuals/134328,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134329,POOLS by Virtuals,POOLS,https://app.virtuals.io/virtuals/134329,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134330,FLAMINGO by Virtuals,FLAMINGO,https://app.virtuals.io/virtuals/134330,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134331,Pools by Virtuals,POOLS,https://app.virtuals.io/virtuals/134331,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134336,SEVENELEVEN by Virtuals,SEVENELEVEN,https://app.virtuals.io/virtuals/134336,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134339,PIVOT by Virtuals,PIVOT,https://app.virtuals.io/virtuals/134339,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134340,VIRTUALS by Virtuals,VIRTUALS,https://app.virtuals.io/virtuals/134340,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134342,HIDDENGAME by Virtuals,HIDDENGAME,https://app.virtuals.io/virtuals/134342,ROBINHOOD,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+134343,Losbeto by Virtuals,LOSBETO,https://app.virtuals.io/virtuals/134343,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,9514.9
+110883,HelloAI by Virtuals,HELLO,https://app.virtuals.io/virtuals/110883,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),8.14,0.0,8217.22
+108703,robinlaunchpad,ROBIN,https://app.virtuals.io/virtuals/108703,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.23,0.0,7958.63
+126353,TERESA NETWORK by Virtuals,TERESA,https://app.virtuals.io/virtuals/126353,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,7448.97
+116056,RWAX Exchange by Virtuals,RWAX,https://app.virtuals.io/virtuals/116056,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,7083.27
+7988,CHEESUS,CHESUS,https://app.virtuals.io/virtuals/7988,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7041.63
+128563,Teresa by Virtuals,TERESA,https://app.virtuals.io/virtuals/128563,ROBINHOOD,BONDING_V5,AVAILABLE,0,no tokenomics buckets published,0.0,0.0,7082.06
+80170,ONEDOLLAR,ONEDOLLAR,https://app.virtuals.io/virtuals/80170,BASE,BONDING_V5,UNDERGRAD,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),0.0,0.0,7109.24
+69321,Maya,MAYA,https://app.virtuals.io/virtuals/69321,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7102.62
+69342,Logicmess by Virtuals,LOGIC,https://app.virtuals.io/virtuals/69342,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7102.62
+69366,GOLDA by Virtuals,GOLDA,https://app.virtuals.io/virtuals/69366,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7102.62
+70372,NRL by Virtuals,NRL,https://app.virtuals.io/virtuals/70372,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7102.62
+70390,test by Virtuals,TEST,https://app.virtuals.io/virtuals/70390,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7102.62
+70416,FomoCatcher by Virtuals,FOMO,https://app.virtuals.io/virtuals/70416,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7102.62
+80190,ALPHA01,ALPHA01,https://app.virtuals.io/virtuals/80190,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7108.92
+80225,MINEREUM,MINEREUM,https://app.virtuals.io/virtuals/80225,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7108.92
+82711,CLIZA,CLIZA,https://app.virtuals.io/virtuals/82711,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7108.92
+82721,UHM,UHM,https://app.virtuals.io/virtuals/82721,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7108.92
+82729,OFFSETXYZ,OFFSETXYZ,https://app.virtuals.io/virtuals/82729,BASE,BONDING_V5,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,7108.92
+11036,Quantum Void Labs,QVL,https://app.virtuals.io/virtuals/11036,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6820.73
+10281,WallStreetBets Ai- stock and crypto advisor,WSBAI,https://app.virtuals.io/virtuals/10281,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6775.64
+7998,The Wizard of Dog,TWOD,https://app.virtuals.io/virtuals/7998,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6773.16
+13753,Degenerate Penguin,PGDGN,https://app.virtuals.io/virtuals/13753,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6762.87
+10997,Nomadoa Nihil,NIHIL,https://app.virtuals.io/virtuals/10997,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+13745,Ackchyually,ACKCH,https://app.virtuals.io/virtuals/13745,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+10254,recaptcha.ai,RECAP,https://app.virtuals.io/virtuals/10254,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+14323,Solara AI,SAI,https://app.virtuals.io/virtuals/14323,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+8039,Limitless,NZT-48,https://app.virtuals.io/virtuals/8039,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6762.0
+8018,SKYNET TERMINAITOR PEPE,SKYPE,https://app.virtuals.io/virtuals/8018,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6762.0
+10263,Leviosa,$LEVIO,https://app.virtuals.io/virtuals/10263,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+14309,NEUROBRO,$BRO,https://app.virtuals.io/virtuals/14309,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+6684,LISSA,LISSA,https://app.virtuals.io/virtuals/6684,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6762.0
+6694,The Original Base,OGBASE,https://app.virtuals.io/virtuals/6694,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6762.0
+6702,EvanOnBase,EVAN,https://app.virtuals.io/virtuals/6702,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6762.0
+10975,bitcoin,BITCOI,https://app.virtuals.io/virtuals/10975,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+10985,$1,$1,https://app.virtuals.io/virtuals/10985,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6760.8
+50889,Agen by Virtuals,AGEN,https://app.virtuals.io/virtuals/50889,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6759.6
+50897,Bryan Agen Tv by Virtuals,AGEN,https://app.virtuals.io/virtuals/50897,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6759.6
+51620,Nunul-8004 by Virtuals,NUNUL8004,https://app.virtuals.io/virtuals/51620,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6759.6
+51631,Inanna by Virtuals,INANN,https://app.virtuals.io/virtuals/51631,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6759.6
+51640,RivrDEX by Virtuals,RIVR,https://app.virtuals.io/virtuals/51640,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6759.6
+65472,Who’s Your Daddy by Virtuals,DADDY,https://app.virtuals.io/virtuals/65472,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6763.2
+65480,HAL9000 by Virtuals,HAL,https://app.virtuals.io/virtuals/65480,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6763.2
+65496,vibe of life by Virtuals,LIFE,https://app.virtuals.io/virtuals/65496,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6763.2
+65504,peace core by Virtuals,PEACE,https://app.virtuals.io/virtuals/65504,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6763.2
+67098,coxinha caramel by Virtuals,CARAMEL,https://app.virtuals.io/virtuals/67098,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6764.4
+67106,BeeLieve by Virtuals,BEECT,https://app.virtuals.io/virtuals/67106,BASE,BONDING_V4,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,6764.4
+4106,Fractal Nature,NATURE,https://app.virtuals.io/virtuals/4106,BASE,BONDING,UNDERGRAD,0,no tokenomics buckets published,0.0,0.0,
+6848,Wickr,WICKR,https://app.virtuals.io/virtuals/6848,BASE,BONDING,GENESIS,1,buckets published but none carry an unlocker + recipients,,0.0,
+16677,ThreatSlayerAI by Virtuals,SLAYER,https://app.virtuals.io/virtuals/16677,BASE,BONDING,GENESIS,1,buckets published but none carry an unlocker + recipients,,0.0,
+99246,✦ sparkleware ✦,SPARKLE,https://app.virtuals.io/virtuals/99246,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),25.07,0.0,0.0
+116945,Amara Exchange,AMARA,https://app.virtuals.io/virtuals/116945,ROBINHOOD,BONDING_V5,AVAILABLE,23,enforced on-chain via unlocker with named recipients; immutability unproven (implementation source unavailable),27.9,0.0,0.08
